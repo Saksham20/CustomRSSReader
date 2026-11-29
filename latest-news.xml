@@ -10,293 +10,387 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 28 November 2026 edition, retrieved at 07:05 IST, covers a plan for one crore people in AI with no budget found, BharatGen's claim that Patram 1.5 matches models 97 times its size, and Neuralink's pivotal US brain-implant trial.</description>
+    <description>News of relevance. The 29 November 2026 edition, retrieved at 07:03 IST, covers a cabin camera that flags drowsy truck drivers about 15 minutes early, a first website that can appear in minutes, and a plan to keep India's coding loop inside the country.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:35:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:33:36 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-11-28">
-      <news:scannedAt>2026-11-28T01:35:01.583122+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-11-28T07:05:01+05:30</news:scannedAtIst>
-      <news:longFormCount>14</news:longFormCount>
-      <news:shortCount>7</news:shortCount>
+    <news:edition date="2026-11-29">
+      <news:scannedAt>2026-11-29T01:33:36.805723+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-11-29T07:03:36+05:30</news:scannedAtIst>
+      <news:longFormCount>5</news:longFormCount>
+      <news:shortCount>11</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="-_h0l9BSFhM" published="2026-11-27T15:00:19Z">India wants one crore people in AI, and no budget has been found</news:latestLongForm>
-      <news:method>Saturday 28 November 2026, retrieved at 07:05 IST.</news:method>
+      <news:latestLongForm videoId="J4qOXAymmuw" published="2026-11-28T16:00:14Z">Three people still want a human in the loop after a four-dollar motor housing</news:latestLongForm>
+      <news:method>Sunday 29 November 2026, retrieved at 07:03 IST.</news:method>
       <news:briefing>
-Saturday 28 November 2026, retrieved at 07:05 IST. India wants at least one crore people working in artificial intelligence, a figure put at almost double the tech industry, and no official budget or deadline has turned up. BharatGen says Patram 1.5, a 7-billion-parameter document model, matches systems 97 times its size on Indian paperwork. Neuralink says it has clearance for a pivotal US trial of its Link implant in adults with severe paralysis from ALS.
+Sunday 29 November 2026, retrieved at 07:03 IST. Netradyne says a cabin camera can tell about 15 minutes before a truck driver falls asleep, and its India head wants fatigue rules to begin with the highest-risk vehicles rather than every truck. Hostinger's strategy chief says a first website can appear in minutes, with India moving past 31 percent of customers toward about a third. Thomas Dohmke, building Entire after GitHub, says Indian developers should be able to keep their code, their review, and Sarvam's models inside India.
 
-The morning's through-line: India is aiming for one crore people in AI without a published budget, BharatGen says a compact document model matches systems 97 times larger, and Neuralink has a pivotal US brain-implant trial that is still years from sale.
+The morning's through-line: a cabin camera is being sold as a way to catch drowsy drivers before a 2027 rule that still skips older trucks, a website can now start from one sentence, and a former GitHub chief wants India's coding loop to stay in the country.
 
-One crore workers. At the Waves Film Bazaar in Goa, the director of India's vocational training council, NCVET, said a national AI talent mission recently launched by the prime minister is meant to bring at least one crore people into AI. Siddhant and Ravi say they have not found a launch date, a budget, or a deadline. Nasscom is cited for about 59.5 lakh people in the tech industry, more than 20 lakh trained in AI last financial year, and only two to three lakh with advanced skills. Foundit is cited for IT companies' share of fresher hiring falling from 32 percent to 24 percent. A shorter account renders that share as ID companies, and renders the skilling scheme as soar.
+Roads and rules. Durgadutt Nedungadi says the camera reads a seven-step sleep scale and can shake the seat if a driver is about to nod off. The claim of more than 51 billion kilometres watched is the interviewer's, and Nedungadi does not repeat it. He will not vouch for a jump in distraction deaths from 47,000 in 2022 to more than two lakh last year. He says a rule that fits only new vehicles from 1 October 2027 leaves the older trucks, which he calls the larger risk, uncovered. Karnataka, separately, has tied data-center incentives to power and water efficiency and is aiming at 1 gigawatt across Bengaluru, Mysuru, and Mangaluru.
 
-Orbital compute and the brain. FCC chairman Brendan Carr called solar-powered orbital computing a "bold new frontier" and wrote that "the Star Mind and competitor constellations" would extend America's lead in superintelligence. A headline names SpaceX and 1 million satellites, and says the approval is conditional. Those figures are not in his remarks. Neuralink announced on Wednesday that the US Food and Drug and Administration cleared a pivotal trial of the N1 implant, inserted by an R1 system, for adults with ALS, with about 24 months of follow-up. The clearance is for testing, not for sale.
+Builders and code. Martynas Kairys says he made 11 sites in what he thinks was three or four hours, with a first look in five to ten minutes, and he would not hand a hospital system or a full bank to that kind of building. Hostinger says its own support agent has more than 500 actions and handled over 93 percent of resolved cases. Dohmke says many startups are turning off pull requests because agents now write more code than a person can review, and Infosys is in early pilots of Entire's replacement. He says Sarvam can offer its 105-billion-parameter model from an Indian data center. A second named Indian customer is started and not finished.
 
-Documents, a breach, and a peptide. BharatGen launched Patram 1.5 on 26 November as open weights under Apache 2.0. It claims an overall score of 83 across 49 evaluations. The company is also rendered Bharat Jain, and the model Patra 1.5. FIFA has confirmed that criminals accessed personal and business information and has not said whose. A claim of more than 12 gigabytes is not confirmed. Tencent's AI for life sciences lab published in Nature on 25 November. A peptide spoken as IC dual P three is said to have cut tumor volume 94.2 percent in mice. The results are from mice, not people.
-
-The coast, space, and a neighbour. Karnataka is looking at a 49-acre plot near Tanirbhavi beach in Mangaluru for what Priyank Kharge calls a sustainable coastal data center. Coastal rules leave only about 20 acres for permanent construction. IN-SPACe chairman Pawan Kumar Goenka put private space startup revenue at about 2,000 crore rupees, also heard as "just 12 about 2,000," against a 2033 aim of 44 billion dollars. India is backing Sri Lanka's digital identity project with grant assistance of over 25 billion Sri Lankan rupees.
-
-Voice, farms, and the board. Murf AI's Ankur Edkie describes Finch as speech-to-text built for voice agents. A first-place claim across 11 Indian languages is the interviewer's, on a closed benchmark, and Edkie does not restate it. Wipro's Mindsprint, in the words of Sagar P.V., is taking food and agriculture work to a wider set of customers after Wipro's purchase. The 375 million dollar figure and a claim of 80,000 plantations a month are the interviewer's. Nvidia reinstated Jensen Huang. One account says the board brought him back six days after ruling out his return. The office conversation says 11 days after he resigned.
+The shorter accounts. Neuralink's Link study is open to eligible adults in the United States with ALS. Patram 1.5, also spoken as Patrum, is supposed to flag a blank field instead of inventing an answer. A counter-drone system has to turn radar, radio, and camera data into one picture; the name Solar Defence is only in the headline. A panel puts India at about six robots per 10,000 workers, against a world average near 150 and 1,066 in South Korea. Murf's chief says language tools that serve people but do not yet pay need public money, and he leaves the funder as "generally."
       </news:briefing>
     </news:edition>
 
     <item>
-      <title>India wants one crore people working in AI, with no budget yet</title>
-      <link>https://www.youtube.com/watch?v=z3mzZWrNwCA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=z3mzZWrNwCA</guid>
-      <pubDate>Fri, 27 Nov 2026 16:30:19 +0000</pubDate>
+      <title>Three people still want a human in the loop after a four-dollar motor housing</title>
+      <link>https://www.youtube.com/watch?v=J4qOXAymmuw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=J4qOXAymmuw</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:14 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>J4qOXAymmuw</news:videoId>
+      <news:publishedIst>2026-11-28T21:30:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/J4qOXAymmuw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sudhi Sachdev asks what a serious degree is worth if a non-engineer can design a mechanical motor housing with a few prompts and an hour of work that cost just four odd dollars. He says Zoho founder Sridhar Vembu set off the argument this week by comparing what AI is doing to programmers and mathematicians with what mechanisation once did to weavers and carpenters. He says Vembu's suggestion is that people may have to look past the paycheck, back toward nature, nurture, culture, and scripture. Vembu is not in the conversation. Disha, a tech journalist at AIM, takes the question to three people and says she will not jump to a conclusion.</p>
+        <p>Sakshi, a product manager at DataFlow Group, puts herself in the middle and slightly optimistic, and says there is a long way ahead. She agrees that she did an MBA. Her answer on whether the degree still matters is tangled: she says she will not deny that a degree does not help with the latest skills, because it gave her a structured way to approach things. She says hard work is still required to learn the newest tools. Asked if she can imagine a future with no humans needed to automate a task or to teach AI how to be a professional, she says no. Human touch shall always be there, roles would shift, and maybe instead of five people they would need one or two.</p>
+        <p>A second person, unnamed, calls their view neutral and more toward positive, because day-to-day manual work is being automated and speed is up. They say AI will help research-heavy fields such as agritech and medicine, and that it will not help industries that are all manual work. They agree that this manual labour cannot be replaced, and that a person's sense of self would not shrink because human touch is still required. The rest of that answer breaks off: "human touch without human touch nothing can be released," and "AI has reached till that point yet." After those two conversations Disha says positivity two, negativity zero.</p>
+        <p>A third person says she is positive, that too much AI is not good, and that it is useful for everyday work. Too much, for her, is using an answer without skimming it, or going from AI to AI until the task gets more complicated. She says AI does have influence and the work is no longer as organic as before, but she would not call it all bias. Some people she knows are using it to turn ideas they have held for years into something practical, and, in her words, "you have to try harder in order to get really organic results now." Sachdev's reading afterward is that people are trying to add the tools to their work and are not in an existential crisis. He then says people may be fading into the background to save time without noticing that they might be giving up critical thinking. His line "Mr. Vembu raise is a very important point" and "maybe just time around it's not the tech's fault" are left as spoken.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sudhi Sachdev frames a motor housing made with a few prompts, in about an hour, at just four odd dollars, and asks what that does to a degree.</li>
+        <li>He attributes to Sridhar Vembu a comparison of AI's effect on programmers and mathematicians with mechanisation's effect on weavers and carpenters, and a turn back toward nature, nurture, culture, and scripture. Vembu is not speaking.</li>
+        <li>Sakshi, product manager at DataFlow Group, is slightly optimistic, says her MBA gave her a structured approach, and says humans will still be needed. She allows that five roles might become one or two.</li>
+        <li>An unnamed second person says AI helps research fields such as agritech and medicine and does not replace manual labour. The rest of the answer is unfinished.</li>
+        <li>A third person says too much AI is an unskimmed answer, or using AI on top of AI, and that organic results now take more effort.</li>
+        <li>Sachdev says the three are balancing the tools rather than facing an existential crisis, and that saving time may mean giving up critical thinking.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A cabin camera aims to flag sleep about 15 minutes early, and a 2027 rule still skips old trucks</title>
+      <link>https://www.youtube.com/watch?v=1pSw7FHcHVQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1pSw7FHcHVQ</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>1pSw7FHcHVQ</news:videoId>
+      <news:publishedIst>2026-11-28T20:30:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/1pSw7FHcHVQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Durgadutt Nedungadi, senior vice president and general manager for India and Asia-Pacific at Netradyne, says the company's cabin camera can tell about 15 minutes before a person actually falls asleep that they are going to get sleepy. He calls the measure the Stanford sleep scale, with seven steps from awake to asleep, read from head and neck position, blink rate and duration, and the pupil, which he calls one of the strongest signs. The alert starts as a warning to take a break. When the system judges a nod-off is minutes away, it raises what he calls the severe most alert, tells a safety manager, and can shake the driver's seat. Some oil and gas and hazardous-tanker customers, he says, require the vehicle to park if the device stops working. He uses the word tractor for that vehicle. He says that two years ago the system could detect eyelink, a word that is unclear, and yawning once someone was already falling asleep, and that it is now meant to act before the driver feels sleepy, because even about two seconds of falling asleep is too much.</p>
+        <p>Sudhi Sachdev says Parliament was told in July of about 1 lakh 51,000 deaths from accidents between January and 27 July this year, blamed on driver distraction, and that this was roughly half of every accident recorded in that period. He does not name the year of that July. He says the full-year figure was 47,000 in 2022 and more than two lakh last year, and that about 21 people died on Indian roads every hour last year. Nedungadi will not judge those figures. He says the definitions of distraction, fatigue, and drowsiness differ, that a spoken phrase "drowsiness business" is unclear, and that whether or not the toll is four times what it was two years ago, too many people are hurt. Sachdev cites a study putting drowsiness at around 38 percent of truck-driver accidents in India. Nedungadi does not confirm that study. The claim that the cameras have watched more than 51 billion kilometres is Sachdev's, quoting the company. Nedungadi does not repeat the distance. The opening scene of a tile truck outside Krishnagiri is Sachdev painting a picture, not a crash Nedungadi confirms.</p>
+        <p>On Indian roads, Nedungadi says a Western rule of about one and a half car lengths would set the alarm off constantly, because vehicles here are sometimes under 6 feet apart. The India product has been changed so drivers do not lose faith. The outward camera, he says, can flag tailgating, time to a collision, swerving, pedestrians, cyclists, animals, heavy rain, snow, and fog. His example is cutting a 60 kilometre-an-hour limit to 40 for 40 trucks where heavy rain is expected. Sachdev's word for a wrong-way road user, "two-heer," is unclear. Nedungadi says newer highways are partly cordoned, his word is "cording off," and that exits and entries still have to be planned before a corridor is continuous.</p>
+        <p>He says driver resistance usually lasts the first month or two, then many become advocates, but the drivers reached so far are a minuscule share and unions first treat the camera as surveillance. An independent agency randomly stopped a driver; Nedungadi calls the answer heartwarming, but the quoted words are unfinished: "he first said that he said that first." Fleets resist even a low cost because logistics margins are thin. Adoption rises when a shipper, such as a consumer or oil and gas company, makes the camera a condition of the business. The fleet owns the footage and Netradyne does not. Faces can be blurred, pedestrians and number plates are blurred by default, and the strictest setting lets only the driver see the driver's face. He cites use in Germany, the United Kingdom, and the Netherlands. Some customers report accidents down 50 percent over a year plus, in India and abroad. No outside auditor is named. A spoken phrase, "areas specifically like poisonous," is unclear. He first says recordings cannot be deleted, then says they are kept for an unnamed period and can be downloaded for police or insurance.</p>
+        <p>Sachdev says that by 1 October 2027 every new vehicle is to have this fitted, and that trucks already on the road are outside the rule. Nedungadi says the deadline was originally 2025, if he is not mistaken, and has already moved. Factory fitting covers only the vehicles being added. He wants rules that ignore age for the highest-risk work: trunk routes, runs such as Bombay-Delhi-Bombay, long haul or "short hall," a phrase that is unclear, and hazardous cargo. A rule for every commercial vehicle at once is not realistic, he says. He does not repeat Sachdev's figure of 26 NHEV corridors by 2027, and he does not claim Netradyne writes the definition of unsafe driving. He says NHEV is also looking at how fast a first responder arrives and at whether an electric truck must charge or will miss the next station. On the company, he says there are about 1,000 to 1,100 people, about 700 to 750 of them in technology, and about 95 percent of that technology group in Bengaluru, where he says the product was created and the devices are made. Return, in most customer cases, is four to five months, after which he calls it more or less free. Sachdev's closing words, "margins thin big doesn't matter," are unclear.</p>
+        <p>Claims Sachdev states and Nedungadi does not restate include a 90 million dollar round, a valuation of about 1.34 billion dollars, India's first unicorn of 2025, a May purchase of a business spoken as "move connected mobility," a June signing as the safety layer for the NHEV electric-highway program, a 2015 founding, a San Diego headquarters, and earlier roles at a name heard as MetricStream NHP India.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Durgadutt Nedungadi says the camera can flag sleepiness about 15 minutes before a driver falls asleep, on a seven-step scale he calls the Stanford sleep scale, and can shake the seat.</li>
+        <li>The 51 billion kilometre figure is Sachdev's, quoting the company. Nedungadi does not repeat it. The Krishnagiri truck scene is a picture Sachdev paints.</li>
+        <li>Sachdev cites about 1 lakh 51,000 distraction deaths from January to 27 July, 47,000 in 2022, more than two lakh last year, and about 21 deaths an hour. Nedungadi will not stand behind those counts.</li>
+        <li>A Western following-distance rule would false-alarm in India, where vehicles are sometimes under 6 feet apart. The India settings have been changed.</li>
+        <li>The fleet owns the footage. Some customers report accidents down 50 percent over a year plus. No outside checker is named.</li>
+        <li>A 1 October 2027 rule, as Sachdev states it, covers new vehicles only. Nedungadi says it has already slipped from 2025 and leaves four-year-old, five-year-old, and older trucks as the larger risk.</li>
+        <li>About 95 percent of a technology group of roughly 700 to 750 people are in Bengaluru. He puts payback at four to five months for most customers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A first website can appear in minutes, and India is moving toward a third of Hostinger's customers</title>
+      <link>https://www.youtube.com/watch?v=mY0SIobr3gA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mY0SIobr3gA</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>mY0SIobr3gA</news:videoId>
+      <news:publishedIst>2026-11-28T19:30:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/mY0SIobr3gA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Martynas Kairys, chief strategy officer of Hostinger, says a first look at a site can appear within 5 to 10 minutes, and that making it good still takes more time to change the text and add information. Before a call with people from India about three weeks earlier, he says he built 11 websites with Hostinger's AI builder in what he thinks was three or four hours. A shop can start from a product image and a price, or from one sentence, and he tells people to try an "ugly demo" even as he says there is less and less of what he calls AI slop. The half-day claim is Sudhi Sachdev's: he says Hostinger puts the time from the first prompt to a live site at almost under half a day. Kairys does not confirm that wording.</p>
+        <p>Sachdev says Hostinger's own figures put India at about 31 percent of customers, ahead of Brazil, the United States, and Indonesia. Kairys says he just checked and the share is now more than 31 percent and "getting closer to 3 33 percent," which is how the figure is spoken. He says the customers are indie hackers and very small businesses, and he calls Hostinger a "founders fasttrack" for an app, an online shop, and email campaigns, while it takes care of "everything house." He describes an AI searchability index for how well an agent can use a site, and names the agents people are starting with as "Grogbot Muse dots clouds and some others." In his example, three restaurants matched his taste for a Friday, two could not be booked by an agent, and he says an agent will book the ones that are ready if the person just wants a restaurant. Hostinger's own agent, he says, can change a domain, update a blog post, and check why something is broken. It has over 500 distinct actions, and over 93 percent of resolved cases were handled by that agent.</p>
+        <p>He would not build a hospital system that looks after patients, or a full banking application, this way. He would build a demo so an IT team can make it fit for the enterprise. He says personal trust matters more than another similar site, and he describes an unnamed financial firm's salary and profit calculators and an unnamed yoga studio in India whose online courses are mostly free. Hostinger has "closer to close to 30,000" new online stores from India. On writing, he says a clever prompt is not enough: the model does not know a company's client stories or emails unless someone puts them in. He puts chat memory in Claude and ChatGPT at close to one year, by his guess. Asked which tool in his public cost ledger wasted the most money, he names no single tool. He uses OpenAI, Claude, Anthropic, and local models, and says a mismatched model, including one chosen automatically for a task he calls "techreated," wastes tokens.</p>
+        <p>Nothing is fully secure, he says. He names break-ins at Microsoft and Cloudflare, and something regarding 1Password "maybe a day ago." He would still keep building, and he would have an agent check a shop every day and send a short all-clear at the end of the week. He built an offline app for personal data. Friends did not use it. They gave the same task to a generative chatbot because it was convenient. If he could stop India's next 100,000 small businesses from one mistake, he says the mistake is not experimenting enough, because the tool may simply lack context. He tells it to ask him anything. His surprise example is a construction firm, at a session with 36 businesses at a university in Lithuania, that used the builder to turn drawings into 3D models in like an hour and a half. They are still building.</p>
+        <p>Figures Sachdev states and Kairys does not confirm include a 2004 founding in Lithuania, 4.6 million customers, 51 percent revenue growth last year, his own move this year from leading AI at Shift4, 93 to 95 percent of AI-builder users who had never paid for a web presence, a Pew finding that about 1 percent of people click the links inside a Google AI summary, a McKinsey claim that Indian small businesses' direct sales are growing nearly three times faster than marketplace sales, an AI-writing test in which about 400 people scored about 54.6 percent, a US Chamber paper that almost 82 percent of small businesses using AI grew their workforce, 81 percent of support handled by something called Kodee and 350 admin tasks, a 2019 figure of 14 million customers, a SparkToro figure that nearly seven in 10 US Google searches ended without a click in early 2026, an EU AI Act game built four times, and a Black Friday discount of up to 82 percent. On the SparkToro figure, Kairys says he is not frightened, because Google and others have to change how they make money. Asked what Hostinger has that Wix and GoDaddy do not, he says everything is in one place. Sachdev says Indian users build in English, Hindi, Tamil, and Marathi. Kairys says they work in those languages because this is the biggest market, and they fix what users report.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Martynas Kairys says a first result can show in 5 to 10 minutes, and that he built 11 sites in what he thinks was three or four hours. The half-day claim is Sudhi Sachdev's, and Kairys does not confirm it.</li>
+        <li>Sachdev says India is about 31 percent of customers. Kairys says it is now more than 31 percent and "getting closer to 3 33 percent."</li>
+        <li>Hostinger's support agent has over 500 actions and handled over 93 percent of resolved cases. An AI searchability index is meant to show whether other agents can use the site.</li>
+        <li>He would not build a live hospital system or a full bank this way. He would build a demo for specialists to harden.</li>
+        <li>He names Microsoft, Cloudflare, and something at 1Password "maybe a day ago," and says he would still build. Friends skipped his offline app and used a chatbot because it was easier.</li>
+        <li>The mistake he would stop is not experimenting enough. A construction firm at a Lithuanian university turned drawings into 3D models in about an hour and a half.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Thomas Dohmke wants India's code, review, and models to stay in the country</title>
+      <link>https://www.youtube.com/watch?v=nI85vjv8oJ4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=nI85vjv8oJ4</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>nI85vjv8oJ4</news:videoId>
+      <news:publishedIst>2026-11-28T17:30:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/nI85vjv8oJ4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Thomas Dohmke, chief executive and founder of Entire, says he left GitHub in August 2025 to be a founder again, after seven years there and ten at Microsoft. He says the models became good enough in November 2025 that Claude Code, Codex, or another open agent can write code from a prompt, and that the bottleneck is now review. Agents run all night, a developer may run more than one, and on a Tuesday morning there is more code than a person who did not write it can check. His answer is to let a writing agent and a reviewing agent loop until the result is stable, which he compares to an autopilot on a steady path, and to treat that stability as the signal to merge. He says many startups are turning pull requests off, because it is easier to prompt your own agent than to review someone else's. Entire replaces the pull request with what he calls a trail, and keeps the session: the intent, the prompts, the questions, the tool calls, and the answers.</p>
+        <p>He describes three layers. The bottom one places a repository in the United States, in Europe and Germany, in Australia, or in India, and can make India the primary copy while people still use one site, entire.com. One repository can sit across India, Singapore, and Germany. He says a single home region is still hard for data residency, and an unfinished line runs "they don't have to remember it's you know ein. H." If the processors are in India on Sarvam, the agents can stay on India's network instead of sending the work abroad. The middle layer stores those session logs, from Claude Code, Codex, and agents he names as pi, amp, and "the sav coding agent," as a memory of the whole project, including a warning in the code not to touch a file after a night-long outage. The top layer is the trail itself. He says an AI review on an ordinary pull request can reach 100 comments, all from AI, so the review never settles.</p>
+        <p>On the partnership, he says a startup in Bengaluru, a project team at Infosys, or a student should be able to keep the repository, the life cycle, and "my influence" in India. He ties that to home, to wanting the country to win at the Olympics, and to a lower price: Sarvam can offer its open-weight Sarvam 105B, 105 billion parameters, from an Indian data center on Indian energy, cheaper than rivals. The comparison is spoken as "is it be in in China, in Europe or United States." He says the heart of AI is still in the Bay Area, and that India hears the news late and has to use the advantages it does have. Of customers he can name, besides Sarvam as the partner, he says "as Infosys," which is running early pilots of the three layers. The sentence that promises a second name does not finish one. Separately, he names the open-source Open Healthcare Network as an early design partner. He says Entire is also for individual developers and startups, and that a 14-year-old using Copilot at home to sketch the next GTA 6 is not so different from a developer at a large services firm, a bank, or an automaker.</p>
+        <p>Asked if GTA 7 will be built on Entire, he says maybe. He notes that GTA 6 took 13 years and says he would struggle to predict the next two years, "Certainly particularly in the next 13 years." He has not played GTA 6. He has been travelling and hopes to play with his teenage children at Christmas. He says paid experiences, from concerts and cricket to a Harry Potter series he says is coming in December, matter more, and that the craft in games and music does not disappear because AI is another tool. On security, he cites a PHP flaw found after 10 years that human review missed, and he says the cause is complexity, not poor work at the time. His three practices are training people, including tabletop exercises, two-factor authentication, and laptop encryption; ongoing tests with both open and frontier models; and continuous monitoring. He says large companies' operations rooms look like a spy film or NASA, with red bars on the screens. He discussed the same tension, building versus compliance, when they last met two years ago, and says AI has made that balance "has led is easier now," which is the spoken wording, while also multiplying the ideas.</p>
+        <p>He says he is excited that people who cannot code can now build software, and he compares it to buying tools and making a table. Tools such as Lovable have removed the old schooling barrier. A billion software developers is not yet a count of accounts, but people have already tried ChatGPT Codex, Claude Code, Claude Cowork, or Lovable. Professional craft is still higher, like hiring a painter. Companies still have to turn time, which he calls an "8 n hour" day, and money, including tokens, into something sold for more than it costs. He agrees there is a lot of slop, in the words "There's ob there's obviously a lot of slop," after the interviewer says Lovable's results look alike and the type and layout look clumsy. Over the next year or two he expects a split between quick builds and work with a brand people stay with, and he says more slop raises the chance of a letter saying personal data or intellectual property leaked. He has been building software since a Commodore 64 in 1991 without understanding the whole machine, and he says most projects, in a wording "the majority ity," are about 90 percent open source. Rebuilding every line, or a new operating system, runs out of money.</p>
+        <p>The interviewer, identified in the written account as Siddharth Jindal, asks whether the ordinary developer job is going away and what happens to Indian IT firms that billed by the number of people on a project. The question calls AI "the eye coming in." Dohmke does not say the job is gone and does not describe a new way to bill. He says people who have grown up with coding assistants since 2021, or with ChatGPT for four years, will enter the big IT firms and Silicon Valley already building with agents. He says using ChatGPT for homework and editing it so a teacher does not notice is itself a craft. Developers who learned the trade in the 1990s and 2000s have more to relearn than what he calls the J generation, who open a chat rather than a code editor, including three chats that ran overnight. He does not say GitHub was slow: Copilot's autocomplete was 2021, chat was 2023, and agent-style coding became the norm in 2025.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Thomas Dohmke left GitHub in August 2025, after seven years there and ten at Microsoft, to build Entire around review rather than writing.</li>
+        <li>He says writing and reviewing agents should loop until the result is stable, and that many startups are disabling pull requests. Entire replaces the pull request with a trail of prompts, tool calls, and answers.</li>
+        <li>A repository can live in India as the primary copy, and Sarvam's processors in India let the agents stay on the local network.</li>
+        <li>He says Sarvam 105B, 105 billion parameters, can run in an Indian data center on Indian energy at a lower price. The country comparison is spoken unclearly.</li>
+        <li>Infosys is in early pilots. A second customer name is started and not given. The Open Healthcare Network is named separately as an early design partner.</li>
+        <li>He does not say traditional developer jobs are ending, and he does not give Indian IT firms a new way to charge. He says the generation that grew up with these tools will make older developers relearn the craft.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Karnataka ties data-center incentives to power and water in three cities</title>
+      <link>https://www.youtube.com/watch?v=MTJDxHL9ej8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MTJDxHL9ej8</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:37 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>z3mzZWrNwCA</news:videoId>
-      <news:publishedIst>2026-11-27T22:00:19+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/z3mzZWrNwCA/hqdefault.jpg"/>
+      <news:videoId>MTJDxHL9ej8</news:videoId>
+      <news:publishedIst>2026-11-28T15:30:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/MTJDxHL9ej8/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>India wants one crore people working in AI, a figure put at almost double its entire tech industry. At the Waves Film Bazaar in Goa, the director of India's vocational training council said a national AI talent mission recently launched by Prime Minister Modi aims to bring at least one crore people into AI. The effort builds on soar, short AI courses for students from class 6 to 12, and he asked companies to hire apprentices. There is no official budget or deadline yet. ID companies' share of fresher hiring has fallen from 32 to 24 percent this year. Whether India can do it is left open.</p>
+        <p>The Tanirbhavi proposal sits inside Karnataka's sustainable data-center policy for 2026 to 2031, which received cabinet approval on 18 September this year. The state revoked its earlier data-center policy after industry consultations showed the water and power demand of ordinary server farms. The new policy ties government incentives to strict power and water-use efficiency, and it targets 1 gigawatt of data parks across Bengaluru, Mysuru, and Mangaluru. Mr. Kharge's line, as given, is that economic growth and environmental sustainability do not have to compete, and that Karnataka intends to show the two can complement each other. Mangaluru is being positioned as a low-resource coastal hub that could use future submarine-cable landings, so the state can get past inland grid and water limits before the large operators write it off.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>India wants one crore people working in AI, almost double its entire tech industry.</li>
-        <li>At the Waves Film Bazaar in Goa, the director of India's vocational training council tied that target to a national AI talent mission recently launched by Prime Minister Modi.</li>
-        <li>The effort builds on soar, short AI courses for students from class 6 to 12, and he asked companies to hire apprentices.</li>
-        <li>There is no official budget or deadline yet.</li>
-        <li>ID companies' share of fresher hiring has fallen from 32 to 24 percent this year.</li>
+        <li>The Tanirbhavi proposal is anchored in the Karnataka sustainable data-center policy for 2026 to 2031.</li>
+        <li>The policy received cabinet approval on 18 September this year, after the state revoked an earlier policy over water and power demand.</li>
+        <li>Incentives are tied to power and water efficiency, with a target of 1 gigawatt across Bengaluru, Mysuru, and Mangaluru.</li>
+        <li>Mr. Kharge says growth and sustainability do not have to compete. Mangaluru is cast as a coastal hub for future submarine cables.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Brendan Carr calls solar orbital computing a bold new frontier</title>
-      <link>https://www.youtube.com/watch?v=IOZRNflxQNk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=IOZRNflxQNk</guid>
-      <pubDate>Fri, 27 Nov 2026 15:30:11 +0000</pubDate>
+      <title>Neuralink opens enrollment for a pivotal US trial of its N1 implant in ALS</title>
+      <link>https://www.youtube.com/watch?v=knH0V1MIau0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=knH0V1MIau0</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:11 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>IOZRNflxQNk</news:videoId>
-      <news:publishedIst>2026-11-27T21:00:11+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/IOZRNflxQNk/hqdefault.jpg"/>
+      <news:videoId>knH0V1MIau0</news:videoId>
+      <news:publishedIst>2026-11-28T15:30:11+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/knH0V1MIau0/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>FCC chairman Brendan Carr hailed solar-powered orbital computing as opening a "bold new frontier" for American leadership under President Donald Trump. In a post on X he said "the Star Mind and competitor constellations will use solar power to extend America's lead in super intelligence." The modules are described as using solar power to process large amounts of data for use back on Earth, aimed at demand for AI and superintelligence computing.</p>
-        <p>A headline names SpaceX and 1 million solar-powered orbital compute satellites. A second line says the plan covers solar-powered compute modules in orbit and that the commission's approval is conditional. The remarks do not give a count of 1 million, do not name SpaceX, and do not say the approval is conditional.</p>
+        <p>A study named Link is described as the first pivotal trial of an implantable brain-computer interface in the United States. It is meant to test the safety and effectiveness of Neuralink's N1 implant, inserted by its R1 surgical system, in adults with severe paralysis from amyotrophic lateral sclerosis, or ALS. The implant is designed so a paralyzed person can operate electronic devices by thought alone. The trial is the clinical evidence Neuralink needs before it can bring the implants to market. The clearance builds on earlier feasibility work that looked at initial safety and basic function across more than 30. That sentence stops there. The written account completes it as more than 30 participants. Those earlier patients included people who controlled cursors and played Counter-Strike 2. Enrollment is open to eligible adults in the United States with ALS. The spoken line also stops at "R1 surgical." The written account calls it the R1 surgical robot. No follow-up period and no funding figure are given.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Brendan Carr called the move a "bold new frontier" for American leadership under President Donald Trump.</li>
-        <li>His post on X says "the Star Mind and competitor constellations will use solar power to extend America's lead in super intelligence."</li>
-        <li>The modules are described as using solar power to process data on orbit for use on Earth, for AI and superintelligence computing.</li>
-        <li>A headline names SpaceX and 1 million satellites. A second line says approval is conditional. The remarks state none of those three points.</li>
+        <li>Link is described as the first pivotal US trial of an implantable brain-computer interface.</li>
+        <li>It tests the N1 implant, inserted by the R1 surgical system, in adults with severe paralysis from ALS.</li>
+        <li>The aim is thought-controlled devices, and the trial is the evidence Neuralink says it needs before a market.</li>
+        <li>It follows feasibility work across more than 30, a figure the spoken line does not finish, including patients who moved cursors and played Counter-Strike 2.</li>
+        <li>Enrollment is open to eligible adults in the United States with ALS.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>India wants one crore people in AI, and no budget has been found</title>
-      <link>https://www.youtube.com/watch?v=-_h0l9BSFhM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=-_h0l9BSFhM</guid>
-      <pubDate>Fri, 27 Nov 2026 15:00:19 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>-_h0l9BSFhM</news:videoId>
-      <news:publishedIst>2026-11-27T20:30:19+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/-_h0l9BSFhM/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India wants at least one crore people working in artificial intelligence, a number Siddhant and Ravi call almost double the country's entire tech industry. The announcement did not come at a tech summit. At the Waves Film Bazaar in Goa, spelled WAVES in one account, alongside the International Film Festival of India, the director of India's vocational training council, NCVET, said India plans to bring at least one crore people into its AI workforce through a national AI talent mission recently launched by the prime minister. One account names Prime Minister Modi. The spoken account stops at "Prime Minister." Siddhant, also spelled Siddhanth, and Ravi say they have not found an official release with a launch date, a budget, or a deadline. What they have is one large target.</p>
-        <p>They trace the idea to October 2025, when NITI Aayog, with Nasscom and BCG, published a roadmap for jobs in the AI economy. Its recommendation was a national AI talent mission to make India, in the spoken wording, "the AI workforce capital of the," and the phrase cuts off. The three parts they describe are teaching AI in schools and colleges, retraining the millions already in tech, and making India a hub for AI talent from around the world. What has started is given two ways. One account says the SOAR skilling scheme. The spoken account says "The first PCS, it's called SOUL, Skilling for AI Readiness," and later that the director said the new mission started with "soar." Students from class 6 to 12 get short AI courses of about 15 hours each, and teachers get a longer one.</p>
-        <p>Nasscom is cited for about 59.5 lakh people in India's tech industry, covering TCS, Infosys, Wipro, startups, and everyone else, so one crore AI workers is almost double that industry. Nasscom is also cited for more than 20 lakh tech professionals trained in AI last financial year, with only two to three lakh receiving advanced AI skills. The same NITI Aayog roadmap is cited as saying AI could replace some routine tech roles, such as testing and basic support, by 2031, and that up to 40 lakh new jobs could be created in five years. Foundit is cited for IT companies' share of fresher hiring falling from 32 percent last year to 24 percent this year. The NCVET director asked companies to take people on as apprentices learning on the job.</p>
-        <p>On the panel, Biren Ghosh of Astra Studios said they are wondering when they would catch up with the tools. Former Doordarshan chief K. Satish Nambudripad warned that AI tools tend to homogenize: ask five people to write with AI and every one of them will write the same. The line Siddhant and Ravi draw is that the country needs one crore people using AI, and not one crore people writing the same thing. Supporters say India has the young workforce to become the world's AI talent hub. Critics say a target without a budget or a deadline is just a number.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>India wants at least one crore people working in AI, put at almost double the tech industry.</li>
-        <li>The claim was made at the Waves Film Bazaar in Goa, also spelled WAVES, by the director of NCVET, India's vocational training council.</li>
-        <li>One account says Prime Minister Modi recently launched the mission. The spoken account says the prime minister and does not give the name.</li>
-        <li>Siddhant, also Siddhanth, and Ravi say they have not found a launch date, a budget, or a deadline.</li>
-        <li>The idea is traced to an October 2025 NITI Aayog roadmap with Nasscom and BCG. The spoken aim, "the AI workforce capital of the," is cut off.</li>
-        <li>One account says the skilling scheme is SOAR. The spoken account calls the first piece "SOUL, Skilling for AI Readiness," and later "soar." Courses for classes 6 to 12 are about 15 hours.</li>
-        <li>Nasscom is cited for about 59.5 lakh people in tech, more than 20 lakh trained in AI last financial year, and only two to three lakh with advanced skills.</li>
-        <li>The roadmap is cited for routine roles such as testing and basic support being replaceable by 2031, and for up to 40 lakh new jobs in five years.</li>
-        <li>Foundit is cited for IT firms' share of fresher hiring falling from 32 percent to 24 percent. The director asked companies to take apprentices.</li>
-        <li>Biren Ghosh of Astra Studios and former Doordarshan chief K. Satish Nambudripad are quoted on catching up with the tools and on AI writing that all sounds the same.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Perplexity can search a page as it stood on a chosen date</title>
-      <link>https://www.youtube.com/watch?v=WfBfYfgtcRY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=WfBfYfgtcRY</guid>
-      <pubDate>Fri, 27 Nov 2026 15:00:15 +0000</pubDate>
+      <title>Patram 1.5 is supposed to flag a blank field instead of inventing one</title>
+      <link>https://www.youtube.com/watch?v=ubYApvmGrwI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ubYApvmGrwI</guid>
+      <pubDate>Sat, 28 Nov 2026 09:30:07 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>WfBfYfgtcRY</news:videoId>
-      <news:publishedIst>2026-11-27T20:30:15+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/WfBfYfgtcRY/hqdefault.jpg"/>
+      <news:videoId>ubYApvmGrwI</news:videoId>
+      <news:publishedIst>2026-11-28T15:00:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ubYApvmGrwI/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Perplexity now lets developers ask for a web page as it stood on a chosen date. Every time its crawler visits a page, it saves a dated copy, building a version history for every link. A developer passes a timestamp with a time zone, and search then pulls only pages published or crawled by that cutoff. Even if an article was later updated with the final outcome, Time Machine stops at the older saved version and keeps the original title, date, and snippet. Passing the same timestamp to the Context API lets the model read the full archived text without touching the live web. If no copy existed then, it returns no content.</p>
-        <p>A shorter line says the latest API update lets developers retrieve snapshots as sites appeared on specific dates, bypassing later updates, for more precise tracking in enterprise applications.</p>
+        <p>BharatGen's Patram 1.5, which the speaker calls Patrum 1.5, adds two capabilities: OCR 3.0 and abstention. OCR 3.0 lets a person ask for an exact fact in ordinary language and get it back as JSON, HTML, or Markdown, instead of a full page of messy text. A bank going through account statements, for example, can ask for customer IDs and branch details in a preset JSON shape. The speaker says this matters even more for banking, insurance, healthcare, and government. On abstention, the claim is that the model knows when to stop guessing. If a field is blank or "a figure is eligible," it flags the problem rather than inventing an answer. The written account says it flags blank or illegible fields. When it can make a reasonable estimate, it adds a warning for a person to check. The spoken line about a document with more than one possible answer stops at "it asks for." The written account says it asks for clarification.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Perplexity saves a dated copy each time its crawler visits a page.</li>
-        <li>A timestamp with a time zone limits search to pages published or crawled by that cutoff.</li>
-        <li>Time Machine keeps the older title, date, and snippet even if the live article was later updated.</li>
-        <li>The same timestamp on the Context API reads the archived text and does not touch the live web.</li>
-        <li>If no copy existed at that time, the Context API returns no content.</li>
+        <li>The model is Patram 1.5 in the headline and Patrum 1.5 as spoken.</li>
+        <li>OCR 3.0 returns JSON, HTML, or Markdown for a specific request, such as customer IDs and branch details from a bank statement.</li>
+        <li>Banking, insurance, healthcare, and government are the uses named.</li>
+        <li>The speaker says a blank field or "a figure is eligible" is flagged rather than invented. The written account says illegible.</li>
+        <li>An estimate carries a warning for a person to check. The line about several possible answers is cut off, and the written account says the model asks for clarification.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>BharatGen says Patram 1.5 matches models 97 times its size</title>
-      <link>https://www.youtube.com/watch?v=Myk-kqEasHU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Myk-kqEasHU</guid>
-      <pubDate>Fri, 27 Nov 2026 14:30:24 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>Myk-kqEasHU</news:videoId>
-      <news:publishedIst>2026-11-27T20:00:24+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Myk-kqEasHU/hqdefault.jpg"/>
+      <title>A counter-drone system still has to turn radar, radio, and cameras into one picture</title>
+      <link>https://www.youtube.com/watch?v=3ssfDwTC2Fw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=3ssfDwTC2Fw</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:07 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>3ssfDwTC2Fw</news:videoId>
+      <news:publishedIst>2026-11-28T14:30:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/3ssfDwTC2Fw/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>BharatGen launched Patram 1.5 on 26 November, a 7-billion-parameter vision-language model released as open weights under Apache 2.0. The company is also rendered Bharat Gen and, later, Bharat Jain. The model is also rendered Patra 1.5. It is described as backed by the Department of Science and Technology and the India AI mission, and as released on Hugging Face and on a place rendered "AI course." It is the latest in a family that began with Patram one in June 2025. It reads documents as images, so tables, signatures, stamps, photographs, charts, and handwritten notes stay with the text. It supports English and English mixed with Indian languages, a 32,000-token context window, and more than one image in a request.</p>
-        <p>One named capability is OCR 3.0: a user asks for exact information in ordinary language and receives JSON, HTML, or markdown. A second capability is named and not finished. If a field is blank or a figure is ineligible, the model is said to flag the problem rather than invent an answer. If it estimates, it adds a warning for a person to check. If several answers are possible, it asks for clarification. Alongside the model, Bharat Gen launched the Bharat Gen Playground, with parsing, extraction, classification, document splitting, and section identification. Digitization, translation, and editing are described as coming soon. Workflows include sorting and cross-checking KYC documents. Chief executive Rishi Bahl is quoted: "A model alone can only take you so far." Professor Ravi Kiran Sarvade Bhatla, of IIIT Hyderabad and the Bharat Gen Consortium, called it a new capability frontier for sovereign vision models.</p>
-        <p>BharatGen says it tested the model across 49 evaluations, 34 public benchmarks and 15 from its own Patra bench, covering 8,773 pages of Indian documents. Patra bench is not on Hugging Face yet and is said to be released there soon. The comparison set is 20 other vision-language models up to 763 billion parameters and seven specialist OCR systems. Bharat Jain claims an overall score of 83, and therefore a match to models 97 times its size, while using 21 times fewer tokens than Quen 3.5 dash 9B with thinking turned on. At 7 billion parameters, the model is said to fit on a single 24-gigabyte GPU, so banks, hospitals, and government departments can run it on their own machines. The wording of what stays off external systems is "sensitive says citizen and financial data," which is garbled, and "external crowds," which is left as spoken. Nearly a third of the 49 tests come from the unreleased Patra bench. The outlet's view is that "best in the world" stays a home claim until outsiders try municipal land records and doctors' prescriptions, and that public-sector banks and departments actually using the model is where most sovereign AI projects stall.</p>
+        <p>A counter-drone system brings together sensors, command software, and two types of weapons. The weapons are not named. Radio-frequency detectors and surveillance radars detect and track incoming drones. The written account says electro-optical equipment supports tracking by day and by night. The spoken account stops after "during the day." An AI-enabled command system coordinates the sensor information, the tracking, and the weapon engagement. The hard part, as stated, is turning data from different sensors into one usable picture of the threat so the weapons can respond. The headline names Solar Defence. The spoken account and the written description do not.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Patram 1.5, also Patra 1.5, launched on 26 November as a 7-billion-parameter open-weight model under Apache 2.0.</li>
-        <li>The company is BharatGen, also Bharat Gen and later Bharat Jain, described as backed by the Department of Science and Technology and the India AI mission.</li>
-        <li>It reads documents as images, with English and English mixed with Indian languages, a 32,000-token window, and more than one image per request.</li>
-        <li>OCR 3.0 returns JSON, HTML, or markdown. A second capability is named and not finished. Blank or ineligible fields are flagged rather than guessed.</li>
-        <li>Rishi Bahl said "A model alone can only take you so far." Professor Ravi Kiran Sarvade Bhatla of IIIT Hyderabad called it a new frontier for sovereign vision models.</li>
-        <li>The claim is an overall score of 83 on 49 evaluations, matching models 97 times its size and using 21 times fewer tokens than Quen 3.5 dash 9B with thinking on.</li>
-        <li>Nearly a third of those tests are the company's own Patra bench, which is not yet public. The 7-billion-parameter model is said to fit on one 24-gigabyte GPU.</li>
+        <li>The system combines sensors, command software, and two unnamed types of weapons.</li>
+        <li>Radio-frequency detectors and surveillance radars detect and track drones.</li>
+        <li>The written account says electro-optical tracking works day and night. The spoken line stops at "during the day."</li>
+        <li>An AI command system is supposed to fuse that data into one picture the weapons can act on.</li>
+        <li>Solar Defence appears only in the headline.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>FIFA confirms a breach and has not said whose data was taken</title>
-      <link>https://www.youtube.com/watch?v=e4C8tKn5Xkg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=e4C8tKn5Xkg</guid>
-      <pubDate>Fri, 27 Nov 2026 14:00:28 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>e4C8tKn5Xkg</news:videoId>
-      <news:publishedIst>2026-11-27T19:30:28+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/e4C8tKn5Xkg/hqdefault.jpg"/>
+      <title>Fatigue rules, if they come, should start with the vehicles at highest risk</title>
+      <link>https://www.youtube.com/watch?v=XpsWPVw95Js</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=XpsWPVw95Js</guid>
+      <pubDate>Sat, 28 Nov 2026 08:30:20 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>XpsWPVw95Js</news:videoId>
+      <news:publishedIst>2026-11-28T14:00:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/XpsWPVw95Js/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>FIFA has confirmed that criminals accessed personal and business information. It has not explained whose information was exposed or what those people should do. In a statement on 26 November, the governing body called the material a limited set of information and said it was working with law enforcement and "other FIFA," and that sentence is unfinished. FIFA condemned the acquisition and publication of private data and warned of consequences. The public account does not say when the intrusion happened, how long the access lasted, or how many people or organizations were affected.</p>
-        <p>A group calling itself the handsome boy hacking club appeared to claim responsibility, and that sentence is unfinished. On 19 November it posted a screenshot on X allegedly showing FIFA files. A headline says hackers claim the breach exceeds 12 gigabytes. Another line says a hacking group put the haul above 12 gigabytes, which FIFA has not confirmed. The fuller account says claims circulating around the breach put the haul at more than 12 gigabytes, including identity, financial, legal, and "internal government governance," and that FIFA has not confirmed that inventory or the volume. Separately, a person with knowledge of the incident put the affected material at less than 0.1 percent of FIFA's total data. That percentage is volume, not a measure of how sensitive the records are, and the sentence on sensitivity is unfinished.</p>
-        <p>A person familiar with the incident said the attackers got in by impersonating staff. FIFA has not published a technical account of how. The reporting points toward social engineering and then stops. Government cybersecurity advisories are cited for cases in which someone poses as an employee and persuades an IT help desk to reset a password or move an authentication method to another device. That example is not established as the account of FIFA's breach. There is currently no confirmed evidence that AI was used. A strong login is described as offering less protection if recovery can be manipulated, and that sentence is unfinished.</p>
-        <p>The breach is set next to FIFA president Gianni Infantino's abandoned plan to bring private investment into its commercial business, and that sentence stops. The proposal aimed to raise up to 4.2 billion dollars by selling a 20 percent stake in a unit running FIFA events, including the World Cup. A person with direct knowledge says documents relating to the project FIFA Forward Enterprise were not, and the sentence breaks off. The two controversies are not to be treated as one leak. People worried about their own information are told to check FIFA's official channel, and that instruction is unfinished. The outlet's view is that FIFA's next disclosure needs to tell people what is known, what is still uncertain, and what they can do, even while investigators are still working.</p>
+        <p>A Netradyne executive, addressed as Durga, says the third part of the problem is regulation. In many countries, a vehicle of a given size, tonnage, or load must carry specified technology, and fatigue and drowsiness detection is always part of that list. Once a mandate exists, he says, the whole picture changes, and this has been discussed many times. Two fragments sit beside that point and are not joined into one sentence: "It's not common ground" and "an enforceable doctrine." The person speaking to Durga compares seat belts, once treated as an affordable luxury and later enforced, and says enforcement is what changes behaviour. That speaker grants that the ability to enforce is a problem, and argues for a step at a time: begin with the vehicle class at the most risk, then move downward. Nobody, that speaker says, can realistically require the technology on every commercial vehicle at once.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>FIFA confirmed that criminals accessed personal and business information and has not said whose, or what those people should do.</li>
-        <li>The 26 November statement calls it a limited set of information. When the access happened, how long it lasted, and how many were affected are not stated.</li>
-        <li>A group rendered the handsome boy hacking club posted a screenshot on X on 19 November. A claim of more than 12 gigabytes is not confirmed by FIFA.</li>
-        <li>A person with knowledge of the incident put the affected material at less than 0.1 percent of FIFA's data, a volume figure, not a sensitivity finding.</li>
-        <li>Access is attributed to staff impersonation. No technical account has been published, and there is no confirmed evidence that AI was used.</li>
-        <li>Gianni Infantino's abandoned plan to raise up to 4.2 billion dollars for a 20 percent stake is a separate controversy. FIFA Forward Enterprise documents are mentioned and the sentence breaks off.</li>
+        <li>Durga says many countries already require fatigue and drowsiness detection on vehicles of a given size, tonnage, or load, and that a mandate changes the picture.</li>
+        <li>"It's not common ground" and "an enforceable doctrine" are separate fragments.</li>
+        <li>The person speaking to Durga compares the step to seat belts and says India should start with the highest-risk vehicles, not every commercial vehicle.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Neuralink has a pivotal US trial for its brain implant, not a sale</title>
-      <link>https://www.youtube.com/watch?v=rS7eFD916nY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=rS7eFD916nY</guid>
-      <pubDate>Fri, 27 Nov 2026 13:00:06 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>rS7eFD916nY</news:videoId>
-      <news:publishedIst>2026-11-27T18:30:06+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/rS7eFD916nY/hqdefault.jpg"/>
+      <title>Drivers resent a cabin camera for a month or two, and then the resistance eases</title>
+      <link>https://www.youtube.com/watch?v=1DmmcqjgmvU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1DmmcqjgmvU</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>1DmmcqjgmvU</news:videoId>
+      <news:publishedIst>2026-11-28T13:30:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/1DmmcqjgmvU/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Neuralink, described as Elon Musk's brain-chip company, announced on Wednesday that it received approval from the US Food and Drug and Administration for a pivotal trial of its brain-computer implant, named Link. The account calls this the first pivotal trial of an implantable brain-computer interface in the United States. A headline says Neuralink wins that approval. A second line says Neuralink says it has the approval. The study is meant to test the safety and effectiveness of the N1 implant in adults with severe paralysis from amyotrophic lateral sclerosis, or ALS, so they can operate electronic devices with their thoughts. The implant is inserted by Neuralink's "R1 surgical" system, also described as the R1 robot. The trial is the evidence Neuralink needs before it can bring the implants to market. It is a clearance for clinical testing, not for commercial sales.</p>
-        <p>Enrollment is open to eligible adults with ALS in the United States. Each participant receives the implant through the robot and has roughly 24 months of follow-up, some of it remote. Neuralink has not said how many patients it plans to enroll. The 24-month follow-up is why the N1 is described as still years from the market. The clearance follows earlier feasibility trials "across more than 30," and that phrase stops. Early patients controlled cursors and played Counter-Strike 2. Enrollment in the earlier prime feasibility study is closed, with an expected completion of September 2027.</p>
-        <p>On money, the account first says Neuralink closed a 650 million dollar round last year at a 9 billion dollar valuation "according to the Bloomberg Billionaires," and that attribution is unfinished. Later it says the trial is backed by "60 650 million dollars" in fresh capital and a nine-billion-dollar price tag. Those are not the same figure. In the United States, Paradromics put its own brain chip into its first human patient in June. China approved a competing implant called Neo as a class three commercial medical device in March. The first commercial surgery was in July, and the implant is said to have been placed commercially in "12 patients seven provinces." The contrast drawn is that China is already selling implants while the United States is still at a pivotal trial. Neuralink's first human participant had implant threads retract in 2024, and the sentence ends at "from his." The company faced a federal investigation over animal testing in 2022.</p>
+        <p>Netradyne's head of India and Asia-Pacific business says drivers follow a typical curve with the company's cabin device. For the first month or two they resist it, treating the monitoring as an encroachment on privacy. That changes once the alerts arrive and, often without the driver noticing, the driving itself changes. At that point he calls "adoption" too mild a word and describes a strong relationship. The headline calls the same shift strong trust. He agrees that word of mouth then carries it from one driver to another. An independent agency writing a report on adoption in India was given names of fleets using the device, stopped a fitted truck at random, and asked the driver what he thought. The driver's answer is not in the account. A closing remark, that drivers in the country are not the most educated, is left unfinished.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>On Wednesday Neuralink announced US approval for a pivotal trial of its Link implant, called the first such implantable brain-computer trial in the United States.</li>
-        <li>The trial tests the N1 implant, inserted by an R1 system, in adults with severe paralysis from ALS. It is testing, not a commercial sale.</li>
-        <li>Follow-up is about 24 months. Neuralink has not said how many patients it will enroll. The earlier prime study is closed, with completion expected in September 2027.</li>
-        <li>Earlier trials are described as "across more than 30," and the phrase stops. Early patients controlled cursors and played Counter-Strike 2.</li>
-        <li>Funding is given both as a 650 million dollar round at a 9 billion dollar valuation and as "60 650 million dollars."</li>
-        <li>Paradromics implanted its first human patient in June. China's Neo was approved as a class three device in March, with a first commercial surgery in July and "12 patients seven provinces."</li>
-        <li>Neuralink's first participant had threads retract in 2024, and the company faced a federal animal-testing investigation in 2022.</li>
+        <li>Drivers resist the device for the first month or two as an intrusion on privacy.</li>
+        <li>He says acceptance then becomes rapid, that "adoption" is too mild, and that the result is a strong relationship. The headline says strong trust.</li>
+        <li>He agrees that drivers tell one another.</li>
+        <li>An independent agency randomly stopped a fitted truck and asked the driver. His reply is not given, and a remark about education is unfinished.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>A Tencent peptide is said to have cut mouse tumors by 94.2 percent</title>
-      <link>https://www.youtube.com/watch?v=PV3q9M47nYU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=PV3q9M47nYU</guid>
-      <pubDate>Fri, 27 Nov 2026 12:30:05 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>PV3q9M47nYU</news:videoId>
-      <news:publishedIst>2026-11-27T18:00:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/PV3q9M47nYU/hqdefault.jpg"/>
+      <title>Check a shop for weaknesses every day, and do not hand personal details to a chatbot</title>
+      <link>https://www.youtube.com/watch?v=H95eeBtQd9E</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=H95eeBtQd9E</guid>
+      <pubDate>Sat, 28 Nov 2026 07:30:10 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>H95eeBtQd9E</news:videoId>
+      <news:publishedIst>2026-11-28T13:00:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/H95eeBtQd9E/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Tencent's AI for life sciences lab published a paper in Nature on 25 November. One account calls it the lab's first lead-affiliation paper. Another calls it Tencent's first paper in Nature's flagship journal as the lead affiliation, led by Xinhua Yao with researchers from Shenzhen University of Advanced Technology and Shanghai University of Traditional Chinese, and that second name is unfinished. The model is named ORIDTP. It designs dual-target therapeutic peptides from scratch, using single-target knowledge transfer, dual-target reinforcement learning, and wet-lab feedback. The team has open-sourced the weights and code, and the platform is being deployed on Tencent Health Bionexus.</p>
-        <p>One account says the tests covered GLP-1 and glucagon receptors for obesity, and PD-1 and CTLA-4 for cancer. The spoken metabolic line names the glucagon receptor GCGR, also called GLR, and leaves the first receptor name missing. Six AI-designed peptides surpassed the strongest natural binders of each receptor in bioactivity. The lead metabolic candidate, spoken as GA dual R5 S3, drove substantial weight loss and glycemic improvement in induced obese mice and pronounced anti-diabetic effects in DB diabetic mice, without nausea or aversion. In obese mice it outperformed semaglutide, called the active ingredient in Ozempic, Wegovy, and Mounjaro, at one tenth of the dose.</p>
-        <p>On the immune side, the team ran a zero-shot design for PD-1 and CTLA-4. Of 15 designed peptides, eight blocked what is called "goat checkpoint interactions" at a 53 percent hit rate, and three showed anti-tumor effect in an unfinished phrase, "human checkpoint knocking tumor bearing." The lead peptide, spoken as IC dual P three, cut tumor volume by 94.2 percent relative to controls. That 94.2 percent figure is also the headline. Every result described is from mice. The commentary says many mouse drugs fail in phase one, that unmodified peptides can be broken down by enzymes in minutes in the human bloodstream, and that drugs such as Wegovy are chemically engineered to last. Turning a binder into a medicine is described as still taking years and hundreds of millions, and the unit is unfinished.</p>
+        <p>Hostinger's chief strategy officer says that while he is building, he would ask AI tools to look at his website and online shop for vulnerabilities. If something needs to change, he would have an agent run that check every day and message him when something is not working. At the end of the week the agent would send a short note that everything was okay and that it will keep working next week, so he knows the agent is still running. He says Hostinger already does this, and that customers need to think about it themselves. He also tells people not to put too much personal information into the apps and sites they build, and he admits that people still do. He built an app that runs only on the computer, with no website and no internet connection, as a place to "put your" information. The sentence stops there. Friends he gave it to were not using it. They said they just give the task to a generative chatbot and ask questions, because "this is so" convenient. He had told them that is not safe. Another speaker answers, "Fair. You made point, sir."</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Tencent's AI for life sciences lab published in Nature on 25 November. The model is ORIDTP, led by Xinhua Yao. A partner name, Shanghai University of Traditional Chinese, is unfinished.</li>
-        <li>ORIDTP designs dual-target peptides from scratch. Weights and code are open-sourced, and the platform is going onto Tencent Health Bionexus.</li>
-        <li>One account names GLP-1 and glucagon for obesity, and PD-1 and CTLA-4 for cancer. The spoken metabolic line names GCGR, also GLR, and drops the first receptor.</li>
-        <li>Six peptides beat the strongest natural binders. The lead, spoken as GA dual R5 S3, cut weight in obese mice and beat semaglutide at one tenth of the dose, without nausea or aversion in the mice described.</li>
-        <li>Of 15 immune peptides, eight blocked "goat checkpoint interactions" at a 53 percent hit rate. The lead, spoken as IC dual P three, cut tumor volume 94.2 percent in mice.</li>
-        <li>The results are preclinical mouse studies, not human trials.</li>
+        <li>He would have an agent check a site or shop every day and send a weekly all-clear so he knows the agent is still running.</li>
+        <li>Hostinger already does this kind of check, and he says customers have to think about it too.</li>
+        <li>He warns against putting too much personal information into apps and sites, and says people still do it.</li>
+        <li>Friends skipped an offline app he built and used a chatbot instead, because it was convenient. Both "put your" and "this is so" are unfinished.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>India is backing Sri Lanka's digital ID with more than 25 billion rupees</title>
-      <link>https://www.youtube.com/watch?v=Q_4r43MvPXY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Q_4r43MvPXY</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:15 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>Q_4r43MvPXY</news:videoId>
-      <news:publishedIst>2026-11-27T17:30:15+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Q_4r43MvPXY/hqdefault.jpg"/>
+      <title>A chatbot that remembers you still does not know your clients</title>
+      <link>https://www.youtube.com/watch?v=IZ0e85b8vUY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=IZ0e85b8vUY</guid>
+      <pubDate>Sat, 28 Nov 2026 07:00:04 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>IZ0e85b8vUY</news:videoId>
+      <news:publishedIst>2026-11-28T12:30:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/IZ0e85b8vUY/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>India's high commissioner, Santosh Jha, laid out a digital roadmap with Sri Lanka at a summit in Colombo rendered "the V on Digital Sri Lanka Summit 2026," and in another line as the Digital Sri Lanka Summit 2026. The centerpiece is Sri Lanka's unique digital identity project, called SLUDI and later spoken as "SLU DI," modeled on Aadhaar, which is said to have issued over 1.44 billion identities. A headline says India is backing that ID with 25 billion rupees in grant assistance. Jha's confirmation, and a second line, say the grant is over 25 billion Sri Lankan rupees. A later commentary says 25 billion Sri Lankan rupees, without the "over." Jha said digital identity is the foundation for welfare, financial inclusion, and public services, and that it opens electronic document management, digital public procurement, and modernized civil registration.</p>
-        <p>India's UPI has been operational in Sri Lanka since February 2024. At home it is said to process over 25 billion transactions a month. Linking UPI with Lanka QR lets Indian visitors scan a merchant code and pay from an Indian bank account, which is described as a possible help to local business and tourism. Cooperation is also expanding into cybersecurity, digital education, disaster management, and training for public officials. India's Center Development of Telematics, or C-DOT, demonstrated a mobile broadcast early-warning system in Sri Lanka in March, with a rollout aimed at the next few months. The partnership includes startups, research institutions, and work on Sinhala-language AI models. Jha is quoted as saying India's vision is for technology "to empower, not dominate," offered as a partnership rather than a rigid template.</p>
-        <p>Sri Lanka is described as long caught between Indian and Chinese influence. China's Ali Pay is also connecting to Lanka QR for tourist spending. The argument made is that the grant, UPI in Sri Lankan retail, and Sinhala AI lock in interoperability across South Asia and make Sri Lanka a test bed for exporting India's digital public infrastructure. The outlet's questions are whether the spending helps Sri Lanka into an AI era or runs into domestic politics, privacy fears, and a cash economy, and whether a biometric ID is plug-and-play. Aadhaar is described as having taken years of political scrutiny. Merchants are said to have pushed back against high QR fees. Sinhala models are called a cultural move that could stay an academic announcement without compute funding and local startup capital.</p>
+        <p>Hostinger's chief strategy officer says a model trained on nearly all the books in the world, and on other public material, still does not have a company's own data: how it works with clients, and its success and failure stories. He guesses it has been close to one year since Claude and ChatGPT added a memory that keeps earlier chats and picks up context. The longer he uses one, the more the answers feel like him. The same question on a friend's computer would, he says, keep the idea and change the wording. He calls business data the most important kind, pointing to the work someone runs, the client stories, and the emails. That last sentence is cut off. The result will not be the same unless a person puts real effort into supplying that data. An impressive prompt on its own is not enough.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Santosh Jha outlined a digital roadmap with Sri Lanka at a Colombo summit in 2026. One rendering of the event name is "the V on Digital Sri Lanka Summit 2026."</li>
-        <li>The project is SLUDI, also "SLU DI," modeled on Aadhaar, which is said to have issued over 1.44 billion identities.</li>
-        <li>The grant is "over 25 billion Sri Lankan rupees" in Jha's account. A headline says 25 billion rupees. A later line drops the "over."</li>
-        <li>UPI has been live in Sri Lanka since February 2024 and is said to handle over 25 billion transactions a month in India. Lanka QR is the link for Indian visitors.</li>
-        <li>C-DOT showed a mobile early-warning system in March, with rollout aimed at the next few months. Sinhala-language AI is part of the partnership.</li>
-        <li>China's Ali Pay is also described as connecting to Lanka QR. Jha's line is that technology should "empower, not dominate."</li>
+        <li>Public training text, including books, does not include a company's client work or its success and failure stories.</li>
+        <li>He guesses Claude and ChatGPT added chat memory close to a year ago, so longer use makes answers feel more personal.</li>
+        <li>The same question on someone else's computer would keep the idea and change the wording.</li>
+        <li>Client stories and emails are the data he says matter most. The emails line is cut off, and a strong prompt is not a substitute.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Bhargavastra finished Pokhran trials, and the army has not inducted it</title>
-      <link>https://www.youtube.com/watch?v=KVK-XnFrA20</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=KVK-XnFrA20</guid>
-      <pubDate>Fri, 27 Nov 2026 11:30:05 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>KVK-XnFrA20</news:videoId>
-      <news:publishedIst>2026-11-27T17:00:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/KVK-XnFrA20/hqdefault.jpg"/>
+      <title>Speech tools are being asked to catch what was meant, not to tidy the grammar</title>
+      <link>https://www.youtube.com/watch?v=OX5Z2H3yHTw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=OX5Z2H3yHTw</guid>
+      <pubDate>Sat, 28 Nov 2026 06:30:32 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>OX5Z2H3yHTw</news:videoId>
+      <news:publishedIst>2026-11-28T12:00:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/OX5Z2H3yHTw/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Solar Defence and Aerospace says it completed in-house trials of Bhargavastra, a vehicle-mounted counter-swarm drone system, at Pokhran from 20 to 24 November. The company is also rendered Solar Defense and Aerospace Limited, or SDAL. The system is also Bhargav Astra and, later, Bhargava Astra. A headline says the trials were of a 64 micro-missile drone launcher. The trials are progress toward a prototype demonstration, not confirmation that the army has taken the system.</p>
-        <p>Radio-frequency detectors and surveillance radars detect and track incoming drones. Electro-optical equipment supports tracking by day and night. An AI-enabled command system coordinates sensors, tracking, and weapons. Two configurations are described. Version one carries a 64-tube air-defense rocket launcher. Version two carries 64 guided micro missiles with autonomous guidance and infrared seekers. Those 64 figures are launcher capacity, not a demonstrated count of drones destroyed. The equipment sits on three vehicles. SDAL says rockets were fired at actual swarm targets, described as "detected entire tracked" by the integrated system, and that the warheads reached their designated points. Separate tests showed the micro missiles guiding themselves on the final approach. There is no independently verified interception rate and no target-by-target scorecard. Further testing is planned.</p>
-        <p>The army's initial requirement was the rocket version. SDAL says it developed the guided micro-missile configuration on its own as an extra capability. The program follows a project sanction order of 9 July 2024 under the "make to route," which requires industry to fund the prototype. The stated scope is one prototype set and 12 deliverable sets after a successful demonstration, with 31 March 2027 as the expected completion date. Those are milestones, not evidence the sets have been delivered. Earlier this month, Solar Industries managing director and chief executive Munish Nuwal told investors it was too early to give clarity on commercial orders, and he tied commercialization to finishing the trials. SDAL says it owns the intellectual property, including the software and both weapons. The outlet's view is that interception performance, cost per engagement, and the ability to sustain repeated attacks have to work together, and that the next demonstration is what would show that.</p>
+        <p>A speaker says speech-to-text generally stops where the result is accurate "in a verb item sense." Minor grammatical mistakes are not repaired inside that boundary, though it still depends on the use. That, he says, is how speech-to-text has traditionally been marked off from dictation models. A second speaker asks whether this leans toward "parlance," because people embrace different accents and pronunciations, and whether the model corrects itself or follows pronunciations that are treated as universal. That speaker calls the setup a hybrid that is still a work in progress. The first speaker agrees only "to some degree." The aim, for speech-to-text, is as wide a coverage as possible, because accent and age change the outcome. The stated goal is to capture what the speaker meant. No company and no product are named.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Solar Defence and Aerospace, also SDAL, reports in-house trials of Bhargavastra, also Bhargav Astra and Bhargava Astra, at Pokhran from 20 to 24 November.</li>
-        <li>The trials are a step toward a prototype demonstration, not army induction.</li>
-        <li>Version one is a 64-tube rocket launcher. Version two is 64 guided micro missiles. Those numbers are capacity, not a kill count.</li>
-        <li>The company says rocket warheads reached designated points and that micro missiles showed terminal homing. No independent interception rate is given.</li>
-        <li>A sanction order of 9 July 2024 under the "make to route" sets one prototype and 12 deliverable sets, with completion expected on 31 March 2027. Those sets are not described as delivered.</li>
-        <li>Munish Nuwal said it is too early for clarity on commercial orders.</li>
+        <li>Speech-to-text is described as stopping at accuracy "in a verb item sense," so small grammatical errors are traditionally left as spoken.</li>
+        <li>That boundary is set against dictation models.</li>
+        <li>A second speaker frames it as "parlance" and a hybrid of self-correction and standard pronunciations. The reply is only "to some degree."</li>
+        <li>The goal is wide coverage across accents and ages, and to capture intent.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India has about six robots per 10,000 workers, against a world average near 150</title>
+      <link>https://www.youtube.com/watch?v=6SpFKaHHZAc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6SpFKaHHZAc</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:36 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>6SpFKaHHZAc</news:videoId>
+      <news:publishedIst>2026-11-28T11:30:36+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/6SpFKaHHZAc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On a panel about physical AI in agriculture, a speaker describes tools that tell truckers the route and the checkpoints and put the paperwork in their hands, so the stops that hold a load can be shortened and the goods can reach cold storage sooner. The interviewer, addressing Sagar, says physical AI is essential to that process and ties it to getting the most yield from the least input. Urbanisation, the interviewer says, is pulling people off the farmland. The interviewer then gives the robot counts: South Korea has 1,066 robots per 10,000 workers, and is also rounded to a thousand; the world average is about 150; India has about six. Asked whether that is a gap or a head start, Sagar replies only that it is a head start for some of the economies being discussed. The sentence may be unfinished.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AI-guided logistics are described as telling truckers the route and checkpoints, with paperwork already in hand, so goods reach cold storage with less delay.</li>
+        <li>The interviewer links physical AI to more yield from less input, and says urbanisation is moving people away from farms.</li>
+        <li>The interviewer states South Korea at 1,066 robots per 10,000 workers and also at a thousand, the world average at about 150, and India at about six.</li>
+        <li>Sagar's reply is only that it is a head start for some of those economies, and the sentence may be unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Language tools that help people but do not yet pay may need public money</title>
+      <link>https://www.youtube.com/watch?v=5H9sRaVDjE4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5H9sRaVDjE4</guid>
+      <pubDate>Sat, 28 Nov 2026 05:30:28 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>5H9sRaVDjE4</news:videoId>
+      <news:publishedIst>2026-11-28T11:00:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5H9sRaVDjE4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Murf AI's chief executive says efforts such as AI for Bharat, with government funding and opened data sets, have helped the open-source community working on these languages. If a product needs to be built because it helps the greater good but does not yet have commercial value, and there is not enough money to push it, his line is "I think generally has to step in." He adds "it's not rarer," and that this has been done before. In this wave of technology, he says, the data demand is not huge: you do not need a million hours. Speech-to-text requirements are "way lower in quality" than a text-to-speech model would need. What is needed is ordinary people speaking in noisy places at 16 kilohertz, which he calls obtainable and says could simply be phone calls people are willing to give. The barrier, he says, is commercial, and Murf is very happy to scale if demand comes from that region. Another speaker points to "Kasi" as a way to add a cool factor and a sense of resonance for that belt, and imagines an entrepreneur there using the model to build the next unicorn. The chief executive says that makes sense and to put it on the road map. Kasi is left as spoken.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>He credits AI for Bharat, government funding, and opened data sets with helping open-source work on these languages.</li>
+        <li>Where a useful product has no commercial value yet, "generally has to step in." He adds "it's not rarer."</li>
+        <li>A million hours are not required. Speech-to-text needs are "way lower in quality" than text-to-speech, and 16-kilohertz speech from noisy places, including phone calls, is enough to collect.</li>
+        <li>Murf will scale if demand appears in that region. "Kasi" is left as spoken, and he says to put the idea on the road map.</li>
         </ul>
       ]]></description>
     </item>
@@ -305,11 +399,11 @@ Voice, farms, and the board. Murf AI's Ankur Edkie describes Finch as speech-to-
       <title>A day list pairs Neuralink's trial with the coast, space revenue, and a FIFA breach</title>
       <link>https://www.youtube.com/watch?v=vWinH_ReERA</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=vWinH_ReERA</guid>
-      <pubDate>Fri, 27 Nov 2026 11:02:40 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 05:23:17 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
       <news:videoId>vWinH_ReERA</news:videoId>
-      <news:publishedIst>2026-11-27T16:32:40+05:30</news:publishedIst>
+      <news:publishedIst>2026-11-28T10:53:17+05:30</news:publishedIst>
       <media:thumbnail url="https://i.ytimg.com/vi/vWinH_ReERA/hqdefault.jpg"/>
       <description><![CDATA[
         <p>Neuralink has received FDA approval to begin its first pivotal US clinical trial of the N1 brain implant, aimed at people with severe paralysis. The list says the briefing looks at what the approval allows and what it does not yet prove, who the trial is for, and what comes next. It does not give an enrollment count, a follow-up period, or a funding figure.</p>
@@ -323,262 +417,6 @@ Voice, farms, and the board. Murf AI's Ankur Edkie describes Finch as speech-to-
         <li>Bhargavastra has completed trials at Pokhran.</li>
         <li>India is expanding a digital partnership with Sri Lanka. Tencent has unveiled ORIDTP for dual-target peptides.</li>
         <li>The list says FIFA confirmed a cyberattack and what was exposed. It does not say whose data that was.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>IN-SPACe puts private space revenue near 2,000 crore rupees</title>
-      <link>https://www.youtube.com/watch?v=HbyefwvAbXI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=HbyefwvAbXI</guid>
-      <pubDate>Fri, 27 Nov 2026 11:00:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>HbyefwvAbXI</news:videoId>
-      <news:publishedIst>2026-11-27T16:30:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/HbyefwvAbXI/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India has over 440 private space startups. In an interview with Mint, Pawan Kumar Goenka, chairman of the Indian National Space Promotion and Authorization Center, put cumulative revenue across those startups at "just 12 about 2,000 crore rupees," or roughly 215 million dollars, and added "maybe even lesser." A headline says he puts private space revenue near 2,000 crore rupees against a 2033 goal. A second line treats 2,000 crore as the revenue goal itself, and says the sector aims to capture 2 percent of the global space market by 2033. The fuller account compares today's figure with an official target of 4.1 trillion rupees, or 44 billion dollars, in annual revenue by 2033, and calls the distance about a 200-fold gap. Goenka is said to insist India is not off track while admitting the gap.</p>
-        <p>The plan described is to turn the Indian government and the biggest conglomerates into anchor customers for locally built surveillance, communications, and mapping satellites and for homegrown launch vehicles. He "flagged a second urgent," and that sentence breaks off. Young companies are also meant to raise larger rounds from prototype to commercial scale. This is tied to Union minister Jitendra Singh's whole-of-government approach, including space services across railways, agriculture, healthcare, defense, and platforms such as PM Gati Shakti. Since the sector opened in 2020, the account cites the Indian Space Policy 2023, liberalized foreign investment, an unclear phrase "this is to of course private investors as well," 11 foreign-investment proposals worth 1,745 crore rupees by the middle of 2026, and a 1,000 crore rupee venture fund under In Space.</p>
-        <p>India's overall space economy, including ISRO, is put at roughly about 8.4 billion dollars, called just 2 percent of the global market, with a goal to capture 8 percent by 2033, and then "that includes 11 billion dollars in exports." The 2 percent by 2033 in the shorter line and the 8 percent by 2033 in this account are not the same target. Reliance Jio is planning a 1,600-satellite constellation with a test mission in 2027, and is reportedly planning to source at least 400 of those satellites from the United States. The commentary says the 2020 reforms were meant to reduce dependence on government, and that six years later In Space is seeking ministry contracts. It warns that without multi-year contracts and purchases of Indian hardware, startups could become state contractors.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Pawan Kumar Goenka told Mint that private space startup revenue is "just 12 about 2,000 crore rupees," roughly 215 million dollars, and "maybe even lesser."</li>
-        <li>A headline treats 2,000 crore as revenue against a 2033 goal. A shorter line treats 2,000 crore as the goal and says the aim is 2 percent of the global market by 2033.</li>
-        <li>The fuller account cites 4.1 trillion rupees, or 44 billion dollars, by 2033, and calls the gap about 200-fold.</li>
-        <li>The plan is anchor demand from ministries and large Indian firms. A "second urgent" point is unfinished. A 1,000 crore rupee venture fund and 11 foreign proposals worth 1,745 crore rupees by mid-2026 are cited.</li>
-        <li>The whole economy, including ISRO, is put at about 8.4 billion dollars, called 2 percent of the world market, with a goal of 8 percent by 2033 that "includes 11 billion dollars in exports."</li>
-        <li>Jio's 1,600-satellite plan targets a 2027 test, with at least 400 satellites reportedly to be sourced from the United States.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Karnataka is eyeing a 49-acre coastal data center, with about 20 acres buildable</title>
-      <link>https://www.youtube.com/watch?v=ULKtONrzvcE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ULKtONrzvcE</guid>
-      <pubDate>Fri, 27 Nov 2026 10:35:11 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ULKtONrzvcE</news:videoId>
-      <news:publishedIst>2026-11-27T16:05:11+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ULKtONrzvcE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>After a site inspection near Tanirbhavi Blue Flag Beach in Mangaluru, state IT, BT, and home minister Priyank Kharge said the government is exploring India's first sustainable coastal data center on a 49-acre parcel. The sentence introducing him breaks off before that claim. The facility is described as meant to use renewable energy, advanced cooling, and environmentally responsible infrastructure. It is called the centerpiece of a beyond-Bengaluru strategy, with coastal Karnataka pictured as a base for global capability centers, startups, deep tech, marine biotechnology, and emerging technologies. A headline says only 20 acres can be built on. The fuller account says coastal regulation zone rules allow only about 20 acres of the 49-acre Tanir Bavi plot for permanent construction, with the rest kept for allied infrastructure and ecological buffers. The site is also rendered Bhavi.</p>
-        <p>The proposal is anchored in the Karnataka sustainable data center policy for 2026 to 2031, which received cabinet approval on 18 September this year. The state revoked its previous data center policy after industry consultations exposed the water and power demand of conventional server farms. The new policy ties incentives to power and water efficiency and targets 1 gigawatt of data parks across Bengaluru, Mysuru, and Mangaluru. Kharge is reported as saying growth and environmental sustainability can complement each other. Officials also scouted a second coastal site in Udupi. Preliminary checks suggest that land may fall inside a protected forest. A shorter line names Udupi only as a site under review and does not mention a forest.</p>
-        <p>Karnataka ranks third in operational data center capacity. The fuller figures are 162 megawatts for Karnataka, 214 for Tamil Nadu, and 1,023 for Maharashtra. Andhra Pradesh is described as taking multi-gigawatt AI hub commitments from Renew, Cleanmax, and Google. Mangaluru is being positioned as a low-resource coastal hub that could use future submarine cable landings. The project is at a feasibility assessment. No private investor is on board. Locals are described as worried about heat and water in a coastal city that already faces intense summer heat and seasonal freshwater shortages. Hyperscale data centers are called low-employment facilities that still create jobs in the thousands. Without private capital and closed-loop cooling, the site called Bhavi is said to risk remaining a paper plan, and that sentence is unfinished. The speaker says a personal conversation left him believing Kharge is serious about owing future generations a sustainable environment. A closing question asks whether Bengaluru is about to become a green coastal tech hub, while the site described is the Mangaluru plot.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Priyank Kharge says Karnataka is exploring a 49-acre sustainable coastal data center near Tanirbhavi beach in Mangaluru, also rendered Tanir Bavi and Bhavi.</li>
-        <li>A headline says only 20 acres can be built on. The fuller account says coastal rules leave about 20 acres for permanent construction.</li>
-        <li>The policy for 2026 to 2031 was approved by the cabinet on 18 September and targets 1 gigawatt across Bengaluru, Mysuru, and Mangaluru. The previous policy was revoked over water and power demand.</li>
-        <li>A second site in Udupi may fall inside a protected forest. A shorter line does not mention a forest.</li>
-        <li>Operational capacity is given as 162 megawatts in Karnataka, 214 in Tamil Nadu, and 1,023 in Maharashtra.</li>
-        <li>The project is at feasibility, with no private investor named. Heat, water, and low employment are the local objections described.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Murf's Finch is built for voice agents, and the ranking claim is the interviewer's</title>
-      <link>https://www.youtube.com/watch?v=ohBW4AAQ0wI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ohBW4AAQ0wI</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:20 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ohBW4AAQ0wI</news:videoId>
-      <news:publishedIst>2026-11-27T13:30:20+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ohBW4AAQ0wI/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sudhi Sachdev spoke with Ankur Edkie, co-founder and chief executive of Murf AI. Near the end Edkie addresses him as "Si." Murf began as a voice-over tool and now sells Falcon for text to speech and Finch for speech to text. A headline says Finch takes on ElevenLabs in India. Sachdev says Finch ranks first across 11 Indian languages on a closed benchmark, and that another unnamed vendor claims first across all 15. Edkie does not restate a first-place ranking. He says a finch is good at listening and a falcon is fast, and that later names will stay with birds. Finch was designed from the start for voice agents, meaning a language model reads the transcript and the next constraint is speed. Transcription and subtitles are other uses.</p>
-        <p>On names such as Bangalore and Bengaluru, Edkie says trainers can force the modern name no matter what was said, or stay closer to what was heard. He says this particular word has not been specifically tested. Classic speech-to-text, in his account, stays verbatim even when the speaker makes grammatical mistakes. Formal repair belongs to dictation. He treats Bangalore and Bengaluru as the same place for a language model, so those spelling differences can come out of a benchmark. Absolute word-error figures, he says, are not comparable on their own. The same model can run from a rate of 1 to about 40 or 50, and some popular open-source models to 100 or 200. What he wants is a relative score on the same unseen set, from an independent party that does not build competing speech systems. Closed clips matter so a model is not tested on audio it may have trained on. He says few third-party benchmarks cover Indian languages, most are still English, and Murf did not publish its own because a model maker cannot easily be independent.</p>
-        <p>Sachdev says Finch returns a final transcript 50 milliseconds after speech ends and roughly halves word error against an unnamed private model. Edkie says the 50 comes from Sakura's benchmark, that not every platform measures latency, and that Murf compared itself with Indian-language providers after a benchmark shortlist, trusting its own private recordings more than public sets. On other voices in the room, he says cancellation aims at the closest speaker using only the audio. Without that step, word error rises about 20 to 30 basis points when other people speak. He says no other speech-to-text provider currently supports this inside the model. Turn-taking, he says, is not yet solved for Indian languages in a way that nails it. He would first keep filler sounds, including "h," so the language model can tell the caller is still thinking.</p>
-        <p>On an Indian bank's audio, Edkie says Murf has data residency in 11 geographies, that data does not cross those borders, and that this audio is not stored and does not leave peripheral memory. Buyers, he says, should check the contract. He would rather open scarce languages than Hindi, Marathi, and the top 10. He credits AI4Bharat and government funding for languages such as Khasi and Garo. Speech-to-text, he says, needs ordinary noisy speech at 16 kHz, not a million hours. After Sachdev suggests "Casio" on Murf, Edkie says that goes on the road map. For Murf's own voice clone, consent is spoken into the microphone and the clone stays in that person's account. He says open source can still make a clip that bypasses checks. He favors teaching people not to trust a call at face value over relying on a hidden Murf fingerprint. Sachdev says the rules he is referring to require an automated call to say it is an AI call.</p>
-        <p>Sachdev says Murf now reports over 10 million users and more than 300 Forbes Global 2000 companies. Edkie calls those figures a moving number he could double-check, and does not confirm them. He says Indian languages moved to the center because conversational use became viable about two years ago, as language models, latency, and GPU cost improved, and because telephone volume in India is much higher than in Western countries. Against ElevenLabs, which Sachdev also calls 11 Labs, Edkie points to staying on voice rather than video, and to customer-specific voices, including less polished radio voices and more next-door voices. He does not claim a permanent lead. On farming tools, he says he has heard that farmers trust traditional knowledge over what he calls "uage knowledge." Asked where Murf should add value, he calls healthcare in India, including mental health, untapped, and says nothing dedicated is in the offing. In short answers he says Tamil is the hardest Indian language to synthesize naturally, he would allow a stranger to clone his voice only with Murf, the benchmark he trusts least is one by Murf's own researchers, the best synthesized Indian accent he names is "kwali," and open-source cloning models should register with the government and prove their controls.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sudhi Sachdev interviewed Ankur Edkie of Murf. Edkie later addresses him as "Si."</li>
-        <li>Finch is speech-to-text built for voice agents, beside Falcon text-to-speech. A first-place claim across 11 Indian languages, and a rival claim across 15, are Sachdev's. Edkie does not restate them.</li>
-        <li>Edkie says absolute word error is not comparable: the same model can run from about 1 to 40 or 50, and some open-source models to 100 or 200.</li>
-        <li>The 50-millisecond final transcript is Sachdev's claim. Edkie says that 50 comes from Sakura's benchmark.</li>
-        <li>Without in-model cancellation of other voices, he says word error rises about 20 to 30 basis points. He says no other provider currently does this inside the model.</li>
-        <li>He says audio for an Indian deployment stays inside one of 11 residencies, is not stored, and does not leave peripheral memory.</li>
-        <li>A Murf voice clone requires spoken consent and stays in that person's account. He says open source can still bypass checks.</li>
-        <li>Over 10 million users and more than 300 Forbes Global 2000 companies are Sachdev's figures. Edkie calls them a moving number.</li>
-        <li>Short answers he did give: Tamil is hardest to synthesize, "kwali" is the best Indian accent he names, and open-source cloning models should register with the government.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Mindsprint's Sagar P.V. on robots, farms, and Wipro's purchase</title>
-      <link>https://www.youtube.com/watch?v=pt3_6QCYrzA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=pt3_6QCYrzA</guid>
-      <pubDate>Fri, 27 Nov 2026 07:00:23 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>pt3_6QCYrzA</news:videoId>
-      <news:publishedIst>2026-11-27T12:30:23+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/pt3_6QCYrzA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sudhi Sachdev spoke with Sagar P.V., president and business head for technology services at Mindsprint. A headline says Wipro's Mindsprint is betting on physical AI after a 375 million dollar deal and 80,000 plantations a month. Both of those figures are the interviewer's. Sagar calls the purchase a critical strategic investment and the plantation scale huge, and he does not restate either number. Sachdev defines physical AI as software that senses the real world and acts on it. He opens with a truck of tomatoes that has about a day left, and with a model that can write a wedding speech in four seconds.</p>
-        <p>Sagar says Mindsprint was born inside the Olam group, headquartered in Singapore, as its technology arm, and served Olam over about 30 years. Olam, he says, started in 1989, rendered "'89," selling cashew nuts from Nigeria and now has more than 45 commodities, from the first mile to a consumer shelf. The team worked in more than 63 countries. Sachdev separately says Mindsprint has about 3,300 people, does most of its work in Chennai and Bengaluru, supplies more than 50 countries and more than 40 commodities, and works with more than 1,000 farmers and partners. Those counts do not match Sagar's. Sagar says a trading margin is as thin as the gap between wallpaper and the wall, and that firms raise it by moving into farms or toward manufacturing and consumer brands. Non-commodity procurement, he says, can add a 1 or 2 percent margin. He says Mindsprint did this for Olam for close to 20 years, including more than 100 manufacturing plants selling processed goods as a private label. Wipro, in his account, bought the company to enter food, agriculture, manufacturing, and supply chain, and to take that work to customers in North America and Europe while keeping a foothold in Olam.</p>
-        <p>He does not name a single failure when asked. He talks about sustainability rules of the EUDR kind: produce needs traceability to an origin that is not a place of deforestation, child abuse, or child labor. He says people are leaving farms while the population he puts at 8 billion grows, and that statistics put waste at about 60 percent of produce, from late intervention, storage, the supply chain, and the shelf. On the farm, he describes drones and sensors that find the hectare with poor soil or a weak crop and treat that part rather than the whole field. In a mill, he describes weight, torn bags, spills, and wheat-mill temperature watched with a digital twin. In transit, he wants loads such as tomatoes to reach cold storage, which he also calls core storage, faster, with the route and the paperwork ready.</p>
-        <p>On robots, Sachdev first says India has about six robots per 10,000 factory workers and South Korea more than 1,000. He later says South Korea has 1,066, the world average is about 150, and India has about six. He also cites an August 2026 Vigyan Dhara paper figure he states as "5 to 7," says higher figures are "misqued," and says an IFR 2026 world average is 152. He states a semiconductor-mission acceleration of "1 lakh 27,500 K rupees." Sagar calls the gap a head start for economies such as South Korea and China. He says India is almost 25 or 30 years behind and need not wait another 35, because abundant labor weakened the business case for a robot, and a low-cost manufacturing hub plus better connectivity can change that. He says robotic arms and body parts still mostly ship from South Korea or China, that startups Wipro has engaged are changing that, and that India's strength is the data and workflow layer on top of the hardware. He says both have to be funded to grow at what he calls "tech 10x" speed.</p>
-        <p>Asked to fund one of farm, factory, hospital, or road for a year, after Sachdev cites a provisional figure of over "1 lak 70,000" road deaths in 2024, Sagar picks healthcare, including robotic procedures, while saying farms and road safety also need money. On plantations he says the start is to complement workers, not replace them: a person assigned 3 acres can claim the work after two hours, so a human check is matched with drones and sensors. Thermal and acoustic sensors, he says, can limit a hen cull to infected birds. A saving of more than 4 million dollars in a cocoa example is Sachdev's attribution, not a figure Sagar states. Sagar says a better yield or a better coffee grade should show up in bonuses and prices, including for people who are not literate. He describes BakeWell, a free app for bakers in Nigeria and Ghana, where he says most of the women bake and "brave bread" is a staple. It teaches baking and models what they should earn.</p>
-        <p>Sachdev says Mindsprint talks about 64 percent at the early stage of AI adoption. Sagar says finance, procurement, and human resources experiment inside a secured environment, and that even 3,500 people can see what someone built. That 3,500 is his. Staff in places such as Ivory Coast and Congo, including people without a degree, have built apps to drop paper processes. One example cuts an eight-hour task to 20 minutes. In short answers he says the biggest myth is that physical AI is only robots, rice is the first Indian crop he would give a robot because grain consumption is huge, knowledge of soil and of what to plant when should stay human, supply chains prove them wrong almost all the time including an unnamed geopolitical hit in a month of April, and he trusts Greek yogurt more because the pack states protein and, on some brands, traceability. On the farmer's share, he cites statistics that of 100 rupees a buyer pays, the farmer gets 40 and 60 goes to aggregators, the supply chain, and the mandis. He says large farmers in India are in a good position and that help should focus on small farmers on one hector or a few acres. His closing example is a plant in Nigeria where counting bags and pulling torn bags, which he also calls "dawn bags," off a conveyor was automated, and workers on six- or eight-hour shifts went home with more energy.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sudhi Sachdev interviewed Sagar P.V. of Mindsprint. The 375 million dollar Wipro purchase and 80,000 plantations a month are Sachdev's figures. Sagar does not restate them.</li>
-        <li>Sagar says Mindsprint was Olam's technology arm for about 30 years. Olam began in '89 with Nigerian cashew and now has more than 45 commodities. The team worked in more than 63 countries.</li>
-        <li>Sachdev's separate counts are about 3,300 people, more than 50 countries, more than 40 commodities, and more than 1,000 farmers. Sagar later says sessions reach even 3,500 people, and more than 100 manufacturing plants.</li>
-        <li>He puts trading margins at the gap between wallpaper and the wall, waste at about 60 percent of produce, and non-commodity procurement at a 1 or 2 percent margin.</li>
-        <li>Robot figures from Sachdev are about six per 10,000 workers in India, 1,066 in South Korea, a world average of about 150, and an IFR 2026 figure of 152. A Vigyan Dhara figure is stated as "5 to 7."</li>
-        <li>Sagar says India is 25 to 30 years behind South Korea and China on robots, that hardware still mostly ships from those countries, and that India's strength is the data layer.</li>
-        <li>Forced to pick one sector, he picks healthcare. A road-death figure of over "1 lak 70,000" in 2024 is Sachdev's.</li>
-        <li>A cocoa saving above 4 million dollars is Sachdev's. BakeWell is Sagar's free app for bakers in Nigeria and Ghana. "Brave bread" and "dawn bags" are left as spoken.</li>
-        <li>He cites a split in which a farmer gets 40 rupees of a 100-rupee purchase. Help, he says, should focus on small farmers on one hector or a few acres.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A Front Page lineup pairs coding agents with Assam data centers and an orbital constellation</title>
-      <link>https://www.youtube.com/watch?v=W3ap2t_AxLU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=W3ap2t_AxLU</guid>
-      <pubDate>Fri, 27 Nov 2026 06:01:49 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>W3ap2t_AxLU</news:videoId>
-      <news:publishedIst>2026-11-27T11:31:49+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/W3ap2t_AxLU/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A Front Page lineup says Sarvam and Entire are bringing AI coding agents to Indian developers, with code and inference hosted locally, while enterprises ask how much software they can safely automate. The same list says Chariot has launched CHARIOT-1 foundation models built around multilingual speech and reasoning. Airtel's plan is given as 1,200 crore rupees for three data centers in Guwahati, Jorhat, and Silchar, with 40 megawatts combined. A shorter line calls it a 1,200 crore rupee bet on Assam data centers.</p>
-        <p>Epochal is named as an AI forecasting startup launched by three former xAI founding-team members. A shorter line says former xAI founders launched it, and does not repeat the three. Perplexity's Time Machine is described as recreating the web up to 365 days back, and a shorter line says Perplexity has entered an AI time-travel race. The FCC's conditional approval is stated for SpaceX's Starmind orbital data-center constellation. A shorter line says the FCC clears SpaceX orbital data centers. OpenAI is described as claiming a matrix-multiplication breakthrough, also worded as a multiplication breakthrough. Andrej Karpathy is described as having spent seven hours building a US simulation with Claude Opus 5.5. A shorter line says he built an AI-powered US simulation. The list names those subjects. The figures in the separate reports are not added here.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sarvam and Entire are bringing locally hosted coding agents to Indian developers.</li>
-        <li>Chariot has launched CHARIOT-1 foundation models for multilingual speech and reasoning.</li>
-        <li>Airtel's plan is 1,200 crore rupees for data centers in Guwahati, Jorhat, and Silchar, at 40 megawatts combined.</li>
-        <li>Epochal is an AI forecasting startup from three former xAI founding-team members, also worded only as former xAI founders.</li>
-        <li>Perplexity's Time Machine recreates the web up to 365 days back.</li>
-        <li>The FCC's conditional approval covers SpaceX's Starmind orbital data-center constellation.</li>
-        <li>OpenAI claims a matrix-multiplication breakthrough. Andrej Karpathy's US simulation with Claude Opus 5.5 is described as a seven-hour build.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A Chariot co-founder says chained voice models lose tone and emotion</title>
-      <link>https://www.youtube.com/watch?v=zZvA_dT__CE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=zZvA_dT__CE</guid>
-      <pubDate>Fri, 27 Nov 2026 05:00:23 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>zZvA_dT__CE</news:videoId>
-      <news:publishedIst>2026-11-27T10:30:23+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/zZvA_dT__CE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A Chariot co-founder, who is not named, argues that chained voice models lose tone and emotion. A second line says speech AI is still pre-GPT because voice systems chain separate models together, and that Chariot wants models that reason directly through speech. The loss of tone and emotion is not in that second line. The pre-GPT claim and the wish to reason directly through speech are not in the first. Nothing further is established about how the models work or what they have measured.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>An unnamed Chariot co-founder is said to argue that chained voice models lose tone and emotion.</li>
-        <li>A second line says speech AI is still pre-GPT because systems chain separate models, and that Chariot wants models that reason directly through speech.</li>
-        <li>The two lines do not carry each other's claims. No measurement is given.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Sarvam's models are in preview on Entire, with private code kept in India</title>
-      <link>https://www.youtube.com/watch?v=0ee7QgZzdqQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=0ee7QgZzdqQ</guid>
-      <pubDate>Fri, 27 Nov 2026 04:30:24 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>0ee7QgZzdqQ</news:videoId>
-      <news:publishedIst>2026-11-27T10:00:24+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/0ee7QgZzdqQ/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sarvam's models are now in preview on Entire. Private repositories can be hosted in India. That is aimed at regulated sectors that need code to stay in the country. Nothing further is said about how the preview works, who can use it, or what it changes for a developer.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sarvam's models are in preview on Entire.</li>
-        <li>Private repositories can be hosted in India.</li>
-        <li>The stated reason is regulated sectors that need code to stay in the country.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Nvidia brought Jensen Huang back, six days in one account and 11 in another</title>
-      <link>https://www.youtube.com/watch?v=lOWDXDlbOnE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=lOWDXDlbOnE</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:38 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>lOWDXDlbOnE</news:videoId>
-      <news:publishedIst>2026-11-27T09:30:38+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/lOWDXDlbOnE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Nvidia reinstated Jensen Huang as chief executive. A headline says the board brought him back six days after ruling out his return. Antara's opening, and a second line, say the return came 11 days after his resignation, and the opening places him back in the chief executive's office. Antara says he resigned over an affair with a suspected Chinese intelligence operative, that President Trump personally lobbied the board "and so he claims," and that the episode drew a rare bipartisan backlash from lawmakers on Capitol Hill, outside the Beltway, and in the boardroom. Disha Chatterjee asked colleagues at the office what they make of the return.</p>
-        <p>Ramya, from the business-development team, calls Huang an exceptional and consequential leader and says no one is above consequences. She felt the resignation may have been the right move and is not sure the return should have happened. She says the board made a decision and did not stick to it, which she calls a question for the board's authority. She expects Nvidia to bet bigger and show it is still the top player in what she calls the AI war. Shweta says Huang is treated as bigger than the brand, that she is happy he came back, and that a brand which can crash because of one person has something wrong with it. She says the industry can still point to only three or four people it depends on. She says corporate rules have been bending for some time, and that she recently read that every Thanksgiving the technology industry forgives a chief executive, which she thinks happened this year as well.</p>
-        <p>Shamit says Huang used the break to finish a GTA 6 speedrun and came back with a fresh mind. He says he does not think Huang addressed his wife, "whom he actually did the affair too," and that saying Huang will be a good chief executive is not the same as saying he will be a good husband. Shamit says he does not have much hope. Disha says GTA 6 made record revenue while Nvidia's stock went down and came up on a random Monday or Wednesday. Shamit says people who bought while the stock was falling have a really good goal ahead, and that he is not sure what Nvidia's own goal looks like. An unnamed colleague who says they have met Huang calls the return great for Nvidia and the wider field, says there is no Nvidia without Jensen and no Jensen without Nvidia, and calls him the chief executive of the entire AI ecosystem. That colleague says momentum paused by the decision, a supply-chain issue, and the deal pipeline can resume around open source, Nemotron, a Hugging Face deal, RTX personal computers, Isaac and Omniverse simulations, physical AI, data centers, and next-generation GPUs "by end of early 2027." A shorter line says those GPUs are due in 2027. Antara closes by calling the comeback a stress test for corporate governance and asking whether it is a pragmatic move or a dangerous precedent.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>A headline says Huang returned six days after the board ruled his return out. Antara and a second line say 11 days after the resignation.</li>
-        <li>Antara says he resigned over an affair with a suspected Chinese intelligence operative, and that Trump lobbied the board, "and so he claims."</li>
-        <li>Ramya questions the board reversing itself. Shweta says rules already bend for a few AI leaders, and cites a Thanksgiving-forgiveness line she read.</li>
-        <li>Shamit says Huang finished a GTA 6 speedrun and did not, in Shamit's view, address his wife. The affair wording is Shamit's: "whom he actually did the affair too."</li>
-        <li>An unnamed colleague expects Nemotron, a Hugging Face deal, RTX PCs, Isaac and Omniverse, and GPUs "by end of early 2027." A shorter line says the GPUs are due in 2027.</li>
-        <li>Antara calls the return a stress test for corporate governance and leaves open whether it is pragmatic or a dangerous precedent.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A US map built with Claude puts one in four San Jose workers in technical jobs</title>
-      <link>https://www.youtube.com/watch?v=y8VGqbltZto</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=y8VGqbltZto</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:33 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>y8VGqbltZto</news:videoId>
-      <news:publishedIst>2026-11-27T09:30:33+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/y8VGqbltZto/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A game map built with Claude Opus 5.5 turns federal data into 524 US metro areas. A headline says one in four San Jose workers is an engineer. A second line says one in four is an engineer, against one in 14 elsewhere. The fuller account says Plot turned federal spreadsheets into civilization-game mechanics, with gold yield standing for real GDP. A city's districts follow its industries, so San Jose got a campus and Detroit is called Motor City. Citizens mirror the real workforce: in San Jose, one in four workers is an engineer, coder, or scientist, compared with one in 14 nationally. That is a wider job group, and a national comparison, than the headline's engineers and the second line's "elsewhere."</p>
-        <p>Wonders follow published rules, including national parks ranked by visitors and universities ranked by research and development spending. The web app has 19 lenses, from income and degrees to faith and disasters, a city view of 524 metro areas, nine advisors, and an explorer that turns any data column across more than 3,100 counties into a table and a scatter plot linked to the map. What the nine advisors are is not said.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>A map built with Claude Opus 5.5 covers 524 US metro areas from federal data.</li>
-        <li>A headline says one in four San Jose workers is an engineer, against one in 14 elsewhere in a second line.</li>
-        <li>The fuller account says one in four is an engineer, coder, or scientist, against one in 14 nationally.</li>
-        <li>Gold yield stands for real GDP. San Jose is given a campus district. Detroit is called Motor City.</li>
-        <li>The app has 19 lenses, nine advisors, and a tool across more than 3,100 counties. The advisors are not described.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Epochal's Time Portal rolls an agent's clock back so it cannot use hindsight</title>
-      <link>https://www.youtube.com/watch?v=kBWkpQULaDI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=kBWkpQULaDI</guid>
-      <pubDate>Fri, 27 Nov 2026 02:30:39 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>kBWkpQULaDI</news:videoId>
-      <news:publishedIst>2026-11-27T08:00:39+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/kBWkpQULaDI/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The problem with training an AI to forecast is usually hindsight. Models trained on years of internet history already know how the story ends, so it is hard to tell a genuine pattern from a future the model memorized. Epochal's first product, Time Portal, was built in 90 days to take an agent back in time. It is described as a time-gated environment covering more than 1 trillion web pages and 7 trillion URLs across more than 30 years, with minute-level timestamps on sites that update often. A shorter line says the tool stops models memorizing historical outcomes and forces them to read the data as if it were happening now.</p>
-        <p>To stop an agent realizing it is in a simulation, Time Portal wraps it in a matching Linux sandbox. The system clock, the operating system, the software libraries, and the packet sources are rolled back to the chosen date, and every web request is rooted strictly through the time-gated environment. The account stops mid-sentence there.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Epochal's Time Portal is meant to stop forecast models using hindsight from internet history.</li>
-        <li>It is the company's first product and was built in 90 days.</li>
-        <li>The environment covers more than 1 trillion web pages and 7 trillion URLs across more than 30 years, with minute-level timestamps on frequently updated sites.</li>
-        <li>A Linux sandbox rolls back the clock, the operating system, libraries, and packet sources. The account of how web requests are routed stops mid-sentence.</li>
         </ul>
       ]]></description>
     </item>

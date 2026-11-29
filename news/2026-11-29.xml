@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Sunday 29 November 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-11-29.xml</link>
+    <description>News for Sunday 29 November 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 29 Nov 2026 01:33:36 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-11-29">
+      <news:scannedAt>2026-11-29T01:33:36.805723+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-11-29T07:03:36+05:30</news:scannedAtIst>
+      <news:longFormCount>5</news:longFormCount>
+      <news:shortCount>11</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="J4qOXAymmuw" published="2026-11-28T16:00:14Z">Three people still want a human in the loop after a four-dollar motor housing</news:latestLongForm>
+      <news:method>Sunday 29 November 2026, retrieved at 07:03 IST.</news:method>
+      <news:briefing>
+Sunday 29 November 2026, retrieved at 07:03 IST. Netradyne says a cabin camera can tell about 15 minutes before a truck driver falls asleep, and its India head wants fatigue rules to begin with the highest-risk vehicles rather than every truck. Hostinger's strategy chief says a first website can appear in minutes, with India moving past 31 percent of customers toward about a third. Thomas Dohmke, building Entire after GitHub, says Indian developers should be able to keep their code, their review, and Sarvam's models inside India.
+
+The morning's through-line: a cabin camera is being sold as a way to catch drowsy drivers before a 2027 rule that still skips older trucks, a website can now start from one sentence, and a former GitHub chief wants India's coding loop to stay in the country.
+
+Roads and rules. Durgadutt Nedungadi says the camera reads a seven-step sleep scale and can shake the seat if a driver is about to nod off. The claim of more than 51 billion kilometres watched is the interviewer's, and Nedungadi does not repeat it. He will not vouch for a jump in distraction deaths from 47,000 in 2022 to more than two lakh last year. He says a rule that fits only new vehicles from 1 October 2027 leaves the older trucks, which he calls the larger risk, uncovered. Karnataka, separately, has tied data-center incentives to power and water efficiency and is aiming at 1 gigawatt across Bengaluru, Mysuru, and Mangaluru.
+
+Builders and code. Martynas Kairys says he made 11 sites in what he thinks was three or four hours, with a first look in five to ten minutes, and he would not hand a hospital system or a full bank to that kind of building. Hostinger says its own support agent has more than 500 actions and handled over 93 percent of resolved cases. Dohmke says many startups are turning off pull requests because agents now write more code than a person can review, and Infosys is in early pilots of Entire's replacement. He says Sarvam can offer its 105-billion-parameter model from an Indian data center. A second named Indian customer is started and not finished.
+
+The shorter accounts. Neuralink's Link study is open to eligible adults in the United States with ALS. Patram 1.5, also spoken as Patrum, is supposed to flag a blank field instead of inventing an answer. A counter-drone system has to turn radar, radio, and camera data into one picture; the name Solar Defence is only in the headline. A panel puts India at about six robots per 10,000 workers, against a world average near 150 and 1,066 in South Korea. Murf's chief says language tools that serve people but do not yet pay need public money, and he leaves the funder as "generally."
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
