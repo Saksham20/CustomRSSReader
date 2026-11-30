@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Monday 30 November 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-11-30.xml</link>
+    <description>News for Monday 30 November 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 01:32:02 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-11-30">
+      <news:scannedAt>2026-11-30T01:32:02.559997+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-11-30T07:02:02+05:30</news:scannedAtIst>
+      <news:longFormCount>1</news:longFormCount>
+      <news:shortCount>0</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="iRTfz47t6zM" published="2026-11-29T12:00:26Z">Razorpay can open a merchant account in under 30 minutes, and its chief says the harder problem in India is the payment experience</news:latestLongForm>
+      <news:method>Monday 30 November 2026, retrieved at 07:02 IST.</news:method>
+      <news:briefing>
+Monday 30 November 2026, retrieved at 07:02 IST. Harshil Mathur, co-founder and chief executive of Razorpay, says a merchant who once waited a couple of months to join a payment gateway can now be onboarded in under 30 minutes, with an agent asking the questions and filling the form. He says fraud is a smaller problem in India than in the United States, because of a one-time password and a second check, so the work has been the experience of getting a payment through. He also says the Indian shopper who can afford to choose is no longer buying only the cheapest option.
+
+The morning's through-line: a payment gateway that once took months to join can now be opened in under 30 minutes by an agent, and Razorpay's chief says India's harder problem is the checkout, not the fraud that dominates payments elsewhere.
+
+The checkout. Mathur says Razorpay was one of the first payment platforms to run the required checks through Indian interfaces, from KYC to verification. The process went from under a week, to under a day, to under 30 minutes. In February and March, he does not give the year, an agent took over the form. He says the company is rebuilding around that kind of agent, including support and Agent Studio, where other people can build agents on Razorpay. He questions whether a dashboard is still needed if a daily report can arrive by email or on WhatsApp. Nothing in payments ships, he says, until he is sure it cannot be misused and the rules still hold. Razorpay works with almost 150-plus banks, and he still meets the top ones himself.
+
+The shopper, and how the company started. Mathur says India was extremely price sensitive maybe 10 or 15 years ago because there was not enough money to spare. A still-small share of people, a large number in absolute terms, now pay for convenience and quality: quick commerce and food delivery are not the cheap option, and about 20 luggage brands sell at two or three times an average price. On fraud, he says much of the world's payments business is about stopping it, and that it is a big problem in the United States. India has fraud, but far less, so Razorpay had to solve for the experience. His figure, that the success rate and the decline rates are both much higher, does not say which way the failures run. He says UPI, biometric authentication, a one-time password on the merchant page, and CBDC transactions have made successful payments more convenient. He and co-founder Shashank started from a side project after people told them to take cash, walked into a bank in Jaipur, and were turned away for months until one banker agreed.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
