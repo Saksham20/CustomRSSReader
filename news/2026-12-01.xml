@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 1 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-01.xml</link>
+    <description>News for Tuesday 1 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 01 Dec 2026 01:34:59 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-01">
+      <news:scannedAt>2026-12-01T01:34:59.450363+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-01T07:04:59+05:30</news:scannedAtIst>
+      <news:longFormCount>10</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="zk9kbkluhMw" published="2026-11-30T16:30:20Z">Samsung and Xiaomi have raised prices on about 48 phones in India as AI data centres take the memory</news:latestLongForm>
+      <news:method>Tuesday 1 December 2026, retrieved at 07:04 IST.</news:method>
+      <news:briefing>
+Tuesday 1 December 2026, retrieved at 07:04 IST. Samsung and Xiaomi have raised prices on about 48 phone models in India. The finance ministry's monthly review puts the rise in prices of phones, laptops, tablets, and televisions at 7.75 percent in October from a year earlier. The account traces that to AI data centres taking a faster kind of memory, so the chips that go into phones are short. SAP, in a Bloomberg report carried here, is considering at least 10,000 job cuts, about 9 percent of a workforce of more than 110,000, and told AIM that no decision has been made. Cars24 is taking the agents it built for car deals to other companies through a new firm, Deployment. Its co-founder is Jayesh Gupta in the written account and "Jes Gupta" as spoken.
+
+The morning's through-line: AI data centres are taking the memory that phones use, SAP is weighing another cut of about 10,000 jobs to put AI at the centre of the business, and Cars24 wants to sell other firms the agents it built for car deals.
+
+The bill for the memory. Siddhant and Ravi, the names as spoken, say a buyer does not have to use AI for the phone to cost more. Samsung's Galaxy A07 5G is up 2,000 rupees, to almost 23,000. One account puts the rise across those 48 models at 1,000 to 4,000 rupees. The spoken line is "1 to 4,000 rupees." Memory-chip spot prices were about 112 percent higher by mid-November than a year earlier. Counterpoint is cited for memory as about 43 percent of a phone under 30,000 rupees, and for a 47 percent fall in shipments under 20,000 rupees from July to September. IDC is cited for a record average selling price of 371 dollars, up 26 percent. Micron's Sanand plant assembles and tests chips. The wafers still come from abroad. SK Hynix is described as essentially sold out of memory for 2026, and some estimates put the shortage through 2027.
+
+Who is selling the method. Gupta says the work began about two years ago, before Deployment had a name, because every car is a different judgment. The interviewer says the company's own figures put dealer turnaround at 32 hours, then 30 minutes, and a moment later says 30 hours to 30 minutes. Gupta does not repeat either number. He says about 750 people, heading toward 800, use coding agents every day, six in ten of them not engineers. More than half of a Deployment contract is to be tied to an outcome. He does not see OpenAI as a threat. He puts global knowledge-work spending at about 20 trillion dollars and global AI spending at 250 billion, still, in his words, less than about 1 percent.
+
+The rest of the morning. German jobs at SAP are described as protected through 2028, which leaves open whether any cuts fall harder on India and the United States. OpenAI has filed an 81-page countersuit against Apple. A claim that a frontier lab cracked RSA-2048 is still unconfirmed. The Election Commission has closed a flaw that exposed voter details, and the number of people affected is unknown. X has parental controls for teenagers, and the teenager has to accept them. Astrobase has raised 75 million dollars and is aiming at a first orbital launch in early 2029. AIIMS Delhi has used a robot to guide a Parkinson's operation. The implant starts at about 10 lakh rupees.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
