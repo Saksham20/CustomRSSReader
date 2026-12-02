@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Wednesday 2 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-02.xml</link>
+    <description>News for Wednesday 2 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 02 Dec 2026 01:33:59 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-02">
+      <news:scannedAt>2026-12-02T01:33:59.604995+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-02T07:03:59+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="G4NwL8Ogksk" published="2026-12-01T16:59:41Z">Neuralink has US clearance for an ALS implant trial, and an AI drug study is said to have shrunk mouse tumours by more than 94 percent</news:latestLongForm>
+      <news:method>Wednesday 2 December 2026, retrieved at 07:03 IST.</news:method>
+      <news:briefing>
+Wednesday 2 December 2026, retrieved at 07:03 IST. Zoho's Sridhar Vembu says an AI finished a coding job he puts at a month for a very capable programmer, and the bill was about $4 in tokens. He compares what machines did to weavers with what could now happen to programmers. India's principal scientific adviser, named as spoken as Professor Ajay Kumar Sud, warned in Mangaluru that the infrastructure behind AI cannot rest on a few providers. Anthropic's papers describe a theoretical attack on the lattices behind two US post-quantum standards. The account says the encryption was not cracked in practice.
+
+The morning's through-line: A month of programming is being priced at about $4 in tokens, India's science adviser says AI infrastructure cannot rest on a few providers, and a new attack on post-quantum encryption is still far too expensive to use.
+
+Intuitive Surgical has an understanding with Tamil Nadu for a da Vinci 5 factory. The written investment is above 820 crore rupees over five years. The spoken figure is 820 K rupees. Soket AI's Mayank Singh says an Indian model at the frontier might be a year and a half away. A host had put the raise at $4 million. Singh says it is $6 million and, in total, $27 million. Amazon is putting Quick Docs into customer preview in December, with agents editing inside the file. Dario Amodei wants a legal wait of 60 to 90 days before a new frontier model helps build the next one. Computer, electronic and optical output rose 26.3 percent in October. Basic pharmaceutical output over seven months stayed 2.4 percent below last year. Bodhan AI, spoken as Bodhi AI, has opened Indian-language models priced in paise. People stopped on the street would trust an AI-discovered drug only after human trials. The same day's longer briefing still treats SAP's consideration of at least 10,000 job cuts as unconfirmed.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
