@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Thursday 3 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-03.xml</link>
+    <description>News for Thursday 3 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 03 Dec 2026 01:35:18 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-03">
+      <news:scannedAt>2026-12-03T01:35:18.473410+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-03T07:05:18+05:30</news:scannedAtIst>
+      <news:longFormCount>13</news:longFormCount>
+      <news:shortCount>11</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="ThnubB79DC4" published="2026-12-02T16:30:04Z">An auto supplier says China owns 90 percent of rare earth magnets, and Mahindra halted a line over memory prices</news:latestLongForm>
+      <news:method>Thursday 3 December 2026, retrieved at 07:05 IST.</news:method>
+      <news:briefing>
+Thursday 3 December 2026, retrieved at 07:05 IST. Google and the Andhra Pradesh government have placed a rack-scale assembly plant, a logistics hub of more than 91 acres, dedicated transmission lines, and a three-year energy programme inside Google's existing $15 billion commitment. The account says this is system assembly, not chip-making. There is also a Telugu tool for small businesses, and training for teachers and for staff at King George Hospital. Zoho Schools of Learning has told students joining in 2026 that they will not be paid a stipend, and that finishing the course will no longer automatically mean a job at Zoho. Google DeepMind has released an open model, CellGemma, that predicts how gene activity changes when cells meet a drug. With a University of Pennsylvania team it screened thousands of candidates. In lab-grown cells, the drugs it picked helped engineered immune cells kill thyroid cancer cells that had resisted them. Those were not patient trials.
+
+The morning's through-line: Google's Andhra Pradesh build is power lines and system assembly inside an existing $15 billion plan, Zoho's free school has dropped its pay and its job promise, and an open biology model has picked cancer-drug candidates that worked only in lab cells.
+
+Pixxel co-founder Awais Ahmed says the company is planning a much larger satellite factory near Bengaluru's airport, that six Firefly satellites already capture 135 spectral bands at about 5 metres, and that a 12-satellite public constellation should start launching in 2028. Nvidia and SpaceX have shown Kyber Galaxy, a space computer with 72 Rubin GPUs aimed at 2027, while heat in a vacuum is still the open problem. An auto supplier says China owns 90 percent of rare earth magnets, and that Mahindra halted a line to negotiate with memory suppliers. A host cites an Auburn University study in which barcodes mismatched 69 percent of orders and RFID missed fewer than 1 in 10,000.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
