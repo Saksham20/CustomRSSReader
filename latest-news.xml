@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Rolling feed. This file keeps editions and stories from the last 24 hours.
+  Older stories are in latest-news_older.xml. The site loads one day at a time from news/.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>latest-news.xml</link>
+    <description>News of relevance. The 4 December 2026 edition, retrieved at 07:04 IST, covers Premji Invest's $1.5 billion US fund, India's CATCH 2.0 cancer-AI grants, and Accenture and Jio's $480 million venture.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 01:34:24 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-04">
+      <news:scannedAt>2026-12-04T01:34:24.990897+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-04T07:04:24+05:30</news:scannedAtIst>
+      <news:longFormCount>15</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="sX3teKbBs_A" published="2026-12-03T14:30:21Z">Premji Invest puts $1.5 billion into a US fund for AI, chips, and robotics</news:latestLongForm>
+      <news:method>Friday 4 December 2026, retrieved at 07:04 IST.</news:method>
+      <news:briefing>
+Friday 4 December 2026, retrieved at 07:04 IST. Premji Invest has announced a fifth fund of $1.5 billion for early-stage and growth companies in the United States, in AI, chips and hardware, robotics, infrastructure software, and life sciences. AIM, citing Tracxn, says American AI startups raised about $329 billion from January to early November, and Indian AI startups about $1.6 billion. At Tata Memorial Hospital, IndiaAI, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology launched CATCH 2.0: up to 10 teams can receive ₹50 lakh to pilot cancer AI in hospitals, and up to seven can go on to ₹1 crore. Accenture and Jio Platforms are each putting $240 million into a company that will build products for telecom, retail, and energy inside Reliance first, with operations aimed at the middle or end of 2027 and autonomy that has to be earned in stages.
+
+The morning's through-line: Premji's $1.5 billion is aimed at American AI rather than Indian startups, India's second cancer-AI challenge has to work in hospitals, and Accenture and Jio are putting $480 million behind enterprise software that is not allowed to act alone on day one.
+
+Celonis says 85 percent of organisations want to be agentic within three years and 76 percent say their processes are what holds them back. Dispatch Network's Rajit Arya says a quick-commerce round trip can be a 50 percent empty mile, and the Pune company is trying to raise what a rider earns in an hour by chaining orders across apps. Deloitte and Bengaluru Airport City will help multinationals open capability centres beside the airport, after those centres leased 5.36 million square feet in the city in the first half of 2026. Nvidia says Vera Rubin shipments have passed 1,000 racks a month and announced Nemotron 4, whose first release is expected in early 2027; a fivefold figure it cites is throughput, not a claim of better answers. Amazon, Apple, Google, OpenAI, Anthropic, and others are backing a faster move to post-quantum encryption, while the NSA says encrypted data is already being collected to be read later. Google and Andhra Pradesh have added rack-scale assembly, a logistics hub of more than 91 acres, and power lines inside the existing $15 billion plan. An open model, CellGemma, has picked drug candidates that, in lab-grown cells, helped engineered immune cells kill thyroid-cancer cells that had resisted them. Those were not patient trials.
+      </news:briefing>
+    </news:edition>
+
+    <item>
+      <title>Premji Invest puts $1.5 billion into a US fund for AI, chips, and robotics</title>
+      <link>https://www.youtube.com/watch?v=sX3teKbBs_A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sX3teKbBs_A</guid>
+      <pubDate>Thu, 03 Dec 2026 14:30:21 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>sX3teKbBs_A</news:videoId>
+      <news:publishedIst>2026-12-03T20:00:21+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/sX3teKbBs_A/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 2 December, Premji Invest announced a fifth fund of $1.5 billion, about ₹13,900 crore, for early-stage and growth companies in the United States. The focus is AI, chips and hardware, robotics, infrastructure software, and life sciences. AIM hosts Siddhanth and Ravi said the capital is going to America, and that the sum is nearly as large as everything Indian AI startups have raised this year.</p>
+        <p>The firm invests Azim Premji's endowment rather than outside capital. In 2019 he raised the money set aside for philanthropy to $21 billion, much of it in Wipro shares. Profits support the Azim Premji Foundation's education and healthcare work in India, so the American bets are meant to help fund that work if they pay off. Premji Invest says it has invested more than $20 billion since 2014 across more than 165 companies, with 33 listings or acquisitions. The hosts named Moderna and Robinhood among earlier holdings. Reports they cited say the new fund could back about 25 companies and invest up to $600 million a year.</p>
+        <p>Citing Tracxn, they said that from January to early November American AI startups raised about $329.2 billion and Indian AI startups about $1.6 billion. Indian startups overall raised $11.7 billion in that period, against $39 billion in 2021. Bhaskar Majunar of Unicorn India Ventures told AIM that the rush for capital in US AI is having a knock-on effect on follow-on investments in India. The hosts also said Premji Invest has backed Indian companies, including a 2016 investment in a company they called Lensard.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 2 December Premji Invest announced a fifth fund of $1.5 billion, about ₹13,900 crore, for US companies in AI, chips and hardware, robotics, infrastructure software, and life sciences.</li>
+        <li>Siddhanth and Ravi said the money is going to America and is close to the size of Indian AI startup funding this year. Reports they cited say the fund could back about 25 companies and invest up to $600 million a year.</li>
+        <li>The capital is Azim Premji's endowment. A 2019 philanthropic set-aside of $21 billion, much of it in Wipro shares, supports the Azim Premji Foundation.</li>
+        <li>Premji Invest says it has invested more than $20 billion since 2014 across more than 165 companies. The hosts named Moderna and Robinhood.</li>
+        <li>Tracxn figures they cited put US AI startup funding at about $329.2 billion and Indian AI startup funding at about $1.6 billion from January to early November, and Indian startup funding at $11.7 billion against $39 billion in 2021.</li>
+        <li>Bhaskar Majunar of Unicorn India Ventures told AIM that US AI fundraising is affecting follow-on investment in India. A 2016 Indian investment was in a company the hosts called Lensard.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Premji Invest's $1.5 billion US fund is nearly as large as India's year of AI startup funding</title>
+      <link>https://www.youtube.com/watch?v=Y0eFz_k4gmA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Y0eFz_k4gmA</guid>
+      <pubDate>Thu, 03 Dec 2026 14:30:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>Y0eFz_k4gmA</news:videoId>
+      <news:publishedIst>2026-12-03T20:00:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Y0eFz_k4gmA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Premji Invest, backed by Azim Premji's endowment, has set aside $1.5 billion for a fund aimed at American AI, chip, and robotics startups. AIM says the profits support his foundation's work in Indian education and healthcare. American AI startups raised about $329 billion this year, AIM says, while Indian AI startups raised about $1.6 billion, so the new fund is nearly as large as India's entire year of AI startup fundraising.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Premji Invest has set aside $1.5 billion for American AI, chip, and robotics startups.</li>
+        <li>AIM says the profits support Azim Premji's foundation in Indian education and healthcare.</li>
+        <li>AIM says American AI startups raised about $329 billion this year and Indian AI startups about $1.6 billion.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Celonis says 85 percent want agentic AI within three years, and 76 percent say their processes are in the way</title>
+      <link>https://www.youtube.com/watch?v=5eQsOedc1B4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5eQsOedc1B4</guid>
+      <pubDate>Thu, 03 Dec 2026 14:15:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>5eQsOedc1B4</news:videoId>
+      <news:publishedIst>2026-12-03T19:45:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5eQsOedc1B4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>At Celosphere in Germany, AIM journalist Mohit Pandey spoke with Kerry Brown, vice president of enterprise transformation at Celonis, and with Kaushik Mitra of Celonis. Celonis has cited an IDC finding, through executive chairman Carsten Thoma, that 69 percent of organisations report a significant gap between AI spending and measurable financial outcomes. Its 2026 Process Optimization Report says 85 percent want to become agentic enterprises within three years and 76 percent say current processes hold them back. One company, Celonis said, ran 95 percent of its active procurement processes on less than 15 percent of its installed systems.</p>
+        <p>Brown said a faster approval can still leave an order stuck in finance, and that companies often do not know their own work. She described Celonis as a translation layer across Salesforce, Oracle, SAP, and ServiceNow, not another system of record, for processes such as procure-to-pay, order-to-cash, and hire-to-retire. On sovereignty, which Pandey said India takes seriously, she said the issue is control of data and confidence that it is protected, not location alone. She put a context model at only a rough 10, 15, or 20 percent of customers, and said many still use Celonis only in supply chain, payables, or receivables. She called Apollo Celonis's large language model. In a public IKEA example, she said customer-service clerks replaced by automated tools were retrained to help buyers use products, and she believed that business grew by about 25 or 30 percent.</p>
+        <p>Pandey cited a Celonis claim that 94 percent of Indian businesses believe AI needs context but do not know how to create it. Mitra said boards have moved from generative trials to agents, and that a late delivery may start in procurement rather than in the order itself, so a tool aimed only at orders can miss the cause. He put Celonis's global-capability-centre customers in India above 260. The context layer, he said, can run in a public cloud or on infrastructure the customer builds, including for a bank or a public-sector body that will not let data leave its premises. Celonis has teams in Mumbai and Delhi and a growing Bangalore office, and is hiring applied AI engineers there.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Kerry Brown and Kaushik Mitra of Celonis spoke with Mohit Pandey at Celosphere.</li>
+        <li>Celonis cited IDC, via Carsten Thoma, that 69 percent of organisations see a gap between AI spending and financial outcomes.</li>
+        <li>Celonis's 2026 report says 85 percent want to be agentic within three years and 76 percent say current processes hold them back.</li>
+        <li>One company ran 95 percent of active procurement on less than 15 percent of installed systems.</li>
+        <li>Brown described Celonis as a translation layer across Salesforce, Oracle, SAP, and ServiceNow, and said data sovereignty is about control, not location alone.</li>
+        <li>She put context-model use at a rough 10 to 20 percent of customers. Pandey cited a claim that 94 percent of Indian businesses want AI context and do not know how to create it.</li>
+        <li>Mitra said Celonis has more than 260 capability-centre customers in India, and that the context layer can stay on a customer's own infrastructure.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Dispatch Network is trying to cut the empty kilometres in a rider's hour</title>
+      <link>https://www.youtube.com/watch?v=Qg2NsUI03tI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Qg2NsUI03tI</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Qg2NsUI03tI</news:videoId>
+      <news:publishedIst>2026-12-03T19:30:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Qg2NsUI03tI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Rajit Arya, co-founder and chief executive of Pune-based Dispatch Network, told AIM that the company coordinates food and quick-commerce orders so a rider can earn more in an hour, rather than maximising how many deliveries a fleet finishes in a day. He said riders lose money on kilometres with no order, including the ride back to a dark store. A trip out and back, he said, is a straight 50 percent empty mile. Dispatch tries to predict the next order and assign a nearby job that also sets up the one after it. Food and quick commerce peak at different times, which he said adds to the empty miles.</p>
+        <p>The host read an investor's post describing low earnings and 50 percent empty miles in a large Indian city. The host cited an internet figure of one lakh deliveries in Pune; Arya said the number is two lakh. AIM says the company has handled more than one lakh deliveries since launching in Pune in June 2026, and that it works with Zomato, Swiggy, Zepto, Instamart, BigBasket, and others, plus restaurants and stores through direct connections and ONDC. Arya said riders make more and burn less, that retention is above the industry average, and that the share of accepted orders actually fulfilled is very good.</p>
+        <p>AIM says Dispatch raised ₹5 crore in a pre-seed round led by Antler India, announced on 2 November 2026. Arya said the company is building models of how a city moves, not a chat wrapper, and that those models choose orders, start points, and start times. He put monthly attrition in the industry at about 75 to 80 percent. The company began as an electric-vehicle business; ride-alongs with riders, he said, showed the earnings problem. It is in Pune, with pilots in Mumbai. He called Pune one of the hardest last-mile markets, which is why they moved there from Bengaluru.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Rajit Arya said Dispatch Network optimises what one rider can earn in an hour, and that a dark-store round trip is a 50 percent empty mile.</li>
+        <li>He told the host the Pune delivery count is two lakh, against an internet figure of one lakh. AIM says the company has completed more than one lakh deliveries since June 2026.</li>
+        <li>AIM says Dispatch works with Zomato, Swiggy, Zepto, Instamart, BigBasket, and others, and raised ₹5 crore led by Antler India, announced on 2 November 2026.</li>
+        <li>Arya said the models plan orders and rider supply across the next minute to the next week, and that industry attrition is about 75 to 80 percent a month.</li>
+        <li>Operations are in Pune, with pilots in Mumbai.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Xbox will let retail consoles act as developer kits and cut most reviews to a day</title>
+      <link>https://www.youtube.com/watch?v=guzFH9nXZHg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=guzFH9nXZHg</guid>
+      <pubDate>Thu, 03 Dec 2026 13:45:12 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>guzFH9nXZHg</news:videoId>
+      <news:publishedIst>2026-12-03T19:15:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/guzFH9nXZHg/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reported that on 2 December, Xbox chief executive Asha Sharma and chief technology officer Scott Van Vliet set out 12 changes for developers, with more promised from early 2027. Xbox is dropping the old upfront concept approval and cutting review times from as long as 14 days to one day for most titles. Retail consoles can now be used to build, test, and debug. AIM said setting up PC remote tools falls from 10 to 20 minutes to about one minute.</p>
+        <p>The October 2026 kit adds AMD FSR 4.1.2 and a lighter model for sharper images at less GPU cost. Microsoft's testing of an experimental shader compiler, which AIM called XDXC.exe and described as built on AMD's Mesa, showed compiles four to five times faster and runtime gains of 2 to 16 percent, depending on the game and the bottleneck. PlayFab Foundation mode opens core cross-platform services for every Xbox title at no extra cost. An Xbox command-line tool is in public preview for scripted, agent-friendly publishing tasks. Studios can run private playtests of up to 10,000 players without certification, and from 4 December can hand out single-use review codes.</p>
+        <p>AIM placed the changes after a 2026 of studio layoffs, restructuring, and console supply limits, and ahead of Project Helix, a next console developed with AMD and reportedly aimed at a holiday 2028 launch. It also said Series X and Series S have no dedicated machine-learning hardware, that the new upscaler will not automatically match Sony's PS5 Pro, that older games need a patch to benefit, and that smoother tools do not by themselves fix supply or the contest for studios' attention.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 2 December Asha Sharma and Scott Van Vliet set out 12 Xbox developer changes, with more promised from early 2027.</li>
+        <li>Most reviews drop from as long as 14 days to one day, and a retail console can be used as a developer kit.</li>
+        <li>The October 2026 kit adds AMD FSR 4.1.2. Microsoft's tests of a new shader compiler showed four to five times faster compiles and runtime gains of 2 to 16 percent.</li>
+        <li>Studios can privately playtest with up to 10,000 players, and from 4 December can issue single-use review codes.</li>
+        <li>AIM said the push follows layoffs and supply limits, and comes ahead of Project Helix, reportedly aimed at holiday 2028. Older games need a patch, and the tools do not fix supply.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Amazon, Apple, Google, OpenAI, and others back a faster move to post-quantum encryption</title>
+      <link>https://www.youtube.com/watch?v=cdCR7mCZhHM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=cdCR7mCZhHM</guid>
+      <pubDate>Thu, 03 Dec 2026 13:30:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>cdCR7mCZhHM</news:videoId>
+      <news:publishedIst>2026-12-03T19:00:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/cdCR7mCZhHM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have backed US government guidance to speed the move to post-quantum cryptography. They said they will help organisations and governments adopt standards from the US National Institute of Standards and Technology. Their joint statement did not set one deadline for customers.</p>
+        <p>Three US agencies said frontier-model developers had privately reported discoveries affecting some cryptographic systems already in use. The agencies did not name those systems, and they assessed that recent AI advances pose no immediate, widespread threat. The National Security Agency's warning is sharper: adversaries are already collecting encrypted information in the hope of reading it later, a practice called harvest now, decrypt later. A connection upgraded in five years cannot protect a copy recorded today. If a signature check is built into hardware, changing the method can mean replacing the device.</p>
+        <p>NIST finalised its first three post-quantum standards in August 2024: one for a shared secret, and two for digital signatures. For federal high-value and high-impact systems, the reported targets are 2030 for key establishment and 2031 for signatures, with a wider federal migration target of 2035. The NSA has asked national-security system owners to find where they still rely on vulnerable cryptography and to plan the replacement.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed faster adoption of NIST post-quantum standards, without a shared customer deadline.</li>
+        <li>Three US agencies said frontier AI developers privately reported findings about some systems in use, and saw no immediate widespread threat.</li>
+        <li>The NSA says adversaries are already collecting encrypted data to decrypt later. A later upgrade does not protect a copy made today.</li>
+        <li>NIST's first three post-quantum standards were finalised in August 2024. Federal targets cited are 2030, 2031, and a broader 2035 migration.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Rajit Arya says an AI product for riders has to stay simple on the surface</title>
+      <link>https://www.youtube.com/watch?v=bQXAxTLV0vY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bQXAxTLV0vY</guid>
+      <pubDate>Thu, 03 Dec 2026 13:24:42 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>bQXAxTLV0vY</news:videoId>
+      <news:publishedIst>2026-12-03T18:54:42+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bQXAxTLV0vY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Dispatch Network's Rajit Arya said the current hype cycle is AI, that some strong work is breaking through, and that other work may take longer to be recognised. He told founders to stay with the work. Asked how to reach people in India who are not comfortable with technology, he said his company's user is the delivery rider: the systems behind the app can be as complex as they need to be, but the screen has to be seamless. The questioner said the hard part is getting people to use a product, and that onboarding is a major problem.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Rajit Arya said the current hype is AI, and that founders need patience because recognition can take time.</li>
+        <li>He said Dispatch's user is the delivery rider, so the interface has to be seamless even if the back end is complex.</li>
+        <li>The questioner said adoption and onboarding are the hard part for people who are not comfortable with the technology.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A quick-commerce round trip is a 50 percent empty mile, Rajit Arya says</title>
+      <link>https://www.youtube.com/watch?v=zcvr--4nqX0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zcvr--4nqX0</guid>
+      <pubDate>Thu, 03 Dec 2026 13:24:26 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>zcvr--4nqX0</news:videoId>
+      <news:publishedIst>2026-12-03T18:54:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/zcvr--4nqX0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Dispatch Network co-founder and chief executive Rajit Arya said a rider who leaves a dark store, delivers, and rides back the same way is covering a straight 50 percent empty mile. Dispatch, he said, will not send that rider back to the same store or to a far-off order. It tries to predict the next order and pick a job that also leads toward it. An interviewer said an internet figure put completed deliveries in Pune at one lakh, and that Arya had put the number at two lakh. Arya said riders make more and burn less, that they stay longer than the industry average, and that the share of accepted orders which are actually fulfilled is very good. The interviewer, citing the company's site, named BigBasket among the fleets it has worked with.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Arya called a dark-store round trip a 50 percent empty mile, and said Dispatch assigns a nearby order instead.</li>
+        <li>He said the company predicts the next order so the current job also moves the rider toward it.</li>
+        <li>An internet figure of one lakh Pune deliveries was contrasted with Arya's figure of two lakh.</li>
+        <li>He said riders earn more, spend less, and stay longer than the industry average, and that the fill rate is very good.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Encrypted data is already being stored to be read when the tools catch up</title>
+      <link>https://www.youtube.com/watch?v=Tg85UYpBvm8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Tg85UYpBvm8</guid>
+      <pubDate>Thu, 03 Dec 2026 13:24:10 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>Tg85UYpBvm8</news:videoId>
+      <news:publishedIst>2026-12-03T18:54:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Tg85UYpBvm8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A warning says adversaries are already collecting encrypted information in the hope of reading it when more powerful tools arrive. The practice is called harvest now, decrypt later. One phrase in the warning, "infected encrypted information," is unclear. Upgrading a connection in five years cannot protect a copy someone recorded today, which is why the move to post-quantum encryption is speeding up.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Adversaries are already collecting encrypted data to read later, a practice called harvest now, decrypt later.</li>
+        <li>The wording "infected encrypted information" is unclear.</li>
+        <li>A connection upgraded in five years does not protect a copy recorded today.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Bengaluru capability centres leased 5.36 million square feet in the first half of 2026</title>
+      <link>https://www.youtube.com/watch?v=wGkuK2iEnkI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wGkuK2iEnkI</guid>
+      <pubDate>Thu, 03 Dec 2026 13:23:34 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>wGkuK2iEnkI</news:videoId>
+      <news:publishedIst>2026-12-03T18:53:34+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/wGkuK2iEnkI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Cushman & Wakefield found that global capability centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the most of any Indian city it tracked. In the third quarter those centres accounted for about 65 percent of the city's office leasing. A company referred to as BSCL broke ground in October 2024 on an initial park of four office blocks across 17.7 acres inside an urban forest. In June 2025 the Karnataka government, a party referred to as BSL, and ANSR announced District 1, a global innovation hub inside Airport City, meant to bring research teams, startups, investors, and universities together in fields that include AI and quantum computing. A Deloitte announcement with a party referred to as BCL gave no investment figure, no target number of centres, and no opening date.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Cushman & Wakefield said capability centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the highest city total it tracked.</li>
+        <li>Those centres accounted for about 65 percent of Bengaluru office leasing in the third quarter.</li>
+        <li>An initial park of four blocks on 17.7 acres broke ground in October 2024. District 1, announced in June 2025 with ANSR, is meant to cover AI and quantum computing.</li>
+        <li>No investment figure, target number of centres, or opening date was given.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nvidia's fivefold Nemotron 4 claim is about throughput, not better answers</title>
+      <link>https://www.youtube.com/watch?v=X9dCy0-dJ4k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=X9dCy0-dJ4k</guid>
+      <pubDate>Thu, 03 Dec 2026 13:23:18 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>X9dCy0-dJ4k</news:videoId>
+      <news:publishedIst>2026-12-03T18:53:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/X9dCy0-dJ4k/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Nvidia says the Nemotron 4 design keeps its speed as an agent's working context grows and serves more users per GPU. The company claims up to five times higher throughput on coding, mathematics, and multilingual benchmarks. Throughput is how much output a system produces over time. It does not by itself mean better answers or more reliable results, and the announcement does not give enough comparison detail to treat the fivefold figure as a gain against every rival model.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Nvidia says Nemotron 4 stays fast as context grows and serves more users per GPU.</li>
+        <li>The company claims up to five times the throughput on coding, maths, and multilingual benchmarks.</li>
+        <li>That figure is throughput, not answer quality, and the comparison detail is not enough to treat it as universal.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>CATCH 2.0 will only take cancer AI that is ready for a hospital</title>
+      <link>https://www.youtube.com/watch?v=pnBHQa_j3CA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pnBHQa_j3CA</guid>
+      <pubDate>Thu, 03 Dec 2026 13:23:03 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>pnBHQa_j3CA</news:videoId>
+      <news:publishedIst>2026-12-03T18:53:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/pnBHQa_j3CA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>CATCH 2.0 follows a first round, launched in August last year, that drew 299 applications and picked 10 winners at the India AI Impact Summit in February 2026. Those projects are now in clinical validation across National Cancer Grid hospitals. This round takes mature tools at technology readiness level 5 or above. One track covers national uses such as risk assessment, diagnostic navigation, and clinical decision support; a reference to trials was left incomplete. A second track covers priority cancers, including head and neck, ovarian, and prostate. ICMR-NIRDH is designing the evaluation so the tools are judged in real hospitals.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The first CATCH round drew 299 applications and 10 winners, now in clinical validation at National Cancer Grid hospitals.</li>
+        <li>CATCH 2.0 requires technology readiness level 5 or above.</li>
+        <li>One track covers risk, diagnosis, and clinical decision support. Another covers head and neck, ovarian, and prostate cancers.</li>
+        <li>ICMR-NIRDH is overseeing the evaluation. A line about trials was incomplete.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Accenture's Julie Sweet says the new products must earn autonomy in stages</title>
+      <link>https://www.youtube.com/watch?v=GPNdGXsP0Vg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GPNdGXsP0Vg</guid>
+      <pubDate>Thu, 03 Dec 2026 13:22:26 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>GPNdGXsP0Vg</news:videoId>
+      <news:publishedIst>2026-12-03T18:52:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GPNdGXsP0Vg/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>For the Accenture and Jio venture, Julie Sweet, Accenture's chair and chief executive, said products would earn autonomy in stages while people stay in the lead. That is a gradual widening of what the software is allowed to do, with governance built into the deployment.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Julie Sweet said products in the Accenture and Jio venture would earn autonomy in stages.</li>
+        <li>People stay in the lead, and governance is built into deployment.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Yupp, Alle, and Rocket New are among the AI businesses that stopped in 2026</title>
+      <link>https://www.youtube.com/watch?v=BEg1oI0oY2w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=BEg1oI0oY2w</guid>
+      <pubDate>Thu, 03 Dec 2026 13:15:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>BEg1oI0oY2w</news:videoId>
+      <news:publishedIst>2026-12-03T18:45:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/BEg1oI0oY2w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM says several AI businesses reached a point in 2026 where continuing was no longer viable. Yupp, which let people compare answers from different models, raised $33 million and drew more than 1.3 million users by turning their preferences into feedback for developers. A founder said it had not found a strong product fit. AIM says the wind-down was announced at the end of March, access stayed open until 15 April so people could take their data, and remaining funds were to be returned. The account did not say to whom.</p>
+        <p>India's fashion stylist Alle announced a closure in January after a decision in October 2025. A co-founder said the team tried six pivots over two and a half years without finding demand and a sustainable model together. Bengaluru imaging company NeuroPixel.AI, which AIM says was backed by Flipkart, shut service operations after about five years. A co-founder said larger image models had overtaken it and its biggest client collapsed owing more than six months of unpaid work. AIM linked that pressure to image models from OpenAI and Gemini.</p>
+        <p>Surat-based Rocket New, previously known as the Wise, turned prompts into applications, raised $25.2 million, and set 31 December as its closure. It cited limited runway and a co-founder's health, and addressed reports of discrepancies during fundraising; the exact wording of that reply was unclear. Building features were to stay up until 5 December, then a period for exporting projects, with refunds promised for unused subscription time. Krutrim withdrew its consumer assistant Kruti but kept cloud and enterprise services, which AIM treats as a product withdrawal rather than a company closure. Character.AI's parent filed for Chapter 11 on 12 October. Disney proposed a $20 million non-exclusive technology licence, and a separate $10 million bid covered other assets including the consumer service and user data. AIM says neither was a completed sale. As of 2 December no winning bidder or final order was named, and attorneys general objected to a transfer of sensitive conversations.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Yupp raised $33 million, drew more than 1.3 million users, and wound down after failing to find product fit, with data access until 15 April.</li>
+        <li>Alle closed after six pivots. NeuroPixel.AI, which AIM says Flipkart backed, shut services after larger image models and an unpaid client.</li>
+        <li>Rocket New, formerly the Wise, raised $25.2 million and set 31 December to close, citing runway and a co-founder's health.</li>
+        <li>Krutrim dropped the Kruti assistant and kept its enterprise business. Character.AI's parent filed for Chapter 11 on 12 October.</li>
+        <li>Disney's proposed $20 million licence and a separate $10 million bid were not completed sales. As of 2 December there was no named winner, and attorneys general objected to moving sensitive conversations.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nvidia says Vera Rubin shipments have passed 1,000 racks a month</title>
+      <link>https://www.youtube.com/watch?v=I7UKS2b0_oA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=I7UKS2b0_oA</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>I7UKS2b0_oA</news:videoId>
+      <news:publishedIst>2026-12-03T18:30:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/I7UKS2b0_oA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>At GTC in Washington on 1 December, Nvidia announced Nemotron 4, a family of open-weight models for coding, planning, and knowledge work. The first release, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning versions to follow. Nvidia's Ian Buck said Vera Rubin shipments now exceed 1,000 racks a month, and that the step from first production to customer delivery is taking one month. AIM said that figure is the current shipment rate, not a future target. A Vera Rubin NVL72 rack combines 72 Rubin GPUs and 36 Vera CPUs.</p>
+        <p>Nvidia says Nemotron 4 is built to stay fast as an agent's context grows and to serve more users per GPU, and it claimed up to five times the throughput on coding, mathematics, and multilingual benchmarks. AIM said that is a measure of output over time, not proof of better answers, and that the comparison detail is too thin to treat the fivefold figure as a universal gain. The work draws on a coalition that includes Mistral, Naver, and Perplexity, with ReversingLabs and Veracode also joining. A separate 8-billion-parameter model, Nemotron 3.5 Decision, is for bounded choices such as classifying a ticket or escalating to a larger model. Open-models chief Kari Briski said it is scheduled for 15 December, and introduced Model Risk Bench for cybersecurity, data protection, and human-AI risks.</p>
+        <p>Foxconn will be first to build DSX POD containers in Houston, each with seven liquid-cooled Vera Rubin racks. Nvidia says a prepared site can be deployed in as little as 14 days. AIM said those 14 days start after power, cooling, water, and network connections are already in place.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 1 December at GTC in Washington, Nvidia announced Nemotron 4. Super is expected in early 2027.</li>
+        <li>Ian Buck said Vera Rubin shipments exceed 1,000 racks a month. An NVL72 rack has 72 Rubin GPUs and 36 Vera CPUs.</li>
+        <li>Nvidia claims up to five times the throughput on coding, maths, and multilingual benchmarks. AIM said that is not proof of better answers.</li>
+        <li>Nemotron 3.5 Decision, an 8-billion-parameter model for bounded choices, is scheduled for 15 December.</li>
+        <li>Foxconn will build DSX POD containers in Houston. Nvidia's 14-day figure is for a site that is already prepared.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A guest says farmers trust long practice more than the voice agents states have already launched</title>
+      <link>https://www.youtube.com/watch?v=udwpuJMFKyA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=udwpuJMFKyA</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:09 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>udwpuJMFKyA</news:videoId>
+      <news:publishedIst>2026-12-03T18:30:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/udwpuJMFKyA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A speaker identified as Ankur said problems for farmers have to be solved from close to the customer. Startups he has worked with, he said, already know the bandwidth cuts, the technical limits, and the prices a product has to meet. He said speech-to-text was taken up partly because that kind of diversity is missing from current models, and that a new company should solve one already-attempted problem very well for a small group.</p>
+        <p>He said many voice agents for farmers have already been tried, and that the government and many states have launched them. From consultants, people who tried, and government teams who asked why the tools were not used, he has heard that farmers trust traditional practice over what he called "UAG knowledge." That phrase was not explained. He said farmers believe they already know what they are doing, which is why a top-down tool fails. He suggested, as a thought spoken aloud, using a 75-year-old farmer's voice, and said he does not see a technology barrier. Students in a programme to build for India made farming apps, including a voice agent. Turning that into a business, he said, is a separate problem.</p>
+        <p>The interviewer argued that a narrow India-specific tool could set a company called Murph apart from a competitor referred to as 11 Labs, and asked whether the obstacle is infrastructure. Ankur's answer was the trust gap, not a missing network.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Ankur said farmer tools have to be built close to the customer, around real bandwidth limits and prices.</li>
+        <li>He said governments and many states have already launched voice agents, and that farmers trust traditional practice over what he called "UAG knowledge," a phrase that was not explained.</li>
+        <li>He does not see a technology barrier. Students built farming voice agents; he said making a business of them is unsolved.</li>
+        <li>The interviewer contrasted a company called Murph with one referred to as 11 Labs. Ankur's objection was trust, not infrastructure.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>CATCH 2.0 offers up to ₹1 crore for cancer AI that hospitals will actually use</title>
+      <link>https://www.youtube.com/watch?v=wE-XFhupN2I</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wE-XFhupN2I</guid>
+      <pubDate>Thu, 03 Dec 2026 12:45:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>wE-XFhupN2I</news:videoId>
+      <news:publishedIst>2026-12-03T18:15:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/wE-XFhupN2I/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 1 December, at the National Cancer Grid meeting at Tata Memorial Hospital in Mumbai, the IndiaAI Mission, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology launched CATCH 2.0. The IndiaAI chief executive and the hospital's director announced it; their names were unclear. Startups, small firms, companies, and research institutions are invited to build AI across cancer care. Up to 10 teams can each receive ₹50 lakh in milestone grants, funded by IndiaAI and the National Cancer Grid in two tranches of ₹25 lakh. Up to seven can then receive ₹1 crore for a wider national rollout. ICMR-NIRDH is overseeing the evaluation in real hospitals.</p>
+        <p>The first edition, launched in August last year, drew 299 applications. Ten winners, chosen at the IndiaAI Impact Summit in February 2026, are now in clinical validation across National Cancer Grid hospitals. This round requires technology readiness level 5 or above. One track covers risk assessment, diagnostic navigation, clinical decision support, and matching patients to trials. The other covers head and neck, ovarian, and prostate cancers. AIM said the money is tied to hospital workflows rather than lab prototypes, and that privacy, health-record integration, and a buyer after the grant ends are the obstacles to scaling across public and private hospitals.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>CATCH 2.0 launched on 1 December at Tata Memorial Hospital, from IndiaAI, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology.</li>
+        <li>Up to 10 teams can receive ₹50 lakh, and up to seven can go on to ₹1 crore. ICMR-NIRDH oversees the hospital evaluation.</li>
+        <li>The first round's 10 winners, from 299 applications, are already in clinical validation.</li>
+        <li>Tools must be at readiness level 5 or above, in general cancer-care uses or in head and neck, ovarian, and prostate cancers.</li>
+        <li>The announcers' names were unclear. AIM said privacy, records, and a commercial buyer after the grant are the scaling problems.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Coforge's new platform keeps AI agents in advisory mode until they match a person</title>
+      <link>https://www.youtube.com/watch?v=DGit8wYMr6U</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DGit8wYMr6U</guid>
+      <pubDate>Thu, 03 Dec 2026 12:30:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>DGit8wYMr6U</news:videoId>
+      <news:publishedIst>2026-12-03T18:00:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/DGit8wYMr6U/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Coforge on 2 December launched an Agent Development Lifecycle platform, available now as part of its Nuuron suite. It has seven stages: intake, specification, design, build, validation, release, and live operation. Each stage has an artifact, a named owner, and a governance gate. Teams must fix the business metric and the evaluation set before any code is written. An agent starts by advising, and is allowed to act on its own only after it matches human operators on the work, with a way to roll back.</p>
+        <p>An Agent Playground checks for drift, hallucinations, and policy breaches before launch. The platform uses zero-trust limits, scoped permissions, and live monitoring, and it is meant to work with any model or cloud, including open-weight models inside the company. Chief AI commercial officer Anup Nayer said trust is engineered, not assumed. AIM said Coforge has not named a customer deployment, a price, or measured proof of faster rollouts or lower cost. The launch follows an autonomous software factory in October and a cybersecurity remediation rollout the week before.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Coforge's seven-stage agent platform launched on 2 December inside the Nuuron suite.</li>
+        <li>Agents start in advisory mode and act alone only after matching human operators, with rollback.</li>
+        <li>A playground checks drift, hallucinations, and policy breaches. Anup Nayer said trust is engineered, not assumed.</li>
+        <li>AIM said there is no named customer, price, or measured saving yet.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Accenture and Jio are each putting $240 million into an enterprise AI company</title>
+      <link>https://www.youtube.com/watch?v=RY--1C21tcc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=RY--1C21tcc</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:21 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>RY--1C21tcc</news:videoId>
+      <news:publishedIst>2026-12-03T17:45:21+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/RY--1C21tcc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Accenture and Jio Platforms will each commit $240 million to a new company meant to take on complex enterprise work. Announced on 2 December, the two will participate equally. Operations are expected to begin by the middle or end of 2027, with the first customers sought in the United States and Europe. Senthil Ramani, previously Accenture's chief offerings and products officer, is to become chief executive when the company is formed. Accenture chair and chief executive Julie Sweet said the products would earn autonomy in stages and keep people in the lead.</p>
+        <p>Products are to be built and used inside Reliance companies first, then adapted for outside customers. The first sectors are telecommunications, retail and commerce, and energy. The software is meant to sit on systems customers already have, with engineers placed alongside client teams to connect and test it. AIM said that is an admission the tools are not yet plug-and-play, and noted that Persistent Systems on 1 December announced a similar programme with Microsoft Foundry. The venture has not been named. AIM said no revenue target and no outside customer commitment have been disclosed.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Accenture and Jio Platforms will each commit $240 million. Operations are aimed at mid to late 2027, with the first customers in the US and Europe.</li>
+        <li>Senthil Ramani is to be chief executive. Julie Sweet said autonomy is earned in stages, with people still in charge.</li>
+        <li>Products start inside Reliance, in telecom, retail, and energy, then are adapted for other companies.</li>
+        <li>The company has no public name, revenue target, or named outside customer yet.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Deloitte and Bengaluru Airport City will help multinationals open centres by the airport</title>
+      <link>https://www.youtube.com/watch?v=p69KEqka0PM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=p69KEqka0PM</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:26 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>p69KEqka0PM</news:videoId>
+      <news:publishedIst>2026-12-03T17:30:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/p69KEqka0PM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 2 December, Deloitte India and Bengaluru Airport City Limited said they had signed a memorandum to help companies set up or expand global capability centres in a district near Kempegowda International Airport. The centres do work such as engineering, finance, and research for a company's worldwide operations. The district sits in a 28 million square foot business-park plan, with a 2 million square foot park first. Bengaluru Airport City Limited, owned by the company that operates the airport, will provide the workplaces. Deloitte will advise on which work to bring to India, hiring, and how to run the centre.</p>
+        <p>The partners are aiming at aerospace, defence, aviation, IT services, healthcare, pharmaceuticals, and banking and insurance. Deloitte South Asia chief executive Roman Shetty said the centres are taking on more work in AI and intellectual property. Bengaluru Airport City Limited's executive director and chief executive, Rahul Murukla, pointed to product development and leadership roles; the rest of that remark was unclear. An advisory firm referred to as Kashman and Wakefield found that these centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the most of any Indian city it tracked, and about 65 percent of the city's office leasing in the third quarter.</p>
+        <p>Ground was broken on the first park in October 2024: four office blocks on 17.7 acres in an urban forest. In June 2025 the Karnataka government, a party referred to as BASL, and ANSR announced a separate hub called District 1, for research teams, startups, investors, and universities, including AI and quantum computing. The Deloitte announcement gave no investment figure, no target number of centres, and no opening date. AIM said the first signed tenants, and the commute to the airport, will show whether the district works.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 2 December Deloitte India and Bengaluru Airport City Limited agreed to help multinationals open capability centres near Kempegowda International Airport.</li>
+        <li>The district is part of a 28 million square foot plan, starting with 2 million square feet. Deloitte advises; the airport company provides the buildings.</li>
+        <li>Target industries include aerospace, defence, healthcare, pharmaceuticals, and banking. Roman Shetty said the centres are doing more AI and intellectual-property work.</li>
+        <li>A firm referred to as Kashman and Wakefield counted 5.36 million square feet leased by these centres in Bengaluru in the first half of 2026.</li>
+        <li>No investment figure, target number of centres, or opening date was disclosed. District 1 was announced separately in June 2025.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Google-Adani project was promised 20 years of water in a city the host says is already short</title>
+      <link>https://www.youtube.com/watch?v=0rUzdoYQJyE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0rUzdoYQJyE</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:33 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>0rUzdoYQJyE</news:videoId>
+      <news:publishedIst>2026-12-03T16:30:33+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/0rUzdoYQJyE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The host asked a speaker identified as Osama who should come first when a data centre competes with households and farms for power and water. The host said Visakhapatnam has a daily water deficit, yet a Google-Adani project was promised a 20-year water supply, and that residents in Thane worry about power cuts from a 420-megawatt Amazon Web Services site.</p>
+        <p>Osama said people are coming onto the road because they are not heard through government. He said industry and government are arranging sites without people's consent, and that people would accept an industry shown to benefit them. He claimed that 70 percent of planned data centres in the United States were already refused after an election in which Democrats gained seats. He did not cite a source for that figure. He said centres this large are not needed to serve people, that mega centres cannot be sustained on the energy the ground can supply, and that the next step will be smaller, local centres based on small language models. He said centres over the last 10 or 20 years have not been serving people.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The host said Visakhapatnam is short of water daily, while a Google-Adani project was promised a 20-year supply.</li>
+        <li>The host said Thane residents fear power cuts from a 420-megawatt AWS site.</li>
+        <li>Osama said people are not being heard, and that mega centres are unsustainable.</li>
+        <li>His claim that 70 percent of planned US data centres were refused did not come with a source.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A systems founder says India's data-centre tax holiday favours foreign hyperscalers</title>
+      <link>https://www.youtube.com/watch?v=ATuNBN5MClw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ATuNBN5MClw</guid>
+      <pubDate>Thu, 03 Dec 2026 10:30:09 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>ATuNBN5MClw</news:videoId>
+      <news:publishedIst>2026-12-03T16:00:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ATuNBN5MClw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>An interviewer told a systems and storage founder, addressed as Amit, that CRISIL projects hyperscalers will control 75 to 80 percent of India's leased data-centre capacity by 2030, and asked whether current policy helps Indian cloud companies or locks in foreign ones. Amit said he disagrees with tax holidays for hyperscalers. He said India's technology record over 25 or 26 years has been application work for foreign companies, with software built in Bengaluru, Pune, and Hyderabad and sold back to Indians at a premium. At an event last year at the Southern Command in Pune, he said, a panelist called the idea of India as a software superpower a myth. He said almost all of the technology in a data centre, from operating systems to networking and storage, will be imported.</p>
+        <p>The interviewer then asked a second speaker, Osama, what binding commitments a two-decade holiday should require, in domestic computing, local research, or public infrastructure. A reference to a "trillion dollar" company was left unfinished. Osama said he does not understand the holiday, treated it as taxpayers' money that should be granted carefully, and said India has its own investors. He said a data centre can be built in India, with only some imports if needed. He attributed opposition to so large a holiday to someone named Gaurav. Specific commitments were not set out.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The interviewer cited a CRISIL projection that hyperscalers will hold 75 to 80 percent of India's leased data-centre capacity by 2030.</li>
+        <li>A founder addressed as Amit opposes tax holidays for hyperscalers and says almost all data-centre operating systems, networking, and storage will be imported.</li>
+        <li>Osama questioned a two-decade holiday as a use of public money and said the centres can largely be built in India.</li>
+        <li>The "trillion dollar" reference was unfinished, and no specific commitment in return for the holiday was set out.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Awais Ahmed says 135 spectral bands show crop disease, gas leaks, and minerals the eye misses</title>
+      <link>https://www.youtube.com/watch?v=Tw75Bir14io</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Tw75Bir14io</guid>
+      <pubDate>Thu, 03 Dec 2026 07:45:23 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>Tw75Bir14io</news:videoId>
+      <news:publishedIst>2026-12-03T13:15:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Tw75Bir14io/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Pixxel co-founder and chief executive Awais Ahmed said most of what matters sits in wavelengths the eye cannot see. He compared it to an X-ray showing a broken bone. On a farm, he said, the picture can show early disease, pests, and which nutrients are in the soil. He tied the same approach to pipelines, invisible gases, underground oil leaks, and telling which mineral or metal is present. Those, he said, were the gaps hyperspectral imaging could fill because of 135 spectral bands.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Awais Ahmed said the useful signal is in wavelengths the eye and ordinary satellites do not see.</li>
+        <li>On farms that can mean early disease, pests, and soil nutrients.</li>
+        <li>He also named pipeline leaks, invisible gases, and minerals, and tied the gap to 135 spectral bands.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Awais Ahmed says India will buy hundreds of satellites over the next three to five years</title>
+      <link>https://www.youtube.com/watch?v=z4-QGD4VBMI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=z4-QGD4VBMI</guid>
+      <pubDate>Thu, 03 Dec 2026 07:42:30 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>z4-QGD4VBMI</news:videoId>
+      <news:publishedIst>2026-12-03T13:12:30+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/z4-QGD4VBMI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Pixxel co-founder and chief executive Awais Ahmed said demand for satellites is still growing, in India and abroad. Countries, and India in particular, want their own fleets that combine optical, radar, hyperspectral, and thermal imaging with communication and positioning satellites, enough of them to revisit a place and able to talk to one another. Over the next three to five years, he said, the government of India will buy hundreds of satellites across ministries and states. He pointed to Assam, which he said was in the news earlier this year over satellites for disaster preparation. Falling cost and a long-term return, he said, are why states would rather own the asset early. Pixxel is investing in a factory, GigaPixxel, because it expects that manufacturing demand.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Awais Ahmed said India and other countries want mixed fleets: optical, radar, hyperspectral, thermal, communication, and positioning.</li>
+        <li>He said the Indian government will procure hundreds of satellites across ministries and states over three to five years.</li>
+        <li>He cited Assam's reported interest in disaster-preparation satellites.</li>
+        <li>Pixxel is investing in GigaPixxel because it expects the manufacturing demand.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Google's Andhra plan adds rack assembly, a logistics hub, and power lines inside the existing $15 billion</title>
+      <link>https://www.youtube.com/watch?v=KPNcZyHcJs0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KPNcZyHcJs0</guid>
+      <pubDate>Thu, 03 Dec 2026 04:21:48 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>KPNcZyHcJs0</news:videoId>
+      <news:publishedIst>2026-12-03T09:51:48+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/KPNcZyHcJs0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google and the Andhra Pradesh government on 1 December announced work on hardware integration, logistics, energy, and AI adoption. IT minister Nara Lokesh tied it to Google's $15 billion commitment for 2026 to 2030, first announced last October. Visakhapatnam construction began with a groundbreaking in April. A new light-manufacturing plant would assemble rack-scale systems from accelerators, cooling, and networking, close to where they will be used. This is assembly, not chip fabrication in Visakhapatnam.</p>
+        <p>A partner identified as EOBox Industries Asset 4 is developing a logistics hub, called Karnan, on more than 91 acres, with the state and the Andhra Pradesh Industrial Infrastructure Corporation. Google committed to fund transmission for its AI hub, add clean energy, and pay for a three-year programme with the Eastern Power Distribution Company of Andhra Pradesh and a Visakhapatnam energy-transition centre. The programme covers batteries, a more flexible grid, more solar, training, rooftop solar, and solar irrigation. No commissioning date, hiring figure, or energy saving was given. With the state's small-business department, Google is also planning Telugu conversational tools for small firms. A DeepMind curriculum would reach colleges, including smaller campuses, and teachers would be trained on Workspace, Chrome, and Gemini. Staff at King George Hospital in Visakhapatnam would get a course on administration and discharge communication, not on autonomous care.</p>
+        <p>A Hyderabad institution, referred to as KH Hyderabad, signed an agreement with HCL Group AI Labs for what it calls an agentic-AI campus, inaugurated by a person identified as Deepak Saravan. No intake target was given. India was put at nearly 1.8 gigawatts of data-centre capacity in operation, 3.9 gigawatts planned, and about $70 billion of projects, with a Union Budget tax holiday through 2047. Karnataka's 2026–2031 policy was described as more than 1,300 crore rupees toward 1 gigawatt. A reporter, Disha Chataji, said yearly water use rose from 10 billion litres to 150 billion.</p>
+        <p>At GTC in Washington on 1 December, Nvidia showed Kyber Galaxy with SpaceX, adapting a Vera Rubin system of 72 GPUs and 36 CPUs to about a third the size of the ground version, for computing in orbit. On 25 November the US Federal Communications Commission authorised up to one million SpaceX orbital data-centre satellites, with conditions. That is not a count of hardware already built. Nvidia's target is 2027, with full deployment required by November 2040. AIM also said the chief executive, referred to as Jensen Wang, is facing US investigations over Chinese GPU transfers. Google DeepMind's CellGemma, announced the same day on a 4-billion-parameter Gemma 4 model, predicts how gene activity changes when cells meet a drug. A University of Pennsylvania team used it to screen candidates, including 15,000 drugs, and in lab-grown cells a pretreatment helped engineered immune cells kill thyroid-cancer cells that had resisted them. That was not a patient trial, and Google limits the model to research.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 1 December Google and Andhra Pradesh added hardware assembly, logistics, energy, and AI-adoption work inside a $15 billion commitment for 2026 to 2030. Nara Lokesh tied the announcements to that existing plan.</li>
+        <li>The Visakhapatnam plant assembles rack-scale systems. It is not a chip plant. A partner called EOBox Industries Asset 4 is on a logistics hub of more than 91 acres.</li>
+        <li>Google will fund transmission and a three-year energy programme, plus Telugu tools for small firms and training for teachers and for King George Hospital staff. No opening date or hiring number was given.</li>
+        <li>India's operating data-centre capacity was put near 1.8 gigawatts, with 3.9 gigawatts planned. Disha Chataji said annual water use rose from 10 billion litres to 150 billion.</li>
+        <li>Kyber Galaxy, shown with SpaceX on 1 December, adapts 72 Rubin GPUs and 36 Vera CPUs for orbit. An FCC authorisation of up to one million satellites is not a count of satellites built. AIM said the chief executive, referred to as Jensen Wang, faces US investigations over Chinese GPU transfers.</li>
+        <li>CellGemma, a 4-billion-parameter model, was used at the University of Pennsylvania to pick drugs that, in lab-grown cells, helped engineered immune cells kill resistant thyroid-cancer cells. That was not a patient trial.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 28 November 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-11-28.xml</link>
+    <description>News for Saturday 28 November 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 28 Nov 2026 01:35:01 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-11-28">
+      <news:scannedAt>2026-11-28T01:35:01.583122+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-11-28T07:05:01+05:30</news:scannedAtIst>
+      <news:longFormCount>14</news:longFormCount>
+      <news:shortCount>7</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="-_h0l9BSFhM" published="2026-11-27T15:00:19Z">India wants one crore people in AI, and no budget has been found</news:latestLongForm>
+      <news:method>Saturday 28 November 2026, retrieved at 07:05 IST.</news:method>
+      <news:briefing>
+Saturday 28 November 2026, retrieved at 07:05 IST. India wants at least one crore people working in artificial intelligence, a figure put at almost double the tech industry, and no official budget or deadline has turned up. BharatGen says Patram 1.5, a 7-billion-parameter document model, matches systems 97 times its size on Indian paperwork. Neuralink says it has clearance for a pivotal US trial of its Link implant in adults with severe paralysis from ALS.
+
+The morning's through-line: India is aiming for one crore people in AI without a published budget, BharatGen says a compact document model matches systems 97 times larger, and Neuralink has a pivotal US brain-implant trial that is still years from sale.
+
+One crore workers. At the Waves Film Bazaar in Goa, the director of India's vocational training council, NCVET, said a national AI talent mission recently launched by the prime minister is meant to bring at least one crore people into AI. Siddhant and Ravi say they have not found a launch date, a budget, or a deadline. Nasscom is cited for about 59.5 lakh people in the tech industry, more than 20 lakh trained in AI last financial year, and only two to three lakh with advanced skills. Foundit is cited for IT companies' share of fresher hiring falling from 32 percent to 24 percent. A shorter account renders that share as ID companies, and renders the skilling scheme as soar.
+
+Orbital compute and the brain. FCC chairman Brendan Carr called solar-powered orbital computing a "bold new frontier" and wrote that "the Star Mind and competitor constellations" would extend America's lead in superintelligence. A headline names SpaceX and 1 million satellites, and says the approval is conditional. Those figures are not in his remarks. Neuralink announced on Wednesday that the US Food and Drug and Administration cleared a pivotal trial of the N1 implant, inserted by an R1 system, for adults with ALS, with about 24 months of follow-up. The clearance is for testing, not for sale.
+
+Documents, a breach, and a peptide. BharatGen launched Patram 1.5 on 26 November as open weights under Apache 2.0. It claims an overall score of 83 across 49 evaluations. The company is also rendered Bharat Jain, and the model Patra 1.5. FIFA has confirmed that criminals accessed personal and business information and has not said whose. A claim of more than 12 gigabytes is not confirmed. Tencent's AI for life sciences lab published in Nature on 25 November. A peptide spoken as IC dual P three is said to have cut tumor volume 94.2 percent in mice. The results are from mice, not people.
+
+The coast, space, and a neighbour. Karnataka is looking at a 49-acre plot near Tanirbhavi beach in Mangaluru for what Priyank Kharge calls a sustainable coastal data center. Coastal rules leave only about 20 acres for permanent construction. IN-SPACe chairman Pawan Kumar Goenka put private space startup revenue at about 2,000 crore rupees, also heard as "just 12 about 2,000," against a 2033 aim of 44 billion dollars. India is backing Sri Lanka's digital identity project with grant assistance of over 25 billion Sri Lankan rupees.
+
+Voice, farms, and the board. Murf AI's Ankur Edkie describes Finch as speech-to-text built for voice agents. A first-place claim across 11 Indian languages is the interviewer's, on a closed benchmark, and Edkie does not restate it. Wipro's Mindsprint, in the words of Sagar P.V., is taking food and agriculture work to a wider set of customers after Wipro's purchase. The 375 million dollar figure and a claim of 80,000 plantations a month are the interviewer's. Nvidia reinstated Jensen Huang. One account says the board brought him back six days after ruling out his return. The office conversation says 11 days after he resigned.
+      </news:briefing>
+    </news:edition>
+
+    <item>
+      <title>Three people still want a human in the loop after a four-dollar motor housing</title>
+      <link>https://www.youtube.com/watch?v=J4qOXAymmuw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=J4qOXAymmuw</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:14 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>J4qOXAymmuw</news:videoId>
+      <news:publishedIst>2026-11-28T21:30:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/J4qOXAymmuw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sudhi Sachdev asks what a serious degree is worth if a non-engineer can design a mechanical motor housing with a few prompts and an hour of work that cost just four odd dollars. He says Zoho founder Sridhar Vembu set off the argument this week by comparing what AI is doing to programmers and mathematicians with what mechanisation once did to weavers and carpenters. He says Vembu's suggestion is that people may have to look past the paycheck, back toward nature, nurture, culture, and scripture. Vembu is not in the conversation. Disha, a tech journalist at AIM, takes the question to three people and says she will not jump to a conclusion.</p>
+        <p>Sakshi, a product manager at DataFlow Group, puts herself in the middle and slightly optimistic, and says there is a long way ahead. She agrees that she did an MBA. Her answer on whether the degree still matters is tangled: she says she will not deny that a degree does not help with the latest skills, because it gave her a structured way to approach things. She says hard work is still required to learn the newest tools. Asked if she can imagine a future with no humans needed to automate a task or to teach AI how to be a professional, she says no. Human touch shall always be there, roles would shift, and maybe instead of five people they would need one or two.</p>
+        <p>A second person, unnamed, calls their view neutral and more toward positive, because day-to-day manual work is being automated and speed is up. They say AI will help research-heavy fields such as agritech and medicine, and that it will not help industries that are all manual work. They agree that this manual labour cannot be replaced, and that a person's sense of self would not shrink because human touch is still required. The rest of that answer breaks off: "human touch without human touch nothing can be released," and "AI has reached till that point yet." After those two conversations Disha says positivity two, negativity zero.</p>
+        <p>A third person says she is positive, that too much AI is not good, and that it is useful for everyday work. Too much, for her, is using an answer without skimming it, or going from AI to AI until the task gets more complicated. She says AI does have influence and the work is no longer as organic as before, but she would not call it all bias. Some people she knows are using it to turn ideas they have held for years into something practical, and, in her words, "you have to try harder in order to get really organic results now." Sachdev's reading afterward is that people are trying to add the tools to their work and are not in an existential crisis. He then says people may be fading into the background to save time without noticing that they might be giving up critical thinking. His line "Mr. Vembu raise is a very important point" and "maybe just time around it's not the tech's fault" are left as spoken.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sudhi Sachdev frames a motor housing made with a few prompts, in about an hour, at just four odd dollars, and asks what that does to a degree.</li>
+        <li>He attributes to Sridhar Vembu a comparison of AI's effect on programmers and mathematicians with mechanisation's effect on weavers and carpenters, and a turn back toward nature, nurture, culture, and scripture. Vembu is not speaking.</li>
+        <li>Sakshi, product manager at DataFlow Group, is slightly optimistic, says her MBA gave her a structured approach, and says humans will still be needed. She allows that five roles might become one or two.</li>
+        <li>An unnamed second person says AI helps research fields such as agritech and medicine and does not replace manual labour. The rest of the answer is unfinished.</li>
+        <li>A third person says too much AI is an unskimmed answer, or using AI on top of AI, and that organic results now take more effort.</li>
+        <li>Sachdev says the three are balancing the tools rather than facing an existential crisis, and that saving time may mean giving up critical thinking.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A cabin camera aims to flag sleep about 15 minutes early, and a 2027 rule still skips old trucks</title>
+      <link>https://www.youtube.com/watch?v=1pSw7FHcHVQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1pSw7FHcHVQ</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>1pSw7FHcHVQ</news:videoId>
+      <news:publishedIst>2026-11-28T20:30:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/1pSw7FHcHVQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Durgadutt Nedungadi, senior vice president and general manager for India and Asia-Pacific at Netradyne, says the company's cabin camera can tell about 15 minutes before a person actually falls asleep that they are going to get sleepy. He calls the measure the Stanford sleep scale, with seven steps from awake to asleep, read from head and neck position, blink rate and duration, and the pupil, which he calls one of the strongest signs. The alert starts as a warning to take a break. When the system judges a nod-off is minutes away, it raises what he calls the severe most alert, tells a safety manager, and can shake the driver's seat. Some oil and gas and hazardous-tanker customers, he says, require the vehicle to park if the device stops working. He uses the word tractor for that vehicle. He says that two years ago the system could detect eyelink, a word that is unclear, and yawning once someone was already falling asleep, and that it is now meant to act before the driver feels sleepy, because even about two seconds of falling asleep is too much.</p>
+        <p>Sudhi Sachdev says Parliament was told in July of about 1 lakh 51,000 deaths from accidents between January and 27 July this year, blamed on driver distraction, and that this was roughly half of every accident recorded in that period. He does not name the year of that July. He says the full-year figure was 47,000 in 2022 and more than two lakh last year, and that about 21 people died on Indian roads every hour last year. Nedungadi will not judge those figures. He says the definitions of distraction, fatigue, and drowsiness differ, that a spoken phrase "drowsiness business" is unclear, and that whether or not the toll is four times what it was two years ago, too many people are hurt. Sachdev cites a study putting drowsiness at around 38 percent of truck-driver accidents in India. Nedungadi does not confirm that study. The claim that the cameras have watched more than 51 billion kilometres is Sachdev's, quoting the company. Nedungadi does not repeat the distance. The opening scene of a tile truck outside Krishnagiri is Sachdev painting a picture, not a crash Nedungadi confirms.</p>
+        <p>On Indian roads, Nedungadi says a Western rule of about one and a half car lengths would set the alarm off constantly, because vehicles here are sometimes under 6 feet apart. The India product has been changed so drivers do not lose faith. The outward camera, he says, can flag tailgating, time to a collision, swerving, pedestrians, cyclists, animals, heavy rain, snow, and fog. His example is cutting a 60 kilometre-an-hour limit to 40 for 40 trucks where heavy rain is expected. Sachdev's word for a wrong-way road user, "two-heer," is unclear. Nedungadi says newer highways are partly cordoned, his word is "cording off," and that exits and entries still have to be planned before a corridor is continuous.</p>
+        <p>He says driver resistance usually lasts the first month or two, then many become advocates, but the drivers reached so far are a minuscule share and unions first treat the camera as surveillance. An independent agency randomly stopped a driver; Nedungadi calls the answer heartwarming, but the quoted words are unfinished: "he first said that he said that first." Fleets resist even a low cost because logistics margins are thin. Adoption rises when a shipper, such as a consumer or oil and gas company, makes the camera a condition of the business. The fleet owns the footage and Netradyne does not. Faces can be blurred, pedestrians and number plates are blurred by default, and the strictest setting lets only the driver see the driver's face. He cites use in Germany, the United Kingdom, and the Netherlands. Some customers report accidents down 50 percent over a year plus, in India and abroad. No outside auditor is named. A spoken phrase, "areas specifically like poisonous," is unclear. He first says recordings cannot be deleted, then says they are kept for an unnamed period and can be downloaded for police or insurance.</p>
+        <p>Sachdev says that by 1 October 2027 every new vehicle is to have this fitted, and that trucks already on the road are outside the rule. Nedungadi says the deadline was originally 2025, if he is not mistaken, and has already moved. Factory fitting covers only the vehicles being added. He wants rules that ignore age for the highest-risk work: trunk routes, runs such as Bombay-Delhi-Bombay, long haul or "short hall," a phrase that is unclear, and hazardous cargo. A rule for every commercial vehicle at once is not realistic, he says. He does not repeat Sachdev's figure of 26 NHEV corridors by 2027, and he does not claim Netradyne writes the definition of unsafe driving. He says NHEV is also looking at how fast a first responder arrives and at whether an electric truck must charge or will miss the next station. On the company, he says there are about 1,000 to 1,100 people, about 700 to 750 of them in technology, and about 95 percent of that technology group in Bengaluru, where he says the product was created and the devices are made. Return, in most customer cases, is four to five months, after which he calls it more or less free. Sachdev's closing words, "margins thin big doesn't matter," are unclear.</p>
+        <p>Claims Sachdev states and Nedungadi does not restate include a 90 million dollar round, a valuation of about 1.34 billion dollars, India's first unicorn of 2025, a May purchase of a business spoken as "move connected mobility," a June signing as the safety layer for the NHEV electric-highway program, a 2015 founding, a San Diego headquarters, and earlier roles at a name heard as MetricStream NHP India.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Durgadutt Nedungadi says the camera can flag sleepiness about 15 minutes before a driver falls asleep, on a seven-step scale he calls the Stanford sleep scale, and can shake the seat.</li>
+        <li>The 51 billion kilometre figure is Sachdev's, quoting the company. Nedungadi does not repeat it. The Krishnagiri truck scene is a picture Sachdev paints.</li>
+        <li>Sachdev cites about 1 lakh 51,000 distraction deaths from January to 27 July, 47,000 in 2022, more than two lakh last year, and about 21 deaths an hour. Nedungadi will not stand behind those counts.</li>
+        <li>A Western following-distance rule would false-alarm in India, where vehicles are sometimes under 6 feet apart. The India settings have been changed.</li>
+        <li>The fleet owns the footage. Some customers report accidents down 50 percent over a year plus. No outside checker is named.</li>
+        <li>A 1 October 2027 rule, as Sachdev states it, covers new vehicles only. Nedungadi says it has already slipped from 2025 and leaves four-year-old, five-year-old, and older trucks as the larger risk.</li>
+        <li>About 95 percent of a technology group of roughly 700 to 750 people are in Bengaluru. He puts payback at four to five months for most customers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A first website can appear in minutes, and India is moving toward a third of Hostinger's customers</title>
+      <link>https://www.youtube.com/watch?v=mY0SIobr3gA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mY0SIobr3gA</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>mY0SIobr3gA</news:videoId>
+      <news:publishedIst>2026-11-28T19:30:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/mY0SIobr3gA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Martynas Kairys, chief strategy officer of Hostinger, says a first look at a site can appear within 5 to 10 minutes, and that making it good still takes more time to change the text and add information. Before a call with people from India about three weeks earlier, he says he built 11 websites with Hostinger's AI builder in what he thinks was three or four hours. A shop can start from a product image and a price, or from one sentence, and he tells people to try an "ugly demo" even as he says there is less and less of what he calls AI slop. The half-day claim is Sudhi Sachdev's: he says Hostinger puts the time from the first prompt to a live site at almost under half a day. Kairys does not confirm that wording.</p>
+        <p>Sachdev says Hostinger's own figures put India at about 31 percent of customers, ahead of Brazil, the United States, and Indonesia. Kairys says he just checked and the share is now more than 31 percent and "getting closer to 3 33 percent," which is how the figure is spoken. He says the customers are indie hackers and very small businesses, and he calls Hostinger a "founders fasttrack" for an app, an online shop, and email campaigns, while it takes care of "everything house." He describes an AI searchability index for how well an agent can use a site, and names the agents people are starting with as "Grogbot Muse dots clouds and some others." In his example, three restaurants matched his taste for a Friday, two could not be booked by an agent, and he says an agent will book the ones that are ready if the person just wants a restaurant. Hostinger's own agent, he says, can change a domain, update a blog post, and check why something is broken. It has over 500 distinct actions, and over 93 percent of resolved cases were handled by that agent.</p>
+        <p>He would not build a hospital system that looks after patients, or a full banking application, this way. He would build a demo so an IT team can make it fit for the enterprise. He says personal trust matters more than another similar site, and he describes an unnamed financial firm's salary and profit calculators and an unnamed yoga studio in India whose online courses are mostly free. Hostinger has "closer to close to 30,000" new online stores from India. On writing, he says a clever prompt is not enough: the model does not know a company's client stories or emails unless someone puts them in. He puts chat memory in Claude and ChatGPT at close to one year, by his guess. Asked which tool in his public cost ledger wasted the most money, he names no single tool. He uses OpenAI, Claude, Anthropic, and local models, and says a mismatched model, including one chosen automatically for a task he calls "techreated," wastes tokens.</p>
+        <p>Nothing is fully secure, he says. He names break-ins at Microsoft and Cloudflare, and something regarding 1Password "maybe a day ago." He would still keep building, and he would have an agent check a shop every day and send a short all-clear at the end of the week. He built an offline app for personal data. Friends did not use it. They gave the same task to a generative chatbot because it was convenient. If he could stop India's next 100,000 small businesses from one mistake, he says the mistake is not experimenting enough, because the tool may simply lack context. He tells it to ask him anything. His surprise example is a construction firm, at a session with 36 businesses at a university in Lithuania, that used the builder to turn drawings into 3D models in like an hour and a half. They are still building.</p>
+        <p>Figures Sachdev states and Kairys does not confirm include a 2004 founding in Lithuania, 4.6 million customers, 51 percent revenue growth last year, his own move this year from leading AI at Shift4, 93 to 95 percent of AI-builder users who had never paid for a web presence, a Pew finding that about 1 percent of people click the links inside a Google AI summary, a McKinsey claim that Indian small businesses' direct sales are growing nearly three times faster than marketplace sales, an AI-writing test in which about 400 people scored about 54.6 percent, a US Chamber paper that almost 82 percent of small businesses using AI grew their workforce, 81 percent of support handled by something called Kodee and 350 admin tasks, a 2019 figure of 14 million customers, a SparkToro figure that nearly seven in 10 US Google searches ended without a click in early 2026, an EU AI Act game built four times, and a Black Friday discount of up to 82 percent. On the SparkToro figure, Kairys says he is not frightened, because Google and others have to change how they make money. Asked what Hostinger has that Wix and GoDaddy do not, he says everything is in one place. Sachdev says Indian users build in English, Hindi, Tamil, and Marathi. Kairys says they work in those languages because this is the biggest market, and they fix what users report.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Martynas Kairys says a first result can show in 5 to 10 minutes, and that he built 11 sites in what he thinks was three or four hours. The half-day claim is Sudhi Sachdev's, and Kairys does not confirm it.</li>
+        <li>Sachdev says India is about 31 percent of customers. Kairys says it is now more than 31 percent and "getting closer to 3 33 percent."</li>
+        <li>Hostinger's support agent has over 500 actions and handled over 93 percent of resolved cases. An AI searchability index is meant to show whether other agents can use the site.</li>
+        <li>He would not build a live hospital system or a full bank this way. He would build a demo for specialists to harden.</li>
+        <li>He names Microsoft, Cloudflare, and something at 1Password "maybe a day ago," and says he would still build. Friends skipped his offline app and used a chatbot because it was easier.</li>
+        <li>The mistake he would stop is not experimenting enough. A construction firm at a Lithuanian university turned drawings into 3D models in about an hour and a half.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Thomas Dohmke wants India's code, review, and models to stay in the country</title>
+      <link>https://www.youtube.com/watch?v=nI85vjv8oJ4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=nI85vjv8oJ4</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>nI85vjv8oJ4</news:videoId>
+      <news:publishedIst>2026-11-28T17:30:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/nI85vjv8oJ4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Thomas Dohmke, chief executive and founder of Entire, says he left GitHub in August 2025 to be a founder again, after seven years there and ten at Microsoft. He says the models became good enough in November 2025 that Claude Code, Codex, or another open agent can write code from a prompt, and that the bottleneck is now review. Agents run all night, a developer may run more than one, and on a Tuesday morning there is more code than a person who did not write it can check. His answer is to let a writing agent and a reviewing agent loop until the result is stable, which he compares to an autopilot on a steady path, and to treat that stability as the signal to merge. He says many startups are turning pull requests off, because it is easier to prompt your own agent than to review someone else's. Entire replaces the pull request with what he calls a trail, and keeps the session: the intent, the prompts, the questions, the tool calls, and the answers.</p>
+        <p>He describes three layers. The bottom one places a repository in the United States, in Europe and Germany, in Australia, or in India, and can make India the primary copy while people still use one site, entire.com. One repository can sit across India, Singapore, and Germany. He says a single home region is still hard for data residency, and an unfinished line runs "they don't have to remember it's you know ein. H." If the processors are in India on Sarvam, the agents can stay on India's network instead of sending the work abroad. The middle layer stores those session logs, from Claude Code, Codex, and agents he names as pi, amp, and "the sav coding agent," as a memory of the whole project, including a warning in the code not to touch a file after a night-long outage. The top layer is the trail itself. He says an AI review on an ordinary pull request can reach 100 comments, all from AI, so the review never settles.</p>
+        <p>On the partnership, he says a startup in Bengaluru, a project team at Infosys, or a student should be able to keep the repository, the life cycle, and "my influence" in India. He ties that to home, to wanting the country to win at the Olympics, and to a lower price: Sarvam can offer its open-weight Sarvam 105B, 105 billion parameters, from an Indian data center on Indian energy, cheaper than rivals. The comparison is spoken as "is it be in in China, in Europe or United States." He says the heart of AI is still in the Bay Area, and that India hears the news late and has to use the advantages it does have. Of customers he can name, besides Sarvam as the partner, he says "as Infosys," which is running early pilots of the three layers. The sentence that promises a second name does not finish one. Separately, he names the open-source Open Healthcare Network as an early design partner. He says Entire is also for individual developers and startups, and that a 14-year-old using Copilot at home to sketch the next GTA 6 is not so different from a developer at a large services firm, a bank, or an automaker.</p>
+        <p>Asked if GTA 7 will be built on Entire, he says maybe. He notes that GTA 6 took 13 years and says he would struggle to predict the next two years, "Certainly particularly in the next 13 years." He has not played GTA 6. He has been travelling and hopes to play with his teenage children at Christmas. He says paid experiences, from concerts and cricket to a Harry Potter series he says is coming in December, matter more, and that the craft in games and music does not disappear because AI is another tool. On security, he cites a PHP flaw found after 10 years that human review missed, and he says the cause is complexity, not poor work at the time. His three practices are training people, including tabletop exercises, two-factor authentication, and laptop encryption; ongoing tests with both open and frontier models; and continuous monitoring. He says large companies' operations rooms look like a spy film or NASA, with red bars on the screens. He discussed the same tension, building versus compliance, when they last met two years ago, and says AI has made that balance "has led is easier now," which is the spoken wording, while also multiplying the ideas.</p>
+        <p>He says he is excited that people who cannot code can now build software, and he compares it to buying tools and making a table. Tools such as Lovable have removed the old schooling barrier. A billion software developers is not yet a count of accounts, but people have already tried ChatGPT Codex, Claude Code, Claude Cowork, or Lovable. Professional craft is still higher, like hiring a painter. Companies still have to turn time, which he calls an "8 n hour" day, and money, including tokens, into something sold for more than it costs. He agrees there is a lot of slop, in the words "There's ob there's obviously a lot of slop," after the interviewer says Lovable's results look alike and the type and layout look clumsy. Over the next year or two he expects a split between quick builds and work with a brand people stay with, and he says more slop raises the chance of a letter saying personal data or intellectual property leaked. He has been building software since a Commodore 64 in 1991 without understanding the whole machine, and he says most projects, in a wording "the majority ity," are about 90 percent open source. Rebuilding every line, or a new operating system, runs out of money.</p>
+        <p>The interviewer, identified in the written account as Siddharth Jindal, asks whether the ordinary developer job is going away and what happens to Indian IT firms that billed by the number of people on a project. The question calls AI "the eye coming in." Dohmke does not say the job is gone and does not describe a new way to bill. He says people who have grown up with coding assistants since 2021, or with ChatGPT for four years, will enter the big IT firms and Silicon Valley already building with agents. He says using ChatGPT for homework and editing it so a teacher does not notice is itself a craft. Developers who learned the trade in the 1990s and 2000s have more to relearn than what he calls the J generation, who open a chat rather than a code editor, including three chats that ran overnight. He does not say GitHub was slow: Copilot's autocomplete was 2021, chat was 2023, and agent-style coding became the norm in 2025.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Thomas Dohmke left GitHub in August 2025, after seven years there and ten at Microsoft, to build Entire around review rather than writing.</li>
+        <li>He says writing and reviewing agents should loop until the result is stable, and that many startups are disabling pull requests. Entire replaces the pull request with a trail of prompts, tool calls, and answers.</li>
+        <li>A repository can live in India as the primary copy, and Sarvam's processors in India let the agents stay on the local network.</li>
+        <li>He says Sarvam 105B, 105 billion parameters, can run in an Indian data center on Indian energy at a lower price. The country comparison is spoken unclearly.</li>
+        <li>Infosys is in early pilots. A second customer name is started and not given. The Open Healthcare Network is named separately as an early design partner.</li>
+        <li>He does not say traditional developer jobs are ending, and he does not give Indian IT firms a new way to charge. He says the generation that grew up with these tools will make older developers relearn the craft.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Karnataka ties data-center incentives to power and water in three cities</title>
+      <link>https://www.youtube.com/watch?v=MTJDxHL9ej8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MTJDxHL9ej8</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:37 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>MTJDxHL9ej8</news:videoId>
+      <news:publishedIst>2026-11-28T15:30:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/MTJDxHL9ej8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The Tanirbhavi proposal sits inside Karnataka's sustainable data-center policy for 2026 to 2031, which received cabinet approval on 18 September this year. The state revoked its earlier data-center policy after industry consultations showed the water and power demand of ordinary server farms. The new policy ties government incentives to strict power and water-use efficiency, and it targets 1 gigawatt of data parks across Bengaluru, Mysuru, and Mangaluru. Mr. Kharge's line, as given, is that economic growth and environmental sustainability do not have to compete, and that Karnataka intends to show the two can complement each other. Mangaluru is being positioned as a low-resource coastal hub that could use future submarine-cable landings, so the state can get past inland grid and water limits before the large operators write it off.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The Tanirbhavi proposal is anchored in the Karnataka sustainable data-center policy for 2026 to 2031.</li>
+        <li>The policy received cabinet approval on 18 September this year, after the state revoked an earlier policy over water and power demand.</li>
+        <li>Incentives are tied to power and water efficiency, with a target of 1 gigawatt across Bengaluru, Mysuru, and Mangaluru.</li>
+        <li>Mr. Kharge says growth and sustainability do not have to compete. Mangaluru is cast as a coastal hub for future submarine cables.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Neuralink opens enrollment for a pivotal US trial of its N1 implant in ALS</title>
+      <link>https://www.youtube.com/watch?v=knH0V1MIau0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=knH0V1MIau0</guid>
+      <pubDate>Sat, 28 Nov 2026 10:00:11 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>knH0V1MIau0</news:videoId>
+      <news:publishedIst>2026-11-28T15:30:11+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/knH0V1MIau0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A study named Link is described as the first pivotal trial of an implantable brain-computer interface in the United States. It is meant to test the safety and effectiveness of Neuralink's N1 implant, inserted by its R1 surgical system, in adults with severe paralysis from amyotrophic lateral sclerosis, or ALS. The implant is designed so a paralyzed person can operate electronic devices by thought alone. The trial is the clinical evidence Neuralink needs before it can bring the implants to market. The clearance builds on earlier feasibility work that looked at initial safety and basic function across more than 30. That sentence stops there. The written account completes it as more than 30 participants. Those earlier patients included people who controlled cursors and played Counter-Strike 2. Enrollment is open to eligible adults in the United States with ALS. The spoken line also stops at "R1 surgical." The written account calls it the R1 surgical robot. No follow-up period and no funding figure are given.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Link is described as the first pivotal US trial of an implantable brain-computer interface.</li>
+        <li>It tests the N1 implant, inserted by the R1 surgical system, in adults with severe paralysis from ALS.</li>
+        <li>The aim is thought-controlled devices, and the trial is the evidence Neuralink says it needs before a market.</li>
+        <li>It follows feasibility work across more than 30, a figure the spoken line does not finish, including patients who moved cursors and played Counter-Strike 2.</li>
+        <li>Enrollment is open to eligible adults in the United States with ALS.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Patram 1.5 is supposed to flag a blank field instead of inventing one</title>
+      <link>https://www.youtube.com/watch?v=ubYApvmGrwI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ubYApvmGrwI</guid>
+      <pubDate>Sat, 28 Nov 2026 09:30:07 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>ubYApvmGrwI</news:videoId>
+      <news:publishedIst>2026-11-28T15:00:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ubYApvmGrwI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>BharatGen's Patram 1.5, which the speaker calls Patrum 1.5, adds two capabilities: OCR 3.0 and abstention. OCR 3.0 lets a person ask for an exact fact in ordinary language and get it back as JSON, HTML, or Markdown, instead of a full page of messy text. A bank going through account statements, for example, can ask for customer IDs and branch details in a preset JSON shape. The speaker says this matters even more for banking, insurance, healthcare, and government. On abstention, the claim is that the model knows when to stop guessing. If a field is blank or "a figure is eligible," it flags the problem rather than inventing an answer. The written account says it flags blank or illegible fields. When it can make a reasonable estimate, it adds a warning for a person to check. The spoken line about a document with more than one possible answer stops at "it asks for." The written account says it asks for clarification.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The model is Patram 1.5 in the headline and Patrum 1.5 as spoken.</li>
+        <li>OCR 3.0 returns JSON, HTML, or Markdown for a specific request, such as customer IDs and branch details from a bank statement.</li>
+        <li>Banking, insurance, healthcare, and government are the uses named.</li>
+        <li>The speaker says a blank field or "a figure is eligible" is flagged rather than invented. The written account says illegible.</li>
+        <li>An estimate carries a warning for a person to check. The line about several possible answers is cut off, and the written account says the model asks for clarification.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A counter-drone system still has to turn radar, radio, and cameras into one picture</title>
+      <link>https://www.youtube.com/watch?v=3ssfDwTC2Fw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=3ssfDwTC2Fw</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:07 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>3ssfDwTC2Fw</news:videoId>
+      <news:publishedIst>2026-11-28T14:30:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/3ssfDwTC2Fw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A counter-drone system brings together sensors, command software, and two types of weapons. The weapons are not named. Radio-frequency detectors and surveillance radars detect and track incoming drones. The written account says electro-optical equipment supports tracking by day and by night. The spoken account stops after "during the day." An AI-enabled command system coordinates the sensor information, the tracking, and the weapon engagement. The hard part, as stated, is turning data from different sensors into one usable picture of the threat so the weapons can respond. The headline names Solar Defence. The spoken account and the written description do not.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The system combines sensors, command software, and two unnamed types of weapons.</li>
+        <li>Radio-frequency detectors and surveillance radars detect and track drones.</li>
+        <li>The written account says electro-optical tracking works day and night. The spoken line stops at "during the day."</li>
+        <li>An AI command system is supposed to fuse that data into one picture the weapons can act on.</li>
+        <li>Solar Defence appears only in the headline.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Fatigue rules, if they come, should start with the vehicles at highest risk</title>
+      <link>https://www.youtube.com/watch?v=XpsWPVw95Js</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=XpsWPVw95Js</guid>
+      <pubDate>Sat, 28 Nov 2026 08:30:20 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>XpsWPVw95Js</news:videoId>
+      <news:publishedIst>2026-11-28T14:00:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/XpsWPVw95Js/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A Netradyne executive, addressed as Durga, says the third part of the problem is regulation. In many countries, a vehicle of a given size, tonnage, or load must carry specified technology, and fatigue and drowsiness detection is always part of that list. Once a mandate exists, he says, the whole picture changes, and this has been discussed many times. Two fragments sit beside that point and are not joined into one sentence: "It's not common ground" and "an enforceable doctrine." The person speaking to Durga compares seat belts, once treated as an affordable luxury and later enforced, and says enforcement is what changes behaviour. That speaker grants that the ability to enforce is a problem, and argues for a step at a time: begin with the vehicle class at the most risk, then move downward. Nobody, that speaker says, can realistically require the technology on every commercial vehicle at once.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Durga says many countries already require fatigue and drowsiness detection on vehicles of a given size, tonnage, or load, and that a mandate changes the picture.</li>
+        <li>"It's not common ground" and "an enforceable doctrine" are separate fragments.</li>
+        <li>The person speaking to Durga compares the step to seat belts and says India should start with the highest-risk vehicles, not every commercial vehicle.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Drivers resent a cabin camera for a month or two, and then the resistance eases</title>
+      <link>https://www.youtube.com/watch?v=1DmmcqjgmvU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1DmmcqjgmvU</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>1DmmcqjgmvU</news:videoId>
+      <news:publishedIst>2026-11-28T13:30:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/1DmmcqjgmvU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Netradyne's head of India and Asia-Pacific business says drivers follow a typical curve with the company's cabin device. For the first month or two they resist it, treating the monitoring as an encroachment on privacy. That changes once the alerts arrive and, often without the driver noticing, the driving itself changes. At that point he calls "adoption" too mild a word and describes a strong relationship. The headline calls the same shift strong trust. He agrees that word of mouth then carries it from one driver to another. An independent agency writing a report on adoption in India was given names of fleets using the device, stopped a fitted truck at random, and asked the driver what he thought. The driver's answer is not in the account. A closing remark, that drivers in the country are not the most educated, is left unfinished.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Drivers resist the device for the first month or two as an intrusion on privacy.</li>
+        <li>He says acceptance then becomes rapid, that "adoption" is too mild, and that the result is a strong relationship. The headline says strong trust.</li>
+        <li>He agrees that drivers tell one another.</li>
+        <li>An independent agency randomly stopped a fitted truck and asked the driver. His reply is not given, and a remark about education is unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Check a shop for weaknesses every day, and do not hand personal details to a chatbot</title>
+      <link>https://www.youtube.com/watch?v=H95eeBtQd9E</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=H95eeBtQd9E</guid>
+      <pubDate>Sat, 28 Nov 2026 07:30:10 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>H95eeBtQd9E</news:videoId>
+      <news:publishedIst>2026-11-28T13:00:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/H95eeBtQd9E/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Hostinger's chief strategy officer says that while he is building, he would ask AI tools to look at his website and online shop for vulnerabilities. If something needs to change, he would have an agent run that check every day and message him when something is not working. At the end of the week the agent would send a short note that everything was okay and that it will keep working next week, so he knows the agent is still running. He says Hostinger already does this, and that customers need to think about it themselves. He also tells people not to put too much personal information into the apps and sites they build, and he admits that people still do. He built an app that runs only on the computer, with no website and no internet connection, as a place to "put your" information. The sentence stops there. Friends he gave it to were not using it. They said they just give the task to a generative chatbot and ask questions, because "this is so" convenient. He had told them that is not safe. Another speaker answers, "Fair. You made point, sir."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>He would have an agent check a site or shop every day and send a weekly all-clear so he knows the agent is still running.</li>
+        <li>Hostinger already does this kind of check, and he says customers have to think about it too.</li>
+        <li>He warns against putting too much personal information into apps and sites, and says people still do it.</li>
+        <li>Friends skipped an offline app he built and used a chatbot instead, because it was convenient. Both "put your" and "this is so" are unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A chatbot that remembers you still does not know your clients</title>
+      <link>https://www.youtube.com/watch?v=IZ0e85b8vUY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=IZ0e85b8vUY</guid>
+      <pubDate>Sat, 28 Nov 2026 07:00:04 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>IZ0e85b8vUY</news:videoId>
+      <news:publishedIst>2026-11-28T12:30:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/IZ0e85b8vUY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Hostinger's chief strategy officer says a model trained on nearly all the books in the world, and on other public material, still does not have a company's own data: how it works with clients, and its success and failure stories. He guesses it has been close to one year since Claude and ChatGPT added a memory that keeps earlier chats and picks up context. The longer he uses one, the more the answers feel like him. The same question on a friend's computer would, he says, keep the idea and change the wording. He calls business data the most important kind, pointing to the work someone runs, the client stories, and the emails. That last sentence is cut off. The result will not be the same unless a person puts real effort into supplying that data. An impressive prompt on its own is not enough.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Public training text, including books, does not include a company's client work or its success and failure stories.</li>
+        <li>He guesses Claude and ChatGPT added chat memory close to a year ago, so longer use makes answers feel more personal.</li>
+        <li>The same question on someone else's computer would keep the idea and change the wording.</li>
+        <li>Client stories and emails are the data he says matter most. The emails line is cut off, and a strong prompt is not a substitute.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Speech tools are being asked to catch what was meant, not to tidy the grammar</title>
+      <link>https://www.youtube.com/watch?v=OX5Z2H3yHTw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=OX5Z2H3yHTw</guid>
+      <pubDate>Sat, 28 Nov 2026 06:30:32 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>OX5Z2H3yHTw</news:videoId>
+      <news:publishedIst>2026-11-28T12:00:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/OX5Z2H3yHTw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A speaker says speech-to-text generally stops where the result is accurate "in a verb item sense." Minor grammatical mistakes are not repaired inside that boundary, though it still depends on the use. That, he says, is how speech-to-text has traditionally been marked off from dictation models. A second speaker asks whether this leans toward "parlance," because people embrace different accents and pronunciations, and whether the model corrects itself or follows pronunciations that are treated as universal. That speaker calls the setup a hybrid that is still a work in progress. The first speaker agrees only "to some degree." The aim, for speech-to-text, is as wide a coverage as possible, because accent and age change the outcome. The stated goal is to capture what the speaker meant. No company and no product are named.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Speech-to-text is described as stopping at accuracy "in a verb item sense," so small grammatical errors are traditionally left as spoken.</li>
+        <li>That boundary is set against dictation models.</li>
+        <li>A second speaker frames it as "parlance" and a hybrid of self-correction and standard pronunciations. The reply is only "to some degree."</li>
+        <li>The goal is wide coverage across accents and ages, and to capture intent.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India has about six robots per 10,000 workers, against a world average near 150</title>
+      <link>https://www.youtube.com/watch?v=6SpFKaHHZAc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6SpFKaHHZAc</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:36 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>6SpFKaHHZAc</news:videoId>
+      <news:publishedIst>2026-11-28T11:30:36+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/6SpFKaHHZAc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On a panel about physical AI in agriculture, a speaker describes tools that tell truckers the route and the checkpoints and put the paperwork in their hands, so the stops that hold a load can be shortened and the goods can reach cold storage sooner. The interviewer, addressing Sagar, says physical AI is essential to that process and ties it to getting the most yield from the least input. Urbanisation, the interviewer says, is pulling people off the farmland. The interviewer then gives the robot counts: South Korea has 1,066 robots per 10,000 workers, and is also rounded to a thousand; the world average is about 150; India has about six. Asked whether that is a gap or a head start, Sagar replies only that it is a head start for some of the economies being discussed. The sentence may be unfinished.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AI-guided logistics are described as telling truckers the route and checkpoints, with paperwork already in hand, so goods reach cold storage with less delay.</li>
+        <li>The interviewer links physical AI to more yield from less input, and says urbanisation is moving people away from farms.</li>
+        <li>The interviewer states South Korea at 1,066 robots per 10,000 workers and also at a thousand, the world average at about 150, and India at about six.</li>
+        <li>Sagar's reply is only that it is a head start for some of those economies, and the sentence may be unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Language tools that help people but do not yet pay may need public money</title>
+      <link>https://www.youtube.com/watch?v=5H9sRaVDjE4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5H9sRaVDjE4</guid>
+      <pubDate>Sat, 28 Nov 2026 05:30:28 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>5H9sRaVDjE4</news:videoId>
+      <news:publishedIst>2026-11-28T11:00:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5H9sRaVDjE4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Murf AI's chief executive says efforts such as AI for Bharat, with government funding and opened data sets, have helped the open-source community working on these languages. If a product needs to be built because it helps the greater good but does not yet have commercial value, and there is not enough money to push it, his line is "I think generally has to step in." He adds "it's not rarer," and that this has been done before. In this wave of technology, he says, the data demand is not huge: you do not need a million hours. Speech-to-text requirements are "way lower in quality" than a text-to-speech model would need. What is needed is ordinary people speaking in noisy places at 16 kilohertz, which he calls obtainable and says could simply be phone calls people are willing to give. The barrier, he says, is commercial, and Murf is very happy to scale if demand comes from that region. Another speaker points to "Kasi" as a way to add a cool factor and a sense of resonance for that belt, and imagines an entrepreneur there using the model to build the next unicorn. The chief executive says that makes sense and to put it on the road map. Kasi is left as spoken.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>He credits AI for Bharat, government funding, and opened data sets with helping open-source work on these languages.</li>
+        <li>Where a useful product has no commercial value yet, "generally has to step in." He adds "it's not rarer."</li>
+        <li>A million hours are not required. Speech-to-text needs are "way lower in quality" than text-to-speech, and 16-kilohertz speech from noisy places, including phone calls, is enough to collect.</li>
+        <li>Murf will scale if demand appears in that region. "Kasi" is left as spoken, and he says to put the idea on the road map.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A day list pairs Neuralink's trial with the coast, space revenue, and a FIFA breach</title>
+      <link>https://www.youtube.com/watch?v=vWinH_ReERA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vWinH_ReERA</guid>
+      <pubDate>Sat, 28 Nov 2026 05:23:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>vWinH_ReERA</news:videoId>
+      <news:publishedIst>2026-11-28T10:53:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/vWinH_ReERA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Neuralink has received FDA approval to begin its first pivotal US clinical trial of the N1 brain implant, aimed at people with severe paralysis. The list says the briefing looks at what the approval allows and what it does not yet prove, who the trial is for, and what comes next. It does not give an enrollment count, a follow-up period, or a funding figure.</p>
+        <p>The same list names Karnataka exploring a coastal data center near Mangaluru, IN-SPACe flagging the private space revenue gap, BharatGen launching Patram 1.5 as a 7-billion-parameter document model, Bhargavastra completing trials at Pokhran, India expanding its digital partnership with Sri Lanka, Tencent unveiling ORIDTP as an AI platform for dual-target peptides, and FIFA confirming a cyberattack and what was exposed. The separate FIFA account says the organization has not explained whose information was exposed. Those figures from the separate reports are not added here.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Neuralink has FDA approval to begin a pivotal US trial of the N1 implant for people with severe paralysis. What the approval does not yet prove is part of the subject, and is not spelled out.</li>
+        <li>Karnataka is exploring a coastal data center near Mangaluru.</li>
+        <li>IN-SPACe is flagging a private space revenue gap, with no figure given here.</li>
+        <li>BharatGen has launched Patram 1.5, described here as a 7-billion-parameter document model.</li>
+        <li>Bhargavastra has completed trials at Pokhran.</li>
+        <li>India is expanding a digital partnership with Sri Lanka. Tencent has unveiled ORIDTP for dual-target peptides.</li>
+        <li>The list says FIFA confirmed a cyberattack and what was exposed. It does not say whose data that was.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
