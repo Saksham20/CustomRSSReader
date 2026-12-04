@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Friday 4 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-04.xml</link>
+    <description>News for Friday 4 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 01:34:24 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-04">
+      <news:scannedAt>2026-12-04T01:34:24.990897+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-04T07:04:24+05:30</news:scannedAtIst>
+      <news:longFormCount>15</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="sX3teKbBs_A" published="2026-12-03T14:30:21Z">Premji Invest puts $1.5 billion into a US fund for AI, chips, and robotics</news:latestLongForm>
+      <news:method>Friday 4 December 2026, retrieved at 07:04 IST.</news:method>
+      <news:briefing>
+Friday 4 December 2026, retrieved at 07:04 IST. Premji Invest has announced a fifth fund of $1.5 billion for early-stage and growth companies in the United States, in AI, chips and hardware, robotics, infrastructure software, and life sciences. AIM, citing Tracxn, says American AI startups raised about $329 billion from January to early November, and Indian AI startups about $1.6 billion. At Tata Memorial Hospital, IndiaAI, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology launched CATCH 2.0: up to 10 teams can receive ₹50 lakh to pilot cancer AI in hospitals, and up to seven can go on to ₹1 crore. Accenture and Jio Platforms are each putting $240 million into a company that will build products for telecom, retail, and energy inside Reliance first, with operations aimed at the middle or end of 2027 and autonomy that has to be earned in stages.
+
+The morning's through-line: Premji's $1.5 billion is aimed at American AI rather than Indian startups, India's second cancer-AI challenge has to work in hospitals, and Accenture and Jio are putting $480 million behind enterprise software that is not allowed to act alone on day one.
+
+Celonis says 85 percent of organisations want to be agentic within three years and 76 percent say their processes are what holds them back. Dispatch Network's Rajit Arya says a quick-commerce round trip can be a 50 percent empty mile, and the Pune company is trying to raise what a rider earns in an hour by chaining orders across apps. Deloitte and Bengaluru Airport City will help multinationals open capability centres beside the airport, after those centres leased 5.36 million square feet in the city in the first half of 2026. Nvidia says Vera Rubin shipments have passed 1,000 racks a month and announced Nemotron 4, whose first release is expected in early 2027; a fivefold figure it cites is throughput, not a claim of better answers. Amazon, Apple, Google, OpenAI, Anthropic, and others are backing a faster move to post-quantum encryption, while the NSA says encrypted data is already being collected to be read later. Google and Andhra Pradesh have added rack-scale assembly, a logistics hub of more than 91 acres, and power lines inside the existing $15 billion plan. An open model, CellGemma, has picked drug candidates that, in lab-grown cells, helped engineered immune cells kill thyroid-cancer cells that had resisted them. Those were not patient trials.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

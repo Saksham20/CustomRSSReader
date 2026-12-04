@@ -15,6 +15,24 @@
     <lastBuildDate>Fri, 20 Nov 2026 11:53:55 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
+    <news:edition date="2026-12-03">
+      <news:scannedAt>2026-12-03T01:35:18.473410+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-03T07:05:18+05:30</news:scannedAtIst>
+      <news:longFormCount>13</news:longFormCount>
+      <news:shortCount>11</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="ThnubB79DC4" published="2026-12-02T16:30:04Z">An auto supplier says China owns 90 percent of rare earth magnets, and Mahindra halted a line over memory prices</news:latestLongForm>
+      <news:method>Thursday 3 December 2026, retrieved at 07:05 IST.</news:method>
+      <news:briefing>
+Thursday 3 December 2026, retrieved at 07:05 IST. Google and the Andhra Pradesh government have placed a rack-scale assembly plant, a logistics hub of more than 91 acres, dedicated transmission lines, and a three-year energy programme inside Google's existing $15 billion commitment. The account says this is system assembly, not chip-making. There is also a Telugu tool for small businesses, and training for teachers and for staff at King George Hospital. Zoho Schools of Learning has told students joining in 2026 that they will not be paid a stipend, and that finishing the course will no longer automatically mean a job at Zoho. Google DeepMind has released an open model, CellGemma, that predicts how gene activity changes when cells meet a drug. With a University of Pennsylvania team it screened thousands of candidates. In lab-grown cells, the drugs it picked helped engineered immune cells kill thyroid cancer cells that had resisted them. Those were not patient trials.
+
+The morning's through-line: Google's Andhra Pradesh build is power lines and system assembly inside an existing $15 billion plan, Zoho's free school has dropped its pay and its job promise, and an open biology model has picked cancer-drug candidates that worked only in lab cells.
+
+Pixxel co-founder Awais Ahmed says the company is planning a much larger satellite factory near Bengaluru's airport, that six Firefly satellites already capture 135 spectral bands at about 5 metres, and that a 12-satellite public constellation should start launching in 2028. Nvidia and SpaceX have shown Kyber Galaxy, a space computer with 72 Rubin GPUs aimed at 2027, while heat in a vacuum is still the open problem. An auto supplier says China owns 90 percent of rare earth magnets, and that Mahindra halted a line to negotiate with memory suppliers. A host cites an Auburn University study in which barcodes mismatched 69 percent of orders and RFID missed fewer than 1 in 10,000.
+      </news:briefing>
+    </news:edition>
+
     <news:edition date="2026-12-02">
       <news:scannedAt>2026-12-02T01:33:59.604995+00:00</news:scannedAt>
       <news:scannedAtIst>2026-12-02T07:03:59+05:30</news:scannedAtIst>
@@ -632,6 +650,587 @@ What the lives added. Sudhi Sachdev's interview with Sandeep Shukla, director of
 Still in this file from the morning. The first eight shorts cover film teaching on live sets, why programming fundamentals still matter, AI threat models, the Starbase build, a machine-checked Fermat proof, Coforge's Grok rollout through Momentum Blue, the youth employment numbers, and Salesforce's small-business kit. The film, teacher and tier-city shorts are cuts from the Point Break debate. The Shukla shorts are cuts from the interview.
       </news:briefing>
     </news:edition>
+
+    <item>
+      <title>Pixxel's Awais Ahmed says the company set out to build the highest-resolution hyperspectral constellation</title>
+      <link>https://www.youtube.com/watch?v=TUyvdiFrpwQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TUyvdiFrpwQ</guid>
+      <pubDate>Wed, 02 Dec 2026 17:15:39 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>TUyvdiFrpwQ</news:videoId>
+      <news:publishedIst>2026-12-02T22:45:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/TUyvdiFrpwQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Pixxel co-founder and CEO Awais Ahmed is speaking about building satellites for the world from Bengaluru, work with NASA and the US National Reconnaissance Office, and what it would take to reach unicorn scale. The spoken account is only a fragment. It opens mid-sentence on data "across 135 spectral bands" and "roughly around 5 m spatial resolution." Asked what customers can reliably do with "this constellation" today, the speaker, who is not named in the spoken account, says the original goal was "the world's first and the highest resolution hyperspectral satellite constellation," because that was the gap they saw. The work has since expanded to "intelligence analytics on satellite data" and to providing entire satellites, including "hyperspectral high resolution" and "many others." Earth observation, he says, is one of two major uses of satellites in orbit. The other is communications, which "Starlink or one web" do. The answer stops at "But with regards to." Bengaluru, NASA, the NRO, and unicorn scale are in the written account and are not said in the fragment.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account is Awais Ahmed, Pixxel's co-founder and CEO, on satellites from Bengaluru, NASA and NRO work, and unicorn scale.</li>
+        <li>The spoken fragment starts on "135 spectral bands" and "roughly around 5 m spatial resolution."</li>
+        <li>The speaker says the goal was "the world's first and the highest resolution hyperspectral satellite constellation."</li>
+        <li>The work now includes analytics on satellite data and entire satellites, "hyperspectral high resolution" and "many others."</li>
+        <li>Earth observation and communications, "Starlink or one web," are the two uses he names. The answer ends at "But with regards to."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nvidia and SpaceX want orbital data centres, and a vacuum still has no air to carry the heat</title>
+      <link>https://www.youtube.com/watch?v=6VXUDjiow-c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6VXUDjiow-c</guid>
+      <pubDate>Wed, 02 Dec 2026 16:45:06 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>6VXUDjiow-c</news:videoId>
+      <news:publishedIst>2026-12-02T22:15:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/6VXUDjiow-c/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Nvidia and SpaceX want AI data centres in orbit. The written account says Kyber Galaxy packs 72 Rubin GPUs into a space-ready system for 2027, and that in a vacuum there is no air to carry the heat away. The spoken account starts mid-phrase on "systems designed to run AI workloads in orbit." It says that on 1 December at GTC in Washington, DC, Nvidia announced a space computing platform whose hardware is named Kyber Galaxy, developed with "Elon Musk space company just SpaceX." It says that on 25 November the US Federal Communications Commission authorized SpaceX's "Starm constellation" of up to 1 million orbital data-centre satellites, subject to conditions. That figure is the authorized scale of the network. It does not mean the satellites have been built or launched. Nvidia's system is "targeted for launch in 2027," and the sentence then stops at "but the FCC's deployment milestones." The 72 GPUs and the vacuum-heat point are in the written account and are not in the spoken fragment. The GTC date, the 25 November authorization, and the one-million figure are spoken and are not in the written account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Kyber Galaxy packs 72 Rubin GPUs into a space-ready system for 2027, and that a vacuum has no air to carry heat away.</li>
+        <li>The spoken account says Nvidia announced Kyber Galaxy on 1 December at GTC in Washington, DC, with SpaceX.</li>
+        <li>It says that on 25 November the FCC authorized a "Starm constellation" of up to 1 million orbital data-centre satellites, subject to conditions.</li>
+        <li>The one-million figure is authorized scale, not satellites already built or launched.</li>
+        <li>The launch target is 2027, and the spoken line stops at "but the FCC's deployment milestones."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Zoho Schools will not pay its 2026 batch, and a job at Zoho is no longer automatic</title>
+      <link>https://www.youtube.com/watch?v=9ttMAM06Q6A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9ttMAM06Q6A</guid>
+      <pubDate>Wed, 02 Dec 2026 16:30:17 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>9ttMAM06Q6A</news:videoId>
+      <news:publishedIst>2026-12-02T22:00:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/9ttMAM06Q6A/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Zoho Schools will not pay a stipend to its 2026 batch, and finishing the course no longer guarantees a job at Zoho. The spoken account says that for years Zoho ran a school that paid teenagers to learn and gave them a job at the end, and that this has ended. For the "2026 badge," "Zoho school" will not pay a "stipent," and finishing will not automatically mean a job at Zoho, because placement will depend on openings. Zoho has not said why. In October, a person the spoken account calls "Srbu" said Zoho had not grown its headcount in 18 months and called the outlook for software jobs grim. The written account tags Sridhar Vembu and does not repeat that October remark. TCS made 25,000 fresher offers this year after hiring about 44,000 last year. The question left open is whether the school is still worth it without a job promise.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says the 2026 batch of Zoho Schools gets no stipend, and finishing no longer guarantees a Zoho job.</li>
+        <li>The spoken account says the school used to pay teenagers and then hire them, and that this has ended.</li>
+        <li>It says the "2026 badge" will not get a "stipent," and placement will depend on openings. Zoho has not said why.</li>
+        <li>In October, "Srbu" said headcount had not grown in 18 months and that the outlook for software jobs is grim.</li>
+        <li>TCS made 25,000 fresher offers this year after about 44,000 hires last year.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>An auto supplier says China owns 90 percent of rare earth magnets, and Mahindra halted a line over memory prices</title>
+      <link>https://www.youtube.com/watch?v=ThnubB79DC4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ThnubB79DC4</guid>
+      <pubDate>Wed, 02 Dec 2026 16:30:04 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>ThnubB79DC4</news:videoId>
+      <news:publishedIst>2026-12-02T22:00:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ThnubB79DC4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>China is said to control about 90 percent of rare earth magnets, and memory-chip prices have squeezed carmakers. An auto supplier says Indian automotive needs to prepare for supply shocks. The written account says a magnet shortage hit a major electric two-wheeler maker, a memory-price squeeze forced a large carmaker to pause a line and negotiate with suppliers, and the government is exploring alternatives. He also says automotive is not a bubble the way he sees AI investment.</p>
+        <p>In the spoken account he says foreign vehicle makers have repeatedly come into India with outside technology, using Indian labour and engineering talent. "Mari came in sorry Suzuki came in 1985." Suzuki, he says, was not known for four-wheelers and "essentially built it out of India." He also names Toyota, Honda, and TVS, and says that is why "Aether" takes precedence. The interviewer, not the guest, raises "ather production" and a magnet shortage, and asks, "as far as six sense is concerned," whether there are "sleepless nights." The guest says every company will face a material shortage sometime. Very large automakers had a terrible time because of rising memory prices, "semiconductor of memory prices." He names Mahindra, where the written account says only a large carmaker: Mahindra "had to halt their line to negotiate with some of the largest memory suppliers," because a vehicle needs memory for the dashboard, infotainment, and "Cockpit screen."</p>
+        <p>He then agrees, "China owns 90% of rare earth magnets." The written account says China is said to control about 90 percent. The government is trying alternatives, and OEMs are looking too. Because it is convenient to work with large overseas suppliers, "we must be prepared for a doomsday scenario." Two spoken lines stay unclear: "I'm going to put uh ban to this that you're not going to export," and "Mr. Donald Trump made a tremendous tax claim now with data centers." Production should not stop overnight. "You build a supply chain."</p>
+        <p>Asked why fund his company rather than an AI company, he says he can "confidently and categorically say my industry is not a bubble." He calls himself "the power supplier" and "the automotive supplier." "This industry is never dying. It is about mortality." He says "open AI" was at the top and "anthropic" is "suddenly shooting up," and that in automotive "the mortality effectively is reduced to zero once you have successfully entered the supply chain," which he says is "exactly what AJ said."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says China is said to control about 90 percent of rare earth magnets. The guest says, "China owns 90% of rare earth magnets."</li>
+        <li>The interviewer raises a magnet shortage at "ather production." The guest says "Aether" takes precedence after naming Suzuki in 1985, Toyota, Honda, and TVS.</li>
+        <li>The guest says Mahindra halted a line to negotiate with large memory suppliers because dashboards, infotainment, and the "Cockpit screen" need memory. The written account says only a large carmaker.</li>
+        <li>He says the government is trying alternatives and the industry must prepare for a "doomsday scenario" rather than stop production overnight.</li>
+        <li>"I'm going to put uh ban to this that you're not going to export" and "Mr. Donald Trump made a tremendous tax claim now with data centers" are unclear.</li>
+        <li>He says his industry "is not a bubble," unlike the way he sees AI investment, and that "open AI" and "anthropic" can rise and fall while an automotive supplier that has entered the chain has mortality "reduced to zero."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>DeepMind's CellGemma, announced on 1 December, is meant to narrow drug candidates before the lab bench</title>
+      <link>https://www.youtube.com/watch?v=bF5hNurhVTk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bF5hNurhVTk</guid>
+      <pubDate>Wed, 02 Dec 2026 16:15:38 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>bF5hNurhVTk</news:videoId>
+      <news:publishedIst>2026-12-02T21:45:38+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bF5hNurhVTk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google DeepMind's open CellGemma model screened 15,000 drugs, and its picks helped CAR T cells kill resistant thyroid cancer cells. The written account says these were lab tests, not patients. The spoken account begins with unclear wording, "research just try next," and then says "Google Deep Mind's" latest biological model is meant to help before scientists start testing at the bench. "Cell Gemma" was announced on 1 December. It predicts changes in gene activity when cells encounter a drug or any other biological intervention, so researchers can narrow candidates from thousands of possibilities. It is built on the "Google Gemma 4 E4 billion parameter," and the spoken account calls it a fact that it can run on a single modern workstation GPU. The sentence then stops: "According to Google, seems pretty efficient on paper and that could make large virtual screening projects more." The 15,000-drug screen, the CAR T result, and "lab tests, not patients" are written and are not in the spoken account. The 1 December date, the gene-activity prediction, the "Gemma 4 E4 billion parameter," and the single-GPU claim are spoken and are not in the written account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says open CellGemma screened 15,000 drugs and that its picks helped CAR T cells kill resistant thyroid cancer cells in lab tests, not patients.</li>
+        <li>The spoken account says "Cell Gemma" was announced on 1 December and predicts gene-activity changes when cells meet a drug or another intervention.</li>
+        <li>It says the model is built on the "Google Gemma 4 E4 billion parameter" and can run on one modern workstation GPU.</li>
+        <li>The spoken line stops at "large virtual screening projects more."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Pixxel plans a satellite factory near Bengaluru's airport and a public constellation of 12 satellites</title>
+      <link>https://www.youtube.com/watch?v=wVo0VM2xOec</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wVo0VM2xOec</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:37 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>wVo0VM2xOec</news:videoId>
+      <news:publishedIst>2026-12-02T21:30:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/wVo0VM2xOec/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Pixxel co-founder and CEO Awais Ahmed, hosted by Sanjana Gupta, talks through GigaPixxel, a satellite facility the company is planning near Bengaluru's airport, why most of its capacity is meant for other companies' satellites, work with NASA and the US NRO, the IN-SPACe earth-observation constellation, and what an earth-observation company needs to reach unicorn scale. The spoken names come through as "Pixel," "Aayas Ahmed," "Aas," and "AIAS," and the cities as "Bangaluru," "Beguru," and Bangalore.</p>
+        <p>Gupta says the Indian government valued the space economy at about $9 billion and counted around 440 registered space startups in August 2026. She says the Firefly constellation now has six satellites capturing data across 135 spectral bands at roughly 5 metre spatial resolution, and that Firefly and Aurora are the earth-intelligence platform. Ahmed says they set out to build what he calls the world's first and highest-resolution hyperspectral constellation, because spatial and temporal coverage already existed and spectral detail did not. Only two hyperspectral satellites had been launched when they started, and those had been launched by "space." The 135 bands, he says, can show early crop disease, pests, and nutrients, invisible gases and underground pipeline leaks, and which minerals and metals are present. All nine satellites launched so far have worked and returned data. Customers have been pursued in the US, Europe, South America, Africa, and Asia, "every continent I think except Antarctica," and the company also designs satellites for the Indian armed forces and Indian companies. NASA buys the new data under its commercial small-satellite data acquisition programme, for water quality, forests, agriculture, and melting polar ice. Gupta also names the US NRO. Ahmed does not describe the NRO's scope separately.</p>
+        <p>Gupta says "inspace" selected a consortium, with partners the spoken account renders as "dua your site" and "satur," for a 12-satellite public-private earth-observation constellation. The written name is the IN-SPACe constellation. Ahmed says they were named the winner about a year earlier after an evaluation involving ISRO, signed the contract earlier this year, and are building and operating seven of the 12. He assigns "satar" a "wide swap" multispectral constellation, "Perside" the SAR satellites, and "dua space" subsystems and ground stations. At least four of the 12 should launch in 2028, possibly "late 27 early 28," depending on the supply chain and launch slots, and the other eight in 2029 or maybe 2030.</p>
+        <p>The current "megapixel" Bangalore plant has run for almost three years. It can do about 25 to 30 satellites a quarter, roughly 100 a year at optimum, and likely does about 30 to 50 a year. All six Fireflies were built in parallel last year, and about 25-plus satellites are now in production for "2728." GigaPixxel starts at 100 satellites in parallel, which he equates to 100 a quarter and 400 a year, with room toward 200 or 250 in parallel, near the current site, Bangalore test equipment, and the "URL satellite center." About 250,000 square feet, or 2.5 lakh square feet, is the built-up ballpark, including about 100,000 to 120,000 square feet of clean room, roughly ten times the current clean room. Gupta says reports of 250,000 square feet had not been confirmed by the company. About 60 to 65 percent of a satellite they have already built is procured in India, with a hope of 70 or 80 percent. Some parts still have to be imported. The company is already providing a publicly announced 200 kg satellite for the Indian Air Force under IDEX, and plans its own fleet of 24 to 30, maybe 36, over two to three years. The written account says most of the new factory's capacity is for other companies' satellites. Ahmed says that work grew out of their own builds and expected government and state orders, including Assam satellites for disaster preparation reported earlier this year. He does not give a numeric split.</p>
+        <p>He says the state government helped with siting and with space- and industry-policy subsidies, that they rent ISRO test facilities by the day, and that GST was removed from launch procurement years ago. Gupta says an "ISO incident" earlier this year cost three startups their payloads and that Indian space insurance is still lacking. His reply, as spoken, opens with "Israel is one of the very few agencies" and then cites ISRO, a human programme he calls "Gaganyan," a future Indian space station, and a first landing on the Moon's south pole. He treats launch losses as ordinary, citing a Falcon 9 pad explosion he thinks involved a Facebook satellite and a Rocket Lab failure, and names "skyroot," "agnikul" or "agnical," and "astrobase" as private launch capacity that must ramp within two to three years, alongside PSLV, SSLV, and GSLV vehicles.</p>
+        <p>Gupta says Skyroot became India's first space-tech unicorn earlier this year and cites reports of a roughly $450 to $500 million valuation "around SNC." Ahmed says Pixxel is "fairly close," that public valuation numbers are a bit high, and that another funding round would get them there, while customers, satellites, data, profit, and cash matter more. A SpaceX comparison in the spoken account is unclear: "trillion trillion.5" and "they were at 2 trillion at some point." The company was almost pre-revenue in 2024, grew rapidly after the 2025 launches, grew further in 2026, expects "multiffold" growth in 2027 and 2028, and he believes it will be fairly profitable by the end of 2027.</p>
+        <p>The first Honeybee, about 220 kg, with shortwave infrared beyond visible and near infrared, is in final testing. At least one launch is in 2027, and six satellites should be up over 18 to 24 months. Honeybee keeps the same industries and adds uses Firefly cannot do, including methane and some gold, aluminium, and other metals. Neodymium and cobalt are already detectable. The spoken word for the current limit is "vine." For the next one to two years he points to more of Pixxel's own hyperspectral and high-resolution satellites for the public constellation, Aurora for customers who cannot use raw data, and GigaPixxel turning out hundreds of satellites a year if the demand is there.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account names Awais Ahmed and host Sanjana Gupta. Spoken forms include "Aayas Ahmed," "AIAS," and "Pixel."</li>
+        <li>Gupta says the government valued the space economy at about $9 billion and counted about 440 registered space startups in August 2026.</li>
+        <li>Firefly has six satellites, 135 spectral bands, and about 5 metre resolution. Ahmed says all nine satellites launched so far have returned data.</li>
+        <li>NASA buys data under its commercial small-satellite programme. Gupta also names the US NRO, which Ahmed does not describe separately.</li>
+        <li>A 12-satellite IN-SPACe constellation, partners heard as "satar," "Perside," and "dua space," has Pixxel building seven. At least four are aimed at 2028, and the rest at 2029 or maybe 2030.</li>
+        <li>The current plant likely builds about 30 to 50 satellites a year. GigaPixxel is planned at 100 in parallel, which he calls 400 a year, on a ballpark of about 250,000 square feet including 100,000 to 120,000 square feet of clean room.</li>
+        <li>About 60 to 65 percent of a current satellite is procured in India. A 200 kg Indian Air Force satellite under IDEX is already in the work. The company's own fleet plan is 24 to 30, maybe 36, satellites.</li>
+        <li>The written account says most new capacity is for other companies. Ahmed describes third-party and government demand, including Assam, and does not give a split.</li>
+        <li>An "ISO incident" that cost three startups their payloads is Gupta's. His reply opens with "Israel is one of the very few agencies" and then cites ISRO and "Gaganyan."</li>
+        <li>Skyroot is described as India's first space-tech unicorn. Reports put Pixxel around $450 to $500 million "around SNC." He says they are fairly close and expects to be fairly profitable by the end of 2027.</li>
+        <li>Honeybee, about 220 kg, adds shortwave infrared. One launch is aimed at 2027, and six satellites over 18 to 24 months. "Vine" is the unclear word for what Firefly cannot yet see.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Karnataka wants 1 GW of data centres by 2031, and the open question is water and the grid</title>
+      <link>https://www.youtube.com/watch?v=gBTc9o5VzB4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gBTc9o5VzB4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:45:14 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>gBTc9o5VzB4</news:videoId>
+      <news:publishedIst>2026-12-02T21:15:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/gBTc9o5VzB4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Karnataka wants 1 GW of data centres by 2031, with new zones in Hoskote, Mysuru, and Mangaluru. The written question is whether the grid and the water can keep up. The spoken account does not mention water, the grid, 1 GW, 2031, or those three zones. It says data centres began as "a single 1,800 square ft military computer room in 1946" and are now "the very foundation of the global economy." India already operates "nearly 1.8 8 gawatt" of capacity, with another "3.9 gaw" planned and roughly $70 billion in projects underway, backed by "the union budget's tax holiday through 2047." Karnataka is "making its big play," with Bengaluru already running 162 megawatts, under "the state's new sustainable data center policy for 2026." The spoken account ends on the unclear word "Six."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Karnataka wants 1 GW of data centres by 2031 in Hoskote, Mysuru, and Mangaluru, and asks whether the grid and the water can keep up.</li>
+        <li>The spoken account says India operates "nearly 1.8 8 gawatt," with another "3.9 gaw" planned and roughly $70 billion in projects underway.</li>
+        <li>It cites a union-budget tax holiday through 2047, Bengaluru at 162 megawatts, and a sustainable data-centre policy "for 2026."</li>
+        <li>The spoken account ends on "Six" and does not mention water.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nvidia and SpaceX showed Kyber Galaxy for orbit, with a 2027 target and a cooling problem</title>
+      <link>https://www.youtube.com/watch?v=BIR2F2bLbY4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=BIR2F2bLbY4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:30:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>BIR2F2bLbY4</news:videoId>
+      <news:publishedIst>2026-12-02T21:00:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/BIR2F2bLbY4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Nvidia has unveiled Kyber Galaxy, a space version of its Vera Rubin NVL72 system with 72 Rubin GPUs and 36 Vera CPUs, built with SpaceX and targeted for launch in 2027. The written account says this came days after the FCC authorised SpaceX's Starmind constellation of up to one million orbital data-centre satellites. Cooling in a vacuum, radiation, and launch costs are still the tests. The spoken account says the announcement was on 1 December at GTC in Washington, DC, and calls the network "Starm." It dates the FCC authorization to 25 November, subject to conditions, and says the one-million figure is authorized scale, not proof the satellites exist or have launched. Nvidia's 2027 target is not the regulatory clock. Under the authorization, full deployment is required by November 2040.</p>
+        <p>Kyber Galaxy adapts the "Vera Rubin Nv72" architecture, connecting 72 Rubin GPUs and 36 Vera CPUs through NVLink, in a design Nvidia says is roughly one-third the size of the terrestrial system. The intended uses are AI inference for users on Earth, and analysing satellite imagery and sensor readings in orbit so less raw data has to come down. A wildfire example, plus disaster response, climate monitoring, and geospatial research, are proposed uses, not results the new constellation has demonstrated. The planned satellites would use solar power. Processors still have to shed heat, and in a vacuum there is no air for convection, so the proposed design uses liquid cooling loops and deployable radiators. Nvidia's design includes radiation tolerance and recovery from errors caused by individual particle strikes. Elon Musk links large-scale deployment to fully reusable Starship launches. No total constellation cost, customer pricing, or confirmed Nvidia hardware orders for the entire authorized fleet were disclosed. The commercial case, as stated, depends on how the hardware performs after launch and on which AI workloads could justify the cost of operating in orbit. The spoken account also says that during these GTC developments, Nvidia's chief executive, named as "Jensen Wang," is facing US government investigations over involvement with Chinese GPU transfers.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Kyber Galaxy is a space version of Vera Rubin NVL72, with 72 Rubin GPUs and 36 Vera CPUs, built with SpaceX and aimed at 2027.</li>
+        <li>The written name of the FCC network is Starmind. The spoken name is "Starm," authorized on 25 November for up to 1 million satellites, subject to conditions.</li>
+        <li>The one-million figure is authorized scale. Full deployment under the authorization is required by November 2040.</li>
+        <li>The spoken design is about one-third the size of the ground system and uses NVLink, liquid cooling, and deployable radiators because a vacuum has no air.</li>
+        <li>Wildfire detection, disaster response, climate monitoring, and geospatial research are proposed uses, not demonstrated results.</li>
+        <li>Cost, customer pricing, and hardware orders for the full fleet were not disclosed. Reusable Starship launches are Musk's link to scale.</li>
+        <li>The spoken account says Nvidia's chief executive, "Jensen Wang," is facing US investigations over Chinese GPU transfers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>An industry leader says car suppliers outgrew the carmakers, and India hardly owns the technology</title>
+      <link>https://www.youtube.com/watch?v=25kxQJky_JA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=25kxQJky_JA</guid>
+      <pubDate>Wed, 02 Dec 2026 15:30:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>25kxQJky_JA</news:videoId>
+      <news:publishedIst>2026-12-02T21:00:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/25kxQJky_JA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>An industry leader, not named, traces India's car-technology imports to suppliers that grew bigger than the carmakers. The written account says Indian consumers long accepted what they were given, regulation then pushed carmakers to add technology, cars became computers on wheels, and, with no local supplier base for electronics and software, the industry turned overseas. He says India hardly owns any of the stack today.</p>
+        <p>In the spoken account he calls it "slightly controversial" that suppliers became bigger than the OEMs. Indian consumers were "a very content" public who did not demand particular safety or features until globalization and internet access. He links that, also attributed to "AJ," to India as a following nation that sees something in western countries, brings it in, and "copy paste." Consumers later asked why they could see "a Tesla being driven without a driver" while still having to "shift your gears." A "profitm healthy happy company" makes a drastic change only when customers repeat a demand or the government requires it. Practically all of the technological advance, he says, came through regulation, not because OEMs acted "out of their own happiness of their heart." India looked at western safety, security, and environmental rules. "Emission nos" required an electronics control module, sensors, and a supplier ecosystem "that AJ was talking about."</p>
+        <p>India does not have those suppliers. Automotive was run "like a mechanical industry" for "the last 50 years," and "in the last 5 years there's cyber security," before India, startups, or the OEMs were prepared, so the technology was imported. Asked what India needs to own, he says "as on today, we hardly own" and that "vehicles are being built around the products that are already there." He does not name a first thing India should own. The written "electronics and software" and "stack" wording is not repeated in the spoken account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The speaker says suppliers became bigger than the OEMs, and he calls that possibly "slightly controversial."</li>
+        <li>He says Indian consumers were "a very content" public until globalization, and that "AJ" described India as a following nation that would "copy paste."</li>
+        <li>He says regulation, not the OEMs' own initiative, drove the shift from mechanical cars to computers on wheels, including "emission nos" and the electronics that followed.</li>
+        <li>Cybersecurity "in the last 5 years" arrived before a local supplier base, so the industry imported it.</li>
+        <li>Asked what India should own, he says "we hardly own" and that vehicles are built around products that already exist. He does not name a first priority.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Google's Andhra Pradesh plan adds assembly in Visakhapatnam, a 91-acre hub, and its own power lines</title>
+      <link>https://www.youtube.com/watch?v=YWgpDQKfYYI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=YWgpDQKfYYI</guid>
+      <pubDate>Wed, 02 Dec 2026 15:15:18 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>YWgpDQKfYYI</news:videoId>
+      <news:publishedIst>2026-12-02T20:45:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/YWgpDQKfYYI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google's $15 billion Andhra Pradesh plan now includes AI hardware assembly in Visakhapatnam, a 91-acre logistics hub, and its own power lines. The written account says this is assembly, not chip-making. The spoken account says that on 1 December the company and the state government announced partnerships covering hardware integration, logistics, energy, and AI adoption. IT Minister "Naral Lokesh" placed the initiatives inside the existing $15 billion commitment, which covers 2026 to 2030 and was first announced last October. Construction of "the vishaka mayi have" began with a groundbreaking "in April of this year." The latest addition is a specialized light manufacturing facility for "rag scale EI system integration," which will assemble complete computing systems from "EI accelerators," cooling equipment, and networking technology. The spoken text stops at "actually." It does not give the 91-acre figure, does not say "power lines," and does not say the work is not chip-making.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says the $15 billion Andhra plan now includes assembly in Visakhapatnam, a 91-acre logistics hub, and Google's own power lines, and that it is assembly, not chip-making.</li>
+        <li>The spoken account says the partnerships were announced on 1 December and that "Naral Lokesh" placed them inside a 2026-to-2030 commitment first announced last October.</li>
+        <li>It says "the vishaka mayi have" broke ground in April, and that a light manufacturing facility will assemble "EI accelerators," cooling, and networking.</li>
+        <li>The spoken line ends at "actually."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>CellGemma picked drugs from 15,000 candidates that helped kill resistant thyroid cancer cells in the lab</title>
+      <link>https://www.youtube.com/watch?v=cNjEq3-GJ40</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=cNjEq3-GJ40</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:22 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>cNjEq3-GJ40</news:videoId>
+      <news:publishedIst>2026-12-02T20:30:22+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/cNjEq3-GJ40/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google DeepMind has released CellGemma, an open model trained on 564 million cell states that predicts how gene activity changes when cells meet a drug. It runs on one workstation GPU. With a University of Pennsylvania team it ran over a million virtual simulations, and the drugs it picked helped CAR T cells kill thyroid cancer cells that had resisted them. These were lab cell-line results, not patient trials. The spoken spellings include "Celljma," "Cell Gemma," "Celljama," and "Seljma," and the announcement is dated 1 December. The model also covers any other biological intervention, so researchers can narrow candidates before they start at the bench. It is built on the "Google Gemma 4 E4 billion parameter." Google, as spoken, says that could make large virtual screens more accessible to teams with limited computing.</p>
+        <p>The written training set is 564 million cell states. The spoken account says more than 564 million, covering small-molecule medicines, immune signalling proteins, "CRP genetic changes," and treatment data from patient tumours. Genes are a vocabulary of roughly 20,000 tokens. Researchers supply a cell's starting gene-expression profile and the proposed intervention, and the model returns a ranked list of genes that become more or less active relative to an expected average, not a conventional answer. Google's published evaluation covers 10 benchmarks and 32 held-out settings, including unfamiliar drugs, cell lines, and donors. The model beat the "mean shift" statistical baseline in every reported setting, with performance varying by task.</p>
+        <p>The demonstration is attributed in the spoken account to cellular immunologist "Daniel Baker" at the University of Pennsylvania and to "C imunotherapy," described as engineered immune cells that recognize and attack cancer. The written account says CAR T cells and a University of Pennsylvania team. The target surface protein is spoken as "GPN MB" and later "GPNMMBB." Thyroid cancer cells displaying too little of it could escape the engineered cells. The model ran more than 1 million virtual simulations, including a chemical screen of 15,000 drugs. Selected candidates were then tested in lab-grown thyroid cancer cells. Drug pre-treatment increased surface "GPNMMBB" and let the target "CERT cells" kill tumour cells that had resisted them. The results do not establish safety or effectiveness in patients. Google's documentation limits the model to research and excludes clinical diagnosis, patient care, and medical decisions. The weights are open under the Apache 2.0 licence, on Hugging Face, and can be tried through Google Colab and AI Studio. The next measure, as stated, is whether independent teams reproduce useful findings across different diseases and laboratory conditions.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>CellGemma predicts gene-activity changes when cells meet a drug. Spoken spellings include "Celljma" and "Seljma." It was announced on 1 December.</li>
+        <li>It runs on one workstation GPU and is built on the "Google Gemma 4 E4 billion parameter."</li>
+        <li>Training is 564 million cell states in the written account and more than 564 million in the spoken account, including "CRP genetic changes" and patient-tumour treatment data.</li>
+        <li>The output is a ranked gene list. On 10 benchmarks and 32 held-out settings it beat the "mean shift" baseline, with results that varied by task.</li>
+        <li>"Daniel Baker" and "C imunotherapy" are the spoken names. The written account says a University of Pennsylvania team and CAR T cells.</li>
+        <li>More than 1 million simulations included a screen of 15,000 drugs. In lab-grown thyroid cancer cells, pre-treatment raised "GPNMMBB" and "CERT cells" killed cells that had resisted them.</li>
+        <li>These are cell-line results. The model is limited to research under an Apache 2.0 licence and is not for diagnosis or care.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Zoho Schools drops the stipend and the automatic job for students joining in 2026</title>
+      <link>https://www.youtube.com/watch?v=bqAP5Hm0LPs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bqAP5Hm0LPs</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:05 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>bqAP5Hm0LPs</news:videoId>
+      <news:publishedIst>2026-12-02T20:30:05+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bqAP5Hm0LPs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 1 December, Zoho Schools of Learning said students joining its 2026 batch will not be paid a stipend, and finishing the course will no longer automatically mean a job at Zoho. Siddhanth and Ravi, spoken as Siddhant and Ravi, walk through the change. The spoken account says the school posted an admissions update on X after applications for the "2026 badge" had closed. The post said, with one word capitalised in each of two lines, that this year Zoho schools will not pay a "stipen" and that completion will not automatically guarantee placement at "Zoho COB." A job is still possible if Zoho has openings when the "badge" graduates. The course itself is still free. The update gave no reason. Until now students were paid while they learned, starting at 10,000 rupees a month, and finishing meant a job at Zoho.</p>
+        <p>The school began in 2005 with six students and two teachers. The written account names Sridhar Vembu. The spoken name is "Shridhar Vimbu," and later "Vimu." He did not believe an engineering degree was required to write good software, so Zoho took students straight out of school. The course is two years: one year in the classroom and a year-long internship inside Zoho, which the speakers call an apprenticeship. By the school's 20th year Zoho said more than 2,000 students had graduated and made up over 10 percent of its workforce. The written account cites Zoho, 2025, for that figure and for about 20,000 applications a year. The spoken campuses are Chennai, "Tenkashi," "Taruay," and "Kumba Konam."</p>
+        <p>Zoho has not explained the change. In October, "Vimu" said Zoho skipped its usual pay rise, that AI had raised costs dramatically, and that headcount had not grown in 18 months. The written account says headcount had been flat for 18 months, per Vembu in October. He is quoted as saying they will work hard to avoid mass layoffs, "but the outlook for software jobs in general is grim." The speakers treat the link as their own reading: if Zoho is not adding people, it cannot promise jobs two years out. A spoken phrase, "That's the obvious link, but it's our reading Zoho hasn't set so," is unclear. For this financial year TCS made 25,000 offers to freshers after hiring about 44,000 last year, which the speaker calls almost half gone, and TCS says more hiring depends on demand. The written labels are FY27 offers versus FY26 hires. A survey of 651 IT firms, ICRIER in the written account and "I career" as spoken, found more than half expect to slow entry-level hiring. The speakers say AI should not be the only explanation, because the slowdown also matches a trend that began after the pandemic. For many families the stipend is what lets a teenager keep studying. Ravi says his nephew in "Kumbaonum" applied and still wants to go, which they describe as a bet that skills matter more than degrees. Whether skills alone still get someone hired is left open.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 1 December, Zoho Schools said the 2026 batch will not get a stipend and will not automatically get a Zoho job. The course stays free.</li>
+        <li>The spoken post says no "stipen" and no automatic placement at "Zoho COB." Openings still decide placement. No reason was given.</li>
+        <li>Students previously started at 10,000 rupees a month. The school began in 2005 with six students and two teachers.</li>
+        <li>The written name is Sridhar Vembu. The spoken names are "Shridhar Vimbu" and "Vimu."</li>
+        <li>More than 2,000 graduates were over 10 percent of the workforce, and about 20,000 people apply a year, both cited to Zoho, 2025. Spoken campuses include "Tenkashi," "Taruay," and "Kumba Konam."</li>
+        <li>In October, "Vimu" said the usual pay rise was skipped, AI had raised costs, headcount was flat for 18 months, and the outlook for software jobs is grim.</li>
+        <li>TCS made 25,000 fresher offers this year after about 44,000 hires last year. "I career," written as ICRIER, surveyed 651 IT firms, and more than half expect slower entry-level hiring.</li>
+        <li>Ravi's nephew in "Kumbaonum" still wants to attend. "Zoho hasn't set so" is unclear.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>KLH Hyderabad says students will build agents that search documents and prepare a checklist a person still has to check</title>
+      <link>https://www.youtube.com/watch?v=SFY390GZca0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=SFY390GZca0</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>SFY390GZca0</news:videoId>
+      <news:publishedIst>2026-12-02T20:30:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/SFY390GZca0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>KLH Hyderabad says it is building India's first agentic AI campus with HCL Group AI Labs, and that the point is what students would actually build. The spoken account starts mid-sentence. In the example, someone uses technical manuals and prepares a maintenance checklist, and the student has to show where the instructions came from and whether they are accurate before an engineer uses the checklist. "KH Hyderabad" wants students to tackle that through an "agentic EI campus" initiative. "KH" has inaugurated the initiative and signed an MoU with "HCL group EI labs." "Deepak Sarvan," called "the organization's national head," formally inaugurated the MoU. The university is calling this "India's first eentic AI campus," which is not the same wording as "Agentic AI Campus" or "KLH Hyderabad." A roadmap would bring AI into learning, teaching, and student projects "across its both campuses." The proposed systems work through several steps toward a goal, retrieve information, and use software tools. The spoken account ends on "and."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says KLH Hyderabad is building India's first agentic AI campus with HCL Group AI Labs.</li>
+        <li>The example is a maintenance checklist from technical manuals. The student must show the source and the accuracy before an engineer uses it.</li>
+        <li>Spoken names are "KH," "agentic EI campus," "HCL group EI labs," "Deepak Sarvan," and "India's first eentic AI campus."</li>
+        <li>The roadmap covers both campuses. The spoken account ends at "and."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Karnataka's data-centre policy commits more than 1,300 crore rupees toward 1 GW, and asks if the water can keep up</title>
+      <link>https://www.youtube.com/watch?v=iYxyFCy3T2w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=iYxyFCy3T2w</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:00 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>iYxyFCy3T2w</news:videoId>
+      <news:publishedIst>2026-12-02T20:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/iYxyFCy3T2w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India runs about 1.8 GW of data-centre capacity, with 3.9 GW more planned. Karnataka's Sustainable Data Centre Policy for 2026 to 2031 commits more than 1,300 crore rupees to reach 1 GW, with new zones in Hoskote, Mysuru, and Mangaluru. Incentives are tied to power efficiency, treated water, and renewables. The account says it goes to the ground to ask whether the grid and the water can keep pace. A fuller spoken account was not available, so the on-the-ground answers are not included here.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>India is described as running about 1.8 GW of data-centre capacity, with 3.9 GW more planned.</li>
+        <li>Karnataka's 2026–2031 policy commits more than 1,300 crore rupees to reach 1 GW.</li>
+        <li>The new zones named are Hoskote, Mysuru, and Mangaluru.</li>
+        <li>Incentives are tied to power efficiency, treated water, and renewables.</li>
+        <li>Whether the grid and the water can keep pace is the question. The on-the-ground answers were not in the material retrieved.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Google's Visakhapatnam plan assembles computing systems and funds power lines, not a chip plant</title>
+      <link>https://www.youtube.com/watch?v=llSZmtJAZCc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=llSZmtJAZCc</guid>
+      <pubDate>Wed, 02 Dec 2026 12:30:26 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>llSZmtJAZCc</news:videoId>
+      <news:publishedIst>2026-12-02T18:00:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/llSZmtJAZCc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google and the Andhra Pradesh government have announced a rack-scale AI hardware integration facility in Visakhapatnam, a 91-acre logistics hub, dedicated transmission lines, and a three-year energy programme, all inside Google's existing $15 billion commitment. There is also a Telugu AI stack for small businesses, and AI training for teachers and for King George Hospital staff. The written account says this is system assembly, not chip-making.</p>
+        <p>The spoken account says the partnerships were announced on 1 December and cover hardware integration, logistics, energy, and AI adoption. IT Minister "Naral Lokesh" placed them inside the $15 billion commitment, which covers 2026 to 2030 and was first announced last October. Construction of the "Vishaka Maya" began with a groundbreaking in April of this year. The latest addition is a light manufacturing facility for "rag scale" AI system integration. It will assemble complete computing systems from "EI" accelerators, cooling equipment, and networking, close to where they will be used. That does not establish that Google will fabricate semiconductor chips in "Vishagabatnam." The written place name is Visakhapatnam, and the written facility is rack-scale.</p>
+        <p>Google is working with "Ebox Industries Asset 4" on the "Karnanam" logistics hub, across more than 91 acres, with the state government and the Andhra Pradesh Industrial Infrastructure Corporation facilitating it. The campus is meant to support Google and businesses in e-commerce, third-party logistics, automotive, consumer goods, and light manufacturing. The written account names a 91-acre hub and does not name those partners or sectors. Google has committed to fully funding dedicated transmission lines for its AI hub and to adding clean energy to the local grid. It will fund a three-year energy programme with the eastern power distribution company of Andhra Pradesh and the "Vishaka Patnham Center of Excellence for Energy Transition." The programme supports battery storage, with the stated aim of a more flexible grid and more solar power, plus training in solar and battery operations, rooftop solar, and solar-powered irrigation meant to cut electricity costs for households, schools, and farmers.</p>
+        <p>Google and the state's MSME department are developing the "APMS EI stack," conversational "EI" in Telugu to help small businesses start, operate, and expand, in line with a "one family, one entrepreneur" vision. The written name is a Telugu AI stack for small businesses. An "EI living labs foundation" will take Google DeepMind's "EI research foundation" curriculum to colleges, including "TIE 2" and Tier 3 campuses. School and college teachers will be trained on Google Workspace, Chrome, and Gemini through the Google AI educator series. Clinicians and staff at King George Hospital in "Vishaka" will be offered Google's AI course for healthcare professionals, focused on routine administration, patient-discharge communication, and hospital workflows. That is training, not a claim of autonomous medical care. The closing view is that jobs, a more reliable power supply, or tools people can use in Telugu depend on implementation, and that commissioning dates, hiring, energy savings, and sustained use would show more than the investment announcements.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The announcements sit inside the existing $15 billion commitment: a rack-scale assembly facility in Visakhapatnam, a logistics hub of more than 91 acres, dedicated transmission lines, and a three-year energy programme.</li>
+        <li>"Naral Lokesh" is the spoken name for the IT minister. The commitment covers 2026 to 2030 and was first announced last October. The partnerships are dated 1 December.</li>
+        <li>"Vishaka Maya" broke ground in April. The new facility assembles "EI" accelerators, cooling, and networking. It is not described as a chip plant in "Vishagabatnam."</li>
+        <li>The logistics partner is spoken as "Ebox Industries Asset 4," and the hub as "Karnanam," facilitated by the state and the Andhra Pradesh Industrial Infrastructure Corporation.</li>
+        <li>The energy programme is with the eastern power distribution company and the "Vishaka Patnham Center of Excellence for Energy Transition," covering batteries, solar training, rooftop solar, and solar irrigation.</li>
+        <li>The Telugu tool is the "APMS EI stack." Teacher training covers Workspace, Chrome, and Gemini. King George Hospital training is administrative, not autonomous care. "TIE 2" is the spoken campus tier.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Murf representative says open-source voice tools can slip past consent checks</title>
+      <link>https://www.youtube.com/watch?v=m8-JhHb0Xcc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=m8-JhHb0Xcc</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:10 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>m8-JhHb0Xcc</news:videoId>
+      <news:publishedIst>2026-12-02T17:30:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/m8-JhHb0Xcc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Voice cloning is now a regulated area in India, and the question is whether consent is enough. A Murf representative says the safeguards hold when a provider captures consent in the audio itself, keeps the clone inside the user's account, and puts a hidden fingerprint in the generated output. Open-source models are the loophole he points to. The host brings up the "2026 IT rules," calls cloning "a huge area of concern," and says a voice clone has "now become a regulated thing." He addresses "Ankur" and asks who consents to a clone of a voice actor and what happens if that consent is withdrawn. A clear answer on withdrawal is not in the account. The guest says that among providers "who do it well" the process is formal: the person speaks into the microphone and gives Murf permission to clone the voice. That voice stays in the person's account and is not available for anyone else to synthesize. Speaker-similarity models, he says, are "pretty close to being very accurate," and two dissimilar voices are unlikely to be treated as the same person.</p>
+        <p>The host says that would take "out of the window" a case in which somebody clones a senior executive and tells a junior to "transfer five lakh rupees." The written account describes a cloned executive voice demanding a transfer and does not mention five lakh rupees. The guest's caveat is open source, which he calls "so unregulated" and "so mature" that, "even if not at scale," someone can create a "verification clip" that would bypass some of these systems. A good-quality open-source solution is "rarer" for languages other than English, and open source still has "very less" control from institutions, even where licences exist. Asked what he would tell regulators about what the host calls a "pandemic like problem," he says the useful step is awareness: people should know this is possible and should not "blindly trust a phone call." Videos and images "could be spooked as well." Awareness "is not equal across the board," "within cities and based on educational backgrounds."</p>
+        <p>Governments, he says, have added voice fingerprints to the output. The host asks whether this is "The TRI regulations," especially the rule that an automated call must say it is an AI call. The guest says "that's the one," and adds that even a single file of a Murf clone carries a hidden fingerprint so "you can tell from Murf clip that it's actually a Murf clip." The host calls that "very savvy" and questions whether anyone will use it "in the heat of moment," or whether it is "practically relevant" to social engineering. He says education about the risk still matters more. Murf's early pitch, as the host describes it, was voices across accents including "African-American," British, and Australian. The written account cites a reported 10 million users. The host says the company "now reports over 10 million users and 300 plus Forbes global 2000 companies," and then says, "I hope I got all of those numbers was right."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The host cites the "2026 IT rules" and says a voice clone is now regulated. He addresses the guest as "Ankur." Withdrawal of consent is asked and not clearly answered.</li>
+        <li>Murf's process, as described, is spoken consent in the audio. The clone stays in that user's account.</li>
+        <li>The host's fraud example is a cloned executive telling a junior to "transfer five lakh rupees." The written account does not state the amount.</li>
+        <li>Open source is the loophole: a "verification clip" could bypass some checks, and good non-English open-source tools are "rarer."</li>
+        <li>His remedy is awareness, including not trusting a phone call on its face. Videos and images "could be spooked."</li>
+        <li>A hidden fingerprint marks Murf output. The host asks if that is "The TRI regulations" and doubts it will be used "in the heat of moment."</li>
+        <li>The written user count is 10 million. The host adds "300 plus Forbes global 2000 companies" and then says he hopes he got the numbers right.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>KLH Hyderabad has an agentic-AI campus plan with HCL, and no intake target yet</title>
+      <link>https://www.youtube.com/watch?v=EX6I5zuN7ck</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=EX6I5zuN7ck</guid>
+      <pubDate>Wed, 02 Dec 2026 11:30:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>EX6I5zuN7ck</news:videoId>
+      <news:publishedIst>2026-12-02T17:00:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/EX6I5zuN7ck/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>KLH Hyderabad has launched an agentic AI campus initiative and signed an MoU with HCL Group AI Labs. Students across its Bachupally and Aziznagar campuses are meant to build AI agents that search documents, use tools, and go through testing and deployment, with faculty support and data-privacy rules. There is no intake target and no rollout timetable. The spoken account calls the university "KH Hyderabad," "the University of KH," and "Kale deemed to be university," the initiative an "agentic EI campus" and "India's first eentic AI campus," and the partner "HCL group EI labs." "Deepak Saravan," described as the organization's national head, formally inaugurated the MoU. The spoken roadmap covers learning, teaching, and student projects "across its both," and does not name Bachupally or Aziznagar.</p>
+        <p>The example is a student building an assistant that searches technical manuals and prepares a maintenance checklist, then having to show where the instructions came from and whether they are accurate before an engineer uses it. Students would learn to connect models with databases, applications, and external tools. Proposed work includes business automation, "intelligence search," and answers drawn from an approved set of documents, plus programming, cloud computing, cybersecurity, and deployment. A portfolio should show the problem, any limitations, and evidence the solution works "in one piece." Projects could involve manufacturing, agriculture, healthcare, and finance. An educational agent could flag where a student is struggling, recommend resources, generate practice exercises, and track progress, while faculty review the generated material and assess understanding. "Konu Lakman Navish," called vice president of "Kale deemed to be university," says the aim is to give students the confidence and skills to shape how AI is used in their fields.</p>
+        <p>What a student can explain independently, and how effectively they use AI, are treated as different questions. A background document identifies "data production," controlled access to tools, and academic integrity as the main requirements. The written account says data-privacy rules. Both say there is no intake target and no timetable. Intended benefits include stronger industry participation and projects that might become businesses. Internships, "employee," and the quality of student work are named as ways to judge the programme. The view stated at the end is that assessment deserves as much attention as the technology: students should be able to defend their choices, diagnose errors, and improve after feedback. Whether success is a polished demonstration, or a student who can explain why something works and when it fails, is left as the question.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says KLH Hyderabad signed an MoU with HCL Group AI Labs for an agentic AI campus at Bachupally and Aziznagar, with no intake target or timetable.</li>
+        <li>Spoken names are "KH," "Kale deemed to be university," "eentic AI campus," "HCL group EI labs," and "Deepak Saravan."</li>
+        <li>The example is a maintenance checklist whose sources and accuracy the student must show before an engineer uses it.</li>
+        <li>"Konu Lakman Navish" is the spoken name of a vice president who wants students able to shape how AI is used in their fields.</li>
+        <li>The spoken requirements are "data production," controlled tool access, and academic integrity. The written account says data-privacy rules.</li>
+        <li>"Employee" is the unclear word among the ways the programme would be judged. The stated test is whether students can defend, diagnose, and revise their work.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>About 1,400 people spotted AI writing only 54.6 percent of the time</title>
+      <link>https://www.youtube.com/watch?v=_JG2LWkP530</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_JG2LWkP530</guid>
+      <pubDate>Wed, 02 Dec 2026 11:30:18 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>_JG2LWkP530</news:videoId>
+      <news:publishedIst>2026-12-02T17:00:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/_JG2LWkP530/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>In a test run by Hostinger, about 1,400 people averaged 54.6 percent at telling AI writing from human writing, which the written account calls barely better than a coin toss. The spoken account attributes the experiment to the guest, addressed as "Martinez," rather than stating that Hostinger ran it. The guest says "1,400 odd people tried to spot AI writing an average about 54.6%." The interviewer says a prompt might be shared, in some form, by 90,000 people, so the model sees those patterns and answers in a similar way. He says the "soal human edge" of a particular developer, or of someone doing the work "as a vocation," is "kind of gone out of the window," and asks whether the model can tell someone who has "built 90 lakh sites." The guest says a prompt is not enough. The test gave the model writing samples from one writer so it could copy that style. Without examples, the results sound alike. People also have to supply their own stories and context, because "we all unique but AI doesn't know that." An email request "about this and that" sounds like AI. Even "please write in short sentences and with these words" fails, because "AI doesn't understand what this mean short sentences" when the meaning differs from person to person. The account stops at "the other thing."</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says a Hostinger test of about 1,400 people averaged 54.6 percent, barely better than a coin toss.</li>
+        <li>The spoken account gives the experiment to a guest called "Martinez," who says "1,400 odd people" averaged "about 54.6%."</li>
+        <li>The interviewer cites 90,000 similar prompts and "90 lakh sites," and a "soal human edge" that is "gone out of the window."</li>
+        <li>The guest says examples of the person's own writing, plus their own stories, are what change the result. A request for "short sentences" is not enough, because the phrase does not mean the same thing to everyone.</li>
+        <li>The account ends at "the other thing."</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A tech leader says the programming mindset still matters when a website can be started quickly</title>
+      <link>https://www.youtube.com/watch?v=LvubRwqCjDU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LvubRwqCjDU</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:07 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>LvubRwqCjDU</news:videoId>
+      <news:publishedIst>2026-12-02T16:30:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/LvubRwqCjDU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written question is whether computer science still matters when a website can be built in under an hour. The speaker backs learning it even as AI and no-code tools lower the barrier. He describes someone who will spend a whole weekend working out why a button does not work, set against a businessman friend who got stuck with a tool and hired a programmer. The spoken account does not name AI or no-code. People had told him not to start computer science "because everything can be vioded." His view is that the mindset is the point: someone who will spend hours on why a fix does or does not work. He recalls a weekend "going to stack on stack overflow" over a button, and a "urea moment" on Sunday. Programmers, he says, are suited to bigger problems, "not just like create me a website."</p>
+        <p>A businessman friend, addressing him as "Martinez," asked him to fix or build something. He told the friend to use "this tool," which would take "less than one hour." Two weeks later the friend said, "I hired design like I hired a programmer," because he got stuck. Some people drop a task when it is not in their "nature." He then imagines telling a programmer to call "100" potential clients. After the second call, "the program" would come back, call him "Martinez," and say the business is not good because nobody is buying. He does not see those mindsets becoming one. He cites Malcolm Gladwell's Outliers for "the 10,000 hour rule that you become a genius," and Range, whose author he does not remember, for the claim that "you don't need 10,000 hours." Different people will solve different problems, and the future is hard to predict.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says he still backs computer science as AI and no-code tools make a website possible in under an hour. The spoken account does not name AI or no-code.</li>
+        <li>He rejects skipping computer science "because everything can be vioded." The example is a weekend on Stack Overflow and a "urea moment" on Sunday.</li>
+        <li>A friend who called him "Martinez" was told a tool would take "less than one hour," then said, "I hired design like I hired a programmer."</li>
+        <li>He cites Outliers for a 10,000-hour rule and Range, author unnamed, for not needing 10,000 hours.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>WeAreDevelopers holds its first India conference, and its CEO says the hard part is putting AI into production</title>
+      <link>https://www.youtube.com/watch?v=BxMgPZ1oziA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=BxMgPZ1oziA</guid>
+      <pubDate>Wed, 02 Dec 2026 10:30:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>BxMgPZ1oziA</news:videoId>
+      <news:publishedIst>2026-12-02T16:00:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/BxMgPZ1oziA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sead Ahmetovic, co-founder and CEO of WeAreDevelopers, is at the company's first conference in India. The written account says Supreeth Koundinya, a senior tech journalist, is the interviewer. The spoken welcome does not name the interviewer. It says the conversation is "at BAC far away from the city." Ahmetovic says it is his first time in India, and that he likes the people, the culture, and the attitude of getting things done. He says technology is built in India for most of the software in the world, and he describes the fastest-growing builder and developer ecosystem and one of the biggest open-source communities. The host says that four decades ago Texas Instruments was the first company to build a global engineering centre in India, and that global enterprises are now here. Ahmetovic says that is why WeAreDevelopers needed to come, because "the conversation starts here."</p>
+        <p>On what a software developer does in 2026, he says the anxiety was real once AI became accessible, and not only for developers. More software is being built than ever, and people are still needed to build it. A developer was never paid only for lines of code. The person understands a problem and turns it into a solution, whatever the interface: cards about 30 years ago, then machine code, languages, frameworks, and now telling a machine what to build. Someone still decides what to build, how to build it, and how to get it into production. People already in the role, he says, need more responsibility, have to orchestrate the work, and have to understand the business better.</p>
+        <p>Asked where the next invention comes from, he says the future is hard to predict. Three years ago Thomas Dohmke, described as the CEO of Entire and, back then, CEO of GitHub, launched GitHub Copilot at the WeAreDevelopers World Congress in Berlin, when the topic was generative AI and people thought they could write code with it. He says nobody talks about generative AI as a special thing now, because it is normal, the way nobody talked about jQuery in 2020. What he sees worldwide is getting the technology into production. "We are not there yet." Enterprise leaders in banks, insurance, manufacturing, and retail ask how customers can trust it, how to scale it, and how a bank keeps AI from escaping "the sandbox." A bank cannot bring a model to "100 millions of customers" if it is not safe. The next years, he says, are about software architecture and understanding systems. A later line is unclear: "you don't know physically I is definitely coming at some point quantum computing maybe."</p>
+        <p>The host says engineering leaders report that 80 percent of their code is written by AI, that generative AI is present rather than a special item in the stack, and that "Everybody uses Claude Code." The host's question about the India edition uses the wording "as VR developers," which the written account does not. Ahmetovic says this year's theme is production, sandboxing, security, and scale. Programmes over the last two or three years asked whether something could be done and showed demos, pilots, and concepts. The current programme has success stories, failure stories that cost a lot of money, and production stories. For beginners, he says the job is getting harder because AI is taking tasks juniors used to learn on the job. The keep-up question, he says, has been asked at "Reactus." His three points are to talk to seniors and learn from their failures even without agreeing, to understand the outcome and not use AI for everything because some work is cheaper or faster without it, including a line "Don't do things that don't invent problems," and to stay curious, go to events, and read. WeAreDevelopers, he says, has thousands of hours of event video.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written interviewer is Supreeth Koundinya. The spoken welcome says the conference is "at BAC far away from the city" and does not name him.</li>
+        <li>Ahmetovic says most of the world's software is built in India, and that WeAreDevelopers came because "the conversation starts here," four decades after Texas Instruments opened a global engineering centre.</li>
+        <li>He says a developer translates a problem into a solution. The interface has moved from cards to telling a machine what to build, and someone still has to get it into production.</li>
+        <li>Thomas Dohmke, CEO of Entire and formerly of GitHub, launched GitHub Copilot at the Berlin congress three years ago. Generative AI, he says, is now as ordinary as jQuery was in 2020.</li>
+        <li>The unsolved problem is safe production use, including keeping AI inside "the sandbox" before a bank offers it to "100 millions of customers."</li>
+        <li>The host says leaders report 80 percent of code written by AI and that "Everybody uses Claude Code." "As VR developers" and "Reactus" are spoken as heard.</li>
+        <li>"You don't know physically I is definitely coming at some point quantum computing maybe" is unclear. Beginners are told to talk to seniors, not to use AI for every task, and to stay curious.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A speaker says AI agents fail when companies bolt them onto workflows they already have</title>
+      <link>https://www.youtube.com/watch?v=reSDGNNBnqE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=reSDGNNBnqE</guid>
+      <pubDate>Wed, 02 Dec 2026 10:19:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>reSDGNNBnqE</news:videoId>
+      <news:publishedIst>2026-12-02T15:49:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/reSDGNNBnqE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A speaker says that since a number from a couple of months back, the capabilities of AI agents from different products have reached what he calls a "2D transformation." "Instinct," he says, has no user base and no paid user base, yet people trust it to do transactions. A year ago, telling people you were giving an AI access to a credit card would not have been trusted, and "that number has drastically gone down." Most of the change is still "incredibly a hard thing to do." Failures, he says, come from looking at the problem as a cost. Most companies he talks with try to "slap in AI" on workflows they already have, which he calls the wrong approach. The workflow has to be rebuilt from scratch, with "zero baggage," because what did not work yesterday may not be the constraint today. Asked for one company that succeeded and one that failed, he starts an example about a finance team and coding or co-working agents connected to systems that already exist, which he calls force-fitting. The account ends before any success or failure is finished. No company result is completed.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The speaker calls the recent change in agent capability a "2D transformation."</li>
+        <li>"Instinct" has no user base and no paid user base, and people still trust it with transactions.</li>
+        <li>He says willingness to give an AI a credit card has risen, and that "that number has drastically gone down" is his phrase for the earlier refusal. The figure itself is not stated.</li>
+        <li>He says bolting AI onto an existing workflow is the wrong approach, and that the work has to be rebuilt with "zero baggage."</li>
+        <li>The example of a finance team stops before a success or a failure is named.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Jayesh says Indian companies could reach very large scale with AI, and he names banking next</title>
+      <link>https://www.youtube.com/watch?v=J7Ica58j9Sw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=J7Ica58j9Sw</guid>
+      <pubDate>Wed, 02 Dec 2026 10:18:14 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short</news:format>
+      <news:videoId>J7Ica58j9Sw</news:videoId>
+      <news:publishedIst>2026-12-02T15:48:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/J7Ica58j9Sw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A speaker says Cars24 went from buying and selling cars to vehicle ownership "in the last one year," and that expansion to more countries is being considered and has not been decided. He says the opportunity has to be approached "from an abundance," and that the risk of failing versus a potential "10x growth" is "massive." Anthropic and OpenAI "didn't exist a couple of years back" and are now "two trillion dollar companies." If that can happen in a couple of years, he says, companies in India can "at least do 10 100 billion dollar companies" using AI. The headline figure is $100 billion. The spoken wording is "10 100 billion dollar companies." The interviewer calls him Jayesh, says this is a "fine line" and a "mind shift" out of a services mindset, and says that for "three to four decades" India's collective mindset has been services. He says Jayesh is pushing people to think "product first" because "a lot of the laborious work is getting now taken care of by AI." Asked which industry the deployment goes into next, Jayesh says banking, because it is "relevant to the one billion people of India" and because serving everyone with a "personal touch" and with trust needs AI. Banking, he says, "is going to be revolutionized by it." "Anything on the offing" is unclear.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The speaker says Cars24 added vehicle ownership "in the last one year" and has not decided on more countries.</li>
+        <li>He says Anthropic and OpenAI are now "two trillion dollar companies," and that Indian companies can "at least do 10 100 billion dollar companies." The headline says $100 billion.</li>
+        <li>The interviewer, addressing Jayesh, says India has had a services mindset for three to four decades and that the shift is toward "product first."</li>
+        <li>Jayesh says the next industry is banking, for "the one billion people of India," with a "personal touch" and trust.</li>
+        <li>"From an abundance" and "Anything on the offing" are unclear.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A cited study found barcodes mismatched 69 percent of orders, while RFID missed fewer than 1 in 10,000</title>
+      <link>https://www.youtube.com/watch?v=hw_Pe9Qb1LQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=hw_Pe9Qb1LQ</guid>
+      <pubDate>Wed, 02 Dec 2026 09:37:31 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>hw_Pe9Qb1LQ</news:videoId>
+      <news:publishedIst>2026-12-02T15:07:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/hw_Pe9Qb1LQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sudhi Sachdev speaks with Subramaniam Thiruppathi, country lead for India and the subcontinent at Zebra Technologies. The written account says he explains why quick-commerce apps such as Blinkit and Zepto run out of stock, and how RFID and AI fix the shelf. In the spoken account the guest describes seeing real shelf stock and using AI only on a defined problem. He does not say the gap is already closed. The host says a 10-minute delivery works only if the item is actually there. In October, the brokerage Bernstein looked at 150 products across four apps: Blinkit had the item about 94 percent of the time and Zepto about 82 percent. He later gives 94.4 percent for Blinkit, 82.5 percent for Zepto, 83.8 percent for Instamart, and 88.7 percent for Flipkart Minutes, and asks what it takes to move from about 82 percent toward 94 percent. He also says Zebra reported a record quarter last month and that the shares fell nearly 9 percent the same day.</p>
+        <p>The 69 percent figure is the host's citation of a 2018 Auburn University study. Eight brands and five retailers checked shipments against barcode records and found a mismatch in 69 percent of orders, while RFID was under 1 in 10,000. Thiruppathi does not restate those two figures. He says Zebra works closely with Auburn, that he has taken India's top five retailers there, and that he hosts the director, "Sentil" and "Sentel Chinapa," twice a year in Mumbai, Bangalore, and Delhi. A Zebra sneaker study about two years earlier found about 32 touch points, with customers including Puma, "Agelita," Nike, and Reliance Footwear. Footwear returns in e-commerce are "37 38%." A typical factory he places at Ranipet has about 2,000 to 3,000 people a day across three shifts. Citing that day's Economic Times, he says quarterly growth was about 7.8 percent and manufacturing about 11 percent, with electronics manufacturing growing faster, and that India's electronics-manufacturing growth will be "100 times our export business."</p>
+        <p>The host says a 2024 report found Tata's Trent, which he identifies as Zudio and Westside, had moved its fashion business fully onto RFID. The guest does not name the next retailer and does not confirm that report. He says a 2009 pilot tracking fruit and vegetable trays had no return because a tag cost more than a manual check on a truck that might unload about twice a day. Adoption changed around 2012 or 2013. India, he says, is one of the top five countries using RFID, beginning with a toll mandate, "DMI," the Delhi Mumbai Industrial Corridor, SoftBank, and Nitin Gadkari. A Pune expressway wait of 35 to 40 minutes is his example, with tags done with "bahan.com" and others. On garments, a point-of-sale record only says what sold. He says only RFID can show what is on the floor, what entered a trial room, and what was removed at the till. The host says Zebra's chief technology officer said RFID tags will pass 110 billion by 2028. The guest does not repeat that number. He says tags are now cheap enough that reports describe Walmart tagging an eraser, and that some large Indian retailers talk about a billion tags in a season.</p>
+        <p>On the Bernstein gap, he says retail is "1.2 2 trillion" of GDP, of which maybe about 18 percent is structured retail and 82 percent is kirana stores. The host adds figures he attributes to Thiruppathi: 70 million firms, 97 percent of them micro businesses. An empty shelf and an overstocked shelf both trap money. Quick commerce, unlike Reliance, the Tatas, the Birlas, and DMart, does not have a parent store feeding a dark warehouse, so a missing nearby unit eats the margin. He says the useful data is live shelf stock and local demand, not last season's sales. One claim is stated as his and is not explained: in Europe, "all the refrigerators are hacked two months ago." Against Honeywell and Datalogic, he says Zebra identifies the problem rather than leading with a product. He cites about 800 partners in India, more than 10,000 worldwide, and business in more than 100 countries. A phone can do some last-mile scanning, and 10,000 rupees is the host's comparison price. He says a phone taken to about minus 40 degrees can crack in about 10 days, and that a device opened 20,000 times needs a different mean time between failures. A partner product he calls "yatart" is a digital first-information report with GPS and a time stamp, used with police under a modernisation programme. The host says that in October Zebra opened repair centres in Mumbai and Gurugram with partner CTI, besides Bengaluru. The guest says that cut three to four days of logistics, and that a dead till at a Zepto dark store could lose a few lakhs in a few hours.</p>
+        <p>By 2030, he says, barcodes and RFID both continue, because RFID cannot go everywhere. Mumbai, Bengaluru, and Delhi are level because the large retailers are national. The biggest myth about AI in a warehouse, he says, is that it replaces people. A handheld should not take over a vision inspection that fixed cameras do better. For Indian retail in 2027 he wants a better cold chain, and more output from stores and store workers that already exist, rather than opening stores for their own sake. The next pair of shoes ordered online, he says, should arrive faster and as the correct size, pair, and colour, because a wrong delivery costs a few dollars and annoys the customer. He is from "Kakuri," a "chattin" village near Madurai. About eight days earlier in Mussoorie, Zomato delivered what an employee event needed. Those last details are his examples, not a measured result.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written speakers are Sudhi Sachdev and Subramaniam Thiruppathi of Zebra Technologies. The spoken host name is Sudhi. "Subu" appears later.</li>
+        <li>Bernstein's October check of 150 products is the host's: about 94 percent and then 94.4 for Blinkit, 82 and then 82.5 for Zepto, 83.8 for Instamart, and 88.7 for Flipkart Minutes.</li>
+        <li>The 69 percent barcode mismatch and RFID under 1 in 10,000 are the host's citation of a 2018 Auburn study of eight brands and five retailers. Thiruppathi does not restate them.</li>
+        <li>He hosts Auburn's director, "Sentil" or "Sentel Chinapa." A sneaker study found about 32 touch points, with "Agelita" among the customers, and footwear returns of "37 38%."</li>
+        <li>A Ranipet factory is about 2,000 to 3,000 people a day. That day's Economic Times, as he cites it, had quarterly growth of about 7.8 percent and manufacturing of about 11 percent.</li>
+        <li>RFID economics did not work for him in a 2009 produce pilot and changed around 2012 or 2013. Tolls, "DMI," the Delhi Mumbai corridor, SoftBank, Gadkari, and "bahan.com" are the adoption story as spoken.</li>
+        <li>The 110 billion tags by 2028 are the host, citing Zebra's technology chief. The guest talks about an eraser and a billion tags a season, and does not repeat 110 billion.</li>
+        <li>Retail is "1.2 2 trillion" of GDP in his wording, about 18 percent structured and 82 percent kirana. The host's 70 million firms and 97 percent micro businesses are attributed to him.</li>
+        <li>"All the refrigerators are hacked two months ago" is his Europe line and is not explained. "Yatart" is the spoken name of a police digital report.</li>
+        <li>October repair centres in Mumbai and Gurugram, with CTI, are the host's. A failed Zepto till could cost a few lakhs in a few hours, the guest says.</li>
+        <li>He says warehouse AI does not replace people, barcodes remain in 2030, and the next shoe order should be the right size and colour because a mismatch costs a few dollars.</li>
+        </ul>
+      ]]></description>
+    </item>
 
     <item>
       <title>Neuralink has US clearance for an ALS implant trial, and an AI drug study is said to have shrunk mouse tumours by more than 94 percent</title>
