@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 5 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-05.xml</link>
+    <description>News for Saturday 5 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 01:35:05 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-05">
+      <news:scannedAt>2026-12-05T01:35:05.313171+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-05T07:05:05+05:30</news:scannedAtIst>
+      <news:longFormCount>13</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="9yAC-VKFw34" published="2026-12-04T14:30:15Z">At least 18,000 reported tech jobs were cut in India this year, and fresher hiring fell about 80 percent</news:latestLongForm>
+      <news:method>Saturday 5 December 2026, retrieved at 07:05 IST.</news:method>
+      <news:briefing>
+Saturday 5 December 2026, retrieved at 07:05 IST. Tech companies in India cut at least 18,000 jobs in reported layoffs from January to November, with another 10,000 to 15,000 estimated quiet exits. AIM's Siddhanth and Ravi say the 18,000 is a rough tally, not an official total, and that most of the cuts are at global firms. India's five biggest IT companies added about 14,000 people from July to September. Fresher hiring in IT services fell about 80 percent from 2022 to 2025, on Xpheno's figures. Anthropic India managing director Irina Ghose said on 3 December that a small applied lab should be working by early 2027, using existing Claude models with government and non-profits rather than training new ones. No investment or headcount was disclosed. Cognition raised over $3 billion at a $78 billion valuation, its third round of the year, and said its annualised revenue run rate rose from nearly $900 million to over $1.4 billion.
+
+The morning's through-line: India's reported tech layoffs are real and the fresher squeeze is sharper than the AI blame, Anthropic's India lab is a 2027 plan to apply Claude rather than train new models, and Cognition's third round of the year prices the maker of Devin at $78 billion.
+
+Under oath the same day, Jensen Huang said he believes computers containing Nvidia chips are being smuggled, while saying Nvidia complied with export rules. Amazon ordered 120 firm New Glenn flights from Blue Origin starting in 2029, capacity for more than 5,000 later satellites, and said it had already built more than 1,000 Amazon Leo satellites with over 400 in orbit. SatLeo's first thermal satellite, launched on 1 October, is still being commissioned, with 54 million dollars of letters of intent waiting on the company's own data. Axis Bank has a ₹3,000 crore startup credit book and wants more than 1,200 Series A and later companies. Tech Mahindra plans Gemini Enterprise for 50,000 employees and has not said how many are using it. Airbus and Paras Defence signed a three-year pact to bring five drones to India, starting with local assembly, and no government order is locked in. Mistral previewed Crashtral, which predicts a frontal crash in seconds from simulations, not from a physical test. At Tata Memorial Hospital, CATCH 2.0 is offering up to 10 cancer-AI pilots ₹50 lakh each, and up to ₹1 crore if a pilot succeeds.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

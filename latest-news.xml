@@ -10,607 +10,582 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 4 December 2026 edition, retrieved at 07:04 IST, covers Premji Invest's $1.5 billion US fund, India's CATCH 2.0 cancer-AI grants, and Accenture and Jio's $480 million venture.</description>
+    <description>News of relevance. The 5 December 2026 edition, retrieved at 07:05 IST, covers India's 18,000 reported tech layoffs, Anthropic's planned India lab, and Cognition's $78 billion valuation.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:34:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:35:05 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-04">
-      <news:scannedAt>2026-12-04T01:34:24.990897+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-04T07:04:24+05:30</news:scannedAtIst>
-      <news:longFormCount>15</news:longFormCount>
+    <news:edition date="2026-12-05">
+      <news:scannedAt>2026-12-05T01:35:05.313171+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-05T07:05:05+05:30</news:scannedAtIst>
+      <news:longFormCount>13</news:longFormCount>
       <news:shortCount>10</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="sX3teKbBs_A" published="2026-12-03T14:30:21Z">Premji Invest puts $1.5 billion into a US fund for AI, chips, and robotics</news:latestLongForm>
-      <news:method>Friday 4 December 2026, retrieved at 07:04 IST.</news:method>
+      <news:latestLongForm videoId="9yAC-VKFw34" published="2026-12-04T14:30:15Z">At least 18,000 reported tech jobs were cut in India this year, and fresher hiring fell about 80 percent</news:latestLongForm>
+      <news:method>Saturday 5 December 2026, retrieved at 07:05 IST.</news:method>
       <news:briefing>
-Friday 4 December 2026, retrieved at 07:04 IST. Premji Invest has announced a fifth fund of $1.5 billion for early-stage and growth companies in the United States, in AI, chips and hardware, robotics, infrastructure software, and life sciences. AIM, citing Tracxn, says American AI startups raised about $329 billion from January to early November, and Indian AI startups about $1.6 billion. At Tata Memorial Hospital, IndiaAI, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology launched CATCH 2.0: up to 10 teams can receive ₹50 lakh to pilot cancer AI in hospitals, and up to seven can go on to ₹1 crore. Accenture and Jio Platforms are each putting $240 million into a company that will build products for telecom, retail, and energy inside Reliance first, with operations aimed at the middle or end of 2027 and autonomy that has to be earned in stages.
+Saturday 5 December 2026, retrieved at 07:05 IST. Tech companies in India cut at least 18,000 jobs in reported layoffs from January to November, with another 10,000 to 15,000 estimated quiet exits. AIM's Siddhanth and Ravi say the 18,000 is a rough tally, not an official total, and that most of the cuts are at global firms. India's five biggest IT companies added about 14,000 people from July to September. Fresher hiring in IT services fell about 80 percent from 2022 to 2025, on Xpheno's figures. Anthropic India managing director Irina Ghose said on 3 December that a small applied lab should be working by early 2027, using existing Claude models with government and non-profits rather than training new ones. No investment or headcount was disclosed. Cognition raised over $3 billion at a $78 billion valuation, its third round of the year, and said its annualised revenue run rate rose from nearly $900 million to over $1.4 billion.
 
-The morning's through-line: Premji's $1.5 billion is aimed at American AI rather than Indian startups, India's second cancer-AI challenge has to work in hospitals, and Accenture and Jio are putting $480 million behind enterprise software that is not allowed to act alone on day one.
+The morning's through-line: India's reported tech layoffs are real and the fresher squeeze is sharper than the AI blame, Anthropic's India lab is a 2027 plan to apply Claude rather than train new models, and Cognition's third round of the year prices the maker of Devin at $78 billion.
 
-Celonis says 85 percent of organisations want to be agentic within three years and 76 percent say their processes are what holds them back. Dispatch Network's Rajit Arya says a quick-commerce round trip can be a 50 percent empty mile, and the Pune company is trying to raise what a rider earns in an hour by chaining orders across apps. Deloitte and Bengaluru Airport City will help multinationals open capability centres beside the airport, after those centres leased 5.36 million square feet in the city in the first half of 2026. Nvidia says Vera Rubin shipments have passed 1,000 racks a month and announced Nemotron 4, whose first release is expected in early 2027; a fivefold figure it cites is throughput, not a claim of better answers. Amazon, Apple, Google, OpenAI, Anthropic, and others are backing a faster move to post-quantum encryption, while the NSA says encrypted data is already being collected to be read later. Google and Andhra Pradesh have added rack-scale assembly, a logistics hub of more than 91 acres, and power lines inside the existing $15 billion plan. An open model, CellGemma, has picked drug candidates that, in lab-grown cells, helped engineered immune cells kill thyroid-cancer cells that had resisted them. Those were not patient trials.
+Under oath the same day, Jensen Huang said he believes computers containing Nvidia chips are being smuggled, while saying Nvidia complied with export rules. Amazon ordered 120 firm New Glenn flights from Blue Origin starting in 2029, capacity for more than 5,000 later satellites, and said it had already built more than 1,000 Amazon Leo satellites with over 400 in orbit. SatLeo's first thermal satellite, launched on 1 October, is still being commissioned, with 54 million dollars of letters of intent waiting on the company's own data. Axis Bank has a ₹3,000 crore startup credit book and wants more than 1,200 Series A and later companies. Tech Mahindra plans Gemini Enterprise for 50,000 employees and has not said how many are using it. Airbus and Paras Defence signed a three-year pact to bring five drones to India, starting with local assembly, and no government order is locked in. Mistral previewed Crashtral, which predicts a frontal crash in seconds from simulations, not from a physical test. At Tata Memorial Hospital, CATCH 2.0 is offering up to 10 cancer-AI pilots ₹50 lakh each, and up to ₹1 crore if a pilot succeeds.
       </news:briefing>
     </news:edition>
 
     <item>
-      <title>Premji Invest puts $1.5 billion into a US fund for AI, chips, and robotics</title>
-      <link>https://www.youtube.com/watch?v=sX3teKbBs_A</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=sX3teKbBs_A</guid>
-      <pubDate>Thu, 03 Dec 2026 14:30:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>sX3teKbBs_A</news:videoId>
-      <news:publishedIst>2026-12-03T20:00:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/sX3teKbBs_A/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 2 December, Premji Invest announced a fifth fund of $1.5 billion, about ₹13,900 crore, for early-stage and growth companies in the United States. The focus is AI, chips and hardware, robotics, infrastructure software, and life sciences. AIM hosts Siddhanth and Ravi said the capital is going to America, and that the sum is nearly as large as everything Indian AI startups have raised this year.</p>
-        <p>The firm invests Azim Premji's endowment rather than outside capital. In 2019 he raised the money set aside for philanthropy to $21 billion, much of it in Wipro shares. Profits support the Azim Premji Foundation's education and healthcare work in India, so the American bets are meant to help fund that work if they pay off. Premji Invest says it has invested more than $20 billion since 2014 across more than 165 companies, with 33 listings or acquisitions. The hosts named Moderna and Robinhood among earlier holdings. Reports they cited say the new fund could back about 25 companies and invest up to $600 million a year.</p>
-        <p>Citing Tracxn, they said that from January to early November American AI startups raised about $329.2 billion and Indian AI startups about $1.6 billion. Indian startups overall raised $11.7 billion in that period, against $39 billion in 2021. Bhaskar Majunar of Unicorn India Ventures told AIM that the rush for capital in US AI is having a knock-on effect on follow-on investments in India. The hosts also said Premji Invest has backed Indian companies, including a 2016 investment in a company they called Lensard.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>On 2 December Premji Invest announced a fifth fund of $1.5 billion, about ₹13,900 crore, for US companies in AI, chips and hardware, robotics, infrastructure software, and life sciences.</li>
-        <li>Siddhanth and Ravi said the money is going to America and is close to the size of Indian AI startup funding this year. Reports they cited say the fund could back about 25 companies and invest up to $600 million a year.</li>
-        <li>The capital is Azim Premji's endowment. A 2019 philanthropic set-aside of $21 billion, much of it in Wipro shares, supports the Azim Premji Foundation.</li>
-        <li>Premji Invest says it has invested more than $20 billion since 2014 across more than 165 companies. The hosts named Moderna and Robinhood.</li>
-        <li>Tracxn figures they cited put US AI startup funding at about $329.2 billion and Indian AI startup funding at about $1.6 billion from January to early November, and Indian startup funding at $11.7 billion against $39 billion in 2021.</li>
-        <li>Bhaskar Majunar of Unicorn India Ventures told AIM that US AI fundraising is affecting follow-on investment in India. A 2016 Indian investment was in a company the hosts called Lensard.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Premji Invest's $1.5 billion US fund is nearly as large as India's year of AI startup funding</title>
-      <link>https://www.youtube.com/watch?v=Y0eFz_k4gmA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Y0eFz_k4gmA</guid>
-      <pubDate>Thu, 03 Dec 2026 14:30:02 +0000</pubDate>
+      <title>AI keeps the blame for India's tech cuts, and freshers are the ones losing out</title>
+      <link>https://www.youtube.com/watch?v=Q-m3bNwpj74</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Q-m3bNwpj74</guid>
+      <pubDate>Fri, 04 Dec 2026 14:30:25 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>Y0eFz_k4gmA</news:videoId>
-      <news:publishedIst>2026-12-03T20:00:02+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Y0eFz_k4gmA/hqdefault.jpg"/>
+      <news:videoId>Q-m3bNwpj74</news:videoId>
+      <news:publishedIst>2026-12-04T20:00:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Q-m3bNwpj74/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Premji Invest, backed by Azim Premji's endowment, has set aside $1.5 billion for a fund aimed at American AI, chip, and robotics startups. AIM says the profits support his foundation's work in Indian education and healthcare. American AI startups raised about $329 billion this year, AIM says, while Indian AI startups raised about $1.6 billion, so the new fund is nearly as large as India's entire year of AI startup fundraising.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM says tech companies in India cut at least 18,000 jobs this year in reported layoffs, and that AI keeps getting the blame. AIM's answer is that this is only partly true. Oracle cut thousands of jobs in India while putting billions into AI data centers. A company referred to as Spini cut about 50 tech roles and said AI had changed how it built. Asked whether AI did it, the answer is not so fast. India's five biggest IT companies added about 14,000 people between July and September, and one staffing firm says AI has not shown up as a visible cause of big layoffs. Freshers are the ones losing out. IT fresher hiring fell about 80 percent between 2022 and 2025, according to Xpheno.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Premji Invest has set aside $1.5 billion for American AI, chip, and robotics startups.</li>
-        <li>AIM says the profits support Azim Premji's foundation in Indian education and healthcare.</li>
-        <li>AIM says American AI startups raised about $329 billion this year and Indian AI startups about $1.6 billion.</li>
+        <li>AIM says tech companies in India cut at least 18,000 jobs this year in reported layoffs, and that AI keeps getting the blame.</li>
+        <li>Oracle cut thousands of jobs in India while putting billions into AI data centers.</li>
+        <li>A company referred to as Spini cut about 50 tech roles and said AI had changed how it built.</li>
+        <li>India's five biggest IT companies added about 14,000 people between July and September, and one staffing firm says AI has not shown up as a visible cause of big layoffs.</li>
+        <li>IT fresher hiring fell about 80 percent between 2022 and 2025, according to Xpheno.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Celonis says 85 percent want agentic AI within three years, and 76 percent say their processes are in the way</title>
-      <link>https://www.youtube.com/watch?v=5eQsOedc1B4</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=5eQsOedc1B4</guid>
-      <pubDate>Thu, 03 Dec 2026 14:15:03 +0000</pubDate>
+      <title>At least 18,000 reported tech jobs were cut in India this year, and fresher hiring fell about 80 percent</title>
+      <link>https://www.youtube.com/watch?v=9yAC-VKFw34</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9yAC-VKFw34</guid>
+      <pubDate>Fri, 04 Dec 2026 14:30:15 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>5eQsOedc1B4</news:videoId>
-      <news:publishedIst>2026-12-03T19:45:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/5eQsOedc1B4/hqdefault.jpg"/>
+      <news:videoId>9yAC-VKFw34</news:videoId>
+      <news:publishedIst>2026-12-04T20:00:15+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/9yAC-VKFw34/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>At Celosphere in Germany, AIM journalist Mohit Pandey spoke with Kerry Brown, vice president of enterprise transformation at Celonis, and with Kaushik Mitra of Celonis. Celonis has cited an IDC finding, through executive chairman Carsten Thoma, that 69 percent of organisations report a significant gap between AI spending and measurable financial outcomes. Its 2026 Process Optimization Report says 85 percent want to become agentic enterprises within three years and 76 percent say current processes hold them back. One company, Celonis said, ran 95 percent of its active procurement processes on less than 15 percent of its installed systems.</p>
-        <p>Brown said a faster approval can still leave an order stuck in finance, and that companies often do not know their own work. She described Celonis as a translation layer across Salesforce, Oracle, SAP, and ServiceNow, not another system of record, for processes such as procure-to-pay, order-to-cash, and hire-to-retire. On sovereignty, which Pandey said India takes seriously, she said the issue is control of data and confidence that it is protected, not location alone. She put a context model at only a rough 10, 15, or 20 percent of customers, and said many still use Celonis only in supply chain, payables, or receivables. She called Apollo Celonis's large language model. In a public IKEA example, she said customer-service clerks replaced by automated tools were retrained to help buyers use products, and she believed that business grew by about 25 or 30 percent.</p>
-        <p>Pandey cited a Celonis claim that 94 percent of Indian businesses believe AI needs context but do not know how to create it. Mitra said boards have moved from generative trials to agents, and that a late delivery may start in procurement rather than in the order itself, so a tool aimed only at orders can miss the cause. He put Celonis's global-capability-centre customers in India above 260. The context layer, he said, can run in a public cloud or on infrastructure the customer builds, including for a bank or a public-sector body that will not let data leave its premises. Celonis has teams in Mumbai and Delhi and a growing Bangalore office, and is hiring applied AI engineers there.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM reports that tech companies in India cut at least 18,000 jobs in reported layoffs between January and November 2026. Siddhanth and Ravi say that figure is a tally of company reports, a rough count rather than an official total. Another 10,000 to 15,000 people are estimated to have left quietly through buyouts and forced resignations. Most of the reported cuts are at global companies with large teams in India, including Oracle, Cognizant, Nokia, Amazon, SAP, and PayPal. Siddhanth says the cuts are mostly at foreign companies, not at TCS or Infosys.</p>
+        <p>Reports say Oracle cut thousands of jobs in India this year while raising tens of billions of dollars to build AI data centers. Cognizant's restructuring plan, Project Leap, is built around AI. The company has set aside up to $270 million for severance, and India is expected to be hit the hardest. At Spinny, the used-car platform, about 50 product and tech roles were cut. Spinny said AI has changed how it builds software, so a smaller team is needed. India's five biggest IT companies shrank by about 7,000 people last financial year, then added about 14,000 between July and September 2026. Only Wipro shrank in that quarter.</p>
+        <p>Kamal Karanth of the staffing firm Xpheno said AI has not really shown up as a visible cause of significant layoffs. He points to margin pressure, cost cutting, and restructuring. Cognizant's chief AI officer has called AI a scapegoat for restructuring and overhiring. The sharper drop is at entry level. Xpheno says IT services companies hired about 6 lakh freshers in 2022 and about 1.2 lakh in 2025, an 80 percent fall. TCS began this year with about 25,000 fresher offers, its lowest starting number since 2020. AIM says simple junior work, such as testing and basic code, is what AI tools now do, and that more clients pay for results rather than hours. Naukri's data shows hiring for AI and machine learning roles jumped 32 percent in October compared with a year earlier. AIM's conclusion is that the layoffs are real, AI is only part of the reason, and the larger shift is fewer entry-level seats.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Kerry Brown and Kaushik Mitra of Celonis spoke with Mohit Pandey at Celosphere.</li>
-        <li>Celonis cited IDC, via Carsten Thoma, that 69 percent of organisations see a gap between AI spending and financial outcomes.</li>
-        <li>Celonis's 2026 report says 85 percent want to be agentic within three years and 76 percent say current processes hold them back.</li>
-        <li>One company ran 95 percent of active procurement on less than 15 percent of installed systems.</li>
-        <li>Brown described Celonis as a translation layer across Salesforce, Oracle, SAP, and ServiceNow, and said data sovereignty is about control, not location alone.</li>
-        <li>She put context-model use at a rough 10 to 20 percent of customers. Pandey cited a claim that 94 percent of Indian businesses want AI context and do not know how to create it.</li>
-        <li>Mitra said Celonis has more than 260 capability-centre customers in India, and that the context layer can stay on a customer's own infrastructure.</li>
+        <li>Reported tech layoffs in India total at least 18,000 from January to November 2026, a rough tally of company reports, plus an estimated 10,000 to 15,000 quiet exits.</li>
+        <li>Siddhanth says most of those cuts are at global firms with large India teams, not at TCS or Infosys.</li>
+        <li>Cognizant set aside up to $270 million for severance under Project Leap, and Spinny cut about 50 product and tech roles after saying AI changed how it builds software.</li>
+        <li>India's five biggest IT companies added about 14,000 people between July and September 2026, after shrinking by about 7,000 last financial year. Only Wipro shrank in the later quarter.</li>
+        <li>Kamal Karanth of Xpheno said AI has not shown up as a visible cause of significant layoffs. Xpheno puts IT fresher hiring at about 6 lakh in 2022 and about 1.2 lakh in 2025.</li>
+        <li>TCS began the year with about 25,000 fresher offers, its lowest start since 2020. Naukri's data shows AI and machine learning hiring up 32 percent in October from a year earlier.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Dispatch Network is trying to cut the empty kilometres in a rider's hour</title>
-      <link>https://www.youtube.com/watch?v=Qg2NsUI03tI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Qg2NsUI03tI</guid>
-      <pubDate>Thu, 03 Dec 2026 14:00:32 +0000</pubDate>
+      <title>Wil van der Aalst says companies want AI and still skip the work of knowing their own processes</title>
+      <link>https://www.youtube.com/watch?v=-rIiNi68XAo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-rIiNi68XAo</guid>
+      <pubDate>Fri, 04 Dec 2026 14:00:26 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>Qg2NsUI03tI</news:videoId>
-      <news:publishedIst>2026-12-03T19:30:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Qg2NsUI03tI/hqdefault.jpg"/>
+      <news:videoId>-rIiNi68XAo</news:videoId>
+      <news:publishedIst>2026-12-04T19:30:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/-rIiNi68XAo/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Rajit Arya, co-founder and chief executive of Pune-based Dispatch Network, told AIM that the company coordinates food and quick-commerce orders so a rider can earn more in an hour, rather than maximising how many deliveries a fleet finishes in a day. He said riders lose money on kilometres with no order, including the ride back to a dark store. A trip out and back, he said, is a straight 50 percent empty mile. Dispatch tries to predict the next order and assign a nearby job that also sets up the one after it. Food and quick commerce peak at different times, which he said adds to the empty miles.</p>
-        <p>The host read an investor's post describing low earnings and 50 percent empty miles in a large Indian city. The host cited an internet figure of one lakh deliveries in Pune; Arya said the number is two lakh. AIM says the company has handled more than one lakh deliveries since launching in Pune in June 2026, and that it works with Zomato, Swiggy, Zepto, Instamart, BigBasket, and others, plus restaurants and stores through direct connections and ONDC. Arya said riders make more and burn less, that retention is above the industry average, and that the share of accepted orders actually fulfilled is very good.</p>
-        <p>AIM says Dispatch raised ₹5 crore in a pre-seed round led by Antler India, announced on 2 November 2026. Arya said the company is building models of how a city moves, not a chat wrapper, and that those models choose orders, start points, and start times. He put monthly attrition in the industry at about 75 to 80 percent. The company began as an electric-vehicle business; ride-alongs with riders, he said, showed the earnings problem. It is in Pune, with pilots in Mumbai. He called Pune one of the hardest last-mile markets, which is why they moved there from Bengaluru.</p>
-        <p><strong>Key points</strong></p>
+        <p>Wil van der Aalst, chief scientist of Celonis and a pioneer of process mining, spoke with AIM's Mohit Pandey at Celosphere 2026 in Germany. He said automation projects fail because people describe what they do, and what should be done, in a way that does not match the work. That mismatch is why he started, in the late 1990s, mining what people actually do. For about the first ten years, he said, he and his PhD students were the only people studying it systematically. About 50 companies now sell process mining. He advised several of them, including Celonis, and now works only for Celonis.</p>
+        <p>He said prediction, recommendations, and what-if simulation from event data have been part of process mining for about 20 years, but were hard to use. He was sceptical when ChatGPT arrived, and said the change was its ability to write code and SQL. Pandey said van der Aalst is working with OpenAI and that a system called Apollo had been launched the day before. Van der Aalst did not confirm an OpenAI role and did not describe Apollo. He said leaders now expect work to happen by itself. A travel-reimbursement process in a large organisation, he said, can take half a year for no obvious reason. Messy data scattered across databases has to be turned into objects and events before it can be used, and that step cannot be skipped. AIM describes that requirement as structuring data before using Apollo. Which product he was naming was not established in his own words.</p>
+        <p>Pandey said German police use Celonis and that Palantir will not be part of that work. Van der Aalst did not confirm a Palantir exit. He called the police use relatively simple: criminals, cases, and the links between them, with a logged reason before an officer looks. He said Celonis starts from processes, objects, and events, which is the difference he draws with vendors that talk about data in general. No India customer or commitment was stated. His Coursera course on process mining has been taken by more than 185,000 people. In Germany, he said, students who combine IT and business encounter process mining as a matter of course. He said he would help teach it in India, and that education spreads the field very slowly.</p>
+        <p>On sovereignty he said politicians are forcing a move back from putting everything in the cloud toward systems that run inside an organisation. He called that less efficient and better for control of data. He said he thinks Google search has a 95 percent share in Europe, and that a country wanting independence should not have one company supply 95 percent of an essential service. The 95 percent figure was his estimate. He does not think agents that reorganise a company would make Celonis unnecessary. Agents still have to be watched, because their behaviour is often different from what was expected, and a person still decides which checks can be skipped. He said AGI has already arrived, after earlier saying it depends on the definition, and he did not give the standard he was using. He is unsure about data centres in space and is worried about debris. Mathematics and computer science, he said, will still matter in ten years, but classical programming will matter less.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Rajit Arya said Dispatch Network optimises what one rider can earn in an hour, and that a dark-store round trip is a 50 percent empty mile.</li>
-        <li>He told the host the Pune delivery count is two lakh, against an internet figure of one lakh. AIM says the company has completed more than one lakh deliveries since June 2026.</li>
-        <li>AIM says Dispatch works with Zomato, Swiggy, Zepto, Instamart, BigBasket, and others, and raised ₹5 crore led by Antler India, announced on 2 November 2026.</li>
-        <li>Arya said the models plan orders and rider supply across the next minute to the next week, and that industry attrition is about 75 to 80 percent a month.</li>
-        <li>Operations are in Pune, with pilots in Mumbai.</li>
+        <li>Wil van der Aalst told Mohit Pandey that automation fails when the described process is not the process people actually run, which is why he began mining real work in the late 1990s.</li>
+        <li>He said about 50 companies now sell process mining, and that he now works only for Celonis.</li>
+        <li>He was sceptical of early generative AI and said code and SQL generation is what made older process-mining ideas easier to use. He did not confirm an OpenAI role or describe Apollo.</li>
+        <li>He said messy data has to be turned into objects and events before it can be used, and that a travel-reimbursement process can take half a year for no obvious reason.</li>
+        <li>He did not confirm Pandey's claim that Palantir is out of the German police deployment. He called that use a simpler view of people, cases, and logged reasons to look.</li>
+        <li>More than 185,000 people have taken his Coursera course. He said Germany teaches process mining to IT-and-business students, and that he would help teach it in India.</li>
+        <li>He thinks Google search has about 95 percent of Europe, his estimate, and expects more computing to move back inside organisations.</li>
+        <li>He said agents must be monitored because they often behave differently than expected, and that a person still decides which checks can be skipped.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Xbox will let retail consoles act as developer kits and cut most reviews to a day</title>
-      <link>https://www.youtube.com/watch?v=guzFH9nXZHg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=guzFH9nXZHg</guid>
-      <pubDate>Thu, 03 Dec 2026 13:45:12 +0000</pubDate>
+      <title>SatLeo's first thermal satellite is still being commissioned, with $54 million in letters of intent</title>
+      <link>https://www.youtube.com/watch?v=W2_Fyd7Rcls</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=W2_Fyd7Rcls</guid>
+      <pubDate>Fri, 04 Dec 2026 13:45:08 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>guzFH9nXZHg</news:videoId>
-      <news:publishedIst>2026-12-03T19:15:12+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/guzFH9nXZHg/hqdefault.jpg"/>
+      <news:videoId>W2_Fyd7Rcls</news:videoId>
+      <news:publishedIst>2026-12-04T19:15:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/W2_Fyd7Rcls/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AIM reported that on 2 December, Xbox chief executive Asha Sharma and chief technology officer Scott Van Vliet set out 12 changes for developers, with more promised from early 2027. Xbox is dropping the old upfront concept approval and cutting review times from as long as 14 days to one day for most titles. Retail consoles can now be used to build, test, and debug. AIM said setting up PC remote tools falls from 10 to 20 minutes to about one minute.</p>
-        <p>The October 2026 kit adds AMD FSR 4.1.2 and a lighter model for sharper images at less GPU cost. Microsoft's testing of an experimental shader compiler, which AIM called XDXC.exe and described as built on AMD's Mesa, showed compiles four to five times faster and runtime gains of 2 to 16 percent, depending on the game and the bottleneck. PlayFab Foundation mode opens core cross-platform services for every Xbox title at no extra cost. An Xbox command-line tool is in public preview for scripted, agent-friendly publishing tasks. Studios can run private playtests of up to 10,000 players without certification, and from 4 December can hand out single-use review codes.</p>
-        <p>AIM placed the changes after a 2026 of studio layoffs, restructuring, and console supply limits, and ahead of Project Helix, a next console developed with AMD and reportedly aimed at a holiday 2028 launch. It also said Series X and Series S have no dedicated machine-learning hardware, that the new upscaler will not automatically match Sony's PS5 Pro, that older games need a patch to benefit, and that smoother tools do not by themselves fix supply or the contest for studios' attention.</p>
-        <p><strong>Key points</strong></p>
+        <p>Sanjana Gupta of AIM spoke with Shravan Singh Bhati, co-founder and chief executive of Ahmedabad-based SatLeo Labs, and Urmil Bakhai, co-founder and chief strategy officer. Thermal imaging, as AIM described it, reads heat rather than a picture: crop water stress, urban heat, wildfires, and whether an industrial site is running. A SatLeo co-founder said the bands they use run from about 3 to 12 micrometers. Medium-wave infrared is for peak temperature, including defence and forest fire. Long-wave infrared gives land-surface temperature. Gupta said the company traces itself to a 2019 agriculture project in which available temperatures were interpolations from one or two weather stations. Ground sensors and drones would not scale, so the founders, with Dr. Ranendu Ghosh, now a co-founder, turned to satellites.</p>
+        <p>Bakhai said TAPAS-1, a technology demonstrator, launched on 1 October on a SpaceX Falcon 9. The payload was designed and built in Ahmedabad in six to seven months, with help from SAC ISRO facilities, and the launch succeeded. The satellite is still being tested and stabilised. Bhati said TAPAS-1 carries long-wave infrared only, shares the satellite with other payloads, and targets about 60 metres against about 100 metres for open data. SatLeo will not sell this shared payload. It will use the readings to build its own models, and the payload stays off until the satellite provider allows it. It was not established that commissioning is finished or that a usable thermal image has come back.</p>
+        <p>Bhati said this ride was on SpaceX because the satellite provider booked it about a year and a half earlier. Two further satellites are planned for next year on Indian rockets. He did not confirm a reported February date for TAPAS-2. He put it later in the second quarter or early in the third, on an Indian rocket already discussed. TAPAS, he said, is about 50 kilograms. PYRO is about 150 kilograms. TAPAS-2 is meant to collect medium-wave infrared, long-wave infrared, and optical data together. The constellation he described is 15 PYRO satellites and about eight TAPAS satellites, in orbit and supplying data by 2030. He would rather fly PYRO on an Indian vehicle if a slot opens in early 2028.</p>
+        <p>Bakhai described a 700 billion earth-observation market by 2030 and said SatLeo is going after at least 350 billion of combined thermal and optical demand, sold as an insight rather than a picture. A paid pilot for Ahmedabad Municipal Corporation mapped urban heat before SatLeo's own data exists. The city worked on a top 10 or top 15 of hotspots. A paid pilot for Tumkur Municipal Corporation tracked greenhouse-gas emissions from solid waste. A contract with an unnamed Singapore company is meant to judge carbon on farms, with some revenue expected in the coming months. Bakhai said SatLeo holds 54 million dollars of letters of intent, which convert when SatLeo has its own data. How much of that is already contracted revenue was not stated. He called SatLeo the only thermal-satellite company in India for now. A Series A is planned to fund SatLeo's own factory, and the plan includes three more PYRO satellites in 2028. The round's size and whether it has closed were not stated. Bhati put the current SpaceX price at about 700,000 per kilogram and said rideshare should get cheaper. He expects no more than 20 to 25 satellites over five years. Bakhai said TAPAS-2 and PYRO will carry an onboard AI chip. He also said scientists tell him ground tests capture only about 20 percent of how hardware may behave in space.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>On 2 December Asha Sharma and Scott Van Vliet set out 12 Xbox developer changes, with more promised from early 2027.</li>
-        <li>Most reviews drop from as long as 14 days to one day, and a retail console can be used as a developer kit.</li>
-        <li>The October 2026 kit adds AMD FSR 4.1.2. Microsoft's tests of a new shader compiler showed four to five times faster compiles and runtime gains of 2 to 16 percent.</li>
-        <li>Studios can privately playtest with up to 10,000 players, and from 4 December can issue single-use review codes.</li>
-        <li>AIM said the push follows layoffs and supply limits, and comes ahead of Project Helix, reportedly aimed at holiday 2028. Older games need a patch, and the tools do not fix supply.</li>
+        <li>TAPAS-1 launched on 1 October on a SpaceX Falcon 9 and is still being tested. SatLeo has not said that a usable thermal image is back.</li>
+        <li>TAPAS-1 is long-wave infrared only, on a shared satellite, and targets about 60-metre resolution. SatLeo will not commercialise that payload.</li>
+        <li>Bhati did not confirm a February TAPAS-2. He put it later in the second quarter or early in the third, on an Indian rocket, after two further satellites next year.</li>
+        <li>The plan he described is 15 PYRO satellites and about eight TAPAS satellites by 2030. PYRO is about 150 kilograms. TAPAS is about 50.</li>
+        <li>Bakhai said SatLeo holds 54 million dollars of letters of intent that convert when the company has its own data. Paid pilots have already run for Ahmedabad and Tumkur.</li>
+        <li>He described a 700 billion earth-observation market by 2030 and said SatLeo is pursuing at least 350 billion of it.</li>
+        <li>A Series A is planned for SatLeo's own factory, with three more PYRO satellites in 2028. The round's size and status were not stated.</li>
+        <li>Bhati put today's SpaceX price at about 700,000 per kilogram. Bakhai said ground tests capture only about 20 percent of how hardware may behave in space.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Amazon, Apple, Google, OpenAI, and others back a faster move to post-quantum encryption</title>
-      <link>https://www.youtube.com/watch?v=cdCR7mCZhHM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=cdCR7mCZhHM</guid>
-      <pubDate>Thu, 03 Dec 2026 13:30:17 +0000</pubDate>
+      <title>People AIM asked still trust Claude and ChatGPT over an Indian AI product</title>
+      <link>https://www.youtube.com/watch?v=_xRg97qKeuc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_xRg97qKeuc</guid>
+      <pubDate>Fri, 04 Dec 2026 13:30:01 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>cdCR7mCZhHM</news:videoId>
-      <news:publishedIst>2026-12-03T19:00:17+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/cdCR7mCZhHM/hqdefault.jpg"/>
+      <news:videoId>_xRg97qKeuc</news:videoId>
+      <news:publishedIst>2026-12-04T19:00:01+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/_xRg97qKeuc/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have backed US government guidance to speed the move to post-quantum cryptography. They said they will help organisations and governments adopt standards from the US National Institute of Standards and Technology. Their joint statement did not set one deadline for customers.</p>
-        <p>Three US agencies said frontier-model developers had privately reported discoveries affecting some cryptographic systems already in use. The agencies did not name those systems, and they assessed that recent AI advances pose no immediate, widespread threat. The National Security Agency's warning is sharper: adversaries are already collecting encrypted information in the hope of reading it later, a practice called harvest now, decrypt later. A connection upgraded in five years cannot protect a copy recorded today. If a signature check is built into hardware, changing the method can mean replacing the device.</p>
-        <p>NIST finalised its first three post-quantum standards in August 2024: one for a shared secret, and two for digital signatures. For federal high-value and high-impact systems, the reported targets are 2030 for key establishment and 2031 for signatures, with a wider federal migration target of 2035. The NSA has asked national-security system owners to find where they still rely on vulnerable cryptography and to plan the replacement.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM host Sudhir says UPI showed that Indian technology can change how the world moves money, and asks why India has not produced a global AI product on the scale of ChatGPT or Claude. He says Sarvam AI and CoRover have built models for Indian voices, enterprise work, and local governance, and that most of that work is still a service sold to businesses. He says a single funding round for OpenAI or Anthropic can dwarf what India's AI startups raise in total, and he also cites compute cost and an IT-services habit of earning before spending on research.</p>
+        <p>Reporter Disha put the question to people in person. A speaker from a pharmaceutical company said Indians are more inclined to trust international firms on quality and on where data goes, and that his firm keeps data with international cloud companies. Without that trust, he said, a buyer will pay more rather than risk the data. He would back an Indian product whose makers understand the legal duties on health data. Another speaker said adoption runs on fear of missing out, that Claude, ChatGPT, and Gemini arrived earlier and are better known, and that he does not know of Indian AI companies that are flourishing even though he thinks the capability is comparable. He said Claude is still losing money while spending on research, and that Indian companies are reluctant to do the same. Software engineer Atul said he knows only one or two Indian tools of that kind, and that teams would rather use an existing tool than take on a new cost. He said government funding already makes it possible for a startup to raise even 100 crore rupees, and that the missing piece is awareness and a reason to switch.</p>
+        <p>Sudhir's lesson from UPI is that it solved an Indian problem at a huge scale before the rest of the world noticed. He recalled a Professor Seth, who he said had spoken to AIM before, arguing that India should list maybe 1,000 problems specific to India, solve about 100 of them, and then scale those solutions, because any one of them could also serve somewhere else.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed faster adoption of NIST post-quantum standards, without a shared customer deadline.</li>
-        <li>Three US agencies said frontier AI developers privately reported findings about some systems in use, and saw no immediate widespread threat.</li>
-        <li>The NSA says adversaries are already collecting encrypted data to decrypt later. A later upgrade does not protect a copy made today.</li>
-        <li>NIST's first three post-quantum standards were finalised in August 2024. Federal targets cited are 2030, 2031, and a broader 2035 migration.</li>
+        <li>Sudhir says Sarvam and CoRover have built models for Indian languages, companies, and government, and that most of the work is still sold to businesses rather than used like ChatGPT or Claude.</li>
+        <li>He says one funding round for OpenAI or Anthropic can exceed what India's AI startups raise altogether.</li>
+        <li>A pharmaceutical speaker said buyers trust international firms more on data, and would pay more rather than risk leakage.</li>
+        <li>Another speaker said Claude, ChatGPT, and Gemini are chosen because they are earlier and better known, and that weak funding and a reluctance to spend before profit hold Indian companies back.</li>
+        <li>Software engineer Atul said government funding can already reach even 100 crore rupees, and that a new Indian tool still has to give a reason to switch.</li>
+        <li>Sudhir cited a Professor Seth who argued India should list about 1,000 India-specific problems and solve about 100 of them.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Rajit Arya says an AI product for riders has to stay simple on the surface</title>
-      <link>https://www.youtube.com/watch?v=bQXAxTLV0vY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=bQXAxTLV0vY</guid>
-      <pubDate>Thu, 03 Dec 2026 13:24:42 +0000</pubDate>
+      <title>Cognition raises over $3 billion at a $78 billion valuation, its third round this year</title>
+      <link>https://www.youtube.com/watch?v=Gqt1vPdZgTw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Gqt1vPdZgTw</guid>
+      <pubDate>Fri, 04 Dec 2026 13:15:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Gqt1vPdZgTw</news:videoId>
+      <news:publishedIst>2026-12-04T18:45:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Gqt1vPdZgTw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Cognition, the San Francisco company behind the coding agent Devin, announced its third funding round of the year on 3 December, at a valuation of $78 billion. AIM reports that the round raised over $3 billion. Seven months earlier the valuation was $26 billion, and by September it was $48 billion. AIM says five firms led the latest round, including Founders Fund, General Catalyst, and Lightspeed, and that Cognition has raised over $6 billion across the three rounds.</p>
+        <p>Cognition says its annualised revenue run rate rose from nearly $900 million in September to over $1.4 billion by December. AIM says that figure projects a full year at the recent pace, and that the money actually collected depends on customers keeping on paying. Cognition also says the daily number of code changes Devin proposes and that are accepted into the project rose over 95 percent in the same period. Devin was introduced in March 2024. Co-founder and chief executive Scott Wu showed an engineer handing a task to an agent with its own browser, editor, and command line.</p>
+        <p>AIM describes Gap as a customer. In a nine-day holiday shopping period in 2025 the retailer processed more than 5 million online orders, and at the peak more than 1,500 orders arrived every minute. Gap runs daily checks for shoppers stuck on its sites. Devin traces a checkout failure across stock, payments, or the shopping bag and prepares a tested fix. Gap's engineers decide whether to publish it. The retailer estimates the work has helped recover millions of dollars in sales that downtime could have cost. AIM says the new money is for two jobs: teams of agents that look after part of an application over time, such as keeping an Android app in step with its iPhone version, and security. Cognition says roughly one in five Devin sessions is now security work, and that security scans grew fivefold in two months.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 3 December Cognition announced a round of over $3 billion at a $78 billion valuation, after $26 billion seven months earlier and $48 billion in September.</li>
+        <li>AIM says Founders Fund, General Catalyst, and Lightspeed were among five lead investors, and that the three rounds this year total over $6 billion.</li>
+        <li>Cognition says its annualised revenue run rate rose from nearly $900 million in September to over $1.4 billion, and that accepted code changes from Devin rose over 95 percent.</li>
+        <li>Gap estimates that Devin's reviewed fixes helped recover millions of dollars in sales during a 2025 holiday period of more than 5 million online orders.</li>
+        <li>About one in five Devin sessions is now security work, and security scans grew fivefold in two months.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Mistral previews Crashtral, a model that predicts how a car deforms in a frontal crash</title>
+      <link>https://www.youtube.com/watch?v=_Rygt6QsOrU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_Rygt6QsOrU</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:24 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>_Rygt6QsOrU</news:videoId>
+      <news:publishedIst>2026-12-04T18:30:24+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/_Rygt6QsOrU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reports that French company Mistral has shown an early preview of a model whose official name is Mistral Crash Dynamics. The team calls it Crashtral. AIM describes it as Mistral's first physics foundation model. Mistral says it can predict in seconds how a vehicle's structure changes shape in a frontal collision. The detailed simulations it is compared with can take up to 24 hours, and every design change means another run.</p>
+        <p>AIM says the researchers trained it on about 40,000 computer simulations of eight vehicle designs. The model represents welds and joints explicitly, because a connection giving way changes what happens elsewhere. On a truck it had not seen in that first training, Crashtral needed 44 more simulations to reach the researchers' accuracy target. The best comparison model, which had learned from only one vehicle, needed 108. An engineering team still has to produce each of those examples with ordinary simulation software. Mistral reports millimetre-scale agreement with its own reference simulations. AIM treats a match with a physical car as a separate question. The proposed use is to screen designs and send the promising ones on for detailed simulation and a physical test. Customers and partners have begun trying it on their own crash data. Mistral plans to release the weights on Hugging Face in January 2027.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>Mistral's preview is officially Mistral Crash Dynamics. The team calls it Crashtral, and AIM calls it Mistral's first physics foundation model.</li>
+        <li>It predicts frontal structural deformation in seconds. Mistral says the detailed reference simulations can take up to 24 hours.</li>
+        <li>Training used about 40,000 simulations of eight vehicle designs.</li>
+        <li>On an unseen truck, Crashtral needed 44 extra simulations to hit the accuracy target, against 108 for the best comparison model.</li>
+        <li>Millimetre-scale agreement is with Mistral's own simulations. A match with a physical vehicle was not shown.</li>
+        <li>Mistral plans to release the weights on Hugging Face in January 2027.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Jensen Huang tells senators he believes computers with Nvidia chips are being smuggled</title>
+      <link>https://www.youtube.com/watch?v=0LgBcYPeqcU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0LgBcYPeqcU</guid>
+      <pubDate>Fri, 04 Dec 2026 12:45:16 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>0LgBcYPeqcU</news:videoId>
+      <news:publishedIst>2026-12-04T18:15:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/0LgBcYPeqcU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reports that a week after Jensen Huang was reinstated as Nvidia's chief executive, he appeared on 3 December before the US Senate Banking Committee, at a hearing titled Protecting America's AI Advantage. AIM says the questioning was bipartisan, lasted nearly four hours, and concerned alleged chip smuggling to China. AIM says the scandal has already wiped out $1.5 trillion of Nvidia's market value. Under oath, Huang said, "regretfully, I do believe that computers are being smuggled with our chips in it." He blamed a complicated downstream supply chain and insisted Nvidia complied with US export rules. AIM quotes him saying the company "never knowingly diverted restricted," and the sentence as reported is unfinished.</p>
+        <p>AIM says the sharpest exchange was about an extramarital affair with Alice Wang, a former executive at Singapore-based Megaspeed. AIM calls Megaspeed one of Southeast Asia's biggest Nvidia buyers and says it has been under US investigation since 2024, accused of funnelling advanced chips to China. Senator John Kennedy asked whether it was a warning sign that a businesswoman whose main clients were Chinese military-linked firms wanted a sexual relationship with Huang. Huang said he saw no red flags. Kennedy asked, "Are you this naive? Do you think Elvis is still alive?" Senator Catherine Cortez Masto called it astounding that the relationship continued into early 2026 after Nvidia's own lawyer, whom AIM names as Tentator, put Megaspeed on a no-ship list in June 2025, shortly after a Malaysian site visit where staff seemed eager to hide boxes. Senator Jim Banks pressed Huang on reports that Nvidia chips helped train a Chinese-made, Iranian-owned satellite used to target an American military base. Those points are senators' questions and allegations in AIM's account, not admissions AIM attributes to Huang.</p>
+        <p>AIM says Huang apologised for personal mistakes and denied sharing confidential company information. He pointed to a new national-security and export-control committee and to fleet-intelligence software meant to catch smuggling. AIM says he revealed that Vice President JD Vance had assured Nvidia's board that the Justice Department saw no evidence of wrongdoing before his return as chief executive. During the hearing, AIM says, President Trump told the New York Times that he supports Huang for now but could very easily change his mind. Chairman Tim Scott warned Huang he could be on the cleanup crew or the cover-up crew. Senator Elizabeth Warren, whom AIM says is about to take the gavel in January, said the question is whether Huang put corporate profits ahead of national security. AIM's own reading is that no single company can police the grey market, and that tighter enforcement in places such as Malaysia and Singapore is still required.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 3 December, a week after returning as chief executive, Jensen Huang took nearly four hours of questions at the Senate Banking Committee.</li>
+        <li>Under oath he said he believes computers containing Nvidia chips are being smuggled, and that Nvidia complied with export rules and did not knowingly divert restricted hardware.</li>
+        <li>AIM says the scandal has wiped out $1.5 trillion of Nvidia's market value.</li>
+        <li>AIM describes an affair with Alice Wang, a former executive at Megaspeed, which AIM says has been under US investigation since 2024. Huang said he saw no red flags.</li>
+        <li>Senators pressed him on a June 2025 no-ship list, a Malaysian visit, and reports of chips used to train a satellite. AIM does not present those as admissions by Huang. The lawyer is named by AIM as Tentator.</li>
+        <li>AIM says JD Vance told Nvidia's board the Justice Department saw no evidence of wrongdoing before Huang's return, and that President Trump told the New York Times his support could change.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Amazon orders 120 Blue Origin flights from 2029, enough for more than 5,000 later satellites</title>
+      <link>https://www.youtube.com/watch?v=5sscwhCjKoc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5sscwhCjKoc</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:31 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>5sscwhCjKoc</news:videoId>
+      <news:publishedIst>2026-12-04T18:00:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5sscwhCjKoc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reports that Amazon has ordered 120 flights of Blue Origin's New Glenn rocket, starting in 2029. Blue Origin says all 120 are firm orders, and that the record it is claiming is the number of launchers booked. Neither company has disclosed a price. AIM says the order, with one supplier, is larger than a purchase Amazon assembled in April 2022 and then called the largest commercial launch buy in history. That package, for the programme then called Project Kuiper, was 38 flights with United Launch Alliance, 18 with Arianespace, and 12 with Blue Origin, plus options for 15 more, a possible total of 83.</p>
+        <p>The programme is now called Amazon Leo. AIM says the first-generation network already has launches booked with several providers, including SpaceX. Amazon said on 3 December that it had built more than 1,000 satellites and had over 400 in orbit. Initial service is expected to start rolling out in the coming weeks, for places existing networks struggle to reach. The new flights are the next stage: 50 on the New Glenn 7x2 and 70 on the larger 9x4. AIM says Amazon is the first customer for the 9x4. Together they are capacity for more than 5,000 satellites, including a second-generation broadband craft and a separate type meant to connect directly to mobile phones. The agreement includes a dedicated pad at Cape Canaveral for the 9x4 flights, and more vessels to move hardware and recover boosters.</p>
+        <p>A day before the launch deal, Amazon announced a separate investment of nearly $2 billion in Washington state. A factory at the port of Seattle is expected to more than triple satellite production, and a campus in Bellevue will bring design, testing, and mission control together. AIM says service from satellites already in orbit can begin well before 2029. How fast the next generation arrives depends on how regularly Blue Origin can fly the larger rocket once the new pad is ready.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>Amazon has ordered 120 firm New Glenn flights from Blue Origin, starting in 2029. No price was disclosed.</li>
+        <li>The 2022 Project Kuiper package, across three rocket companies, was a possible 83 flights. The programme is now Amazon Leo.</li>
+        <li>Amazon said on 3 December that it had built more than 1,000 satellites and had over 400 in orbit, with initial service expected in the coming weeks.</li>
+        <li>The new flights are 50 on the 7x2 and 70 on the 9x4, capacity for more than 5,000 satellites, including a type designed to connect to mobile phones.</li>
+        <li>A separate investment of nearly $2 billion in Washington state is meant to more than triple production at a Seattle factory and to gather design and mission control in Bellevue.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Wil van der Aalst says a person still decides when an AI agent can skip the checks</title>
+      <link>https://www.youtube.com/watch?v=uFwDrzdfJ0g</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=uFwDrzdfJ0g</guid>
+      <pubDate>Fri, 04 Dec 2026 12:21:49 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>bQXAxTLV0vY</news:videoId>
-      <news:publishedIst>2026-12-03T18:54:42+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/bQXAxTLV0vY/hqdefault.jpg"/>
+      <news:videoId>uFwDrzdfJ0g</news:videoId>
+      <news:publishedIst>2026-12-04T17:51:49+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/uFwDrzdfJ0g/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Dispatch Network's Rajit Arya said the current hype cycle is AI, that some strong work is breaking through, and that other work may take longer to be recognised. He told founders to stay with the work. Asked how to reach people in India who are not comfortable with technology, he said his company's user is the delivery rider: the systems behind the app can be as complex as they need to be, but the screen has to be seamless. The questioner said the hard part is getting people to use a product, and that onboarding is a major problem.</p>
-        <p><strong>Key points</strong></p>
+        <p>Celonis chief scientist Wil van der Aalst said he does not think agents that make an organisation more efficient would leave Celonis with nothing to do. When processes stop being observed, he said, the old problems come back. Agents can carry out many of the steps and still behave in a way nobody expected, so they have to be watched. Process mining, he said, produces pictures a person can inspect, and Celonis can show when something is happening differently than before. Skipping every check can be very fast and very cheap. A person still has to decide when that is acceptable. He said the decisions stay with humans.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Rajit Arya said the current hype is AI, and that founders need patience because recognition can take time.</li>
-        <li>He said Dispatch's user is the delivery rider, so the interface has to be seamless even if the back end is complex.</li>
-        <li>The questioner said adoption and onboarding are the hard part for people who are not comfortable with the technology.</li>
+        <li>Wil van der Aalst said agents often behave differently than expected and have to be monitored.</li>
+        <li>He said process mining gives people a picture of the work, and that Celonis can flag a change from what happened before.</li>
+        <li>A person, he said, still decides which checks can be skipped, even though skipping them can be faster and cheaper.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>A quick-commerce round trip is a 50 percent empty mile, Rajit Arya says</title>
-      <link>https://www.youtube.com/watch?v=zcvr--4nqX0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=zcvr--4nqX0</guid>
-      <pubDate>Thu, 03 Dec 2026 13:24:26 +0000</pubDate>
+      <title>Wil van der Aalst says automation projects fail because people misdescribe the work</title>
+      <link>https://www.youtube.com/watch?v=2fHid5m6q1o</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2fHid5m6q1o</guid>
+      <pubDate>Fri, 04 Dec 2026 12:20:02 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>zcvr--4nqX0</news:videoId>
-      <news:publishedIst>2026-12-03T18:54:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/zcvr--4nqX0/hqdefault.jpg"/>
+      <news:videoId>2fHid5m6q1o</news:videoId>
+      <news:publishedIst>2026-12-04T17:50:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2fHid5m6q1o/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Dispatch Network co-founder and chief executive Rajit Arya said a rider who leaves a dark store, delivers, and rides back the same way is covering a straight 50 percent empty mile. Dispatch, he said, will not send that rider back to the same store or to a far-off order. It tries to predict the next order and pick a job that also leads toward it. An interviewer said an internet figure put completed deliveries in Pune at one lakh, and that Arya had put the number at two lakh. Arya said riders make more and burn less, that they stay longer than the industry average, and that the share of accepted orders which are actually fulfilled is very good. The interviewer, citing the company's site, named BigBasket among the fleets it has worked with.</p>
-        <p><strong>Key points</strong></p>
+        <p>Celonis chief scientist Wil van der Aalst said companies buy workflow software and then cannot apply it, because people describe a process very differently from the way it actually runs. They say what they are doing and what should be done, and the record shows something else. That gap, he said, is why so many automation projects fail, and why he stopped inventing the process and started mining what people do. He dated the work to the late 1990s. For the first ten years, he said, he and his PhD students were almost alone in it. About 50 companies now sell process mining, Celonis among them, and he called it a category rather than a niche.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Arya called a dark-store round trip a 50 percent empty mile, and said Dispatch assigns a nearby order instead.</li>
-        <li>He said the company predicts the next order so the current job also moves the rider toward it.</li>
-        <li>An internet figure of one lakh Pune deliveries was contrasted with Arya's figure of two lakh.</li>
-        <li>He said riders earn more, spend less, and stay longer than the industry average, and that the fill rate is very good.</li>
+        <li>Wil van der Aalst said automation fails when the process people describe is not the process they run.</li>
+        <li>He said that mismatch is why he began mining real work in the late 1990s.</li>
+        <li>He said that for about ten years he and his students were the only people studying it systematically, and that about 50 companies now sell it.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Encrypted data is already being stored to be read when the tools catch up</title>
-      <link>https://www.youtube.com/watch?v=Tg85UYpBvm8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Tg85UYpBvm8</guid>
-      <pubDate>Thu, 03 Dec 2026 13:24:10 +0000</pubDate>
+      <title>SatLeo says a greener vegetation reading is a healthier field, and heat shows what a photo misses</title>
+      <link>https://www.youtube.com/watch?v=XOzm1qs9eko</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=XOzm1qs9eko</guid>
+      <pubDate>Fri, 04 Dec 2026 12:18:50 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>Tg85UYpBvm8</news:videoId>
-      <news:publishedIst>2026-12-03T18:54:10+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Tg85UYpBvm8/hqdefault.jpg"/>
+      <news:videoId>XOzm1qs9eko</news:videoId>
+      <news:publishedIst>2026-12-04T17:48:50+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/XOzm1qs9eko/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>A warning says adversaries are already collecting encrypted information in the hope of reading it when more powerful tools arrive. The practice is called harvest now, decrypt later. One phrase in the warning, "infected encrypted information," is unclear. Upgrading a connection in five years cannot protect a copy someone recorded today, which is why the move to post-quantum encryption is speeding up.</p>
-        <p><strong>Key points</strong></p>
+        <p>SatLeo Labs says satellite data is used by farmers, governments, and seed companies. Optical readings give the NDVI vegetation index, and the greener a field, the healthier it is. Thermal data adds what the optical reading cannot see. A speaker, asked by Chandana what was missing from the temperature data of the time, said the team has worked on applications for about 20 years and has used satellite data for problems on the ground, agriculture among them. One agriculture project had to serve governments, farmers, and companies that sell seed or pesticide. The speaker said the optical data identified the vegetation index of a place. Beyond the claim that a greener field is healthier, the rest of that explanation was not clear.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Adversaries are already collecting encrypted data to read later, a practice called harvest now, decrypt later.</li>
-        <li>The wording "infected encrypted information" is unclear.</li>
-        <li>A connection upgraded in five years does not protect a copy recorded today.</li>
+        <li>SatLeo says optical satellite data gives an NDVI vegetation index, and that a greener field is a healthier one.</li>
+        <li>Thermal data is what the optical reading does not show.</li>
+        <li>A SatLeo speaker said the team has worked on applications for about 20 years, including agriculture projects for governments, farmers, and seed and pesticide companies.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Bengaluru capability centres leased 5.36 million square feet in the first half of 2026</title>
-      <link>https://www.youtube.com/watch?v=wGkuK2iEnkI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=wGkuK2iEnkI</guid>
-      <pubDate>Thu, 03 Dec 2026 13:23:34 +0000</pubDate>
+      <title>SatLeo plans its next two satellites on Indian rockets after a SpaceX ride booked 18 months ahead</title>
+      <link>https://www.youtube.com/watch?v=R3-Ya-yUs4I</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=R3-Ya-yUs4I</guid>
+      <pubDate>Fri, 04 Dec 2026 12:17:41 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>wGkuK2iEnkI</news:videoId>
-      <news:publishedIst>2026-12-03T18:53:34+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/wGkuK2iEnkI/hqdefault.jpg"/>
+      <news:videoId>R3-Ya-yUs4I</news:videoId>
+      <news:publishedIst>2026-12-04T17:47:41+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/R3-Ya-yUs4I/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Cushman & Wakefield found that global capability centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the most of any Indian city it tracked. In the third quarter those centres accounted for about 65 percent of the city's office leasing. A company referred to as BSCL broke ground in October 2024 on an initial park of four office blocks across 17.7 acres inside an urban forest. In June 2025 the Karnataka government, a party referred to as BSL, and ANSR announced District 1, a global innovation hub inside Airport City, meant to bring research teams, startups, investors, and universities together in fields that include AI and quantum computing. A Deloitte announcement with a party referred to as BCL gave no investment figure, no target number of centres, and no opening date.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM says SatLeo Labs flew its first thermal satellite on SpaceX because the launch had been booked 18 months ahead, and that next year it plans two more satellites on Indian rockets. A speaker said India is picking up in the launch race, with Skyroot present, Agnikul trying, and more vehicles besides. Within three to four years, the speaker said, companies like SatLeo should have many more chances to fly. The SpaceX ride happened because the satellite provider had booked it a year and a half earlier. For the last decade, the speaker said, the world looked to American or European launchers. The claim now is that it is looking to India.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Cushman & Wakefield said capability centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the highest city total it tracked.</li>
-        <li>Those centres accounted for about 65 percent of Bengaluru office leasing in the third quarter.</li>
-        <li>An initial park of four blocks on 17.7 acres broke ground in October 2024. District 1, announced in June 2025 with ANSR, is meant to cover AI and quantum computing.</li>
-        <li>No investment figure, target number of centres, or opening date was given.</li>
+        <li>SatLeo's first thermal satellite flew on SpaceX because the satellite provider booked the launch about 18 months ahead.</li>
+        <li>Two more satellites are planned next year on Indian rockets.</li>
+        <li>The speaker named Skyroot and Agnikul among Indian launchers and said more flight opportunities should arrive within three to four years.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Nvidia's fivefold Nemotron 4 claim is about throughput, not better answers</title>
-      <link>https://www.youtube.com/watch?v=X9dCy0-dJ4k</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=X9dCy0-dJ4k</guid>
-      <pubDate>Thu, 03 Dec 2026 13:23:18 +0000</pubDate>
+      <title>Under oath, Huang says he believes computers carrying Nvidia chips are being smuggled</title>
+      <link>https://www.youtube.com/watch?v=bWZ-CC86FmQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bWZ-CC86FmQ</guid>
+      <pubDate>Fri, 04 Dec 2026 12:16:35 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>X9dCy0-dJ4k</news:videoId>
-      <news:publishedIst>2026-12-03T18:53:18+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/X9dCy0-dJ4k/hqdefault.jpg"/>
+      <news:videoId>bWZ-CC86FmQ</news:videoId>
+      <news:publishedIst>2026-12-04T17:46:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bWZ-CC86FmQ/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Nvidia says the Nemotron 4 design keeps its speed as an agent's working context grows and serves more users per GPU. The company claims up to five times higher throughput on coding, mathematics, and multilingual benchmarks. Throughput is how much output a system produces over time. It does not by itself mean better answers or more reliable results, and the announcement does not give enough comparison detail to treat the fivefold figure as a gain against every rival model.</p>
-        <p><strong>Key points</strong></p>
+        <p>Under oath before the US Senate, Nvidia chief executive Jensen Huang said he believes computers containing Nvidia chips are being smuggled. AIM reported his words as, "I do believe that computers are being smuggled with our chips in it." He blamed a complicated supply chain downstream and said Nvidia complied with US export rules and never knowingly diverted restricted hardware. The hearing was titled Protecting America's AI Advantage. AIM said the sharpest exchanges concerned an extramarital affair with a former executive at Singapore-based Megaspeed. She is named as Alice Huang. That spelling uses Huang's own surname, so it is not reliable. AIM described Megaspeed as one of Southeast Asia's biggest Nvidia buyers and said it has been under US investigation since 2024, accused of funnelling advanced chips to China. Senator John Kennedy asked whether a relationship with a businesswoman whose main clients were Chinese military-linked firms was a warning. Huang said he saw no red flags. Senator Catherine Cortez Masto called it astounding that the relationship continued into early 2026 after Nvidia's lawyer put Megaspeed on a no-ship list in June 2025, following a Malaysian visit where staff seemed eager to hide boxes. Senator Jim Banks pressed him on reports that Nvidia chips helped train a Chinese-made, Iranian-owned satellite used to target an American base. Huang apologised for personal mistakes, denied sharing confidential information, and pointed to a new oversight committee and anti-smuggling software. AIM said he revealed that the vice president, named only as JD, had assured the board the Justice Department saw no evidence of wrongdoing before his return. President Trump, AIM said, told the New York Times during the hearing that he supports Huang for now and could change his mind.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Nvidia says Nemotron 4 stays fast as context grows and serves more users per GPU.</li>
-        <li>The company claims up to five times the throughput on coding, maths, and multilingual benchmarks.</li>
-        <li>That figure is throughput, not answer quality, and the comparison detail is not enough to treat it as universal.</li>
+        <li>Under oath, Jensen Huang said he believes computers containing Nvidia chips are being smuggled, and that Nvidia did not knowingly divert restricted hardware.</li>
+        <li>AIM said senators focused on an affair with a former Megaspeed executive. She is named as Alice Huang, which uses his surname and is not a reliable spelling.</li>
+        <li>Megaspeed, AIM said, has been under US investigation since 2024. Huang said he saw no red flags in the relationship.</li>
+        <li>AIM said the vice president, named only as JD in this account, told the board the Justice Department saw no evidence of wrongdoing before Huang's return.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>CATCH 2.0 will only take cancer AI that is ready for a hospital</title>
-      <link>https://www.youtube.com/watch?v=pnBHQa_j3CA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=pnBHQa_j3CA</guid>
-      <pubDate>Thu, 03 Dec 2026 13:23:03 +0000</pubDate>
+      <title>Axis Bank has a ₹3,000 crore startup credit book and wants more than 1,200 companies</title>
+      <link>https://www.youtube.com/watch?v=a0q6y66j10Y</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=a0q6y66j10Y</guid>
+      <pubDate>Fri, 04 Dec 2026 12:15:29 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>a0q6y66j10Y</news:videoId>
+      <news:publishedIst>2026-12-04T17:45:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/a0q6y66j10Y/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reported that Axis Bank is extending credit to hardware and deep-tech founders after years in which Indian banks preferred asset-light consumer apps. At a startup gathering in Bengaluru, the bank's New Economy Group said it plans to grow its portfolio to more than 1,200 Series A and later-stage startups over the next two to three years. The shift it described is toward AI, space, defence, semiconductors, climate technology, and advanced manufacturing. The group was set up five years ago. AIM said it already has relationships with roughly 42 percent of Series A and later startups and 69 percent of Indian unicorns, and that it wants 70 percent of that funded segment.</p>
+        <p>Credit already extended is separate from the 1,200 target. The group has funded more than 400 startups, with a credit book of ₹3,000 crore. AIM also described relationships with another 700 startups alongside that book. Nearly 80 percent of the 400 borrowers are loss-making. Typical loans run from ₹10 crore to ₹50 crore. Instead of waiting for a net profit, Axis looks at whether the technology is different, at intellectual property, at investors, and at whether the company has 18 months of cash. Sanjeev Bhatia, group head of strategic clients and the new economy, said India is moving from building applications to building foundational technologies. Founders can also use a digital banking platform with more than 450 APIs, and the bank's capital arm for treasury, custody, and an eventual listing.</p>
+        <p>AIM called the ₹3,000 crore a vote of confidence in a shift from consumer apps toward AI, chips, and rockets. It said credit that does not dilute the founders can bridge long payment cycles in space, defence, and semiconductors. Limiting that credit to Series A and later companies protects the bank, and it leaves pre-revenue, seed-stage labs without this kind of loan.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>Axis Bank's New Economy Group plans to reach more than 1,200 Series A and later startups within two to three years, focused on AI, chips, space, defence, climate, and advanced manufacturing.</li>
+        <li>It has already funded more than 400 startups with a ₹3,000 crore credit book. Nearly 80 percent of those borrowers are loss-making.</li>
+        <li>Typical loans are ₹10 crore to ₹50 crore. The test is technology, intellectual property, investors, and 18 months of cash, not a current profit.</li>
+        <li>Sanjeev Bhatia said India is moving from applications to foundational technologies.</li>
+        <li>AIM said the Series A cutoff leaves seed-stage deep-tech labs outside this credit.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Anthropic's India lab is meant to apply Claude to public services, cyber defence, and local languages</title>
+      <link>https://www.youtube.com/watch?v=qIzOFQX_w7Y</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qIzOFQX_w7Y</guid>
+      <pubDate>Fri, 04 Dec 2026 12:15:16 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>pnBHQa_j3CA</news:videoId>
-      <news:publishedIst>2026-12-03T18:53:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/pnBHQa_j3CA/hqdefault.jpg"/>
+      <news:videoId>qIzOFQX_w7Y</news:videoId>
+      <news:publishedIst>2026-12-04T17:45:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/qIzOFQX_w7Y/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>CATCH 2.0 follows a first round, launched in August last year, that drew 299 applications and picked 10 winners at the India AI Impact Summit in February 2026. Those projects are now in clinical validation across National Cancer Grid hospitals. This round takes mature tools at technology readiness level 5 or above. One track covers national uses such as risk assessment, diagnostic navigation, and clinical decision support; a reference to trials was left incomplete. A second track covers priority cancers, including head and neck, ovarian, and prostate. ICMR-NIRDH is designing the evaluation so the tools are judged in real hospitals.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM says Anthropic's new applied AI lab in India will work with government agencies and non-profits on access to citizen services, cyber defence, and local-language support for health workers, farmers, and teachers. AIM says the lab follows what it called a rapid 2026 push in India. After opening a Bengaluru office in February, Anthropic brought on a startups and growth lead named Sangeeta Bavi, and it is rolling out inference inside India for Claude Opus 5, Sonnet 5, and Haiku 4.5 through Amazon Bedrock. AIM says a global partnership with TCS is bringing Claude to 50,000 employees across 56 countries. The lab is described as a way to scale work already underway: digital services with the National e-Governance Division, defensive cybersecurity with CERT-In, and tools with Adalat AI, EkStep Foundation, Digital Green, Pratham, and Central Square. India, AIM says, is already Claude's second-largest market, and nearly half of that use is in software development and mathematical tasks.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>The first CATCH round drew 299 applications and 10 winners, now in clinical validation at National Cancer Grid hospitals.</li>
-        <li>CATCH 2.0 requires technology readiness level 5 or above.</li>
-        <li>One track covers risk, diagnosis, and clinical decision support. Another covers head and neck, ovarian, and prostate cancers.</li>
-        <li>ICMR-NIRDH is overseeing the evaluation. A line about trials was incomplete.</li>
+        <li>AIM says the India lab will work with government and non-profits on citizen services, cyber defence, and local-language support for health workers, farmers, and teachers.</li>
+        <li>Anthropic opened a Bengaluru office in February and is offering Claude Opus 5, Sonnet 5, and Haiku 4.5 through Amazon Bedrock inside India.</li>
+        <li>A TCS partnership is bringing Claude to 50,000 employees in 56 countries.</li>
+        <li>India is Claude's second-largest market, AIM says, with nearly half of use in software and mathematics.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Accenture's Julie Sweet says the new products must earn autonomy in stages</title>
-      <link>https://www.youtube.com/watch?v=GPNdGXsP0Vg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=GPNdGXsP0Vg</guid>
-      <pubDate>Thu, 03 Dec 2026 13:22:26 +0000</pubDate>
+      <title>Amazon says more than 1,000 Leo satellites are built and over 400 are already in orbit</title>
+      <link>https://www.youtube.com/watch?v=VwZFlk7MwRw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=VwZFlk7MwRw</guid>
+      <pubDate>Fri, 04 Dec 2026 12:13:58 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>GPNdGXsP0Vg</news:videoId>
-      <news:publishedIst>2026-12-03T18:52:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/GPNdGXsP0Vg/hqdefault.jpg"/>
+      <news:videoId>VwZFlk7MwRw</news:videoId>
+      <news:publishedIst>2026-12-04T17:43:58+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/VwZFlk7MwRw/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>For the Accenture and Jio venture, Julie Sweet, Accenture's chair and chief executive, said products would earn autonomy in stages while people stay in the lead. That is a gradual widening of what the software is allowed to do, with governance built into the deployment.</p>
-        <p><strong>Key points</strong></p>
+        <p>Amazon says it has built more than 1,000 satellites for Amazon Leo, and that over 400 are already in orbit. Amazon said so on 3 December. AIM reports that the first-generation network already has launches spread across several providers, including SpaceX. Amazon expects to start rolling out a first service in the coming weeks, for places existing networks struggle to reach. Satellites built, satellites in orbit, and a service that has not started yet are three different counts.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Julie Sweet said products in the Accenture and Jio venture would earn autonomy in stages.</li>
-        <li>People stay in the lead, and governance is built into deployment.</li>
+        <li>Amazon said on 3 December that it had built more than 1,000 Amazon Leo satellites and had over 400 in orbit.</li>
+        <li>The first-generation launch schedule already includes several providers, SpaceX among them.</li>
+        <li>A first service is expected to start rolling out in the coming weeks. It has not started.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Yupp, Alle, and Rocket New are among the AI businesses that stopped in 2026</title>
-      <link>https://www.youtube.com/watch?v=BEg1oI0oY2w</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=BEg1oI0oY2w</guid>
-      <pubDate>Thu, 03 Dec 2026 13:15:06 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>BEg1oI0oY2w</news:videoId>
-      <news:publishedIst>2026-12-03T18:45:06+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/BEg1oI0oY2w/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>AIM says several AI businesses reached a point in 2026 where continuing was no longer viable. Yupp, which let people compare answers from different models, raised $33 million and drew more than 1.3 million users by turning their preferences into feedback for developers. A founder said it had not found a strong product fit. AIM says the wind-down was announced at the end of March, access stayed open until 15 April so people could take their data, and remaining funds were to be returned. The account did not say to whom.</p>
-        <p>India's fashion stylist Alle announced a closure in January after a decision in October 2025. A co-founder said the team tried six pivots over two and a half years without finding demand and a sustainable model together. Bengaluru imaging company NeuroPixel.AI, which AIM says was backed by Flipkart, shut service operations after about five years. A co-founder said larger image models had overtaken it and its biggest client collapsed owing more than six months of unpaid work. AIM linked that pressure to image models from OpenAI and Gemini.</p>
-        <p>Surat-based Rocket New, previously known as the Wise, turned prompts into applications, raised $25.2 million, and set 31 December as its closure. It cited limited runway and a co-founder's health, and addressed reports of discrepancies during fundraising; the exact wording of that reply was unclear. Building features were to stay up until 5 December, then a period for exporting projects, with refunds promised for unused subscription time. Krutrim withdrew its consumer assistant Kruti but kept cloud and enterprise services, which AIM treats as a product withdrawal rather than a company closure. Character.AI's parent filed for Chapter 11 on 12 October. Disney proposed a $20 million non-exclusive technology licence, and a separate $10 million bid covered other assets including the consumer service and user data. AIM says neither was a completed sale. As of 2 December no winning bidder or final order was named, and attorneys general objected to a transfer of sensitive conversations.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Yupp raised $33 million, drew more than 1.3 million users, and wound down after failing to find product fit, with data access until 15 April.</li>
-        <li>Alle closed after six pivots. NeuroPixel.AI, which AIM says Flipkart backed, shut services after larger image models and an unpaid client.</li>
-        <li>Rocket New, formerly the Wise, raised $25.2 million and set 31 December to close, citing runway and a co-founder's health.</li>
-        <li>Krutrim dropped the Kruti assistant and kept its enterprise business. Character.AI's parent filed for Chapter 11 on 12 October.</li>
-        <li>Disney's proposed $20 million licence and a separate $10 million bid were not completed sales. As of 2 December there was no named winner, and attorneys general objected to moving sensitive conversations.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Nvidia says Vera Rubin shipments have passed 1,000 racks a month</title>
-      <link>https://www.youtube.com/watch?v=I7UKS2b0_oA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=I7UKS2b0_oA</guid>
-      <pubDate>Thu, 03 Dec 2026 13:00:32 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>I7UKS2b0_oA</news:videoId>
-      <news:publishedIst>2026-12-03T18:30:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/I7UKS2b0_oA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>At GTC in Washington on 1 December, Nvidia announced Nemotron 4, a family of open-weight models for coding, planning, and knowledge work. The first release, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning versions to follow. Nvidia's Ian Buck said Vera Rubin shipments now exceed 1,000 racks a month, and that the step from first production to customer delivery is taking one month. AIM said that figure is the current shipment rate, not a future target. A Vera Rubin NVL72 rack combines 72 Rubin GPUs and 36 Vera CPUs.</p>
-        <p>Nvidia says Nemotron 4 is built to stay fast as an agent's context grows and to serve more users per GPU, and it claimed up to five times the throughput on coding, mathematics, and multilingual benchmarks. AIM said that is a measure of output over time, not proof of better answers, and that the comparison detail is too thin to treat the fivefold figure as a universal gain. The work draws on a coalition that includes Mistral, Naver, and Perplexity, with ReversingLabs and Veracode also joining. A separate 8-billion-parameter model, Nemotron 3.5 Decision, is for bounded choices such as classifying a ticket or escalating to a larger model. Open-models chief Kari Briski said it is scheduled for 15 December, and introduced Model Risk Bench for cybersecurity, data protection, and human-AI risks.</p>
-        <p>Foxconn will be first to build DSX POD containers in Houston, each with seven liquid-cooled Vera Rubin racks. Nvidia says a prepared site can be deployed in as little as 14 days. AIM said those 14 days start after power, cooling, water, and network connections are already in place.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>On 1 December at GTC in Washington, Nvidia announced Nemotron 4. Super is expected in early 2027.</li>
-        <li>Ian Buck said Vera Rubin shipments exceed 1,000 racks a month. An NVL72 rack has 72 Rubin GPUs and 36 Vera CPUs.</li>
-        <li>Nvidia claims up to five times the throughput on coding, maths, and multilingual benchmarks. AIM said that is not proof of better answers.</li>
-        <li>Nemotron 3.5 Decision, an 8-billion-parameter model for bounded choices, is scheduled for 15 December.</li>
-        <li>Foxconn will build DSX POD containers in Houston. Nvidia's 14-day figure is for a site that is already prepared.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A guest says farmers trust long practice more than the voice agents states have already launched</title>
-      <link>https://www.youtube.com/watch?v=udwpuJMFKyA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=udwpuJMFKyA</guid>
-      <pubDate>Thu, 03 Dec 2026 13:00:09 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>udwpuJMFKyA</news:videoId>
-      <news:publishedIst>2026-12-03T18:30:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/udwpuJMFKyA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A speaker identified as Ankur said problems for farmers have to be solved from close to the customer. Startups he has worked with, he said, already know the bandwidth cuts, the technical limits, and the prices a product has to meet. He said speech-to-text was taken up partly because that kind of diversity is missing from current models, and that a new company should solve one already-attempted problem very well for a small group.</p>
-        <p>He said many voice agents for farmers have already been tried, and that the government and many states have launched them. From consultants, people who tried, and government teams who asked why the tools were not used, he has heard that farmers trust traditional practice over what he called "UAG knowledge." That phrase was not explained. He said farmers believe they already know what they are doing, which is why a top-down tool fails. He suggested, as a thought spoken aloud, using a 75-year-old farmer's voice, and said he does not see a technology barrier. Students in a programme to build for India made farming apps, including a voice agent. Turning that into a business, he said, is a separate problem.</p>
-        <p>The interviewer argued that a narrow India-specific tool could set a company called Murph apart from a competitor referred to as 11 Labs, and asked whether the obstacle is infrastructure. Ankur's answer was the trust gap, not a missing network.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Ankur said farmer tools have to be built close to the customer, around real bandwidth limits and prices.</li>
-        <li>He said governments and many states have already launched voice agents, and that farmers trust traditional practice over what he called "UAG knowledge," a phrase that was not explained.</li>
-        <li>He does not see a technology barrier. Students built farming voice agents; he said making a business of them is unsolved.</li>
-        <li>The interviewer contrasted a company called Murph with one referred to as 11 Labs. Ankur's objection was trust, not infrastructure.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>CATCH 2.0 offers up to ₹1 crore for cancer AI that hospitals will actually use</title>
-      <link>https://www.youtube.com/watch?v=wE-XFhupN2I</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=wE-XFhupN2I</guid>
-      <pubDate>Thu, 03 Dec 2026 12:45:32 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>wE-XFhupN2I</news:videoId>
-      <news:publishedIst>2026-12-03T18:15:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/wE-XFhupN2I/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 1 December, at the National Cancer Grid meeting at Tata Memorial Hospital in Mumbai, the IndiaAI Mission, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology launched CATCH 2.0. The IndiaAI chief executive and the hospital's director announced it; their names were unclear. Startups, small firms, companies, and research institutions are invited to build AI across cancer care. Up to 10 teams can each receive ₹50 lakh in milestone grants, funded by IndiaAI and the National Cancer Grid in two tranches of ₹25 lakh. Up to seven can then receive ₹1 crore for a wider national rollout. ICMR-NIRDH is overseeing the evaluation in real hospitals.</p>
-        <p>The first edition, launched in August last year, drew 299 applications. Ten winners, chosen at the IndiaAI Impact Summit in February 2026, are now in clinical validation across National Cancer Grid hospitals. This round requires technology readiness level 5 or above. One track covers risk assessment, diagnostic navigation, clinical decision support, and matching patients to trials. The other covers head and neck, ovarian, and prostate cancers. AIM said the money is tied to hospital workflows rather than lab prototypes, and that privacy, health-record integration, and a buyer after the grant ends are the obstacles to scaling across public and private hospitals.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>CATCH 2.0 launched on 1 December at Tata Memorial Hospital, from IndiaAI, the National Cancer Grid, and the NCG–Koita Centre for Digital Oncology.</li>
-        <li>Up to 10 teams can receive ₹50 lakh, and up to seven can go on to ₹1 crore. ICMR-NIRDH oversees the hospital evaluation.</li>
-        <li>The first round's 10 winners, from 299 applications, are already in clinical validation.</li>
-        <li>Tools must be at readiness level 5 or above, in general cancer-care uses or in head and neck, ovarian, and prostate cancers.</li>
-        <li>The announcers' names were unclear. AIM said privacy, records, and a commercial buyer after the grant are the scaling problems.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Coforge's new platform keeps AI agents in advisory mode until they match a person</title>
-      <link>https://www.youtube.com/watch?v=DGit8wYMr6U</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=DGit8wYMr6U</guid>
-      <pubDate>Thu, 03 Dec 2026 12:30:35 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>DGit8wYMr6U</news:videoId>
-      <news:publishedIst>2026-12-03T18:00:35+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/DGit8wYMr6U/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Coforge on 2 December launched an Agent Development Lifecycle platform, available now as part of its Nuuron suite. It has seven stages: intake, specification, design, build, validation, release, and live operation. Each stage has an artifact, a named owner, and a governance gate. Teams must fix the business metric and the evaluation set before any code is written. An agent starts by advising, and is allowed to act on its own only after it matches human operators on the work, with a way to roll back.</p>
-        <p>An Agent Playground checks for drift, hallucinations, and policy breaches before launch. The platform uses zero-trust limits, scoped permissions, and live monitoring, and it is meant to work with any model or cloud, including open-weight models inside the company. Chief AI commercial officer Anup Nayer said trust is engineered, not assumed. AIM said Coforge has not named a customer deployment, a price, or measured proof of faster rollouts or lower cost. The launch follows an autonomous software factory in October and a cybersecurity remediation rollout the week before.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Coforge's seven-stage agent platform launched on 2 December inside the Nuuron suite.</li>
-        <li>Agents start in advisory mode and act alone only after matching human operators, with rollback.</li>
-        <li>A playground checks drift, hallucinations, and policy breaches. Anup Nayer said trust is engineered, not assumed.</li>
-        <li>AIM said there is no named customer, price, or measured saving yet.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Accenture and Jio are each putting $240 million into an enterprise AI company</title>
-      <link>https://www.youtube.com/watch?v=RY--1C21tcc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=RY--1C21tcc</guid>
-      <pubDate>Thu, 03 Dec 2026 12:15:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>RY--1C21tcc</news:videoId>
-      <news:publishedIst>2026-12-03T17:45:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/RY--1C21tcc/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Accenture and Jio Platforms will each commit $240 million to a new company meant to take on complex enterprise work. Announced on 2 December, the two will participate equally. Operations are expected to begin by the middle or end of 2027, with the first customers sought in the United States and Europe. Senthil Ramani, previously Accenture's chief offerings and products officer, is to become chief executive when the company is formed. Accenture chair and chief executive Julie Sweet said the products would earn autonomy in stages and keep people in the lead.</p>
-        <p>Products are to be built and used inside Reliance companies first, then adapted for outside customers. The first sectors are telecommunications, retail and commerce, and energy. The software is meant to sit on systems customers already have, with engineers placed alongside client teams to connect and test it. AIM said that is an admission the tools are not yet plug-and-play, and noted that Persistent Systems on 1 December announced a similar programme with Microsoft Foundry. The venture has not been named. AIM said no revenue target and no outside customer commitment have been disclosed.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Accenture and Jio Platforms will each commit $240 million. Operations are aimed at mid to late 2027, with the first customers in the US and Europe.</li>
-        <li>Senthil Ramani is to be chief executive. Julie Sweet said autonomy is earned in stages, with people still in charge.</li>
-        <li>Products start inside Reliance, in telecom, retail, and energy, then are adapted for other companies.</li>
-        <li>The company has no public name, revenue target, or named outside customer yet.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Deloitte and Bengaluru Airport City will help multinationals open centres by the airport</title>
-      <link>https://www.youtube.com/watch?v=p69KEqka0PM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=p69KEqka0PM</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:26 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>p69KEqka0PM</news:videoId>
-      <news:publishedIst>2026-12-03T17:30:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/p69KEqka0PM/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 2 December, Deloitte India and Bengaluru Airport City Limited said they had signed a memorandum to help companies set up or expand global capability centres in a district near Kempegowda International Airport. The centres do work such as engineering, finance, and research for a company's worldwide operations. The district sits in a 28 million square foot business-park plan, with a 2 million square foot park first. Bengaluru Airport City Limited, owned by the company that operates the airport, will provide the workplaces. Deloitte will advise on which work to bring to India, hiring, and how to run the centre.</p>
-        <p>The partners are aiming at aerospace, defence, aviation, IT services, healthcare, pharmaceuticals, and banking and insurance. Deloitte South Asia chief executive Roman Shetty said the centres are taking on more work in AI and intellectual property. Bengaluru Airport City Limited's executive director and chief executive, Rahul Murukla, pointed to product development and leadership roles; the rest of that remark was unclear. An advisory firm referred to as Kashman and Wakefield found that these centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the most of any Indian city it tracked, and about 65 percent of the city's office leasing in the third quarter.</p>
-        <p>Ground was broken on the first park in October 2024: four office blocks on 17.7 acres in an urban forest. In June 2025 the Karnataka government, a party referred to as BASL, and ANSR announced a separate hub called District 1, for research teams, startups, investors, and universities, including AI and quantum computing. The Deloitte announcement gave no investment figure, no target number of centres, and no opening date. AIM said the first signed tenants, and the commute to the airport, will show whether the district works.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>On 2 December Deloitte India and Bengaluru Airport City Limited agreed to help multinationals open capability centres near Kempegowda International Airport.</li>
-        <li>The district is part of a 28 million square foot plan, starting with 2 million square feet. Deloitte advises; the airport company provides the buildings.</li>
-        <li>Target industries include aerospace, defence, healthcare, pharmaceuticals, and banking. Roman Shetty said the centres are doing more AI and intellectual-property work.</li>
-        <li>A firm referred to as Kashman and Wakefield counted 5.36 million square feet leased by these centres in Bengaluru in the first half of 2026.</li>
-        <li>No investment figure, target number of centres, or opening date was disclosed. District 1 was announced separately in June 2025.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A Google-Adani project was promised 20 years of water in a city the host says is already short</title>
-      <link>https://www.youtube.com/watch?v=0rUzdoYQJyE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=0rUzdoYQJyE</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:33 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>0rUzdoYQJyE</news:videoId>
-      <news:publishedIst>2026-12-03T16:30:33+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/0rUzdoYQJyE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The host asked a speaker identified as Osama who should come first when a data centre competes with households and farms for power and water. The host said Visakhapatnam has a daily water deficit, yet a Google-Adani project was promised a 20-year water supply, and that residents in Thane worry about power cuts from a 420-megawatt Amazon Web Services site.</p>
-        <p>Osama said people are coming onto the road because they are not heard through government. He said industry and government are arranging sites without people's consent, and that people would accept an industry shown to benefit them. He claimed that 70 percent of planned data centres in the United States were already refused after an election in which Democrats gained seats. He did not cite a source for that figure. He said centres this large are not needed to serve people, that mega centres cannot be sustained on the energy the ground can supply, and that the next step will be smaller, local centres based on small language models. He said centres over the last 10 or 20 years have not been serving people.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>The host said Visakhapatnam is short of water daily, while a Google-Adani project was promised a 20-year supply.</li>
-        <li>The host said Thane residents fear power cuts from a 420-megawatt AWS site.</li>
-        <li>Osama said people are not being heard, and that mega centres are unsustainable.</li>
-        <li>His claim that 70 percent of planned US data centres were refused did not come with a source.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A systems founder says India's data-centre tax holiday favours foreign hyperscalers</title>
-      <link>https://www.youtube.com/watch?v=ATuNBN5MClw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ATuNBN5MClw</guid>
-      <pubDate>Thu, 03 Dec 2026 10:30:09 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ATuNBN5MClw</news:videoId>
-      <news:publishedIst>2026-12-03T16:00:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ATuNBN5MClw/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>An interviewer told a systems and storage founder, addressed as Amit, that CRISIL projects hyperscalers will control 75 to 80 percent of India's leased data-centre capacity by 2030, and asked whether current policy helps Indian cloud companies or locks in foreign ones. Amit said he disagrees with tax holidays for hyperscalers. He said India's technology record over 25 or 26 years has been application work for foreign companies, with software built in Bengaluru, Pune, and Hyderabad and sold back to Indians at a premium. At an event last year at the Southern Command in Pune, he said, a panelist called the idea of India as a software superpower a myth. He said almost all of the technology in a data centre, from operating systems to networking and storage, will be imported.</p>
-        <p>The interviewer then asked a second speaker, Osama, what binding commitments a two-decade holiday should require, in domestic computing, local research, or public infrastructure. A reference to a "trillion dollar" company was left unfinished. Osama said he does not understand the holiday, treated it as taxpayers' money that should be granted carefully, and said India has its own investors. He said a data centre can be built in India, with only some imports if needed. He attributed opposition to so large a holiday to someone named Gaurav. Specific commitments were not set out.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>The interviewer cited a CRISIL projection that hyperscalers will hold 75 to 80 percent of India's leased data-centre capacity by 2030.</li>
-        <li>A founder addressed as Amit opposes tax holidays for hyperscalers and says almost all data-centre operating systems, networking, and storage will be imported.</li>
-        <li>Osama questioned a two-decade holiday as a use of public money and said the centres can largely be built in India.</li>
-        <li>The "trillion dollar" reference was unfinished, and no specific commitment in return for the holiday was set out.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Awais Ahmed says 135 spectral bands show crop disease, gas leaks, and minerals the eye misses</title>
-      <link>https://www.youtube.com/watch?v=Tw75Bir14io</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Tw75Bir14io</guid>
-      <pubDate>Thu, 03 Dec 2026 07:45:23 +0000</pubDate>
+      <title>Mohit Joshi sets three priorities as Gemini is rolled out toward 50,000 Tech Mahindra employees</title>
+      <link>https://www.youtube.com/watch?v=gj7G1ZphYvc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gj7G1ZphYvc</guid>
+      <pubDate>Fri, 04 Dec 2026 12:12:59 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>Tw75Bir14io</news:videoId>
-      <news:publishedIst>2026-12-03T13:15:23+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Tw75Bir14io/hqdefault.jpg"/>
+      <news:videoId>gj7G1ZphYvc</news:videoId>
+      <news:publishedIst>2026-12-04T17:42:59+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/gj7G1ZphYvc/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Pixxel co-founder and chief executive Awais Ahmed said most of what matters sits in wavelengths the eye cannot see. He compared it to an X-ray showing a broken bone. On a farm, he said, the picture can show early disease, pests, and which nutrients are in the soil. He tied the same approach to pipelines, invisible gases, underground oil leaks, and telling which mineral or metal is present. Those, he said, were the gaps hyperspectral imaging could fill because of 135 spectral bands.</p>
-        <p><strong>Key points</strong></p>
+        <p>Tech Mahindra chief executive Mohit Joshi has set three priorities as Gemini Enterprise is rolled out to 50,000 employees: helping staff find information, speeding up software engineering, and simplifying day-to-day operations. The internal work named alongside those priorities is the IT help desk, tools that let employees resolve requests themselves, and voice assistance.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Awais Ahmed said the useful signal is in wavelengths the eye and ordinary satellites do not see.</li>
-        <li>On farms that can mean early disease, pests, and soil nutrients.</li>
-        <li>He also named pipeline leaks, invisible gases, and minerals, and tied the gap to 135 spectral bands.</li>
+        <li>Mohit Joshi's three priorities are finding information, faster software engineering, and simpler day-to-day operations.</li>
+        <li>The rollout is Gemini Enterprise for 50,000 Tech Mahindra employees.</li>
+        <li>The internal targets named are the IT help desk, employee self-service, and voice assistance.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Awais Ahmed says India will buy hundreds of satellites over the next three to five years</title>
-      <link>https://www.youtube.com/watch?v=z4-QGD4VBMI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=z4-QGD4VBMI</guid>
-      <pubDate>Thu, 03 Dec 2026 07:42:30 +0000</pubDate>
+      <title>Airbus picks Paras Defence to assemble the Flexrotor, aiming at 60 percent local content</title>
+      <link>https://www.youtube.com/watch?v=zA3AHr-1fA4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zA3AHr-1fA4</guid>
+      <pubDate>Fri, 04 Dec 2026 12:11:13 +0000</pubDate>
       <category>Short</category>
       <news:format>short</news:format>
-      <news:videoId>z4-QGD4VBMI</news:videoId>
-      <news:publishedIst>2026-12-03T13:12:30+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/z4-QGD4VBMI/hqdefault.jpg"/>
+      <news:videoId>zA3AHr-1fA4</news:videoId>
+      <news:publishedIst>2026-12-04T17:41:13+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/zA3AHr-1fA4/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Pixxel co-founder and chief executive Awais Ahmed said demand for satellites is still growing, in India and abroad. Countries, and India in particular, want their own fleets that combine optical, radar, hyperspectral, and thermal imaging with communication and positioning satellites, enough of them to revisit a place and able to talk to one another. Over the next three to five years, he said, the government of India will buy hundreds of satellites across ministries and states. He pointed to Assam, which he said was in the news earlier this year over satellites for disaster preparation. Falling cost and a long-term return, he said, are why states would rather own the asset early. Pixxel is investing in a factory, GigaPixxel, because it expects that manufacturing demand.</p>
-        <p><strong>Key points</strong></p>
+        <p>AIM reports that Airbus Helicopters has picked Navi Mumbai's Paras Defence to bring five unmanned aerial systems to India, starting with local assembly of the U030 Flexrotor. Paras is aiming at up to 60 percent local content. Airbus India and South Asia president Jurgen Westermeier said unmanned systems are rapidly changing land and maritime operations. Paras Defence director Amit Mahajan called the deal a major step for India's aerospace manufacturing.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>Awais Ahmed said India and other countries want mixed fleets: optical, radar, hyperspectral, thermal, communication, and positioning.</li>
-        <li>He said the Indian government will procure hundreds of satellites across ministries and states over three to five years.</li>
-        <li>He cited Assam's reported interest in disaster-preparation satellites.</li>
-        <li>Pixxel is investing in GigaPixxel because it expects the manufacturing demand.</li>
+        <li>Airbus Helicopters will work with Paras Defence to bring five unmanned systems to India.</li>
+        <li>The first step is local assembly of the U030 Flexrotor, with a localisation target of up to 60 percent.</li>
+        <li>Jurgen Westermeier and Amit Mahajan both tied the deal to manufacturing in India.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Google's Andhra plan adds rack assembly, a logistics hub, and power lines inside the existing $15 billion</title>
-      <link>https://www.youtube.com/watch?v=KPNcZyHcJs0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=KPNcZyHcJs0</guid>
-      <pubDate>Thu, 03 Dec 2026 04:21:48 +0000</pubDate>
+      <title>Tech Mahindra plans Gemini Enterprise for 50,000 employees and has not said how many are on it</title>
+      <link>https://www.youtube.com/watch?v=fOE2oqtO1tY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=fOE2oqtO1tY</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:27 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>KPNcZyHcJs0</news:videoId>
-      <news:publishedIst>2026-12-03T09:51:48+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/KPNcZyHcJs0/hqdefault.jpg"/>
+      <news:videoId>fOE2oqtO1tY</news:videoId>
+      <news:publishedIst>2026-12-04T17:30:27+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/fOE2oqtO1tY/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Google and the Andhra Pradesh government on 1 December announced work on hardware integration, logistics, energy, and AI adoption. IT minister Nara Lokesh tied it to Google's $15 billion commitment for 2026 to 2030, first announced last October. Visakhapatnam construction began with a groundbreaking in April. A new light-manufacturing plant would assemble rack-scale systems from accelerators, cooling, and networking, close to where they will be used. This is assembly, not chip fabrication in Visakhapatnam.</p>
-        <p>A partner identified as EOBox Industries Asset 4 is developing a logistics hub, called Karnan, on more than 91 acres, with the state and the Andhra Pradesh Industrial Infrastructure Corporation. Google committed to fund transmission for its AI hub, add clean energy, and pay for a three-year programme with the Eastern Power Distribution Company of Andhra Pradesh and a Visakhapatnam energy-transition centre. The programme covers batteries, a more flexible grid, more solar, training, rooftop solar, and solar irrigation. No commissioning date, hiring figure, or energy saving was given. With the state's small-business department, Google is also planning Telugu conversational tools for small firms. A DeepMind curriculum would reach colleges, including smaller campuses, and teachers would be trained on Workspace, Chrome, and Gemini. Staff at King George Hospital in Visakhapatnam would get a course on administration and discharge communication, not on autonomous care.</p>
-        <p>A Hyderabad institution, referred to as KH Hyderabad, signed an agreement with HCL Group AI Labs for what it calls an agentic-AI campus, inaugurated by a person identified as Deepak Saravan. No intake target was given. India was put at nearly 1.8 gigawatts of data-centre capacity in operation, 3.9 gigawatts planned, and about $70 billion of projects, with a Union Budget tax holiday through 2047. Karnataka's 2026–2031 policy was described as more than 1,300 crore rupees toward 1 gigawatt. A reporter, Disha Chataji, said yearly water use rose from 10 billion litres to 150 billion.</p>
-        <p>At GTC in Washington on 1 December, Nvidia showed Kyber Galaxy with SpaceX, adapting a Vera Rubin system of 72 GPUs and 36 CPUs to about a third the size of the ground version, for computing in orbit. On 25 November the US Federal Communications Commission authorised up to one million SpaceX orbital data-centre satellites, with conditions. That is not a count of hardware already built. Nvidia's target is 2027, with full deployment required by November 2040. AIM also said the chief executive, referred to as Jensen Wang, is facing US investigations over Chinese GPU transfers. Google DeepMind's CellGemma, announced the same day on a 4-billion-parameter Gemma 4 model, predicts how gene activity changes when cells meet a drug. A University of Pennsylvania team used it to screen candidates, including 15,000 drugs, and in lab-grown cells a pretreatment helped engineered immune cells kill thyroid-cancer cells that had resisted them. That was not a patient trial, and Google limits the model to research.</p>
-        <p><strong>Key points</strong></p>
+        <p>On 3 December, Tech Mahindra and Google Cloud announced plans to roll out Gemini Enterprise to 50,000 Tech Mahindra employees, across engineering, corporate teams, and operations. AIM says 50,000 is the planned reach. The partners have not said how many people are already using it. Tech Mahindra calls the effort Client Zero: people who advise customers on agents should first run agents inside their own company. Chief executive and managing director Mohit Joshi named three priorities: helping staff find information, speeding up software engineering, and simplifying daily operations. AIM says he wants agents on the IT help desk, on employee self-service, and on order-to-cash before the same approach is sold to customers.</p>
+        <p>Order-to-cash, as AIM describes it, runs from a customer order to the company recording the payment. In AIM's example an overdue invoice becomes a dispute. Someone has to find the invoice, check the original order, see who approved a change, and hand the dispute to a person allowed to settle it. Tech Mahindra's teams, AIM says, still have to decide which of those steps an agent can take. Training started before the announcement. On 6 October Tech Mahindra described a workshop called Build with Gemini, where employees learned to create agents, secure them, and set rules. By the December announcement the partners said the training had awarded more than 12,500 skill badges. They have not published a count of agents in daily use.</p>
+        <p>Tech Mahindra says it already works with customers on tools for field staff, order management, and checking whether a service is performing. Two Google Cloud experience centres will support the new work. Pune focuses on telecoms. Hyderabad will focus on retail. Customers are to test industry-specific uses there. AIM says a help-desk result worth publishing would be how many requests are solved on the first attempt, and a finance result would be how long a disputed invoice takes to clear. Neither number has been published.</p>
+                <p><strong>Key points</strong></p>
         <ul>
-        <li>On 1 December Google and Andhra Pradesh added hardware assembly, logistics, energy, and AI-adoption work inside a $15 billion commitment for 2026 to 2030. Nara Lokesh tied the announcements to that existing plan.</li>
-        <li>The Visakhapatnam plant assembles rack-scale systems. It is not a chip plant. A partner called EOBox Industries Asset 4 is on a logistics hub of more than 91 acres.</li>
-        <li>Google will fund transmission and a three-year energy programme, plus Telugu tools for small firms and training for teachers and for King George Hospital staff. No opening date or hiring number was given.</li>
-        <li>India's operating data-centre capacity was put near 1.8 gigawatts, with 3.9 gigawatts planned. Disha Chataji said annual water use rose from 10 billion litres to 150 billion.</li>
-        <li>Kyber Galaxy, shown with SpaceX on 1 December, adapts 72 Rubin GPUs and 36 Vera CPUs for orbit. An FCC authorisation of up to one million satellites is not a count of satellites built. AIM said the chief executive, referred to as Jensen Wang, faces US investigations over Chinese GPU transfers.</li>
-        <li>CellGemma, a 4-billion-parameter model, was used at the University of Pennsylvania to pick drugs that, in lab-grown cells, helped engineered immune cells kill resistant thyroid-cancer cells. That was not a patient trial.</li>
+        <li>Tech Mahindra and Google Cloud plan Gemini Enterprise for 50,000 employees. They have not said how many are using it.</li>
+        <li>Mohit Joshi's Client Zero approach puts agents on the help desk, employee self-service, and order-to-cash before the same playbook is sold.</li>
+        <li>A Build with Gemini workshop outlined on 6 October had produced more than 12,500 skill badges by the announcement. A count of agents in daily use was not given.</li>
+        <li>Experience centres in Pune and Hyderabad will focus on telecoms and retail. No result was published for first-contact resolution or for how fast a disputed invoice clears.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Anthropic's India lab is expected in early 2027 and will apply Claude, not train new models</title>
+      <link>https://www.youtube.com/watch?v=GZQ5gXrvOWs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GZQ5gXrvOWs</guid>
+      <pubDate>Fri, 04 Dec 2026 11:45:25 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>GZQ5gXrvOWs</news:videoId>
+      <news:publishedIst>2026-12-04T17:15:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GZQ5gXrvOWs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Anthropic is setting up a small applied AI lab in India. AIM says India managing director Irina Ghose announced it on LinkedIn on 3 December, at the same time as a visit to Bengaluru and New Delhi by chief global affairs officer Mariano Florentino Cuellar. The description names her Irina Ghose. The spoken account renders the name as Ririna Ghosh. The lab is expected to be working in early 2027. Ghose wrote that engineers in India will work with central and state agencies, national institutions, and non-profits, applying existing Claude models to problems those partners choose. She named easier access to citizen services, stronger cyber defences, and local-language support for health workers, farmers, and teachers. AIM says the lab is not for training new foundation models.</p>
+        <p>AIM says this extends a year of India moves and is meant to scale public-interest work already underway. Anthropic opened a Bengaluru office in February, later brought on a startups and growth lead named Sangeeta Wavi, and is rolling out inference inside India for Claude Opus 5, Sonnet 5, and Haiku 4.5 via Amazon. A global TCS partnership is bringing Claude to 50,000 employees across 56 countries. Collaborations AIM says the lab will scale include digital services with the National e-Governance Division, defensive cybersecurity with CERT-In, and tools with Adalat AI, the EkStep Foundation, Digital Green, Pratham, and Central Square. India is already Claude's second-largest market, AIM says, and nearly half of the use is in software development and mathematical tasks.</p>
+        <p>AIM says the lab will run models trained in the United States, that it is not a frontier-research centre, and that Anthropic has given no investment, no headcount, and no exact scale. AIM places the announcement about two weeks after Anthropic's Nasdaq listing, and says the commercial India business remains enterprise deals such as the TCS partnership. Whether the lab becomes public AI at the scale of the country, or a diplomatic presence while the research stays elsewhere, is AIM's question, not a fact the announcement settled.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>Irina Ghose announced the lab on 3 December. The spoken account pronounces the name differently. It is expected to operate in early 2027.</li>
+        <li>Engineers will apply existing Claude models with government, national institutions, and non-profits. AIM says they will not train new foundation models there.</li>
+        <li>The stated work is citizen services, cyber defence, and local-language support for health workers, farmers, and teachers.</li>
+        <li>Anthropic has not disclosed investment, headcount, or scale. India is already Claude's second-largest market.</li>
+        <li>A TCS deal covers 50,000 employees in 56 countries. In-country inference for Opus 5, Sonnet 5, and Haiku 4.5 is via Amazon.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Airbus and Paras Defence sign a three-year pact for five drones, and no government order is locked in</title>
+      <link>https://www.youtube.com/watch?v=3f3Wb96gJF0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=3f3Wb96gJF0</guid>
+      <pubDate>Fri, 04 Dec 2026 11:30:14 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>3f3Wb96gJF0</news:videoId>
+      <news:publishedIst>2026-12-04T17:00:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/3f3Wb96gJF0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM reported that Airbus Helicopters has signed a 36-month exclusive cooperation agreement with Navi Mumbai-based Paras Defence and Space Technologies. AIM said the agreement was announced on 3 December. It is meant to bring five unmanned systems from the Airbus Helicopters portfolio to India, starting with local assembly rather than a delivery of finished aircraft. AIM named them as the U030 Flexrotor, a system it called Kappa X, Aliaca, the VSR 700, and a system it called the U 14. Two of those names are given as AIM rendered them. Paras Defence is to be prime contractor for upcoming tenders from the Ministry of Defence and the Ministry of Home Affairs. AIM said the pact is aligned with Atmanirbhar Bharat and centres on technology transfer and local manufacturing.</p>
+        <p>The first phase is local assembly of the U030 Flexrotor, which AIM described as a 25 kilogram Group 2 tactical drone that takes off and lands vertically, for intelligence and surveillance. AIM said it is meant to stay airborne for more than 12 to 14 hours with electro-optical and infrared sensors. Paras aims to take local content as high as 60 percent by adding Indian technologies. AIM said Paras will also put a demonstration aircraft in India so defence customers can try it. Airbus India and South Asia president Jurgen Westermeier said unmanned systems are rapidly changing land and maritime operations. Paras director Amit Mahajan called the deal a major step for India's aerospace manufacturing.</p>
+        <p>AIM said Airbus's European portfolio is already proven in service and that Paras brings optics and electronics made in India. It also said the arrangement is a three-year industrial partnership to chase tenders. A government order is not locked in, and the engineering work is still ahead. AIM left open whether deals of this kind build India's own drone-making capacity or leave the airframes foreign while Indian startups compete for the same tenders.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>Airbus Helicopters and Paras Defence signed a 36-month exclusive agreement, announced on 3 December, to bring five unmanned systems to India.</li>
+        <li>Paras is to be prime contractor for upcoming defence and home-ministry tenders. No procurement order is locked in.</li>
+        <li>The first step is local assembly of the 25 kilogram U030 Flexrotor, described as able to fly more than 12 to 14 hours. A localisation target of up to 60 percent is an aim, not a completed share.</li>
+        <li>AIM's names for two of the five systems, Kappa X and the U 14, are the renderings in its account.</li>
+        <li>A Flexrotor demonstration unit is to be placed in India. Jurgen Westermeier and Amit Mahajan both framed the deal as manufacturing, not a finished delivery.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>CATCH 2.0 offers cancer-AI grants of ₹50 lakh, and up to ₹1 crore if a pilot succeeds</title>
+      <link>https://www.youtube.com/watch?v=0gx2TKDlMMc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0gx2TKDlMMc</guid>
+      <pubDate>Fri, 04 Dec 2026 03:42:16 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>0gx2TKDlMMc</news:videoId>
+      <news:publishedIst>2026-12-04T09:12:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/0gx2TKDlMMc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 1 December, at the National Cancer Grid's meeting at Tata Memorial Hospital in Mumbai, the IndiaAI Mission, the National Cancer Grid, and the grid's digital oncology centre launched CATCH 2.0. It invites startups, small and mid-sized firms, companies, and research institutions to build and deploy AI across cancer care. Up to 10 teams can receive ₹50 lakh each, paid by IndiaAI and the National Cancer Grid in two tranches of ₹25 lakh. Up to seven teams that succeed can receive ₹1 crore for a wider national deployment. AIM said the first edition, launched in August of the previous year, drew 299 applications and 10 winners, chosen at the IndiaAI Impact Summit in February 2026, and that those tools are now in clinical validation in grid hospitals. CATCH 2.0 asks for tools at technology readiness level 5 or above. One track covers risk, diagnostic navigation, clinical decision support, and matching patients to trials. The other targets head and neck, ovarian, and prostate cancers. AIM said the Indian Council of Medical Research is providing evaluation and scientific oversight. The launch did not name selected teams, and it did not show that any tool had already changed a patient's care.</p>
+        <p>On 2 December, Deloitte India and Bengaluru Airport City Limited signed an agreement to help companies set up or expand global capability centres near the airport. The airport company, a subsidiary of Bangalore International Airport Limited, is planning a business park of 28 million square feet, with a first park of 2 million square feet. Deloitte is to advise on which work to bring to India and how to hire and run the centres. The sectors named were aerospace, defence, aviation, IT services, healthcare, pharmaceuticals, and banking. An advisory firm AIM cited found that capability centres leased 5.36 million square feet in Bengaluru in the first half of 2026, the most of any Indian city it tracked. The airport-city park broke ground in October 2024. In June 2025 the Karnataka government, ANSR, and another partner announced a District 1 innovation hub inside the airport city. The Deloitte announcement gave no investment figure, no target number of centres, and no opening date. The same day, Accenture and Jio Platforms each committed $240 million, $480 million in all, to a new company that will build software for telecoms, retail, and energy. They participate equally. A former Accenture offerings chief is to be chief executive. Julie Sweet said products would earn autonomy in stages, with people still responsible. The venture has no name, no revenue forecast, and no named outside customer. AIM also said that on 1 December Persistent Systems announced a forward-deployed engineering programme tied to Microsoft Foundry.</p>
+        <p>Coforge, on 2 December, opened an Agent Development Lifecycle platform inside its Nuuron suite. AIM described seven stages, from intake to live operation, each with an owner and a gate. Agents are supposed to start in an advisory mode and act on their own only after performance is shown. Coforge's chief AI and commercial officer said trust is engineered, not assumed. No customer, price, or measured saving was named. At GTC in Washington on 1 December, Nvidia announced Nemotron 4, an open-weight family for coding, planning, and knowledge work. Nemotron 4 Super is expected in early 2027, with Ultra and Lightning variants after it. Nvidia's Ian Buck said Vera Rubin shipments now exceed 1,000 racks a month. Nvidia claimed up to five times the throughput on coding, mathematics, and multilingual tests. AIM said throughput is not, by itself, better answers, and that the comparison detail for a universal fivefold gain was not there. An 8-billion-parameter model, Nemotron 3.5 Decision, was scheduled for 15 December. Foxconn is to build Nvidia's modular data-centre containers in Houston. Nvidia said a prepared site can be deployed in as little as 14 days, which AIM said assumes power, cooling, and network connections already exist.</p>
+        <p>Among companies AIM said stopped or pulled products in 2026 was Yep, a service for comparing model answers. It had raised $33 million and drawn more than 1.3 million users, and it wound down at the end of March, with access until 15 April. Two Indian fashion-imaging startups were described as closed. AIM did not settle their names. One had tried six pivots. A Flipkart-backed Bengaluru company shut after about five years, with more than six months of a major client's work unpaid. A Surat company called Rocket New, which had raised $25.2 million and turns prompts into applications, set a closure date of 31 December, citing runway and the health of chief executive Vishal Virani. Character.AI's parent filed for Chapter 11 on 12 October. Disney proposed a $20 million non-exclusive technology licence. As of 2 December, AIM said, there was no winning bidder and no final sale order. Separately, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed faster adoption of NIST post-quantum standards, with no shared deadline for customers. Three US agencies said frontier-model developers had privately reported findings about some cryptographic systems already in use, did not name the systems, and saw no immediate widespread threat. The NSA's warning is that encrypted data is already being collected to be read later. NIST finalised its first three post-quantum standards in August 2024. Federal targets AIM cited are 2030 for key establishment, 2031 for signatures, and a broader migration by 2035.</p>
+        <p>On 2 December, Xbox chief executive Asha Sharma and Xbox's chief technology officer set out 12 changes for developers, with more promised from early 2027. Upfront concept approval is being removed, and review times for most titles cut from as long as 14 days to one day. A retail console can be used to build and test. An October 2026 kit adds AMD FSR 4.1.2. Microsoft's tests of an experimental shader compiler showed compiles four to five times faster and runtime gains of 2 to 16 percent, depending on the game. Studios can run private playtests with up to 10,000 players, and from 4 December can hand out single-use review codes. AIM set this against a year of studio layoffs and supply limits, and said Project Helix, a next console with AMD, is reportedly aimed at a holiday 2028 launch. The tools do not, AIM said, fix supply, and older games need a patch.</p>
+        <p>Rajat Arya, introduced as chief executive of Dispatch Network, said the company tries to raise what one rider earns in an hour rather than how many deliveries a fleet finishes in a day. A trip out to a dark store and back, he said, is a straight 50 percent empty mile. He told the interviewer the Pune delivery count is two lakh, against a figure of one lakh the interviewer had seen. He put monthly attrition in the industry at about 75 to 80 percent. The company is in Pune, with pilots in Mumbai, and took a 2026 pre-seed from Antler India. No amount was stated in this account. At Celosphere, Kerry Brown of Celonis told AIM journalist Mohit Pande, as the name was given, that data sovereignty is about control of data. She used IKEA as a public example and put the resulting business growth at about 25 or 30 percent, adding that she was not certain of the figure. Koshik Mitra said Celonis has more than 260 capability-centre customers in India and is hiring applied AI engineers in Bengaluru. The context layer, he said, can stay on a customer's own infrastructure.</p>
+                <p><strong>Key points</strong></p>
+        <ul>
+        <li>CATCH 2.0, launched on 1 December at Tata Memorial Hospital, offers up to 10 pilot grants of ₹50 lakh and up to seven follow-on grants of ₹1 crore. No winning team was named.</li>
+        <li>The first edition drew 299 applications and 10 winners, now in clinical validation. CATCH 2.0 requires technology readiness level 5 or above.</li>
+        <li>Deloitte India and Bengaluru Airport City will help multinationals open capability centres beside the airport. No investment figure or opening date was given. Centres leased 5.36 million square feet in Bengaluru in the first half of 2026, AIM said, citing an advisory firm.</li>
+        <li>Accenture and Jio Platforms are each putting $240 million into an unnamed company for telecom, retail, and energy software. Julie Sweet said autonomy has to be earned in stages. No outside customer was named.</li>
+        <li>Nvidia announced Nemotron 4 on 1 December. Super is expected in early 2027. Vera Rubin shipments were put above 1,000 racks a month. A fivefold figure AIM cited is throughput, not a claim of better answers.</li>
+        <li>Yep wound down after raising $33 million. Character.AI's parent is in Chapter 11, and Disney's $20 million proposal was not a completed sale as of 2 December. A Surat company called Rocket New, led by Vishal Virani, set closure for 31 December.</li>
+        <li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed NIST post-quantum standards without a shared customer deadline. NIST's first three standards were finalised in August 2024.</li>
+        <li>Xbox is cutting most reviews from as long as 14 days to one day, and a retail console can be used as a developer kit. A government order for the next console was not announced. Project Helix is reportedly aimed at holiday 2028.</li>
+        <li>Rajat Arya of Dispatch Network said a dark-store round trip is a 50 percent empty mile, and that Pune deliveries are two lakh, not the one lakh figure he was shown.</li>
+        <li>Kerry Brown put an IKEA gain at roughly 25 or 30 percent and said she was not certain. Koshik Mitra said Celonis has more than 260 capability-centre customers in India.</li>
         </ul>
       ]]></description>
     </item>
