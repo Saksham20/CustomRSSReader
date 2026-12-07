@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Monday 7 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-07.xml</link>
+    <description>News for Monday 7 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 07 Dec 2026 01:33:04 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-07">
+      <news:scannedAt>2026-12-07T01:33:04.928206+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-07T07:03:04+05:30</news:scannedAtIst>
+      <news:longFormCount>0</news:longFormCount>
+      <news:shortCount>0</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Monday 7 December 2026, retrieved at 07:03:04 IST.</news:method>
+      <news:briefing>
+Monday 7 December 2026, retrieved at 07:03:04 IST.
+
+The morning's through-line: AIM Network published no new stories in the 24 hours ending at this retrieval.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
