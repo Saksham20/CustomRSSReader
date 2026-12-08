@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 8 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-08.xml</link>
+    <description>News for Tuesday 8 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 08 Dec 2026 01:36:01 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-08">
+      <news:scannedAt>2026-12-08T01:36:01.319238+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-08T07:06:01+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="2XJlrVyFBK0" published="2026-12-07T15:00:10Z">Deloitte and Bengaluru Airport City sign for a GCC district, with no investment or timeline yet</news:latestLongForm>
+      <news:method>Tuesday 8 December 2026, retrieved at 07:06:01 IST.</news:method>
+      <news:briefing>
+Tuesday 8 December 2026, retrieved at 07:06:01 IST. Deloitte India and Bengaluru Airport City have signed for a district of global capability centres beside Kempegowda International Airport. The park is planned at 28 million square feet, with a first phase of 2 million square feet. The written account calls the deal a memorandum of understanding. The spoken account calls it an agreement, and says Deloitte will advise companies while the airport side builds the offices. Neither account gives an investment figure, a timeline, or a target number of centres.
+
+The morning's through-line: Bengaluru is answering Hyderabad's pace on capability centres with an airport district that is still only a signed deal, while TCS's talks for a Bosch centre are still preliminary, banks own their AI outcomes from 1 April 2027, Samsung says it has land for 11 US chip factories after more than 100 billion dollars already invested, and a Delaware suit accuses Larry Ellison of hyping Oracle's data centres.
+
+Infosys founder N. R. Narayana Murthy says mass fresher hiring, as the industry knew it for three decades, is unlikely to return quickly. The lecture account and the shorter account both put IT's share of fresher hiring at 24 percent in 2026, down from 32 percent. The lecture account, and the shorter spoken account, date the 32 percent to 2025. The shorter written account says the fall was to 24 percent in 2026 and does not name 2025. He wants redeployment and paid apprenticeships rather than a closed campus gate. The lecture account says he pointed to capability centres hiring about 5.1 lakh people in 2026, and that TCS started the year with 25,000 fresher offers, its lowest since fiscal 2020. On Front Page, AIM's count is that those centres added nearly 200,000 staff in FY26 against about 110,000 at IT firms. Bosch is reportedly in talks to hand over 3,000 engineers, and the journalist said the TCS talks are still preliminary. The Wipro deal is not one figure: the written account says 375 million dollars for Mindsprint, and the spoken account says a 1 billion dollar, eight-year Mindtree contract tied to Olam.
+
+The Reserve Bank's final model-risk guidance, issued on 3 December and effective 1 April 2027, says a regulated firm owns the outcome of every AI model it uses, including a vendor's black box. Agentic systems need a kill switch, a sandbox, and a human who can take over. TRAI has proposed a 20-year wholesale satellite licence so operators can lease capacity and cannot sell to retail customers, plus a direct-to-device framework. Starlink has cleared Indian security checks and is still waiting on spectrum. The spoken account dates that announcement to 4 December and does not give the year. Villages without 4G fell from 45,180 to 11,372.
+
+Samsung Austin Semiconductor's Michael Jones said the company has sites for 11 US fabs and has already invested more than 100 billion dollars in the United States. The written account places that at NVIDIA GTC in Washington in 2026 and splits the sites as nine in Taylor and two in Austin, matching a 2022 Texas plan of up to 192.1 billion dollars over 20 years. The spoken account calls the event Nvidia's GDC. A foundry executive said two-nanometre capacity is not keeping up with AI demand. The name was unclear, heard as Kang Siyok Che in one account and Kang Seok-Chee in the other. A 2 billion dollar shareholder suit unsealed on 4 December in Delaware accuses Larry Ellison and other Oracle executives of hyping the AI data-centre build. Former chief executive Safra Catz's sales of about 1.8 billion dollars sit at the centre. None of it has been tested in court. Oracle shares fell more than 9 percent and closed below 100 dollars for the first time since May 2023.
+
+Pixxel's 250,000-square-foot plant near the Bengaluru airport is due in 2027 and is aimed at 100 spacecraft under assembly at once. The spoken account says that is factory capacity, and that orders will decide how much of it is used. GalaxEye has signed Bellatrix Aerospace for thrusters for 30 satellites. SiPearl and Axelera AI have unveiled what they call Europe's first sovereign AI server. Its Rhea1 processor is still made by TSMC in Taiwan. Huawei shipped 572,000 AI accelerators for Chinese data centres in the first half of 2026, a 28 percent IDC share against Nvidia at 34 percent, and DeepSeek's V4.1 Flash model served live traffic on Huawei Ascend chips at about 138 tokens a second. IndiaMART's chief information officer says one automatic ticket resolution fell from 20 dollars to 20 rupees, and that a hand-off to a person should follow how complicated the conversation is, not how large the order is. Smallest AI's Sudarshan Kamath says a model under 30 billion parameters can do what a 300 billion parameter model can do, and that India falls behind if access to frontier models stops. He said the company is headquartered in the United States. The written account calls it an Indian startup.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
