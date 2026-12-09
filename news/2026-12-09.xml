@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Wednesday 9 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-09.xml</link>
+    <description>News for Wednesday 9 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 01:35:37 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-09">
+      <news:scannedAt>2026-12-09T01:35:37.366459+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-09T07:05:37+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>9</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="8Ss4874UWgQ" published="2026-12-08T13:30:30Z">India can see a path to its own AI chips, and a full catch-up is put at 20 to 25 years</news:latestLongForm>
+      <news:method>Wednesday 9 December 2026, retrieved at 07:05:37 IST.</news:method>
+      <news:briefing>
+Wednesday 9 December 2026, retrieved at 07:05:37 IST. India's IT minister says the country can now see a path to its own AI chips, and that truly catching up could take 20 to 25 years. The written account spells him Ashwini Vaishnaw. The spoken account spells him Ashwini Vaishnav. One report puts an indigenous GPU nearer two years. The written account attributes that target to MeitY secretary S. Krishnan. The spoken account attributes it to unnamed ministry officials. Semicon 2.0 was approved in July. The written account values it at 1,27,500 crore rupees. Tata's Dholera plant is aimed at 28 nanometres, with a first fab scheduled for 2028, while leading AI chips are made at about 3 to 4 nanometres in Taiwan. Nvidia is given about 80 percent of AI data-centre chips by one industry estimate.
+
+The Gates Foundation has backed Bengaluru's Algorithmic Biologics with 499,651 dollars for a tuberculosis test that checks resistance to 15 antibiotics in two PCR reactions. Founder Manoj Gopalkrishnan says it could run on PCR machines already in India and cost about 10 to 15 dollars, against whole-genome sequencing of up to 150 dollars. The host later put the grant at about 4.75 crore rupees. Of people who developed drug-resistant TB in 2025, the spoken account says only 42 percent were treated, and gives the count as 370,000. The written account gives the 42 percent without that count or year.
+
+On 7 December, Nvidia, Microsoft, OpenAI and Notion launched Interoperable Context so agents from different companies can share context. Anthropic and Google are not on the letter. Satya Nadella says the urgent question is how much intelligence a task is worth, not how much a model can bring to it. The NSA has reportedly proposed security clearances, limits on what commercial users can probe, and a first look at significant cryptography findings, after OpenAI and Anthropic said unreleased models had found weaknesses in internet cryptography. Both labs aim to move to post-quantum cryptography in the first half of 2027.
+
+Jeet Adani says the Adani Group will invest about 1 lakh crore rupees in Telangana data centres over five years, taking capacity to 1.5 gigawatts on renewable power. The announcement did not say how much of that is AI training, or when it is commissioned. Nikhil Kamath says he spent a year and a half trying to assemble 1,000 to 2,000 acres near the Goa-Maharashtra border for a startup city, and then gave up. IG Defence has flight-tested its KAL loitering munition, claimed at 1,000 kilometres with navigation that works when GPS is jammed, and has signed with Oman. Hyderabad's Visarj, heard as Visarge in one account and Prasarge in another, immerses servers in a dielectric fluid. The written account says the company claims up to 90 percent less data-hall floor space.
+
+Narayana Murthy says that when AI takes a task, the first duty is to move the employee to higher-value work. A reporter on that account put fresher hiring at 32 percent in 2024 and 25 percent now. A separate account of his 4 December lecture puts IT's share of fresher hiring at 24 percent in 2026, down from 32 percent in 2025. Skyroot's launch from Sriharikota on 18 July, the year unstated, placed two satellites in orbit. India's space economy is about 9 billion dollars, against a target of 44 billion dollars by 2033. The same day's longer broadcast also carries the 2 billion dollar Oracle shareholder suit, the Reserve Bank's model-risk rules effective 1 April 2027, Samsung's claim of sites for 11 US chip factories, and Huawei's 572,000 AI accelerators in China in the first half of 2026.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

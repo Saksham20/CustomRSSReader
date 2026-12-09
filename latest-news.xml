@@ -10,422 +10,528 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 8 December 2026 edition, retrieved at 07:06 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <description>News of relevance. The 9 December 2026 edition, retrieved at 07:05 IST, covers AIM Network uploads from the last 24 hours.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:36:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:35:37 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-08">
-      <news:scannedAt>2026-12-08T01:36:01.319238+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-08T07:06:01+05:30</news:scannedAtIst>
+    <news:edition date="2026-12-09">
+      <news:scannedAt>2026-12-09T01:35:37.366459+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-09T07:05:37+05:30</news:scannedAtIst>
       <news:longFormCount>12</news:longFormCount>
-      <news:shortCount>5</news:shortCount>
+      <news:shortCount>9</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="2XJlrVyFBK0" published="2026-12-07T15:00:10Z">Deloitte and Bengaluru Airport City sign for a GCC district, with no investment or timeline yet</news:latestLongForm>
-      <news:method>Tuesday 8 December 2026, retrieved at 07:06:01 IST.</news:method>
+      <news:latestLongForm videoId="8Ss4874UWgQ" published="2026-12-08T13:30:30Z">India can see a path to its own AI chips, and a full catch-up is put at 20 to 25 years</news:latestLongForm>
+      <news:method>Wednesday 9 December 2026, retrieved at 07:05:37 IST.</news:method>
       <news:briefing>
-Tuesday 8 December 2026, retrieved at 07:06:01 IST. Deloitte India and Bengaluru Airport City have signed for a district of global capability centres beside Kempegowda International Airport. The park is planned at 28 million square feet, with a first phase of 2 million square feet. The written account calls the deal a memorandum of understanding. The spoken account calls it an agreement, and says Deloitte will advise companies while the airport side builds the offices. Neither account gives an investment figure, a timeline, or a target number of centres.
+Wednesday 9 December 2026, retrieved at 07:05:37 IST. India's IT minister says the country can now see a path to its own AI chips, and that truly catching up could take 20 to 25 years. The written account spells him Ashwini Vaishnaw. The spoken account spells him Ashwini Vaishnav. One report puts an indigenous GPU nearer two years. The written account attributes that target to MeitY secretary S. Krishnan. The spoken account attributes it to unnamed ministry officials. Semicon 2.0 was approved in July. The written account values it at 1,27,500 crore rupees. Tata's Dholera plant is aimed at 28 nanometres, with a first fab scheduled for 2028, while leading AI chips are made at about 3 to 4 nanometres in Taiwan. Nvidia is given about 80 percent of AI data-centre chips by one industry estimate.
 
-The morning's through-line: Bengaluru is answering Hyderabad's pace on capability centres with an airport district that is still only a signed deal, while TCS's talks for a Bosch centre are still preliminary, banks own their AI outcomes from 1 April 2027, Samsung says it has land for 11 US chip factories after more than 100 billion dollars already invested, and a Delaware suit accuses Larry Ellison of hyping Oracle's data centres.
+The Gates Foundation has backed Bengaluru's Algorithmic Biologics with 499,651 dollars for a tuberculosis test that checks resistance to 15 antibiotics in two PCR reactions. Founder Manoj Gopalkrishnan says it could run on PCR machines already in India and cost about 10 to 15 dollars, against whole-genome sequencing of up to 150 dollars. The host later put the grant at about 4.75 crore rupees. Of people who developed drug-resistant TB in 2025, the spoken account says only 42 percent were treated, and gives the count as 370,000. The written account gives the 42 percent without that count or year.
 
-Infosys founder N. R. Narayana Murthy says mass fresher hiring, as the industry knew it for three decades, is unlikely to return quickly. The lecture account and the shorter account both put IT's share of fresher hiring at 24 percent in 2026, down from 32 percent. The lecture account, and the shorter spoken account, date the 32 percent to 2025. The shorter written account says the fall was to 24 percent in 2026 and does not name 2025. He wants redeployment and paid apprenticeships rather than a closed campus gate. The lecture account says he pointed to capability centres hiring about 5.1 lakh people in 2026, and that TCS started the year with 25,000 fresher offers, its lowest since fiscal 2020. On Front Page, AIM's count is that those centres added nearly 200,000 staff in FY26 against about 110,000 at IT firms. Bosch is reportedly in talks to hand over 3,000 engineers, and the journalist said the TCS talks are still preliminary. The Wipro deal is not one figure: the written account says 375 million dollars for Mindsprint, and the spoken account says a 1 billion dollar, eight-year Mindtree contract tied to Olam.
+On 7 December, Nvidia, Microsoft, OpenAI and Notion launched Interoperable Context so agents from different companies can share context. Anthropic and Google are not on the letter. Satya Nadella says the urgent question is how much intelligence a task is worth, not how much a model can bring to it. The NSA has reportedly proposed security clearances, limits on what commercial users can probe, and a first look at significant cryptography findings, after OpenAI and Anthropic said unreleased models had found weaknesses in internet cryptography. Both labs aim to move to post-quantum cryptography in the first half of 2027.
 
-The Reserve Bank's final model-risk guidance, issued on 3 December and effective 1 April 2027, says a regulated firm owns the outcome of every AI model it uses, including a vendor's black box. Agentic systems need a kill switch, a sandbox, and a human who can take over. TRAI has proposed a 20-year wholesale satellite licence so operators can lease capacity and cannot sell to retail customers, plus a direct-to-device framework. Starlink has cleared Indian security checks and is still waiting on spectrum. The spoken account dates that announcement to 4 December and does not give the year. Villages without 4G fell from 45,180 to 11,372.
+Jeet Adani says the Adani Group will invest about 1 lakh crore rupees in Telangana data centres over five years, taking capacity to 1.5 gigawatts on renewable power. The announcement did not say how much of that is AI training, or when it is commissioned. Nikhil Kamath says he spent a year and a half trying to assemble 1,000 to 2,000 acres near the Goa-Maharashtra border for a startup city, and then gave up. IG Defence has flight-tested its KAL loitering munition, claimed at 1,000 kilometres with navigation that works when GPS is jammed, and has signed with Oman. Hyderabad's Visarj, heard as Visarge in one account and Prasarge in another, immerses servers in a dielectric fluid. The written account says the company claims up to 90 percent less data-hall floor space.
 
-Samsung Austin Semiconductor's Michael Jones said the company has sites for 11 US fabs and has already invested more than 100 billion dollars in the United States. The written account places that at NVIDIA GTC in Washington in 2026 and splits the sites as nine in Taylor and two in Austin, matching a 2022 Texas plan of up to 192.1 billion dollars over 20 years. The spoken account calls the event Nvidia's GDC. A foundry executive said two-nanometre capacity is not keeping up with AI demand. The name was unclear, heard as Kang Siyok Che in one account and Kang Seok-Chee in the other. A 2 billion dollar shareholder suit unsealed on 4 December in Delaware accuses Larry Ellison and other Oracle executives of hyping the AI data-centre build. Former chief executive Safra Catz's sales of about 1.8 billion dollars sit at the centre. None of it has been tested in court. Oracle shares fell more than 9 percent and closed below 100 dollars for the first time since May 2023.
-
-Pixxel's 250,000-square-foot plant near the Bengaluru airport is due in 2027 and is aimed at 100 spacecraft under assembly at once. The spoken account says that is factory capacity, and that orders will decide how much of it is used. GalaxEye has signed Bellatrix Aerospace for thrusters for 30 satellites. SiPearl and Axelera AI have unveiled what they call Europe's first sovereign AI server. Its Rhea1 processor is still made by TSMC in Taiwan. Huawei shipped 572,000 AI accelerators for Chinese data centres in the first half of 2026, a 28 percent IDC share against Nvidia at 34 percent, and DeepSeek's V4.1 Flash model served live traffic on Huawei Ascend chips at about 138 tokens a second. IndiaMART's chief information officer says one automatic ticket resolution fell from 20 dollars to 20 rupees, and that a hand-off to a person should follow how complicated the conversation is, not how large the order is. Smallest AI's Sudarshan Kamath says a model under 30 billion parameters can do what a 300 billion parameter model can do, and that India falls behind if access to frontier models stops. He said the company is headquartered in the United States. The written account calls it an Indian startup.
+Narayana Murthy says that when AI takes a task, the first duty is to move the employee to higher-value work. A reporter on that account put fresher hiring at 32 percent in 2024 and 25 percent now. A separate account of his 4 December lecture puts IT's share of fresher hiring at 24 percent in 2026, down from 32 percent in 2025. Skyroot's launch from Sriharikota on 18 July, the year unstated, placed two satellites in orbit. India's space economy is about 9 billion dollars, against a target of 44 billion dollars by 2033. The same day's longer broadcast also carries the 2 billion dollar Oracle shareholder suit, the Reserve Bank's model-risk rules effective 1 April 2027, Samsung's claim of sites for 11 US chip factories, and Huawei's 572,000 AI accelerators in China in the first half of 2026.
       </news:briefing>
     </news:edition>
 
     <item>
-      <title>Deloitte and Bengaluru Airport City sign for a GCC district, with no investment or timeline yet</title>
-      <link>https://www.youtube.com/watch?v=2XJlrVyFBK0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=2XJlrVyFBK0</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:10 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>2XJlrVyFBK0</news:videoId>
-      <news:publishedIst>2026-12-07T20:30:10+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/2XJlrVyFBK0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 2 December 2026, Deloitte India and Bengaluru Airport City signed for a district of global capability centres inside a business park next to Kempegowda International Airport. The written account calls the deal a memorandum of understanding and says Bengaluru Airport City is part of the group that runs the airport. The spoken account calls it an agreement and says Bengaluru Airport City is a company owned by that group. The park is planned at 28 million square feet, with a first phase of 2 million square feet. The spoken account compares that full plan to more than 350 football pitches of floor space, and says this is an agreement rather than a building. Neither account gives an investment figure, a timeline, or a target number of centres. The spoken account adds that Deloitte will advise companies on setting up, the airport side will build the offices, and the target sectors are aerospace and defence, airlines, IT, healthcare and pharma, and banking.</p>
-        <p>A global capability centre, in this account, is a foreign company's own office in India doing work for the parent, rather than a contract with a firm such as TCS or Infosys. The example given is a New York bank running its technology, data and AI teams from Bengaluru. The written account, citing Nasscom and Zinnov, says India has 2,117 such centres employing about 23.6 lakh people. The spoken account, citing NASSCOM and Zinnov, says they employ about 23 lakh people. Its figure for the number of centres is unclear. Both say more than 1,200 centres already do AI work. The written account says these centres are now Bengaluru's biggest office customer and about 65 percent of the city's office demand from July to September 2026, based on industry estimates. The spoken account gives the same 65 percent from industry estimates quoted in the announcement, for July to September, and says that in the first half of this year they leased more office space in Bengaluru than in any other Indian city. That sentence breaks off.</p>
-        <p>The spoken account says the airport pitch is that executives can fly in, with air, metro and road links plus hotels, hospitals and a convention centre, while the airport metro line is still being built. It attributes an unfinished remark to airport company chief executive Rao Munukutla: the next generation of these centres must not merely serve the global economy and must help create something further. Karnataka's policy targets 500 new centres by 2029. The spoken account also says the policy wants three and a half lakh jobs and 50 billion dollars of output. One tally counted 40 new centres in Hyderabad against 30 in Bengaluru from January to August, which the written account dates to 2026. The spoken account says Bengaluru still has more centres and more space overall. Hyderabad's leasing rose 68 percent in the first half of the year. The written account attributes that to Anarock for the first half of 2026. The spoken account calls it the fastest of any big city and does not name Anarock. A spoken tally from last week says technology companies in India cut 18,000 jobs this year, and that these foreign-owned centres are a large share of where new technology jobs are coming from because the company hires directly. The written account cites a FirstMeridian estimate of about 4 lakh fresher jobs by 2030. The spoken account, naming First Meridian, says the firm expects about 4 lakh fresher jobs by 2030, in AI, data, cybersecurity, aviation and finance, and that a district on paper is not jobs yet. The hosts are Siddhanth and Ravi in the written account. The spoken account spells the first name Siddhant.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>On 2 December 2026 Deloitte India and Bengaluru Airport City signed for a GCC district beside Kempegowda International Airport. The written account calls it an MoU. The spoken account calls it an agreement.</li>
-          <li>The park is planned at 28 million square feet, first phase 2 million. No investment, timeline or target number of centres is given. The spoken account says the deal is not a building yet.</li>
-          <li>The written account, citing Nasscom–Zinnov, says India has 2,117 GCCs employing about 23.6 lakh people. The spoken employee figure is about 23 lakh, and its centre count is unclear. Both say more than 1,200 already do AI work.</li>
-          <li>Industry estimates put GCCs at about 65 percent of Bengaluru office demand from July to September 2026. One count gives Hyderabad 40 new centres and Bengaluru 30 from January to August. Hyderabad leasing rose 68 percent in the first half.</li>
-          <li>Karnataka's policy targets 500 new centres by 2029. The spoken account also cites 3.5 lakh jobs and 50 billion dollars of output. A First Meridian estimate puts fresher hiring near 4 lakh jobs by 2030, and says the jobs are not here yet.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>TCS talks for a Bosch centre are still preliminary, and the Wipro deal is described two different ways</title>
-      <link>https://www.youtube.com/watch?v=EJ1z9AqYYS0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=EJ1z9AqYYS0</guid>
-      <pubDate>Mon, 07 Dec 2026 14:30:38 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>EJ1z9AqYYS0</news:videoId>
-      <news:publishedIst>2026-12-07T20:00:38+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/EJ1z9AqYYS0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On AIM's Front Page, host Sudhi Sachdev spoke with senior journalist Mukundan Sivaraj about global companies handing their India capability centres to Indian IT firms. The written account spells the surname Sivaraj. The spoken introduction gave it as Shivaraj. Sachdev said India has more than 2,117 such centres and 2.36 million people in them, and he attributed the 2.36 million figure to a NASSCOM and Zinnov fiscal 2026 report. Both the written account and Sachdev say these centres added nearly 200,000 staff in FY26, against about 110,000 at IT firms.</p>
-        <p>Sachdev said TCS bought Best Buy's Bengaluru centre, about 600 people, for 1 lakh rupees, and that the real price was a five-year contract reported at 2,000 crore rupees. The headline says Bosch could be the fifth such handover this year. The conversation does not name five deals. Sachdev said Bosch is reportedly in talks to hand over 3,000 engineers. Sivaraj said TCS's Bosch talks are still preliminary, so he would not set a March deadline, and a close could take longer. Asked who buys next among TCS, Infosys, HCL Tech and Wipro, he pointed to TCS. The Wipro transaction is described two ways. The written account calls it a 375 million dollar Mindsprint deal. Speaking, Sachdev called it Wipro's acquisition of Mindtree, linked to the Olam group and agriculture, on a 1 billion dollar eight-year contract.</p>
-        <p>Sivaraj said people so far look more likely to move to the IT firm than to be cut, and that proof of these centres actually taking intellectual property is still thin. Lower Indian salaries, he said, still support the cost gap. Leaders at a firm he called Emphasis, a spelling that is unclear, told him productivity was up while end-to-end delivery stayed around 20 percent, short of a doubling predicted at the start of the year. He said AI makes product-owning centres more valuable and hits cost-arbitrage centres first, with quality testing and routine maintenance the first work he would expect to go. Sachdev said estimates of job cuts at these centres this year run from about 4,000 to 30,000. Sivaraj called that range very wide. He expects the overlap with Indian IT to show clearer lines by 2027. Sachdev put TCS's AI-related orders at about 2.6 billion dollars. Sivaraj said the last quarter is 3.1 billion. He said recent reports have clients seeking about 20 percent price cuts, and firms such as TCS walking away from some of those terms. Sachdev said Narayan Murthy expects these centres to take on 5.1 lakh jobs in 2026. He also said mid-level and senior staff were over 77 percent of their hiring in FY26, up from 60 percent in 2023. For a first job, Sivaraj leaned toward an IT firm. Sachdev recalled Michael Cronin of Couchbase putting India's count of these centres near 5,000 by 2035.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>Sudhi Sachdev hosted Mukundan Sivaraj. The spoken introduction rendered the surname as Shivaraj.</li>
-          <li>The written account calls Wipro's deal a 375 million dollar Mindsprint purchase. Sachdev, speaking, described a Wipro purchase of Mindtree tied to Olam, on a 1 billion dollar eight-year contract.</li>
-          <li>Sachdev said TCS bought Best Buy's Bengaluru centre, about 600 people, for 1 lakh rupees, with the real price a five-year contract reported at 2,000 crore rupees.</li>
-          <li>The headline says Bosch could be the fifth handover this year. Sachdev said talks cover 3,000 engineers. Sivaraj said TCS's talks are still preliminary and he would not set a March deadline.</li>
-          <li>Both accounts say capability centres added nearly 200,000 people in FY26 and IT firms about 110,000. Sachdev's range for cuts at those centres this year is about 4,000 to 30,000.</li>
-          <li>Sachdev put TCS AI-related orders at about 2.6 billion dollars. Sivaraj said the last quarter is 3.1 billion. He said clients have been seeking about 20 percent price cuts and that some firms are walking away.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Samsung says it has sites for 11 US chip factories and has already invested more than $100 billion</title>
-      <link>https://www.youtube.com/watch?v=6rKEUoDhOFU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=6rKEUoDhOFU</guid>
-      <pubDate>Mon, 07 Dec 2026 14:22:09 +0000</pubDate>
+      <title>India's AI GPU target is about two years, while catching up is put at 20 to 25 years</title>
+      <link>https://www.youtube.com/watch?v=PLZsvpU0xcg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PLZsvpU0xcg</guid>
+      <pubDate>Tue, 08 Dec 2026 14:30:28 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>6rKEUoDhOFU</news:videoId>
-      <news:publishedIst>2026-12-07T19:52:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/6rKEUoDhOFU/hqdefault.jpg"/>
+      <news:videoId>PLZsvpU0xcg</news:videoId>
+      <news:publishedIst>2026-12-08T20:00:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/PLZsvpU0xcg/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Michael Jones, senior vice president at Samsung Austin Semiconductor, said Samsung has secured sites for 11 semiconductor factories in the United States and has already invested more than 100 billion dollars in the country. He is quoted saying there will definitely be further announcements. The written account places the remarks at NVIDIA GTC in Washington, D.C. in 2026, and says nine sites are in Taylor and two in Austin. The spoken account calls the event Nvidia's GDC in Washington, DC in 2026, and does not give the Taylor and Austin split. The written account asks whether Samsung can catch TSMC. The spoken account does not name TSMC.</p>
-        <p>The spoken account says Samsung cannot build fast enough. On an October third-quarter earnings call, a foundry executive vice president identified as Kang Siyok Che — that spelling is unclear — said advanced-node capacity is not keeping pace with demand for two-nanometre chips for AI and high-performance computing. The account says Samsung is betting that America's AI infrastructure boom will return Texas to a semiconductor powerhouse, and it breaks off while asking whether the 11-factory plan can close the foundry gap.</p>
+        <p>India wants its own AI hardware, and one report puts the target at about two years. The written account calls that goal an AI GPU. The spoken account first says India wants its own AI chip, then says the plan is to take an existing chip design and build a GPU on top of it, on the model of Nvidia. GPUs are described as the chips that train and run AI, and Nvidia holds around 80 percent of that market by one industry estimate. The plan is backed by a chip mission worth 1 lakh 27,500 crore rupees.</p>
+        <p>India's first big chip factory will make chips at 28 nanometres, while the spoken account says top AI chips are made at around three nanometres, so India does not beat Nvidia in two years. The IT minister says truly catching up could take 20 to 25 years. The spoken reason for starting now is that every AI application runs on these chips, and whoever builds them sets the terms.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>Michael Jones of Samsung Austin Semiconductor said Samsung has sites for 11 US semiconductor factories and has already invested more than 100 billion dollars in the United States.</li>
-          <li>The written account says nine sites are in Taylor and two in Austin, and places the remarks at NVIDIA GTC Washington 2026. The spoken account calls the event Nvidia's GDC and does not give the city split.</li>
-          <li>A foundry executive whose name is unclear, heard as Kang Siyok Che, said on an October earnings call that two-nanometre capacity is not keeping up with AI and high-performance computing demand.</li>
+          <li>One report puts India's target for its own AI GPU at about two years. The spoken account first calls the goal an AI chip, then a GPU built on an existing design.</li>
+          <li>Nvidia holds around 80 percent of that market by one industry estimate. The chip mission is given as 1 lakh 27,500 crore rupees.</li>
+          <li>The first big factory is described at 28 nanometres, against top AI chips at around three nanometres. The IT minister says a true catch-up could take 20 to 25 years.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Pixxel's airport plant aims to assemble 100 spacecraft at once, and GalaxEye orders thrusters for 30 satellites</title>
-      <link>https://www.youtube.com/watch?v=7EtCKHd5ER0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=7EtCKHd5ER0</guid>
-      <pubDate>Mon, 07 Dec 2026 14:20:47 +0000</pubDate>
+      <title>India can see a path to its own AI chips, and a full catch-up is put at 20 to 25 years</title>
+      <link>https://www.youtube.com/watch?v=8Ss4874UWgQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8Ss4874UWgQ</guid>
+      <pubDate>Tue, 08 Dec 2026 13:30:30 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>8Ss4874UWgQ</news:videoId>
+      <news:publishedIst>2026-12-08T19:00:30+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/8Ss4874UWgQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>At an event the day before, India's IT minister said the country can now see the road to building its own AI chips, and that truly catching up could take 20 to 25 years. The written account spells his name Ashwini Vaishnaw and places the remarks under Semicon 2.0. The spoken account spells the name Ashwini Vaishnav, describes the chips as the kind that power ChatGPT, and says the 20-to-25-year remark came in the same breath.</p>
+        <p>The Union Cabinet approved Semicon 2.0 in July. The written account dates that approval to July 2026 and values the mission at 1,27,500 crore rupees. The spoken account says the Cabinet was chaired by Prime Minister Modi and gives the figure as 1,27,500 rupees, without saying crore. Both say their own calculation comes to roughly 880 rupees for every Indian, for chip design, factories, packaging, research and skills. On timing, the written account says one report quoting MeitY secretary S. Krishnan sets a target of about two years for an indigenous GPU, and that the minister's own earlier estimate was three to five years. The spoken account says one report quotes the IT ministry's top officials on a target of about two, says the minister himself has said three to, and later frames it as two years to a first chip and 25 years to truly catch up. It does not name S. Krishnan.</p>
+        <p>The spoken account says India would not start from zero. It would take an existing open-source or licensed design and build a GPU on it. One report, in that account, sets the first goal as a GPU that runs AI rather than one that trains the biggest models. India last year unveiled Vikram, described as its first fully indigenous processor, a 32-bit chip on a 180-nanometre process from ISRO's lab in Mohali, built for rockets. The written account cites Vikram's 180-nanometre process. Tata's plant at Dholera is called India's first big chip factory. The spoken account says it is set to make chips at 28 nanometres and above, with the first fab scheduled to start in 2028. The written account says the planned process is 28 nanometres and that the first fab is scheduled to be commissioned in 2028. Both say today's best AI chips are made at about 3 to 4 nanometres in Taiwan.</p>
+        <p>Both say one industry estimate gives Nvidia around 80 percent of the market for AI data-centre chips. The spoken account adds that Jensen Huang runs Nvidia, that Nvidia designs the chips, and that TSMC in Taiwan builds them. Both say 105 startups are designing chips under the mission. The spoken account says the India AI mission has pooled over 45,000 GPUs and rents them to startups for about 65 rupees an hour, and that those chips are designed abroad. The written account says over 45,000 GPUs were pooled under the IndiaAI Mission as of June 2026, at about 65 rupees per GPU-hour. The spoken account says that if India cannot build the chips it must buy them at the seller's price and on the seller's terms, that the United States already restricts which countries can get its most advanced AI chips, and that the minister treats matching frontier models from OpenAI or Anthropic as a goal for the future.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The IT minister, Ashwini Vaishnaw in the written account and Ashwini Vaishnav in the spoken account, said India can see the road to its own AI chips and that a true catch-up could take 20 to 25 years.</li>
+          <li>Semicon 2.0 was approved in July. The written account puts it at 1,27,500 crore rupees in July 2026. The spoken account states 1,27,500 rupees and does not say crore. Both calculate roughly 880 rupees a person.</li>
+          <li>A two-year indigenous GPU target is attributed to a report quoting MeitY secretary S. Krishnan in the written account, and to unnamed ministry officials in the spoken account. The written account says the minister's earlier estimate was three to five years.</li>
+          <li>Vikram is described as a 32-bit, 180-nanometre rocket processor from ISRO's Mohali lab. Dholera is planned at 28 nanometres, with a first fab in 2028. Leading AI chips are put at about 3 to 4 nanometres in Taiwan.</li>
+          <li>Nvidia is given about 80 percent of AI data-centre chips. More than 45,000 GPUs are pooled for startups at about 65 rupees. The written account dates that pool to June 2026 and states a per-GPU-hour rate. 105 startups are designing chips under the mission.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Gates Foundation backs a Bengaluru test for resistance to 15 TB drugs in two PCR reactions</title>
+      <link>https://www.youtube.com/watch?v=MPJvl5Y5lDw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MPJvl5Y5lDw</guid>
+      <pubDate>Tue, 08 Dec 2026 13:00:33 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>MPJvl5Y5lDw</news:videoId>
+      <news:publishedIst>2026-12-08T18:30:33+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/MPJvl5Y5lDw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Manoj Gopalkrishnan, founder of Bengaluru-based Algorithmic Biologics, said the Gates Foundation is backing a tuberculosis test that checks resistance to 15 antibiotics in two PCR reactions. The written account and the opening of the spoken account put the grant at 499,651 dollars. Asked why the figure looks odd, he tied the difference to rounding in a dollar-to-rupee conversion. That explanation was muddy. The host later described the same grant as about 4.75 crore rupees. In the interview his surname is also rendered Gopalakrishnan and the company Algorithmic Biologies. The host is addressed by names that were unclear.</p>
+        <p>The opening account says India has about a quarter of the world's TB cases, and that of 370,000 people who developed drug-resistant TB in 2025 only 42 percent received treatment. The written account says 42 percent of India's drug-resistant TB patients get treated, and it does not give the 370,000 or the year. The host says the WHO reports that only 59 percent of newly diagnosed TB patients got a rapid test, against a target of 100 percent by 2027. Gopalkrishnan says a doctor can already grow the bacterium and see which antibiotics work, but that this takes about eight weeks. The host later says six to eight weeks. He says India missed a TB eradication goal and the date has been moved to 2030, largely because the right medicine could not be matched to the person in time. From one sputum sample, within a few hours, he wants a result on whether TB is present, whether a non-tuberculous mycobacterium is present, and which antibiotic to give. He says this does not replace the clinician.</p>
+        <p>He says the TB genome has more than 1,000 places where mutations can cause resistance, which have to be reduced to 15 yes-or-no decisions. The host says the test draws on more than 1,200 catalogued genetic positions. His account of the two reactions is that, for a drug such as rifampicin, separate detectors for different mutations all make the same DNA molecule, so finding that molecule means the drug will not work. The host says the WHO still treats the genetic markers for bedaquiline resistance as under research. He says the assay is modular, so mutations can be added or removed as evidence changes.</p>
+        <p>The written account calls him a former TIFR and IIT Bombay professor who studied DNA computing under Leonard Adleman. In the interview he says he studied computer science at IIT Kharagpur, built chemistry-based computers at USC under Adleman, taught at TIFR and IIT Bombay, and left in 2021 to start the company. The host later spells Adleman as Adelman, and says that in 1994 Adleman used DNA to solve a seven-city route problem. The host says Tapestry was one of 20 finalists in the 6 million dollar X Prize for rapid COVID testing and evaluated 961 people in one instance with a single lab test on 93 arranged tubes. The written account says Tapestry screened 961 people with 93 tubes and does not mention the prize or COVID.</p>
+        <p>He says the test can run on open-platform PCR machines already in place, and that more than 1 lakh PCR machines are already deployed in India. He puts whole-genome sequencing at up to 150 dollars, more limited tests around 50 dollars, and this test potentially at 10 or 15 dollars. He says talks are in progress with ICMR's National Institute for Research in Tuberculosis, a name he rendered as the National Institute Research in Tuberculosis, with the Gates Foundation, and with diagnostics companies that already sell TB tests. He says the company is building tests for 18 of the world's largest diagnostics companies, all in the United States, which will sell them and pay a royalty. The commercial pull today, he says, is mostly in cancer. He says AI is being used to build a biochemistry simulator so an assay can be designed in one pass, and that a path of about 10 years could fall to 18 or 24 months. He hopes that by 2030 a district lab will do sequencing at the sensitivity, speed and cost of PCR. The host says the government counts more than 11,800 biotech startups in India. He calls trust the hardest barrier, and says the same product produced signed contracts within months of a first trip to San Francisco after a couple of years of trying to sell in India.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account puts the Gates Foundation grant to Algorithmic Biologics at 499,651 dollars for a test of resistance to 15 TB antibiotics in two PCR reactions. The host later says about 4.75 crore rupees. His own explanation of the odd dollar figure was unclear.</li>
+          <li>The spoken opening says that of 370,000 people who developed drug-resistant TB in 2025, only 42 percent were treated. The written account gives 42 percent of India's drug-resistant patients and no count or year.</li>
+          <li>Culture-based antibiotic testing is put at about eight weeks, or six to eight weeks in the host's later line. He wants a same-day result from one sputum sample and says the clinician stays in the loop.</li>
+          <li>He says more than 1,000 mutation sites must become 15 drug decisions. The host says more than 1,200 catalogued positions. Two reactions are described as combining many mutations for one drug into one detectable signal.</li>
+          <li>Tapestry is described as screening 961 people with 93 tubes. The host adds that this was one COVID instance and that Tapestry was one of 20 finalists in a 6 million dollar X Prize.</li>
+          <li>He puts the new test at about 10 to 15 dollars, against whole-genome sequencing up to 150 dollars, and says more than 1 lakh PCR machines in India could run it. He says tests are being built for 18 large US diagnostics companies.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nvidia, Microsoft, OpenAI and Notion launch Interoperable Context for AI agents</title>
+      <link>https://www.youtube.com/watch?v=Jo53O2TB9Bs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Jo53O2TB9Bs</guid>
+      <pubDate>Tue, 08 Dec 2026 12:45:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Jo53O2TB9Bs</news:videoId>
+      <news:publishedIst>2026-12-08T18:15:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Jo53O2TB9Bs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 7 December, Nvidia, Microsoft, OpenAI and Notion published a joint open letter unveiling Interoperable Context, a consortium meant to let AI agents from different companies work together. The written account says the consortium lets agents share knowledge bases, skills, plugins and documents, building on MCP, AGENTS.md, Agent Skills and Agent Plugins. The spoken account says the aim is to stop vendor lock-in before it hardens, by letting users share data, instructions, skills and plugins. It says the letter defines interoperable context as shared knowledge bases, reusable skills, and documents created by one agent that another can pick up. It also says enterprises are deploying agents in coding, sales, support and operations, but most of those agents cannot talk to each other, and that Notion sparked the push by reaching out to Microsoft's Charles Lamanna, described as Copilot and agent chief.</p>
+        <p>Notion founder Ivan Zhao is cited in both accounts. The written account says Zhao says AI agents now generate more data on Notion than humans. The spoken account says that, for the first time in the last month, AI agents generated more data on Notion than humans, that Microsoft is expected to hit that milestone before the decade is out, and quotes Zhao that so far there is not a good way to make sure they are truly interoperable. The spoken account says the consortium will adopt and extend four existing open standards, named as Anthropic's model context protocol or agents.md, agent skills and agent plugins, and will develop new protocols where gaps remain. The written account lists MCP, AGENTS.md, Agent Skills and Agent Plugins as four separate standards. Other technology firms are invited to join. Software makers can plug in through standard APIs without formally signing on.</p>
+        <p>Both accounts say Anthropic and Google are not on the letter. The spoken account calls them the companies behind MCP and a rival agent-to-agent protocol. The written account says there is no binding timeline and that chat histories and memories can stay private. The spoken account says the pledge sets no hard timeline and no binding deliverables, and that conversation histories, personal memories and user personalisation may reasonably stay private inside each agent or host platform. It adds that keeping those walled off still leaves room for subtle lock-in.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 7 December, Nvidia, Microsoft, OpenAI and Notion unveiled Interoperable Context so agents from different companies can share context.</li>
+          <li>The written account says agents would share knowledge bases, skills, plugins and documents, on top of MCP, AGENTS.md, Agent Skills and Agent Plugins. The spoken account uses "or" between the model context protocol and agents.md.</li>
+          <li>Ivan Zhao says agents now generate more data on Notion than humans. The spoken account dates that to the last month and says Microsoft is expected to reach the same point before the decade is out.</li>
+          <li>Anthropic and Google are not on the letter. There is no binding timeline, and chat histories and memories can stay private. The spoken account says that privacy still leaves room for subtle lock-in.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>The NSA has reportedly asked for a first look at sensitive AI cryptography findings</title>
+      <link>https://www.youtube.com/watch?v=cS64sC7dkXk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=cS64sC7dkXk</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:04 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>cS64sC7dkXk</news:videoId>
+      <news:publishedIst>2026-12-08T18:00:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/cS64sC7dkXk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>In March, a cyber attack disrupted manufacturing orders at Stryker, the US medical technology company. By November, senators Maria Cantwell and Mike Rounds were warning the White House that AI-enabled threats were outpacing US defences, and calling for a coordinated response to protect critical infrastructure and financial institutions. On 5 December, OpenAI and Anthropic said researchers working separately with unreleased models had found weaknesses in the mathematics behind some cryptography used on the internet. Both labs reported the findings to the US government, withheld the methods, and said the discoveries posed no immediate threat to the public and did not affect NIST's post-quantum work. The written account says the unreleased models found weaknesses in the mathematics behind some internet cryptography. A linked address on that account says Anthropic's Claude found a mathematical weakness in two post-quantum encryption standards.</p>
+        <p>On 6 December, two people familiar with the discussions said the National Security Agency had shared proposals that would give the government a direct role in sensitive cryptography work. The spoken account says the proposals went to AI companies. The written account says they went to AI labs. Researchers doing sensitive work could need US government security clearances. Commercial AI providers could face limits on what users can do to find weaknesses in cryptography. The agency could also require a first look at significant results, which would formalise a choice the labs say they have already made: OpenAI and Anthropic say they already consulted the government on what to disclose and when. The account leaves open who decides a result is significant, how long a review could last, and when independent cryptographers could examine it.</p>
+        <p>Some work had reportedly already stopped at the NSA's request. One person familiar with the discussions dated Anthropic's pause to October. Google reportedly curtailed its work in November, and OpenAI was also among the labs that had paused. The written account says some lab work has reportedly already paused, and does not say who asked for the pause. As of 6 December, the legal standing of the proposal was unclear. The spoken wording of that point did not come through cleanly. After federal agencies on 2 December urged organisations to speed up the move to post-quantum cryptography, both labs brought their own timetables forward. Both now aim to migrate in the first half of 2027. The spoken account says critical systems would move sooner. OpenAI's Sam Altman said the government has a legitimate role in deciding who sees sensitive code-breaking results and when. Anthropic's Dario Amodei, speaking late on Sunday about a broader question, said a pause in US AI development would make sense only as part of an international agreement that included China. He judged Chinese participation unlikely but worth pursuing. The written account asks, if the NSA sees a flaw first, when the people who must fix it find out.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 5 December, OpenAI and Anthropic said unreleased models had found weaknesses in the mathematics behind some internet cryptography, reported them to the US government, and withheld the methods.</li>
+          <li>A linked written address says Claude found a mathematical weakness in two post-quantum encryption standards. The spoken account says the discoveries were not an immediate public threat and did not affect NIST's post-quantum work.</li>
+          <li>On 6 December, two people familiar with the discussions said the NSA had proposed clearances for sensitive researchers, limits on what commercial users can probe, and a first government look at significant results.</li>
+          <li>Anthropic's pause was dated to October, Google's curtailment to November, and OpenAI was also said to have paused. The spoken account attributes the stops to an NSA request. The written account does not.</li>
+          <li>Both labs now aim to migrate to post-quantum cryptography in the first half of 2027. Sam Altman said the government has a legitimate role in who sees sensitive results and when.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A PCR test for drug-resistant TB could cost about 10 to 15 dollars</title>
+      <link>https://www.youtube.com/watch?v=62YpazeK8DE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=62YpazeK8DE</guid>
+      <pubDate>Tue, 08 Dec 2026 12:21:38 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>7EtCKHd5ER0</news:videoId>
-      <news:publishedIst>2026-12-07T19:50:47+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/7EtCKHd5ER0/hqdefault.jpg"/>
+      <news:videoId>62YpazeK8DE</news:videoId>
+      <news:publishedIst>2026-12-08T17:51:38+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/62YpazeK8DE/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AIM's written account says Bengaluru's space startups are becoming suppliers. It says Pixxel's 250,000-square-foot GigaPixxel plant near the airport is due in 2027 and aims to build 100 spacecraft at once. It also says GalaxEye has signed Bellatrix Aerospace for thrusters for 30 satellites. No spoken account was available for this report, so those are the only figures given here.</p>
+        <p>The written account says Manoj Gopalkrishnan says Algorithmic Biologics' PCR test for drug-resistant TB could cost 10 to 15 dollars and run on India's existing PCR machines, and that genome sequencing for drug-resistant TB can cost up to 150 dollars. Answering a question from someone addressed as Sudhir, the speaker said three things favour the approach. It can run on PCR, including open-platform PCR, and can use the PCR machines already in place. Whole-genome sequencing goes up to 150 dollars. More limited sequencing, or tests that look at some antibiotics, still cost about 50 dollars. Their own test could cost about 15 or 10 dollars, low enough, the speaker said, to offer to everybody. The speaker said the test is comprehensive because it covers everything. The spoken account does not name tuberculosis, India, Gopalkrishnan or the company.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>The written account says Pixxel's 250,000-square-foot GigaPixxel plant near the Bengaluru airport is due in 2027 and aims to build 100 spacecraft at once.</li>
-          <li>The same account says GalaxEye has signed Bellatrix Aerospace for thrusters for 30 satellites.</li>
+          <li>The written account attributes a 10-to-15-dollar PCR test for drug-resistant TB to Manoj Gopalkrishnan of Algorithmic Biologics, against sequencing of up to 150 dollars.</li>
+          <li>The speaker, answering Sudhir, said the test can use existing open-platform PCR machines, put narrower tests at about 50 dollars, and put this test at about 10 or 15 dollars.</li>
+          <li>The spoken account does not name the disease, the country, or the company.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Narayana Murthy says mass fresher hiring is unlikely to return quickly</title>
-      <link>https://www.youtube.com/watch?v=GtjAjkCmMtY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=GtjAjkCmMtY</guid>
-      <pubDate>Mon, 07 Dec 2026 14:17:58 +0000</pubDate>
+      <title>Neo4j's Sudhir Hasbe says a refund approval should stay with a person, or clear only under a set amount</title>
+      <link>https://www.youtube.com/watch?v=4BAdMmq8TWA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4BAdMmq8TWA</guid>
+      <pubDate>Tue, 08 Dec 2026 12:20:31 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>GtjAjkCmMtY</news:videoId>
-      <news:publishedIst>2026-12-07T19:47:58+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/GtjAjkCmMtY/hqdefault.jpg"/>
+      <news:videoId>4BAdMmq8TWA</news:videoId>
+      <news:publishedIst>2026-12-08T17:50:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/4BAdMmq8TWA/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Infosys founder N. R. Narayana Murthy says mass hiring of freshers, as the industry knew it for three decades, is unlikely to return quickly. The spoken account also calls him chairman, and says the old model was hiring fresh engineering graduates every year for coding, testing and documentation. The two accounts do not give the same dates for the hiring share. The written account says IT's share of fresher hiring fell from 32 percent to 24 percent in 2026. The spoken account says it dropped from 32 percent in 2025 to 24 percent in 2026. The spoken account quotes him saying an industry that stops hiring young people today will have no architects 10 years from now, and says his message to IT chief executives was not to shut campus hiring. The written account says his ask is to redeploy staff and fund paid apprenticeships. The spoken account leaves that as an open question: whether the firms will pay for apprenticeships and redeployment, or whether the campus pipeline is permanently shrinking.</p>
+        <p>Neo4j's Sudhir Hasbe says enterprises have both deterministic and probabilistic flows. On a banking example put to him, he says transactions and refunds are deterministic: they must follow a fixed sequence of steps and cannot deviate. For each step, the organisation decides whether an agent can do it or a person must approve it. An agent can do several things to work out whether a refund should be made and to collect the data, while the approval step can be reserved for a person. He says that over time it may learn it is always approving the refund, which he treats as acceptable, or that refunds under a set number of dollars can always be approved while amounts above some level should not. Defining the business process as a graph, he says, is what allows those decisions so the agent does not go viral.</p>
+        <p>The written account says the agent should gather the data, the approval should stay with a person, and that limit should be loosened under a set amount as trust builds. Hasbe does not tie the dollar limit to trust building. The written account says mapping the process as a graph keeps agents in line. He says it stops the agent going viral.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>N. R. Narayana Murthy says mass fresher hiring, as IT knew it for three decades, is unlikely to return quickly.</li>
-          <li>The written account says IT's share of fresher hiring fell from 32 percent to 24 percent in 2026. The spoken account says the drop was from 32 percent in 2025 to 24 percent in 2026.</li>
-          <li>The spoken account quotes him saying an industry that stops hiring young people today will have no architects in 10 years. The written account says he wants redeployment and paid apprenticeships.</li>
+          <li>Sudhir Hasbe of Neo4j says banking refunds are a fixed sequence of steps, and that each step is either for an agent or for a person.</li>
+          <li>He says an agent can gather the case for a refund while approval stays with a person, or that amounts under a dollar limit can be approved automatically.</li>
+          <li>The written account says the limit loosens as trust builds. He does not say that. He says a graph of the business process is what keeps the agent from going viral.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Wolfgang Platz says the product is no longer the moat, and that an AI funding bubble will burst</title>
-      <link>https://www.youtube.com/watch?v=vzDZ45JcJH0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=vzDZ45JcJH0</guid>
-      <pubDate>Mon, 07 Dec 2026 14:15:11 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>vzDZ45JcJH0</news:videoId>
-      <news:publishedIst>2026-12-07T19:45:11+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/vzDZ45JcJH0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The written account names Wolfgang Platz, co-founder of Tricentis and chief executive of Katharo Ventures, speaking with AIM at WeAreDevelopers. In the spoken account the host introduces him as Wilgen Platz, chief executive and co-founder of Kataro Ventures, later uses wording that sounds like Qatar Ventures, and closes with a name that sounds like Wade Wolfgram, so those spoken spellings are unclear. Platz said a person can build a software business alone, but the idea and the product matter less now because of what AI can do. A founder, he said, should be sure the idea resonates and that there is time to get ahead, and should start building only after the go-to-market plan is clear. Speed, not scale, is the change. He cited an August 2025 MIT survey finding that only 5 percent of companies really benefit from AI on their own uses, and a later study with McKinsey and Boston showing 6 percent. The written account summarises that as 5 to 6 percent seeing real returns. He said companies feel pressure because they fear losing a productivity edge, and that engineers who can turn a business intent into what AI can do are not yet far enough along.</p>
-        <p>For engineers in 2026, he said AI is shifting power from technology back toward the business, and that people need business affinity and the ability to abstract, communicate and visualise, not only to write software. He said classic development is already limited to islands inside enterprises and will vanish in a few years, while analytical thinking close to the business will not. He cited an unnamed speaker from Finland, described as a TED AI speaker, who said the last programmer has already been born, and Platz said that speaker underestimates how soon the old work disappears. On markets, he said AI has taken in so much money that it is already a bubble, and he is sure the bubble will burst, though he would not say when. The host said Anthropic has gone for an IPO. Platz referred to an IPO he called Entropic and said it has been very successful so far. He said open-weight models took 16 months in 2023 to match closed models such as ChatGPT, Anthropic's Claude, Gemini and Grok, and that the wait is now four months and still shrinking. He expects that to force the large companies to rethink how they charge, and he said AI will be hard to control.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>The written account names Wolfgang Platz of Tricentis and Katharo Ventures. The spoken names, Wilgen Platz, Kataro and later Qatar Ventures, are unclear.</li>
-          <li>He said the idea and the product are no longer the edge. Speed and a go-to-market plan are. An August 2025 MIT survey he cited found 5 percent of companies really benefiting. A later McKinsey and Boston study, he said, found 6 percent.</li>
-          <li>He said classic software development will vanish in a few years, and that an AI funding bubble will burst at a time he would not predict.</li>
-          <li>He said the gap between open-weight and closed models has shrunk from 16 months in 2023 to four months.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>SiPearl and Axelera unveil a European AI server whose processor is still made by TSMC</title>
-      <link>https://www.youtube.com/watch?v=ujWE9tWkQVk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ujWE9tWkQVk</guid>
-      <pubDate>Mon, 07 Dec 2026 13:45:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ujWE9tWkQVk</news:videoId>
-      <news:publishedIst>2026-12-07T19:15:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ujWE9tWkQVk/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The written account says that at the Tech Creators Summit in Paris on 2 December, co-chaired by Emmanuel Macron and Dutch prime minister Rob Jetten, France's SiPearl and Eindhoven-based Axelera AI unveiled what they call Europe's first sovereign AI server. The spoken account places the gathering at the Élysée and calls it the Tech Creator Summit. Spoken spellings are unclear: the French company is heard as Francis C. Pearl, C. Pearl or Sea Pearl, the Dutch company as Axela, and the processor as Ria one, against the written names SiPearl, Axelera AI and Rhea1.</p>
-        <p>The written account says SiPearl's 80-core Rhea1 processor runs the system and four Axelera Europa cards, up to 629 trillion operations a second each, handle inference. The spoken account says the French chip's 80 Arm cores run the operating system, prepare the data and coordinate the work, while four plug-in cards carry the Dutch Europa chips. It says one Europa chip is rated at up to 629 trillion operations a second using eight-bit numbers, and that some of the calculation happens inside memory. First deliveries are expected within days, with wider availability in 2027. The spoken account says a joint announcement the following day put those first deliveries inside a broader computing platform, with wider availability across Europe and overseas in 2027. It also says the processor grew out of the European Processor Initiative, 30 partners across 10 countries, and was selected for part of the general-purpose section of Jupiter, described as Europe's first exascale supercomputer, in Germany. In an October whose year is not given, the first processors were delivered to Bull for that system.</p>
-        <p>Both accounts say manufacturing stays outside Europe. The written account says Rhea1 is still made by TSMC in Taiwan. The spoken account says the company designed the processor and sent the design to TSMC, so a European firm can decide how the chip evolves and still depends on an overseas foundry. The question AIM leaves open is how much that control of the design should matter to a public buyer, set beside performance, cost, software, support and how fast a replacement can arrive.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>SiPearl and Axelera AI unveiled what they call Europe's first sovereign AI server at a Paris summit on 2 December co-chaired by Emmanuel Macron and Rob Jetten. Spoken spellings of the company and chip names are unclear.</li>
-          <li>An 80-core Rhea1 processor runs the machine. Four Europa cards, up to 629 trillion operations a second each in the written account, handle inference.</li>
-          <li>First deliveries are expected within days. Wider availability is scheduled for 2027. The spoken account says the processor was also selected for part of the Jupiter supercomputer in Germany.</li>
-          <li>Rhea1 is still made by TSMC in Taiwan.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Huawei shipped 572,000 AI accelerators in China, and DeepSeek served live traffic on Ascend chips</title>
-      <link>https://www.youtube.com/watch?v=o8lMTQJOYKw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=o8lMTQJOYKw</guid>
-      <pubDate>Mon, 07 Dec 2026 13:30:10 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>o8lMTQJOYKw</news:videoId>
-      <news:publishedIst>2026-12-07T19:00:10+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/o8lMTQJOYKw/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Huawei shipped 572,000 AI accelerators for Chinese data centres in the first half of 2026. The written account, citing IDC, calls that a 28 percent share against Nvidia at 34 percent. The spoken account also cites IDC, says Nvidia still led at 34 percent, and says the gap was down to 6 percentage points. Its sentence does not finish saying what the 28 percent measures. The spoken account says that on 1 December, with no year given, DeepSeek released DeepInfer, the software used to run its V4.1 Flash model. It first renders the company name as Deep See. During a two-hour snapshot of live traffic, a system using Huawei Ascend 950DT chips generated about 138 tokens a second for an individual response. Requests averaged around 98,000 input tokens, and the system could reuse earlier calculations for roughly 97 percent of an amount the sentence does not finish. The written account gives the 138-token figure and does not mention the date, the two-hour window, or the 98,000-token average.</p>
-        <p>Estimated revenue was 47.50 dollars on the Nvidia configuration examined and 17.60 dollars on Huawei. The written account says that is per accelerator-hour. The spoken account says those are DeepSeek's off-peak prices and uses an unclear unit, heard as per accelerator. It says an operator would also need the purchase price, the electricity bill and other running costs, and that US export rules limit Chinese access to Nvidia's most advanced chips. It says Nvidia chief executive Jensen Huang warned in congressional testimony that US suppliers give Huawei room to build a home market and technical standards of its own. That sentence is grammatically unclear, so the exact warning is uncertain. A company the spoken account later calls Mini Max, after an unclear first rendering, has a new M4 model that runs on Huawei hardware and on chips from an Alibaba division whose name is unclear, and Mini Max says M4 uses 75 percent less memory per token than its predecessor. Both accounts say Tencent is reportedly considering shifting as much as half of its planned Nvidia-related spending to domestic chips. The spoken account says that budget is still under discussion, and that winning the orders depends partly on whether Huawei can deliver enough processors or high-bandwidth memory. It also says Hugging Face chief executive Clement Delangue estimated that Google, Anthropic and OpenAI each have as much AI computing power as a comparison the sentence does not finish, and that Hugging Face has agreed to be acquired by Nvidia in a deal that was still pending.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>Huawei shipped 572,000 AI accelerators for Chinese data centres in the first half of 2026. IDC figures put Huawei at 28 percent and Nvidia at 34 percent.</li>
-          <li>DeepSeek's V4.1 Flash model served live traffic on Huawei Ascend 950DT chips at about 138 tokens a second. The spoken account limits that to a two-hour snapshot on a 1 December whose year is not given.</li>
-          <li>The revenue estimate is 47.50 dollars on Nvidia and 17.60 dollars on Huawei. The written account says per accelerator-hour. The spoken unit is unclear.</li>
-          <li>Tencent is reportedly considering moving as much as half of its planned Nvidia-related spending to domestic chips. The spoken account says that shift is still a budget under discussion.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A $2 billion Delaware suit accuses Larry Ellison of hyping Oracle's AI data centres</title>
-      <link>https://www.youtube.com/watch?v=jzSaKxJXpTo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=jzSaKxJXpTo</guid>
-      <pubDate>Mon, 07 Dec 2026 13:15:28 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>jzSaKxJXpTo</news:videoId>
-      <news:publishedIst>2026-12-07T18:45:28+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/jzSaKxJXpTo/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A 2 billion dollar shareholder lawsuit unsealed on 4 December in Delaware's Court of Chancery accuses Oracle co-founder and chairman Larry Ellison of hyping the company's AI data-centre build while delays, equipment shortages and cash burn were downplayed. The written account says the other defendants are current and former Oracle executives. The spoken account breaks off before naming their roles, and says the hype was meant to inflate something the sentence never finishes. Both accounts put former chief executive Safra Catz's stock sales at the centre, at about 1.8 billion dollars. The spoken account adds a separate February federal case, which it called a security suit, alleging she sold nearly 8.7 million shares for over 1.82 billion dollars while Oracle overpromised revenue. Both accounts say none of the allegations have been tested in court.</p>
-        <p>Two days before the Delaware filing, a bondholder case moved forward in New York. The written account says a judge let the case over Oracle's 18 billion dollar bond offering proceed, and ties that offering to a 300 billion dollar OpenAI contract. The spoken account says that on 2 December, New York State Supreme Court Justice Andrew Borrok denied Oracle's motion to dismiss a proposed class action by buyers of its September 2025 18 billion dollar bond, and that the bondholders include the Ohio Carpenters Pension Plan. Those bondholders allege Oracle said it might take on more debt while it was already preparing to borrow billions more for data centres for one large customer, tied to a 300 billion dollar five-year computing contract. The spoken account does not name OpenAI in that sentence. It separately says Oracle announced a 20 billion dollar stock and note raise in November and said it has the funds needed for its OpenAI plans, with that sentence unfinished. Both accounts say Oracle shares fell more than 9 percent and closed below 100 dollars for the first time since May 2023. The spoken account dates that drop to 4 December and says it wiped roughly 10 billion dollars from Ellison's net worth and knocked him out of the world's top 10 richest, with that line unfinished. The written account does not mention his wealth. AIM's commentary asks whether this is AI capital-spending overreach or early panic.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>A 2 billion dollar shareholder suit was unsealed on 4 December in Delaware's Court of Chancery against Larry Ellison and other current and former Oracle executives. None of the allegations have been tested in court.</li>
-          <li>Former chief executive Safra Catz's sales of about 1.8 billion dollars are at the centre. A spoken account of a February federal case says she sold nearly 8.7 million shares for over 1.82 billion dollars.</li>
-          <li>On 2 December, Justice Andrew Borrok let a case by buyers of Oracle's September 2025 18 billion dollar bond go forward. The written account ties that offering to a 300 billion dollar OpenAI contract.</li>
-          <li>Oracle shares fell more than 9 percent and closed below 100 dollars for the first time since May 2023. The spoken account dates the drop to 4 December.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Samsung's 11 US fab sites match a 2022 Texas plan of up to $192.1 billion</title>
-      <link>https://www.youtube.com/watch?v=ChEnpC0PTe0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ChEnpC0PTe0</guid>
-      <pubDate>Mon, 07 Dec 2026 13:00:29 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ChEnpC0PTe0</news:videoId>
-      <news:publishedIst>2026-12-07T18:30:29+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ChEnpC0PTe0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Michael Jones, senior vice president at Samsung Austin Semiconductor, said Samsung has secured sites for 11 semiconductor fabs and has already invested more than 100 billion dollars in the United States. He is quoted saying there will definitely be further announcements. The written account places the remarks at NVIDIA GTC in Washington, D.C. in 2026. The spoken account calls the event Nvidia's GDC in Washington, DC in 2026. Both accounts say the 11-fab figure matches Samsung's 2022 Texas plan of up to 192.1 billion dollars over 20 years, with nine factories in Taylor and two in Austin. The spoken account adds that those plants were not finalised in 2022, that Samsung has broken ground on its second Taylor plant, and that the first fab is moving toward operations.</p>
-        <p>The written account says Samsung admits two-nanometre capacity cannot keep up with demand. The spoken account attributes that to foundry executive vice president Kang Seok-Chee, a spelling that is unclear, on an October third-quarter earnings call, where he said advanced-node capacity is not keeping pace with demand for two-nanometre AI and high-performance computing chips. On Nvidia, the written account says Samsung supplies HBM4 and SOCAMM2 for Nvidia's Vera Rubin. The spoken account says Samsung is supplying HBM4, low-power modules it calls SoCRAM 2, and SSDs for Nvidia's upcoming AI platform, and does not name Vera Rubin. It also says Samsung's foundry makes a Nvidia chip on a 4-nanometre process. The spoken name of that chip is unclear. The spoken account says Washington is pressing South Korean chip makers to manufacture memory locally, and that Samsung could bring HBM and DRAM production to Texas. AIM's question is whether 11 factories can close the foundry gap with TSMC, or whether the Texas sites sit empty if Samsung cannot match TSMC at scale. Leading-edge two-nanometre fabs in America, the commentary says, are extremely expensive.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>Michael Jones said Samsung has sites for 11 US fabs and has already invested more than 100 billion dollars in the United States.</li>
-          <li>Both accounts match that figure to a 2022 Texas plan of up to 192.1 billion dollars over 20 years: nine fabs in Taylor and two in Austin. The spoken account says the 2022 plants were not final then, and that a second Taylor plant has broken ground.</li>
-          <li>The written account says Samsung supplies HBM4 and SOCAMM2 for Nvidia's Vera Rubin. The spoken account says HBM4, modules it calls SoCRAM 2, and SSDs, and does not name Vera Rubin.</li>
-          <li>A foundry executive whose name is unclear said two-nanometre capacity is not keeping up with AI demand. The commentary asks whether the 11 sites can close the gap with TSMC.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>From April 2027, Indian banks own the outcome of every AI model they use</title>
-      <link>https://www.youtube.com/watch?v=S5fTAlEVPFA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=S5fTAlEVPFA</guid>
-      <pubDate>Mon, 07 Dec 2026 12:45:33 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>S5fTAlEVPFA</news:videoId>
-      <news:publishedIst>2026-12-07T18:15:33+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/S5fTAlEVPFA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 3 December the Reserve Bank of India issued its final Guidance on Regulatory Principles for Model Risk Management, 2026. Both accounts say it takes effect on 1 April 2027. The spoken account adds that the final text follows a June draft and an August 2025 committee report whose name was unclear, heard once as an FRB-AI committee report and once as a free-AI committee report. The rule, as the spoken account states it, is that technological sophistication is no substitute for institutional accountability. Whether a model is built in-house or bought from a vendor, the institution owns the outcome. The written account covers banks, non-bank finance companies, credit information companies and other regulated entities, including third-party black boxes, and says they need independent validation, model inventories and the right to audit vendors. The spoken account also names cooperative banks, asset reconstruction companies and all-India financial institutions. Where the vendor's code cannot be inspected, it says alternative validation is allowed, but the bank must still show the model is suitable.</p>
-        <p>The spoken account says the pressure will be strongest in lending. Models using transaction patterns and alternative data can open credit for small businesses and thin-file borrowers, and models trained on old data can reproduce economic and social inequalities. The end of that sentence was unclear. For a consequential decision, the bank is expected to be able to explain a rejection to the borrower and to a bank official. Boards must approve the policies. Directors are not expected to master every equation. Their job is to see that the institution can spot errors and intervene. For agentic systems, the written account requires kill switches, sandboxing and a human who can take over. The spoken account also includes approval before a tool is invoked, and disclosure to the customer. It warns that if major banks rely on the same few vendors, one shock or cyber incident could freeze credit across the system at the same time. AIM's commentary calls the framework a pragmatic line rather than a ban, and says large commercial banks have the teams to build validation units by April 2027 while smaller cooperative banks and mid-sized finance companies face a talent and infrastructure shortage, so the result depends on proportional implementation.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>The RBI's final model-risk guidance was issued on 3 December and takes effect on 1 April 2027.</li>
-          <li>Regulated firms own the outcome of every AI model they use, including a vendor's black box, with independent validation, a model inventory and vendor audit rights.</li>
-          <li>Agentic systems need a kill switch, a sandbox and a human who can take over. The spoken account also requires tool-use approval and customer disclosure.</li>
-          <li>The spoken account says a shared vendor could turn one shock into synchronised credit freezes, and that smaller firms may not have the staff the largest banks do before April 2027.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>GalaxEye orders Bellatrix thrusters for 30 satellites, and Pixxel's plant targets 100 spacecraft at once</title>
-      <link>https://www.youtube.com/watch?v=v2xvxSt4t7o</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=v2xvxSt4t7o</guid>
-      <pubDate>Mon, 07 Dec 2026 12:30:14 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>v2xvxSt4t7o</news:videoId>
-      <news:publishedIst>2026-12-07T18:00:14+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/v2xvxSt4t7o/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Bengaluru's private space companies are turning into suppliers. The written account says GalaxEye has signed a multi-year deal with Bellatrix Aerospace for ARKA thrusters for 30 Drishti Gen-II satellites, and that Pixxel's 250,000-square-foot GigaPixxel plant near the airport is due in 2027, aiming for 100 spacecraft under assembly at once. The spoken account places that plant near Kempegowda International Airport and says it is due to open in 2027, with an initial production target for mid-year rising to 100 spacecraft under assembly at once by December. It says those figures are factory capacity, and customer orders will decide how much of it is used. The title and the written account use Pixxel and GigaPixxel. The spoken account says Pixel and giga Pixel. Chief executive Awais Ahmed, in the spoken account, says the existing Bengaluru facility, able to handle roughly 20 to 25 satellites in parallel, is already committed. An opening spoken line about 50 satellites breaks off, so that figure is unclear next to the later figure of 100. Most of the spacecraft expected from the new factory, the spoken account says, will belong to other customers.</p>
-        <p>The spoken account says Rohan Ganapathy and Yashas Karanam started Bellatrix in Coimbatore in 2015, moved to Bengaluru after ISRO became the first customer, developed the propulsion at the Indian Institute of Science, and received an early 30 lakh rupee grant through Karnataka's Elevate programme. Bellatrix is said to have a reported 210,000-square-foot plant on the city's outskirts. An often-cited 76 million dollar figure is tied to Bellatrix's agreement with Karnataka, in wording that is unclear and sounds like a 2022 agreement, as the amount committed for the factory on 24 November. The year of that November date is not clearly stated. GalaxEye, incubated at IIT Madras and now based in Bengaluru, will get Arka thrusters that Bellatrix designs, builds, tests and delivers in phases for 30 planned Drishti Gen 2 Earth-observation satellites. The spoken account says GalaxEye has launched a first satellite, without giving the date. That satellite carries an optical instrument, which records reflected light, and radar, which can see the ground through cloud. The thrusters on the next generation are for adjusting orbit and holding position.</p>
-        <p>The written account cites Karnataka's 2,500-plus space suppliers and decades of work for ISRO, HAL and BEL. The spoken account says an estimated 2,500-plus small and medium suppliers make components, drawing on ISRO, Hindustan Aeronautics and Bharat Electronics, and that India's first satellite, Aryabhata, took shape in Peenya before its 1975 launch. It says the 2020 space reforms gave private companies a route to use ISRO facilities through a body whose name was unclear, and that the 2025 to 2030 state policy aims to train 50,000 students and professionals and capture half of India's space-technology market. Both accounts leave the open question as whether Bengaluru can deliver whole fleets on schedule.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>GalaxEye has a multi-year deal with Bellatrix for thrusters for 30 satellites. The written account says ARKA thrusters for Drishti Gen-II. The spoken account says Arka thrusters for Drishti Gen 2, delivered in phases.</li>
-          <li>Pixxel's 250,000-square-foot plant near the airport is due in 2027 and aims at 100 spacecraft under assembly at once. The spoken account says that is capacity, not a guaranteed order book, and spells the company Pixel.</li>
-          <li>Awais Ahmed says the existing plant, roughly 20 to 25 satellites at a time, is already committed. A spoken 50-satellite line breaks off.</li>
-          <li>The spoken account says Bellatrix started in Coimbatore in 2015, later worked at IISc, and has a reported 210,000-square-foot plant. A 76 million dollar figure is tied to a Karnataka agreement whose date is unclear.</li>
-          <li>Karnataka has an estimated 2,500-plus space suppliers. The 2025–2030 policy, in the spoken account, aims to train 50,000 people and take half of India's space-technology market.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>TRAI proposes a 20-year wholesale satellite licence, and Starlink is still waiting on spectrum</title>
-      <link>https://www.youtube.com/watch?v=PyQ2OLyZbuQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=PyQ2OLyZbuQ</guid>
-      <pubDate>Mon, 07 Dec 2026 12:15:24 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>PyQ2OLyZbuQ</news:videoId>
-      <news:publishedIst>2026-12-07T17:45:24+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/PyQ2OLyZbuQ/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The Telecom Regulatory Authority of India has proposed a Satellite Communication Network Provider Authorisation under which satellite operators could lease wholesale capacity to telecom and satellite service providers for 20 years and could not sell directly to retail customers. The spoken account dates the proposal to 5 November, places it under the Telecommunications Act 2023, and says the 20-year term includes renewal options. The written account does not give that date or the renewal options. Both accounts say TRAI has also set out a direct-to-device framework so a compatible phone can reach a satellite where there is no terrestrial coverage. The spoken account cites Rohan Lobo of Deloitte South Asia, with an unclear title rendered as DMT industry leader, saying hardware and subscription costs still keep satellite broadband out of reach for mass-market rural users. That sentence breaks off. It then says low-cost 4G, 5G, fixed wireless and fibre will drive most new connections. It is not clear whether that sentence is still Lobo's.</p>
-        <p>The written account says villages without 4G fell from 45,180 in 2022 to 11,372 in 2026. The spoken account, citing the Department of Telecommunications, says the fall was from 45,180 to 11,372 in 2026 and calls it a 75 percent drop in four years. It also says BharatNet has linked roughly 97 percent of India's 2.22 lakh gram panchayats with fibre. Both accounts say the stronger use of satellite capacity is mobile backhaul for towers in mountains, islands and disaster zones, where fibre does not pay. On Starlink, the written account says it has been cleared on security and is still waiting for spectrum. The spoken account says that on 4 December, year unstated, Starlink announced it had cleared Indian security checks and is waiting on final government approvals and spectrum. The title pairs Starlink with Jio and Airtel. The spoken account also names OneWeb and Amazon Leo as possible users of those networks, and says the recommendations are not law. The Department of Telecommunications still has to decide, spectrum pricing is unresolved, and direct-to-device service needs satellite-band support in budget Indian phones before it can scale.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>TRAI has proposed a 20-year wholesale satellite authorisation. Operators could lease capacity to telecom companies and could not sell to retail customers. The spoken account dates this to 5 November and says the term can be renewed.</li>
-          <li>A direct-to-device framework would let compatible phones reach satellites where there is no mobile coverage. The recommendations are not law until the Department of Telecommunications decides.</li>
-          <li>Villages without 4G fell from 45,180 to 11,372. The written account dates the start of that fall to 2022 and the end to 2026. The spoken account calls it a 75 percent drop in four years.</li>
-          <li>Starlink has cleared Indian security checks and is still waiting on spectrum. The spoken account dates the security announcement to 4 December and does not give the year. It also names OneWeb and Amazon Leo. The written account names only Starlink.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>At IIT Gandhinagar, Narayana Murthy says fresher hiring's share fell from 32% to 24%</title>
-      <link>https://www.youtube.com/watch?v=RA55wTHhCUw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=RA55wTHhCUw</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:24 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>RA55wTHhCUw</news:videoId>
-      <news:publishedIst>2026-12-07T17:30:24+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/RA55wTHhCUw/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Infosys founder N. R. Narayana Murthy said mass hiring of freshers, as the industry knew it for three decades, is unlikely to return quickly. The written account places the remarks at the inaugural V Rajaraman Institute Lecture at IIT Gandhinagar on 4 December. The spoken account calls him founder and chairman and renders the lecture name as the V Raja Raman Institute lecture, giving the date only as the 4th, so the month is in the written account and the lecture-name spelling differs. Both accounts say IT's share of fresher hiring fell from 32 percent in 2025 to 24 percent in 2026. The spoken account attributes those figures to Murthy. It adds that TCS started the fiscal year with 25,000 fresher offers, its lowest starting intake since fiscal year 2020, a figure the written account does not include. The spoken account quotes him warning that an industry that stops hiring young people today will have no architects 10 years from now. He urged companies to keep recruiting fresh graduates, redeploy people affected by AI instead of laying them off, and fund paid apprenticeships. The written account agrees on redeployment, apprenticeships and a move to outcome-based pricing. The spoken account is more specific: stop billing clients by headcount, raise research spending, modernise old enterprise systems for AI, and build affordable Indian-language tools for hospitals, schools, small businesses and farmers.</p>
-        <p>The written account says capability centres plan to hire about 5.1 lakh people in 2026. The spoken account says Murthy pointed out that India's centres are projected to hire roughly 5.1 lakh in 2026, with nearly two-thirds of those roles demanding AI, data or automation skills. His advice to students, in the spoken account, was to concentrate on mathematics, statistics, logic and communication, go deep in at least one, and check what an AI system produces rather than only learning to use the tools. AIM's commentary said listed IT companies, already squeezed by cautious global clients and AI-driven price pressure, would find it a heavy lift to absorb paid apprenticeships, raise research spending and avoid layoffs at once, and that retraining alone will not stop the hiring pyramid from shrinking without client demand for higher-margin, outcome-based work.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-          <li>The written account says N. R. Narayana Murthy spoke on 4 December at the V Rajaraman Institute Lecture at IIT Gandhinagar. The spoken lecture name is V Raja Raman, and the month is not repeated.</li>
-          <li>Both accounts say IT's share of fresher hiring fell from 32 percent in 2025 to 24 percent in 2026. The spoken account says TCS started the year with 25,000 fresher offers, its lowest since fiscal 2020.</li>
-          <li>He wants firms to keep hiring young people, redeploy staff instead of laying them off, and fund paid apprenticeships. The spoken account also describes a shift from billing by headcount to outcome-based pricing.</li>
-          <li>Capability centres are projected to hire about 5.1 lakh people in 2026. The spoken account says nearly two-thirds of those roles demand AI, data or automation skills, and attributes the projection to Murthy.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>IndiaMART says one AI ticket resolution fell from $20 to ₹20</title>
-      <link>https://www.youtube.com/watch?v=uVQimJe8GOo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=uVQimJe8GOo</guid>
-      <pubDate>Mon, 07 Dec 2026 11:33:52 +0000</pubDate>
+      <title>Neo4j's Sudhir Hasbe says vector similarity alone sends an AI system to the wrong match</title>
+      <link>https://www.youtube.com/watch?v=r1tifynSZL4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=r1tifynSZL4</guid>
+      <pubDate>Tue, 08 Dec 2026 12:19:06 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>uVQimJe8GOo</news:videoId>
-      <news:publishedIst>2026-12-07T17:03:52+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/uVQimJe8GOo/hqdefault.jpg"/>
+      <news:videoId>r1tifynSZL4</news:videoId>
+      <news:publishedIst>2026-12-08T17:49:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/r1tifynSZL4/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>The written account attributes this to IndiaMART chief information officer Nikhil Prabhakar. It says the company's voice bots now do 20 percent better than humans on both cost and success, and that one AI ticket resolution fell from 20 dollars to 20 rupees. His rule, in that account, is to invest while building, cut the cost once it works, then scale. The speaker says the company's own voice bots are 20 percent more efficient on cost and 20 percent better on success, with success measured by leads created from the conversations. The exact wording of that measure is unclear and comes through as something like buy leads. He says one automatic ticket resolution cost 20 dollars while the agent was being built, which he calls very expensive, and today costs 20 rupees. During the build, he says, cost should not be the constraint. Once the team knows how far the model can go, they cut the cost, and only then scale. He says that in fully scaled projects they have seen a cost-efficient return, and, with an "I think," better results from AI than from a person.</p>
+        <p>Neo4j's Sudhir Hasbe says enterprise systems go wrong when they rely on vector similarity alone. He points to an interview he heard with a Spotify executive, whose role he gives as chief technology officer or chief product officer, about the company's first generation of next-song recommendations. In that account, a listener of a romantic song, his illustration put in Bollywood terms, could next be offered a song from a completely different genre, because two songs from different genres can still sit near each other in a vector space. Recommendations became more accurate, he says, after Spotify had metadata for its songs and filtered suggestions to the genre the listener was already hearing.</p>
+        <p>The written account says that two things being similar in a vector space does not mean they are related. Hasbe's remarks say that finding two things similar in a vector space does not mean they are similar. He describes GraphRAG, which he renders as graph rag, as graphs plus vectors: vectors for similar things and graphs for related things. He says treating what is both similar and related became the more accurate way to build systems with large language models.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>IndiaMART CIO Nikhil Prabhakar is the named source in the written account.</li>
-          <li>Voice bots are described as 20 percent better than people on cost and on success. The spoken measure of success is leads from the conversation, and the exact phrase is unclear.</li>
-          <li>One automatic ticket resolution cost 20 dollars while it was being built and now costs 20 rupees. The rule given is to invest first, cut cost once it works, then scale.</li>
+          <li>Sudhir Hasbe says vector similarity alone is not enough, and cites a Spotify executive, identified as CTO or CPO, on next-song recommendations that jumped genre.</li>
+          <li>He says accuracy improved after Spotify filtered suggestions with song metadata to the genre already being heard.</li>
+          <li>The written account says vector similarity does not mean two things are related. He says it does not mean they are similar. GraphRAG, in both accounts, is graphs plus vectors.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>IndiaMART's CIO says an AI hand-off should follow the complexity of the conversation</title>
-      <link>https://www.youtube.com/watch?v=3q75SXwlLyU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=3q75SXwlLyU</guid>
-      <pubDate>Mon, 07 Dec 2026 11:32:27 +0000</pubDate>
+      <title>Nvidia, Microsoft, OpenAI and Notion unveil Interoperable Context without Anthropic or Google</title>
+      <link>https://www.youtube.com/watch?v=N8VHvoo3V1c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=N8VHvoo3V1c</guid>
+      <pubDate>Tue, 08 Dec 2026 12:18:14 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>3q75SXwlLyU</news:videoId>
-      <news:publishedIst>2026-12-07T17:02:27+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/3q75SXwlLyU/hqdefault.jpg"/>
+      <news:videoId>N8VHvoo3V1c</news:videoId>
+      <news:publishedIst>2026-12-08T17:48:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/N8VHvoo3V1c/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>The written account names IndiaMART chief information officer Nikhil Prabhakar and says the hand-off from an AI agent to a person should depend on how complex the conversation is, not how big the order is, or on the customer asking for a person. In the spoken exchange, the reply is that order value may not matter as much as the complexity of the conversation, and that a person should step in when the AI cannot handle that complexity. The spoken remarks also say the hand-off comes if the conversation runs long and questions still cannot be answered, if the customer has specifically asked to talk to someone else, and when the agent lacks the data to answer. The two accounts do not line up cleanly on a request for a person. The written sentence folds that request into the same line as complexity and order size. The spoken remarks treat a specific request to talk to someone else as its own reason to hand the conversation over.</p>
+        <p>Enterprises are deploying AI agents in coding, sales, support and operations, but most of those agents cannot talk to each other. On Monday 7 December, Nvidia, Microsoft, OpenAI and Notion published a joint open letter unveiling a consortium called Interoperable Context. The written account says the four companies launched it so agents from different companies can share data, instructions, skills and plugins. The spoken account says the goal is to stop vendor lock-in before it hardens, by letting users share those same things across agents built by different companies. For the first time in the last month, AI agents generated more data on Notion than humans did, a milestone Microsoft is expected to hit before the decade is out. Anthropic and Google are not on the letter. The written account calls them the companies behind MCP and A2A. The spoken account calls them the companies behind MCP and a rival agent-to-agent protocol, and does not use the name A2A.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>Nikhil Prabhakar says order size matters less than how complicated the conversation is.</li>
-          <li>The spoken account also hands off when the customer asks for a person, when the conversation runs long without an answer, or when the agent does not have the data.</li>
-          <li>The written wording does not cleanly match the spoken account on whether asking for a person is itself a reason to hand off.</li>
+          <li>On 7 December, Nvidia, Microsoft, OpenAI and Notion unveiled Interoperable Context so agents from different companies can share data, instructions, skills and plugins.</li>
+          <li>The spoken account says agents generated more data on Notion than humans in the last month, a point Microsoft is expected to reach before the decade is out.</li>
+          <li>Anthropic and Google are not on the letter. The written account names them as the companies behind MCP and A2A.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Smallest AI's chief executive says a model under 30 billion parameters can match one of 300 billion</title>
-      <link>https://www.youtube.com/watch?v=6wPmql2BgD8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=6wPmql2BgD8</guid>
-      <pubDate>Mon, 07 Dec 2026 07:00:19 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>6wPmql2BgD8</news:videoId>
-      <news:publishedIst>2026-12-07T12:30:19+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/6wPmql2BgD8/hqdefault.jpg"/>
+      <title>Satya Nadella says a task's worth should decide how much AI it gets</title>
+      <link>https://www.youtube.com/watch?v=bAa7JDUr1YQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bAa7JDUr1YQ</guid>
+      <pubDate>Tue, 08 Dec 2026 12:16:29 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>bAa7JDUr1YQ</news:videoId>
+      <news:publishedIst>2026-12-08T17:46:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bAa7JDUr1YQ/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>In an AIM conversation, senior journalist Siddharth Jindal spoke with Sudarshan Kamath, introduced as chief executive and founder of Smallest AI. The written account calls Smallest AI an Indian voice startup and says a model under 30 billion parameters can match a 300 billion parameter model. Kamath said the company is headquartered in the United States, that he does not want it presented as an Indian-headquartered company, and that he and his co-founders are from India, with a large engineering presence, customers and investment in India. The interviewer said the headquarters is in San Francisco. The co-founders were not named. He said self-driving work taught them to shrink models for limited onboard compute. Their largest model, he said, is under 30 billion parameters, most are between 1 and 2 billion, and a model under 30 billion parameters can do what a 300 billion parameter model can do. He claimed the company is first on the balance of intelligence and efficiency, and that its speech-to-text model can run five times more concurrent work on one GPU than the nearest competitor. Those rankings are his claims. He said a LinkedIn demo posted from a cafe in 2024 went viral, and that funding and enterprise pilots followed within three weeks. The interviewer said the company had been operating for more than two years.</p>
-        <p>He said demand is strongest in business-process work and in a category he called CCS, which he did not explain, and that banking and finance are the main source in India. Debt collection, he said, is the easiest Indian use: finance companies that must call as soon as an instalment is late do not have enough people, and the models negotiate across languages, including in a smaller city, and collect on the call. A person calling a bank can be routed to a specialist agent that already has the product context. He warned that people have willingly given agents access to bank accounts while leaving unclear what the agent may do. In their experience, he said, India is more outbound and the United States more inbound. Indian languages and dialects, including different kinds of Hindi, make India harder. US prices, he said, run about 5 to 10 times higher per minute, while Indian volumes are about 4 to 5 times higher. Annual recurring revenue has not been released. He said it will be made public soon, that the company grew 25 times this year, and that the split is about 60 to 70 percent United States and 30 percent India, after he first said 70 percent. Some of the US share, he said, is sold through Indian customers. The team is roughly 60 people, about 60 to 70 percent researchers.</p>
-        <p>He named ElevenLabs, Cartesia and AssemblyAI among competitors, plus a further name that sounded like Deepgram and was unclear. He claimed Smallest is the only full-stack voice company, and he said he rarely sees Gnani or Sarvam at production scale. Sarvam, he said, would be the default where government and public-sector work is heavier. On the India AI Mission, he said it should be a world and frontier-model mission, not only a sovereign-model project, because if the United States withheld a frontier model, others could not learn from it, measure against it, or know what it can do. The interviewer said that about three months earlier the US government banned a model called Mythos. Kamath did not confirm that ban. He answered with the hypothetical. He said India's gap is risk-taking and patience, not capital or talent. He said AI investment is not a bubble, but that money has moved from simple software interfaces toward infrastructure, physical AI and chips. He called the trillion-dollar valuations sought by OpenAI and Anthropic justified, and probably low over the long term. The interviewer said Anthropic had recently filed for an IPO. Over two to three years he set a goal of 100 million dollars of annual recurring revenue and of winning Fortune 100 and Fortune 500 customers. On Indian business-process firms, he said a billion incoming calls cannot each have a person, and that the leading firms will pair people with agents, with a person joining only at the right moment.</p>
+        <p>Microsoft chief executive Satya Nadella is telling enterprises to stop chasing maximum intelligence for every task. The written account quotes him that the question is not how much intelligence AI can bring to a task, but how much intelligence the task is worth. The spoken account quotes him that the question is not how much intelligence "we" can bring to a task, but how much intelligence the task is actually worth. The account says that for the past three years the race has been about who has the smartest, biggest, most benchmark-breaking model, that models are already capable enough for most everyday office work, and that using frontier math-solving models on routine workflows is hitting diminishing returns as models commoditise.</p>
+        <p>The spoken account asks whether enterprises will redesign work around cheaper decision engines and model-agnostic systems, or whether big technology orchestration platforms become the new lock-in. The written account asks the narrower question of whether enterprises will route simple work to cheaper models, or whether orchestration is the new lock-in. The commentary calls the argument a needed dose of economic realism, says enterprises are exhausted by runaway token use and by pilots that do not move results, and says pushing chief information officers to route simple tasks to smaller models and to avoid single-model lock-in is sound engineering. The spoken words around "rethink legacy" run together, so the phrase after "legacy" is unclear.</p>
         <p><strong>Key points</strong></p>
         <ul>
-          <li>Sudarshan Kamath says Smallest AI is headquartered in the United States. The written account calls it an Indian voice startup. He says the founders are Indian and the India engineering presence is large.</li>
-          <li>He says the largest model is under 30 billion parameters, most are 1 to 2 billion, and a model under 30 billion parameters can match a 300 billion parameter model. The efficiency ranking is his claim.</li>
-          <li>He says debt collection is the easiest Indian use, US prices are about 5 to 10 times higher per minute, and Indian volume is about 4 to 5 times higher.</li>
-          <li>Annual revenue is not public. He says growth this year was 25 times, with about 60 to 70 percent of revenue from the United States and 30 percent from India. The team is about 60 people.</li>
-          <li>He says India falls behind if the United States locks frontier models. He did not confirm an interviewer's claim that a model called Mythos was banned. A two-to-three-year goal he stated is 100 million dollars of annual recurring revenue.</li>
+          <li>Satya Nadella says the question is how much intelligence a task is worth, not how much intelligence can be brought to it. The spoken quote adds "we" and "actually".</li>
+          <li>The account says frontier models on routine office work are hitting diminishing returns.</li>
+          <li>The written account asks whether simple work will be routed to cheaper models. The spoken account asks whether orchestration platforms become the new lock-in.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Satya Nadella says the value of a task matters more than chasing the smartest model</title>
+      <link>https://www.youtube.com/watch?v=qDsjz2S4PrE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qDsjz2S4PrE</guid>
+      <pubDate>Tue, 08 Dec 2026 12:15:33 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>qDsjz2S4PrE</news:videoId>
+      <news:publishedIst>2026-12-08T17:45:33+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/qDsjz2S4PrE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>In a post titled The Two Frontiers of Intelligence, Microsoft chief executive Satya Nadella tells enterprises to stop chasing the smartest model for every task. He separates a first frontier, pushing what models can do at the limit, from a second and more urgent frontier of economic utility, which he also calls the cost-to-outcome frontier. The written account says the urgent question is no longer how much intelligence AI can bring to a task, but how much intelligence the task is worth. The fuller account quotes him that the question is not how much intelligence we can bring to a task, but how much intelligence the task is actually worth. Drawing on economist George Stigler's 1961 framework for the search for information, he argues that heavier compute, like gathering extra data, makes sense only when the expected return outweighs the marginal cost.</p>
+        <p>He says models are already capable enough for most everyday office work, and that using frontier math-solving models on routine workflows runs into diminishing returns. He points to leaner decision engines for classification, routing and resource allocation that decide when an expensive model is needed, and he cites multimodal coding agents. The written account calls this a five-step playbook built on measurable outcomes, with engines that route work by difficulty. The fuller account lists the five steps as starting from the business outcome rather than an old workflow, building evaluations around measurable results, matching models to the task, routing work by difficulty, and continuously tuning systems on live production. He calls it the true sovereignty test that a company can substitute any underlying model and still move toward its business goals.</p>
+        <p>As intelligence gets cheaper, the fuller account says the advantage does not stay with access to a model. It then uses an unclear phrase, heard as propriety context, alongside evaluations and feedback loops. The written account's catch is that the routing, evaluation and feedback layers he recommends make orchestration platforms like Microsoft's own more valuable than any single model. The commentary says those layers are complex to build, which makes an enterprise orchestration platform like Microsoft's own cloud stack more desirable than any individual model, and that enterprises are exhausted by runaway token use, in wording that was unclear, and by pilots that do not improve results.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>In The Two Frontiers of Intelligence, Satya Nadella says economic utility now matters more than pushing model intelligence to the limit.</li>
+          <li>Citing George Stigler's 1961 work on information search, he says extra compute pays only when the expected return beats the marginal cost.</li>
+          <li>He recommends decision engines that route work by difficulty. The five steps include starting from the business outcome, measuring results, matching the model to the task, and tuning on live production.</li>
+          <li>He calls the ability to swap the underlying model the sovereignty test. The account says the routing and feedback layers can make an orchestration platform more valuable than any one model.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Hyderabad company immerses servers in liquid and claims up to 90 percent less floor space</title>
+      <link>https://www.youtube.com/watch?v=6qEF5enpSSs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=6qEF5enpSSs</guid>
+      <pubDate>Tue, 08 Dec 2026 12:13:59 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>6qEF5enpSSs</news:videoId>
+      <news:publishedIst>2026-12-08T17:43:59+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/6qEF5enpSSs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A data centre can run out of cooling capacity while floor space remains, because another row of AI processors adds heat the building must remove. A Hyderabad company has designed a server room that puts the electronics directly into a tank of liquid. The written account names the company Visarj Technologies. The spoken account names it Prasarge Technologies and says it is led by chief executive Aditya Kaul. The spoken account says the company makes modular units that bring computing, power connections, cooling and monitoring together.</p>
+        <p>Both accounts say the liquid is a dielectric fluid that conducts so little electricity it can touch powered electronics while absorbing their heat. Both say the design can use up to 90 percent less data-hall floor space than air cooling. The spoken account compares it with a comparable air-cooled layout. The written account asks what buyers should measure first. The spoken account asks whether the first measurement should be the power bill, water use, or performance on the hottest day of the year.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account names the Hyderabad company Visarj Technologies. The spoken account names it Prasarge Technologies, led by Aditya Kaul.</li>
+          <li>Both say servers sit in a dielectric fluid that can touch live electronics and carry away heat.</li>
+          <li>Both say the design can use up to 90 percent less data-hall floor space than air cooling.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>IG Defence's KAL munition is built to fly 1,000 km when GPS is jammed, and Oman has signed</title>
+      <link>https://www.youtube.com/watch?v=L3QRYeGz6aQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=L3QRYeGz6aQ</guid>
+      <pubDate>Tue, 08 Dec 2026 12:12:56 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>L3QRYeGz6aQ</news:videoId>
+      <news:publishedIst>2026-12-08T17:42:56+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/L3QRYeGz6aQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Jamming GPS can leave conventional drone strike systems blind. An Indian private defence firm is building a long-range system for contested airspace. The written account names the firm IG Defence and the system the KAL loitering munition. The spoken account spells the firm IG Defense and calls it the KAL platform. Both say it pairs a 1,000 km reach with visual-odometry navigation, so it can read the terrain and stay on course when satellite GPS is jammed or disrupted. The written account says Oman has already signed on. The spoken account says the firm has signed a contract with Oman for the KAL platform and is in discussions with other Gulf nations. The written account asks whether India can become a major exporter of long-range drones. The spoken close is unclear, but it presents scaling production and proving reliability in real combat as the hardest hurdle.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>IG Defence, spelled IG Defense in the spoken account, pairs a 1,000 km reach with visual odometry so the KAL munition can navigate when GPS is jammed.</li>
+          <li>The written account says Oman has signed on. The spoken account says there is a contract with Oman and talks with other Gulf nations.</li>
+          <li>The spoken account presents mass production and combat-proven reliability as the hurdle still ahead.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Adani plans about 1 lakh crore rupees for 1.5 gigawatts of data centres in Telangana</title>
+      <link>https://www.youtube.com/watch?v=GEWcBZ7y5J4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GEWcBZ7y5J4</guid>
+      <pubDate>Tue, 08 Dec 2026 12:11:46 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>GEWcBZ7y5J4</news:videoId>
+      <news:publishedIst>2026-12-08T17:41:46+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GEWcBZ7y5J4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The Adani Group plans to invest about 1 lakh crore rupees in Telangana's data centre business. The written account says the plan covers five years and would take AdaniConneX's capacity in the state to 1.5 gigawatts on renewable power. The spoken account says the group plans to invest approximately 1 lakh crore rupees "over the next five", without stating the unit of time, and that the spending is channelled through a business it calls Adani Con X, to expand the group's data centre capacity in the state to 1.5 gigawatts, with renewable energy powering the entire build.</p>
+        <p>That pledge, the spoken account says, builds on more than 16,000 crore rupees the group had already invested in Telangana as of September 2026, anchored by an existing 406 megawatt hyperscale campus serving a major hyperscale customer who is not named. The spoken account also says India's race for sovereign AI infrastructure has reached gigawatt scale, with Hyderabad at the centre. The written account asks whether Hyderabad can outpace Mumbai and Bengaluru or whether grid limits will slow the effort. The spoken account asks whether Telangana's clean-energy pitch can outpace those cities, or whether execution timelines and grid constraints will slow what it calls summit promises. Neither account answers the question.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Adani plans about 1 lakh crore rupees for Telangana data centres, taking capacity to 1.5 gigawatts on renewable power. The written account says five years and names AdaniConneX. The spoken account says Adani Con X and "over the next five".</li>
+          <li>The spoken account says this builds on more than 16,000 crore rupees already invested in Telangana as of September 2026, including a 406 megawatt hyperscale campus.</li>
+          <li>Both accounts leave open whether Hyderabad outpaces Mumbai and Bengaluru, or whether the grid slows the plan.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Narayana Murthy says AI-displaced workers should be moved to higher-value work, not laid off</title>
+      <link>https://www.youtube.com/watch?v=50FOc7ApzPQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=50FOc7ApzPQ</guid>
+      <pubDate>Tue, 08 Dec 2026 11:45:08 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>50FOc7ApzPQ</news:videoId>
+      <news:publishedIst>2026-12-08T17:15:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/50FOc7ApzPQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Infosys founder Narayana Murthy has warned Indian IT leaders that when AI takes over a task, a company's first duty is to move that employee into higher-value work rather than lay them off. The written account says he spoke at IIT Gandhinagar, warned that freezing fresher hiring would leave the industry with no architects or project managers in ten years, and suggested firms publicly disclose how many AI-displaced workers they redeploy each year. The spoken account, which once calls him Narayan Murthy, says he is pushing firms to keep hiring freshers or risk having no software architects in 10 years. It does not mention the venue, project managers, or a public disclosure. The report says generative AI is taking over routine coding, testing and documentation, and that anxiety across India's IT corridor is at an all-time high. A reporter named Disha said about 32 percent of freshers used to be hired in 2024 and that the figure has come down to 25 percent. She did not spell out the base of that percentage beyond fresher hiring.</p>
+        <p>On the ground, Sulakshana, who owns a direct-to-consumer grocery brand, said fresher jobs are not at stake: people will have to learn AI and use it without relying on it completely, and the picture may be clearer in five years. She said patience to spend the first one or two years learning has fallen as people change jobs to advance faster. Abhishek, who runs a startup and previously led a team at Cisco India, said any reduction in entry-level chances may be temporary, and that over the longer term he expects new jobs. He said he hires for how quickly people adopt new tools, and that creativity remains a human strength if people adapt. Saurabh, a UX researcher, said AI is already strong enough at the repetitive work used to train freshers that a fresher would take a long time to catch up, and that people will still be needed for coordination and domain knowledge. He said how to train and pay them to work alongside AI is unresolved, and that the next six months to a year are uncertain. He advised freshers to focus on product, marketing, and enough knowledge of the business to influence production and profits. The written account says engineers were asked whether IT giants will follow the advice or keep cutting quietly. The people quoted are a grocery-brand owner, a startup founder and a UX researcher.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Narayana Murthy says that when AI takes a task, the first duty is to move the employee to higher-value work rather than lay them off. The written account places the remarks at IIT Gandhinagar. The spoken account does not give a venue.</li>
+          <li>The written account says freezing fresher hiring would leave no architects or project managers in ten years, and that he suggested a public count of redeployed workers. The spoken account says the risk is no software architects in 10 years, and does not mention project managers or a disclosure.</li>
+          <li>Reporter Disha said fresher hiring fell from about 32 percent in 2024 to 25 percent. She did not define the base of that share.</li>
+          <li>Sulakshana, Abhishek and Saurabh, a grocery founder, a startup founder formerly at Cisco India, and a UX researcher, disagreed on whether fresher jobs are actually disappearing.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Visarj says liquid immersion can cut data-hall floor space by up to 90 percent</title>
+      <link>https://www.youtube.com/watch?v=dE6EnmH88L0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dE6EnmH88L0</guid>
+      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>dE6EnmH88L0</news:videoId>
+      <news:publishedIst>2026-12-08T17:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/dE6EnmH88L0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Hyderabad-based Visarj Technologies, which the spoken account calls Visarge Technologies, is led by chief executive Aditya Kaul. It builds modular data centres that place servers in a dielectric fluid and combine computing, power, cooling and monitoring, so a customer can add capacity in stages. The written account says the range runs from 15 to 25 kilowatt edge units for factories to 100 kilowatt pods. The spoken account says a compact version for factories and telecom sites typically supports 15 to 25 kilowatts, and that larger systems, in an unclear phrase heard as zone premises, include a 100 kilowatt configuration. It says nearly all of that electricity becomes heat. The fluid conducts so little electricity that it can touch powered components while absorbing the heat.</p>
+        <p>Both accounts describe single-phase immersion: the fluid stays liquid, circulates through a heat exchanger, gives up the heat, and returns to the servers. The spoken account says the building still needs a place to release that heat. On floor space, the written account says the company claims up to 90 percent less data-hall floor space than air cooling. The spoken account attributes up to 90 percent less floor space than a comparable air-cooled layout to a source it called Research, which was not identified, because immersion tanks can place machines closer together than air-cooling aisles. It limits that comparison to the server hall and says operators still need space for power equipment, maintenance and outdoor cooling. Both accounts describe near-zero water use for cooling. The spoken account says an evaporative tower loses water and needs replenishment, while a closed system that releases heat to outside air can keep circulating coolant with very little makeup water.</p>
+        <p>The spoken account gives a factory example in which cameras spot defects and a compact unit on site could analyse images even when the link to a distant data centre is slow. Both accounts say a buyer should look for a customer's operating record: how much electricity the complete system draws, how much water it uses through a Hyderabad summer, and how much computing work it delivers, so two cooling systems doing the same job can be compared.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account names Visarj Technologies and chief executive Aditya Kaul. The spoken account calls the company Visarge.</li>
+          <li>The products run from about 15 to 25 kilowatts to 100 kilowatt units that immerse servers in a dielectric fluid. The spoken account also mentions telecom sites.</li>
+          <li>The written account says the company claims up to 90 percent less data-hall floor space than air cooling, and near-zero cooling water. The spoken account attributes the 90 percent figure to an unidentified source it called Research, and limits it to the server hall.</li>
+          <li>Buyers are told to compare electricity, water through a Hyderabad summer, and computing work delivered.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Skyroot has put two satellites in orbit, and India's space economy is still about 9 billion dollars</title>
+      <link>https://www.youtube.com/watch?v=8iYYRq-ZR3w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8iYYRq-ZR3w</guid>
+      <pubDate>Tue, 08 Dec 2026 11:15:38 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>8iYYRq-ZR3w</news:videoId>
+      <news:publishedIst>2026-12-08T16:45:38+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/8iYYRq-ZR3w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 18 July, a year that is not stated, a rocket built by Hyderabad startup Skyroot Aerospace lifted off from Sriharikota and placed two satellites in low Earth orbit. The spoken account calls that the first time a private Indian company launched a rocket into orbit from India, though the wording at that point is unclear. ISRO helped test the vehicle. Skyroot used facilities at Sriharikota to test its rocket motors, and ISRO teams helped with trajectory analysis and with bringing the vehicle onto the pad. A separate agency handled launch clearance. The written account says the rocket was built privately with ISRO's test facilities and IN-SPACe clearance. The spoken account calls that body In Space, the Indian National Space Promotion and Authorization Center.</p>
+        <p>The written account says India has soft-landed near the Moon's south pole and has docked spacecraft in orbit. The spoken account says Chandrayaan-3 made India the fourth country to soft-land on the Moon and the first to do so near the south pole, and that in January 2025 India became the fourth country to dock two spacecraft in orbit. The spoken account says the government estimated India's space economy at about 9 billion dollars in August 2026, and that a published baseline for 2023 was 8.4 billion dollars, roughly 2 percent of the world market that year. The written account says the space economy is about 9 billion dollars, roughly 2 percent of the global market, and attaches the 2 percent to the 9 billion dollar figure. Both say the target is 44 billion dollars by 2033.</p>
+        <p>The spoken account says 2020 reforms let a private company develop its own rocket, operate satellites, or sell services directly, while ISRO remains the national agency. The permission counts differ. The written account says 113 authorisations have gone to 52 non-government entities so far. The spoken account says that in August Parliament was told In Space had issued 130 authorisations to 52 non-government entities, including 18 startups, and that roughly 440 space startups registered nationwide were a broader group. It says coming ISRO work includes Gaganyaan, Chandrayaan-4 to bring lunar samples back, Chandrayaan-5 to explore the Moon's polar region with Japan, a Venus orbiter, a next-generation launcher, and an Indian space station. Both accounts say repeat customers for communications and navigation matter to India's space standing along with the milestone missions.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 18 July, year not stated, Skyroot launched from Sriharikota and placed two satellites in low Earth orbit, with ISRO test support and a clearance the written account calls IN-SPACe.</li>
+          <li>The spoken account says Chandrayaan-3 was the first soft landing near the lunar south pole, and that India docked two spacecraft in January 2025.</li>
+          <li>The spoken account puts an August 2026 estimate at about 9 billion dollars and a 2023 baseline of 8.4 billion dollars, roughly 2 percent of the world market that year. The written account attaches the 2 percent to the 9 billion dollar figure. The target is 44 billion dollars by 2033.</li>
+          <li>Authorisations are 113 in the written account and 130 in the spoken account, both to 52 non-government entities. The spoken account adds 18 startups and about 440 registered space startups.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>IG Defence tests a 1,000 km loitering munition built to navigate without GPS, and Oman has a contract</title>
+      <link>https://www.youtube.com/watch?v=sUowlch_M9U</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sUowlch_M9U</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:04 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>sUowlch_M9U</news:videoId>
+      <news:publishedIst>2026-12-08T16:30:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/sUowlch_M9U/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 5 December, IG Defence carried out further flight tests of its KAL loitering munition. The written account places the tests at Pokhran and spells the company IG Defence. The spoken account spells it IG Defense, first uses an unclear location phrase, and later says the developmental flights were in Pokhran. The written account says the company claims a 1,000 km reach, visual-odometry navigation that works when GPS is jammed, AI-powered mission autonomy, and satellite-communications links. The spoken account presents those as features of the platform: navigation that reads the terrain and holds course when GPS is disrupted, and satellite links meant to keep a data connection over distances of up to 1,000 km.</p>
+        <p>IG Defence has signed with Oman for KAL. The written account calls it an export contract and says the company is in talks with other Gulf nations. The spoken account says a contract has been signed, that discussions with other Gulf nations are underway, and later calls the Oman agreement an early export deal. The spoken assessment says the Pokhran tests remain short of mass production and combat-proven reliability, and that high-volume production would test the company's supply chain and long-term export support.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 5 December, IG Defence flight-tested the KAL loitering munition. The written account places the tests at Pokhran. The spoken account also places later developmental flights there, after an unclear location phrase.</li>
+          <li>The company claims a 1,000 km reach, visual odometry that works when GPS is jammed, onboard autonomy, and satellite links. The written account presents these as claims. The spoken account presents them as features.</li>
+          <li>Oman has signed. Talks with other Gulf nations are underway. The spoken account says the tests are not yet mass production or combat proof.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Nikhil Kamath says he gave up an 18-month search for land for a startup city</title>
+      <link>https://www.youtube.com/watch?v=T9XXdUkcSLM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=T9XXdUkcSLM</guid>
+      <pubDate>Tue, 08 Dec 2026 10:45:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>T9XXdUkcSLM</news:videoId>
+      <news:publishedIst>2026-12-08T16:15:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/T9XXdUkcSLM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Zerodha co-founder Nikhil Kamath wanted a stretch of western India where a founder could finish the workday among other people building companies. On the 3 December episode of his podcast, which the spoken account calls WTF is finance, he said his preferred site was near the Goa-Maharashtra border. Founders and other professionals would live and work close enough to collaborate, under the same laws as any other Indian city. He was looking for around 1,000 to 2,000 acres. The spoken account says the upper end is just over 8 square kilometres. The plots had to join up, so one parcel still depended on the land next door. He said he spent a year and a half and then gave up. The written account puts that effort at 18 months, says the blocker was land rather than money, that every plot had a different owner, and that the site worked only if the owners all joined. The spoken account does not discuss money and does not say every plot had a different owner.</p>
+        <p>The guest was Balaji Srinivasan, described as an investor, former chief technology officer at Coinbase, and author of The Network State. He suggested reversing the order, beginning with something he said would cost considerably less than buying the land: a website, applications from prospective residents, and a small deposit. Landowners could then offer sites, and organisers could compare those offers before approaching local authorities. The written account summarises that as online sign-ups and deposits first. Kamath expressed interest in exploring the idea. The spoken account says the exchange remained a proposal. Karnataka's large and medium industries minister, M. B. Patil in the written account and MB Patil in the spoken account, reminded Kamath that Karnataka is his home and offered the state's support. Andhra Pradesh IT minister Nara Lokesh asked why he would not do it in Vizag. The spoken account says neither reply identifies a parcel or sets out terms, and that moving a company, its employees and their families is a much larger commitment than a ministerial invitation.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 3 December, Nikhil Kamath said he spent a year and a half, 18 months in the written account, trying to assemble 1,000 to 2,000 acres near the Goa-Maharashtra border and then gave up.</li>
+          <li>The written account says the blocker was fragmented ownership, not money. The spoken account says each parcel depended on the next and does not discuss money.</li>
+          <li>Balaji Srinivasan suggested sign-ups and a small deposit before buying land. Kamath was interested. The spoken account says that remained a proposal.</li>
+          <li>M. B. Patil offered Karnataka's support. Nara Lokesh asked why not Vizag. Neither reply, in the spoken account, identifies a parcel or terms.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Jeet Adani says the group will invest about 1 lakh crore rupees in Telangana data centres</title>
+      <link>https://www.youtube.com/watch?v=2FIPIj_NKrU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2FIPIj_NKrU</guid>
+      <pubDate>Tue, 08 Dec 2026 10:30:26 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>2FIPIj_NKrU</news:videoId>
+      <news:publishedIst>2026-12-08T16:00:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2FIPIj_NKrU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>At the Invest Telangana Global Summit 2026, Jeet Adani said the Adani Group will invest about 1 lakh crore rupees in Telangana's data centre business over five years. The spoken account places the remarks on 7 December in Hyderabad and identifies him as director of Adani Airport Holdings. The written account states the summit and the sum, but not the day or that title. The outlay is to run through AdaniConneX, which the spoken account calls Adani Con X, and is meant to take the group's data centre capacity in the state to 1.5 gigawatts, with renewable energy powering the entire build. The spoken wording that the group "lands to invest" the sum is unclear, and the account later treats the figure as a pledge that still needs follow-through. The title of the upload says the amount is locked in. The plan builds on more than 16,000 crore rupees already invested in Telangana. The spoken account dates that spending to September 2026 and says it is anchored by an existing 406 megawatt hyperscale campus serving a major hyperscale customer.</p>
+        <p>Adani called data centres the engine of this intelligence revolution and said that as electricity powered the last industrial revolution, computing will drive the next. The spoken account says that shift will transform healthcare, agriculture, finance and national security, and quotes him that the future of AI must also be the future of green energy. Citing engineering talent, connectivity and the technology ecosystem, he said Telangana is primed as a global technology hub. He described Hyderabad as a cornerstone of India's defence and aerospace work. What began as a private unmanned-aircraft plant, described as India's first at that scale, has expanded into command systems, combat technologies, loitering munitions and missile systems, supporting over 1,500 direct jobs and 3,000 indirect jobs. He said indigenous platforms made in Telangana were developed and delivered during Operation Sindhur. He praised chief minister A. Revanth Reddy's Telangana Rising Vision 2047, which targets a 1 trillion dollar economy by 2034 and a 3 trillion dollar economy by 2047. The spoken account says this anchors a broader 30 trillion dollar national growth mission.</p>
+        <p>The upload title calls the project 1.5 gigawatts of AI data centres. The written account does not say the full capacity is AI training. It asks whether the grid, cooling and execution can keep pace, and whether Hyderabad can challenge Mumbai and Bengaluru. The spoken account says the announcement gave no commissioning schedule, no power-storage plan, and no split of the 1.5 gigawatts between high-density AI training and traditional cloud, and that live renewable-powered computing within five years will test transmission, water-efficient cooling and capital execution.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Jeet Adani, called director of Adani Airport Holdings in the spoken account, announced about 1 lakh crore rupees for Telangana data centres over five years at the Invest Telangana Global Summit 2026. The spoken account dates the remarks to 7 December.</li>
+          <li>The money is to run through AdaniConneX, spoken as Adani Con X, to 1.5 gigawatts on renewable power. It builds on more than 16,000 crore rupees already invested, including a 406 megawatt campus.</li>
+          <li>He tied the project to green energy, cited more than 1,500 direct and 3,000 indirect defence jobs in Hyderabad, and praised a state target of 1 trillion dollars by 2034 and 3 trillion dollars by 2047.</li>
+          <li>The announcement, in the spoken account, did not say how much of the 1.5 gigawatts is AI training, and did not give a commissioning date. The upload title calls the sum locked in. The spoken account calls it a pledge.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Oracle faces a 2 billion dollar shareholder suit, and Murthy warns that mass fresher hiring will not return quickly</title>
+      <link>https://www.youtube.com/watch?v=Kq621vy9wR4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Kq621vy9wR4</guid>
+      <pubDate>Tue, 08 Dec 2026 05:07:57 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Kq621vy9wR4</news:videoId>
+      <news:publishedIst>2026-12-08T10:37:57+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Kq621vy9wR4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Infosys founder N. R. Narayana Murthy, the name in the written account, said large-scale hiring of freshers in Indian IT is unlikely to return quickly. The spoken name was unclear, heard as N. R. Narayan Morti and in several similar forms, and the spoken line about hiring was also unclear, heard once as mass pressure hiring and once as mask hiring. He was giving the inaugural lecture of an institute whose name was heard as V. Raja Raman, at a place heard as IIT Gandhi Nagar, on 4 December, and was introduced as founder and chairman. He said the IT sector's share of fresher hiring fell from 32 percent in 2025 to 24 percent in 2026, and that TCS started the fiscal year with 25,000 fresher offers, its lowest starting intake since fiscal 2020. He did not tell companies to shut campus hiring. He said an industry that stops hiring young people today will have no architects in 10 years. He urged firms to redeploy people affected by AI instead of laying them off, keep recruiting graduates, use paid apprenticeships rather than bill by headcount, and build affordable Indian-language tools for hospitals, schools, small businesses and farmers. He said India's capability centres are projected to hire roughly 5.1 lakh people in 2026, with nearly two-thirds of those roles demanding AI, data or automation skills.</p>
+        <p>On 5 November the Telecom Regulatory Authority of India proposed a satellite authorisation under the Telecommunications Act 2023. Operators could lease wholesale capacity to eligible telecom and satellite providers for 20 years, but could not sell directly to retail customers under that licence. TRAI also laid out a direct-to-device framework so compatible phones could connect to satellites where there is no terrestrial coverage. A partner and industry leader whose name was unclear, heard as Rohan Lobo of Deoid South Asia, told AIM that hardware and subscription costs still keep satellite broadband out of reach for mass-market rural households, and that low-cost 4G, 5G, fixed wireless and fibre will drive most new connections. Villages without 4G were said to have fallen from 45,180 in 2022 to 11,372 in 2026. BharatNet was said to have linked roughly 97 percent of gram panchayats, a count given as about 2.22 lakh, though that number was not fully clear. Starlink was reported on 4 December to have cleared Indian security checks while still waiting on final approval and spectrum. The recommendations are not law. The names of Indian operators that might carry a satellite service were unclear.</p>
+        <p>A Bengaluru company heard as Pixel is planning a factory near the airport, heard as Kempea, where engineers could work on many satellites at once. The chief executive, heard as Aves Ahmed, said the current line of about 20 to 25 satellites at a time is already committed. A new plant of 250,000 square feet, due in 2027, was described as rising to 100 spacecraft at once by December. Those figures were described as factory capacity, with orders deciding how much of it is used. On 24 November a company heard as Galaxy, incubated at IIT Madras, announced a multi-year agreement with Bellatrix Aerospace for electric thrusters for 30 planned Earth-observation satellites, heard as Dishti Gen 2. Bellatrix will supply thrusters heard as Ara. Bellatrix was said to have been started in 2015 by founders whose names were unclear, heard as Rohan Gapati and Yash Karanam, with ISRO as its first customer. An often-cited 76 million dollar figure was tied to Bellatrix's 2022 agreement with Karnataka and described as the sum the company committed to the factory. A separate square-footage figure for Bellatrix was unclear. Karnataka was credited with more than 2,500 small and medium space suppliers. Its 2025 to 2030 space policy aims to train 50,000 people and capture half of India's space-tech market. The written account says Bengaluru's private space companies are winning satellite-engine orders and planning factories for outside customers. The spoken account reports the one propulsion agreement and treats the new plant as capacity rather than a book of orders.</p>
+        <p>On 3 December the Reserve Bank of India issued final guidance on model risk, effective 1 April 2027. It follows a June draft and an August 2025 committee report whose name was unclear, heard as FREE-AI. It covers commercial banks, cooperative banks, non-bank finance companies, credit-information companies, asset-reconstruction companies and all-India financial institutions. Whether a model is built in-house or bought from a vendor, the institution owns the outcome. Where a vendor's model is a black box, the bank must still show it is suitable. For decisions such as a loan rejection, the bank must be able to explain the result to the borrower and to its own staff. For generative and agentic systems, the guidance calls for a kill switch, a sandbox, approval before a tool is invoked, customer disclosure, and a person who can take over. The account warns that if major banks rely on the same few AI vendors, one shock could trigger synchronised credit freezes. It says the largest banks can build validation teams before April 2027, and that smaller cooperative banks and mid-size finance companies face a steeper constraint.</p>
+        <p>IndiaMART's chief information officer, heard as Nikil Prabakar, said the company now handles probably more than 1 lakh transactional voice calls a day, and that its voice bots are almost 20 percent more efficient than a person. A handoff to a person, he said, should follow the complexity of the conversation, a failure to answer, or a request to talk to someone, not the size of the order. An automatic ticket-resolution agent cost 20 dollars a ticket while it was being built and now costs 20 rupees. He said 80 to 90 percent of WhatsApp and email replies in seller-facing workflows are already automated. Asked about newer models, after the interviewer referred to one called Claude Opus 5.5, he said that for general enterprise use the current models are good enough by a large extent. Accountability, he said, is shared: the business owns a wrong policy, the product team owns a failed workflow, and technology owns a failure of reliability or security.</p>
+        <p>Michael Jones, senior vice president at Samsung Austin Semiconductor, said Samsung has secured sites for 11 semiconductor factories in the United States and has already invested more than 100 billion dollars there. The spoken account places the remarks at an event it called Nvidia's GDC in Washington in 2026, and says there will be further announcements. The 11-factory figure was said to match a 2022 Texas plan of up to 192.1 billion over 20 years, nine factories in Taylor and two in Austin. The currency of the 192.1 billion was not stated, and those plans were not final then. Samsung has broken ground on a second Taylor plant. On an October earnings call, a foundry executive whose name was unclear, heard as Kang Yshi, said advanced-node capacity is not keeping up with demand for 2-nanometre chips. The account says Samsung is supplying high-bandwidth memory it called HBM4, and storage, for an Nvidia platform, and is making a chip on a 4-nanometre process. Several of those product names were unclear. The account says sites for 11 factories would give buyers a US alternative to TSMC, and that Samsung's foundry still has to match TSMC on yield.</p>
+        <p>A 2 billion dollar shareholder lawsuit unsealed on 4 December in Delaware accuses Oracle chairman Larry Ellison and other current and former executives of hyping the AI data-centre build while downplaying delays, equipment shortages and cash burn. The complaint centres on stock sales by former chief executive Safra Catz, whose name was heard as Saffra Katz. The spoken figure was roughly 1.8 billion dollars, and the exact number was unclear. A separate February federal suit was said to allege that she sold nearly 8.7 million shares for over 1.82 billion dollars. None of the allegations has been tested in court. On 2 December, a New York judge whose name was unclear, heard as Andrea Barack, denied Oracle's motion to dismiss a proposed class action by buyers of its September 2025 18 billion dollar bond offering, including the Ohio Carpenters pension plan. They allege Oracle was already preparing to borrow more to build data centres for OpenAI, tied to a 300 billion dollar five-year computing contract. The written account says the report covers what Oracle has said in response. The spoken account does not quote a direct reply to the shareholder suit. It says Oracle announced a 20 billion dollar stock and note raise in November and stated that it has the funds to meet its OpenAI obligations. On 4 December the shares fell more than 9 percent and closed below 100 dollars for the first time since May 2023, a move tied to roughly 10 billion dollars off Ellison's wealth and to his exit from the top 10 richest people.</p>
+        <p>Huawei shipped 572,000 AI accelerators for Chinese data centres in the first half of 2026. IDC put that at 28 percent of shipments, against Nvidia at 34 percent. On 1 December DeepSeek published code for the software that runs its V4.1 Flash model on Huawei hardware. During a two-hour snapshot of live traffic, a system using Huawei chips heard as Ascent 950DT generated about 138 tokens a second. Requests averaged around 98,000 input tokens, and the system could reuse earlier calculations for roughly 97 percent of the input. DeepSeek estimated 47.50 dollars against 17.60 dollars per accelerator, at its peak prices, on the Nvidia and Huawei setups it examined. The unit of that comparison was not fully clear, and the account says an operator would still need the purchase price and the power bill. Nvidia's chief executive, whose name was heard as Chensen Huang, warned in congressional testimony that export limits give Huawei room to build a home market. A company heard as Miniax said its M4 model runs on Huawei and on chips from Alibaba's T-Head unit and uses 75 percent less memory per token than its predecessor. Hugging Face chief executive Clement Delangue, heard as Clement Delange, estimated that Google, Anthropic and OpenAI each have as much AI computing power as all of China, and said Nvidia's agreement to acquire Hugging Face was still pending. Tencent is reportedly considering shifting as much as half of its planned Nvidia-related spending to domestic suppliers. That budget was described as still under discussion.</p>
+        <p>The written account says SiPearl and Axelera AI unveiled a server for European AI workloads. The spoken names were unclear, heard as Francis C. Pearl and a Dutch firm heard as Accelera, at a Paris summit on 2 December co-chaired by Emmanuel Macron and a Dutch prime minister whose name was unclear. First deliveries were expected within days, with wider availability in 2027. An 80-core processor, heard as RIA 1, runs the system, and four accelerator cards handle inference. One chip was rated at up to 629 trillion operations a second using 8-bit numbers. The processor was also selected for part of Jupiter, described as Europe's first exascale supercomputer, in Germany, and the first processors were delivered in October to a company called Bull. Manufacturing stays at TSMC in Taiwan. A guest introduced by names that were unclear, heard as Vin Platz, said he co-founded Tricentis and is now at a firm heard as Kataro Ventures. He cited an August 2025 MIT finding that only 5 percent of companies really benefit from AI in their own uses, and a later study he associated with McKinsey and Boston, heard as McKenzie, showing 6 percent. He said an AI funding bubble will burst at a time he would not give, that the gap between open-weight and closed models has shrunk from 16 months in 2023 to four months, and that an Anthropic listing has been successful so far.</p>
+        <p>On capability centres, a journalist whose name was heard as Mukundan Shivaraj said TCS's talks for a Bosch centre of about 3,000 engineers are still preliminary, so he would not set a March deadline. The presenter said TCS bought a Best Buy centre in Bengaluru, about 600 people, for 1 lakh rupees, with the real price a five-year contract. The contract figure was unclear, heard as 2,000 K. A NASSCOM and Zinnov count for fiscal 2026, the second name heard as Zenov, was given as more than 2,117 centres and 2.36 million people. Centres were said to have added nearly 200,000 staff in that year and IT firms about 110,000. Estimates of job cuts at the centres this year were given as about 4,000 to 30,000, a range he called very wide. TCS's AI-related orders were put at about 2.6 billion dollars, and at 3.1 billion dollars in the latest quarter. He said clients have been seeking price cuts of about 20 percent and that some firms are walking away. Mid-level and senior staff were said to be over 77 percent of hiring at these centres in fiscal 2026, up from 60 percent in 2023. He leaned toward an IT firm for a first job, and named quality testing and routine maintenance as the work he would expect to go first.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account says Narayana Murthy warned that mass fresher hiring is unlikely to return quickly. The spoken name and the exact hiring phrase were unclear. He put IT's share of fresher hiring at 24 percent in 2026, down from 32 percent in 2025, and TCS's starting fresher offers at 25,000.</li>
+          <li>TRAI has proposed a 20-year wholesale satellite licence that cannot sell to retail customers, plus a direct-to-device framework. Starlink was said on 4 December to have cleared Indian security checks and to be waiting on spectrum. Villages without 4G fell from 45,180 to 11,372.</li>
+          <li>A Bengaluru satellite plant of 250,000 square feet is described as due in 2027, with capacity for 100 spacecraft at once, subject to orders. Bellatrix is to supply thrusters for 30 satellites under an agreement dated 24 November. Several company and personal names in this account were unclear.</li>
+          <li>The RBI's final model-risk guidance, issued on 3 December and effective 1 April 2027, says a regulated firm owns the outcome of every model it uses, including a vendor's black box, and that agentic systems need a kill switch and a human who can take over.</li>
+          <li>IndiaMART's chief information officer said voice bots are about 20 percent more efficient than a person, and that one automatic ticket resolution fell from 20 dollars to 20 rupees.</li>
+          <li>Michael Jones of Samsung Austin Semiconductor said Samsung has sites for 11 US factories and has already invested more than 100 billion dollars. A foundry executive whose name was unclear said 2-nanometre capacity is not keeping up with demand.</li>
+          <li>A 2 billion dollar shareholder suit unsealed in Delaware on 4 December accuses Larry Ellison and other Oracle executives of hyping the AI data-centre build. The allegations are untested. Oracle shares fell more than 9 percent and closed below 100 dollars.</li>
+          <li>IDC figures for the first half of 2026 give Huawei 572,000 AI accelerators and 28 percent of Chinese data-centre shipments, against Nvidia at 34 percent. DeepSeek reported about 138 tokens a second on Huawei chips.</li>
+          <li>SiPearl and Axelera AI in the written account, under unclear spoken names, presented a European AI server in Paris on 2 December. The processor is still made by TSMC. A Tricentis co-founder, under an unclear spoken name, said an AI funding bubble will burst.</li>
+          <li>TCS's talks for a Bosch centre of about 3,000 engineers were described as still preliminary. Capability centres were said to have added nearly 200,000 people in fiscal 2026, against about 110,000 at IT firms.</li>
         </ul>
       ]]></description>
     </item>
