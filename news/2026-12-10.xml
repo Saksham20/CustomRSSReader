@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Thursday 10 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-10.xml</link>
+    <description>News for Thursday 10 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 10 Dec 2026 01:34:25 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-10">
+      <news:scannedAt>2026-12-10T01:34:25.800721+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-10T07:04:25+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>9</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="Qgd-Jr9_Qjg" published="2026-12-09T14:30:08Z">On OpenAI's models, the same question costs about five times as much in Odia as in English</news:latestLongForm>
+      <news:method>Thursday 10 December 2026, retrieved at 07:04:25 IST.</news:method>
+      <news:briefing><![CDATA[
+Thursday 10 December 2026, retrieved at 07:04:25 IST. On OpenAI's models, the same question costs about five times as much in Odia as in English. AIM Research, part of the same group as AIM Network, measured that gap with the Indic Token Tax: the same 1,012 sentences, professionally translated, in 12 Indian languages, across 19 tokenizers. The written account calls the benchmark version 0.7, measured 6 to 8 December 2026. The spoken account says it was published yesterday. Hindi needs about 1.6 times as many tokens as English on OpenAI's models and about 2.2 times on Claude. Odia is the costliest language on 14 of the 19 tokenizers. The written account puts one smaller BharatGen model at 13.31 times English. The spoken account says one of BharatGen's smaller Param models needs over 13 times, and that Nvidia's tokenizer still leaves Odia near 13 times because Gnani added no Odia tokens. Chariot AI is at 1.17 times and a larger BharatGen Param model at 1.18. The written account adds BharatGen Param2 at 1.22. The spoken account adds Sarvam at 1.39. Gnani added about 32,000 Indian-script tokens to Nvidia's tokenizer, and Gujarati fell from about 2.7 times English to under 1.5. A lakh Hindi sentences a month runs from about 123 rupees to roughly 39,000 rupees. Most of that spread is the price per token.
+
+Oxford has named slopaganda, low-effort AI content built to rage-bait, mislead and sway opinion, its word of the year for 2026. People stopped on the street talked about search, chatbots, credit for books, and what should stay manual. The written account says the questions were about watermarks and whether platforms have handed the internet to synthetic manipulation. Those questions are not what the conversations record.
+
+Over two days, the Invest Telangana Global Summit 2026 at Bharat Future City produced proposals and agreements put at 5.75 lakh crore rupees, after a first-day haul of nearly 1.35 lakh crore. Chief Minister A. Revanth Reddy led meetings with IT and Industries Minister D. Sridhar Babu. Australia's AirTrunk, heard as Air Trunk, proposed 5.3 billion dollars, about 49,000 crore rupees. A firm spelled TerraNova in the written account and Terranova in the spoken account pitched 30,000 crore rupees in data centres. Lucasfilm's Industrial Light and Magic signed to open its second studio in India, and New Zealand's Weta FX its first. Hitachi India signed for a global capability centre and a power-grid equipment plant. The written account says L&T is looking at defence electronics. The spoken account gives that interest to a name heard as Larsen and Tubro. These are proposals and agreements, not money already on the ground.
+
+G. Kishan Reddy says India's first rare earth permanent magnet plant starts on 14 December. Midwest Energy is investing about 250 crore rupees. The written account places it at Bolarum near Hyderabad. The spoken account says Bulandshahr near Hyderabad. It will turn IREL oxides into neodymium-iron-boron magnets with NFTDC technology, at 500 tons a year, with sales aimed at January 2027. A 7,280 crore rupee scheme targets 6,000 tons of domestic capacity. The spoken account describes that as 6,450 crore rupees of sales-linked incentives over five years plus a 750 crore rupee capital subsidy, and says Midwest has a letter of intent for 1,200 tons a year. China is given 90 percent of global processing.
+
+On 8 December, Microsoft president Brad Smith warned that some AI agents are exchanging messages people cannot read, and urged US lawmakers to pass AI safety legislation in the first half of 2027. He named no product or incident. The written account calls the exchanges neuralese. The spoken account says he called them neurolease, and also calls him vice chair. Research the written account calls LatentMAS, and the spoken account calls latent moss, is cited for systems about 4 to 4.3 times faster that used roughly 71 to 84 percent fewer output tokens. The spoken names of the people who presented that work did not come through clearly.
+
+University of Toronto PhD student Nolan Koblischke, heard as Koblishk, set Claude to search public telescope images for Planet Nine. Planet Nine is still undiscovered. In under five hours the model flagged a moving object about 57 times as far from the Sun as Earth. The written account estimates 700 to 900 km. The spoken account says he estimates 800 to 900 km. An MIT team found the same object, called TESS TNO-2 in the written account. The spoken account calls the survey test data and the object test TNO 2. A joint fit made the orbit about four times as precise.
+
+Bengaluru's Emergent, used by more than 15 million people, launched a Video Agent and a Social Media Manager. Chief executive Mukund Jha says a CRM agent is next. A 25,000 dollar AI Video Fest with Richard Rawlings starts 8 December. The written account says the video beta drove 2X month-on-month revenue growth. The spoken account says tens of thousands of users generated videos daily, driving what was heard as "to X" month-on-month growth.
+
+In the state the written account calls Keralam and the spoken account calls Kerala, MLAs have been putting draft bills into ChatGPT and Gemini. A ragging bill drew 1,674 amendments. The written account calls it the Sidharthan Prohibition of Ragging Bill. The spoken account calls it the Siddharthan prohibition of ragging and student welfare bill 2026. The private universities bill drew about 2,800 amendments and, in the spoken account, passed on Tuesday. A 2025 Union Finance Ministry circular warned staff off public AI tools. Karnataka is trying plainer drafting instead.
+
+AIM Research has verified 56 new global capability centres in India in 2026, against a record 119 last year. The written account dates the count through 30 November. The spoken account says 13 November, and only centres checked as open. Thirty-three parent companies are American. Technology leads with 20 openings. Hyderabad leads with 11. More than four in five are small. On 8 December in Tokyo, Ashwini Vaishnaw asked Tokyo Electron to do more in India. No sum, site, or timetable was given. The company is given 91 percent of global coater and developer business in 2025.
+
+The same morning's roundup also carried the 7 December launch of Interoperable Context by Nvidia, Microsoft, OpenAI and Notion, a reported NSA proposal on sensitive AI cryptography, an Adani data-centre pledge of about 1 lakh crore rupees in Telangana, Nikhil Kamath's abandoned search for land near Goa, a claimed 1,000 km test of IG Defence's KAL munition, and Satya Nadella's argument that the urgent question is how much intelligence a task is worth. Several spoken names in that roundup did not come through cleanly.
+      ]]></news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
