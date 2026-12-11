@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Friday 11 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-11.xml</link>
+    <description>News for Friday 11 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 01:33:06 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-11">
+      <news:scannedAt>2026-12-11T01:33:06.394083+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-11T07:03:06+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="l2OvFkhF49A" published="2026-12-10T14:30:35Z">A state lender's loan to Yotta requires the promoter to buy the Nvidia chips</news:latestLongForm>
+      <news:method>Friday 11 December 2026, retrieved at 07:03:06 IST.</news:method>
+      <news:briefing>
+Friday 11 December 2026, retrieved at 07:03:06 IST. A state-owned lender, IIFCL, has given Yotta 2,948 crore rupees. Mint is cited for a catch: the promoter must eventually buy the Nvidia chips, and the spoken account says the lender can seize them if Yotta defaults. With that loan, long-term borrowings are about 13,500 crore rupees. The written account puts that above 1.4 billion dollars. Operating revenue in the year to March 2025 was about 890 crore rupees, and the speakers put the debt at about 15 times that revenue.
+
+Sriram Chidambaram of Bhartiya Urban says what took India from zero to 2,000 global capability centres will not take it to 20,000. The title says a 20-person centre can be productive in 90 days. That headcount and that timeline are not in the spoken account. He says a family with a job, a school, a mall, and 30 to 40 restaurants in one place is hard to move 20 kilometres for a 10 percent raise. Capability centres took 42.9 percent of India's office leasing. The spoken account limits that figure to the first nine months of 2026. The written account does not.
+
+A study cited by AIM Network says 37 percent of consumers now start searches with AI instead of Google, nearly half say AI shapes which brands they trust, and 85 percent still double-check AI answers with ordinary search. People were asked whether they start with AI or Google. Their answers are not in the written account.
+
+Anthropic has barred using Claude to develop new ways to break cryptography, including for customers already in its cyber verification programme. The written account names Mythos 5.2. The spoken account says Methos 5.2. Anthropic has not said Claude can break today's encryption. Brad Smith is quoted that the world is on borrowed time.
+
+The written account says the UK AI Security Institute found Moonshot's Kimi K3.1 Pro comparable to Claude Mythos 5 in simulated cyber attacks. The spoken account calls the body the AI Safety Institute and once compares Kimi with Claude 3.5. Both say Kimi completed one corporate-network attack in 3 of 10 attempts, and Mythos in 2 of 10. Kimi is open-weight, so it cannot be recalled.
+
+Google will install a quantum computer at MIT's Quantum Systems Laboratory, its first commercial on-premises deployment. Installation is expected in 2027, with researcher access in 2028. The terms were not disclosed.
+
+Foxconn chairman Young Liu has reportedly met officials in Chennai about making servers in India. There is no investment figure, site, timeline, or named customer, and the company has not confirmed a plan. Cloud and networking products are 54 percent of parent Hon Hai's revenue.
+
+After meetings in Tokyo, Ashwini Vaishnaw said Sumitomo Chemical is actively considering a semiconductor materials plant for Tata Electronics' Dholera fab. No site, sum, or date was given. The written account of the longer report says Fujifilm has committed about 800 crore rupees at Dholera.
+
+Hyundai has broken ground on a 678-acre proving ground in Telangana, with 14 test tracks, aimed at the end of 2028. The state puts the outlay at 8,528 crore rupees and about 4,276 jobs. Hyundai has given no figure for the centre itself. The written account says Zaheerabad. The spoken account first says Zahirabad.
+
+Coforge is targeting a 17 percent margin by the year ending March 2028, from a 14.4 percent EBIT margin in fiscal 2026, with about one point tied to AI on fixed-price contracts.
+
+The RBI's expert committee has proposed SETU, 21 recommendations to move India's financial sector to post-quantum cryptography. A survey of 80 entities is cited for a wide gap in knowing what cryptography sits inside vendors' systems: 84 percent had no such inventory in the written account, and only one in three had any cryptographic inventory in the spoken account. Both say 83 percent cited a skills shortage. Feedback closes on 22 December.
+
+The morning's longer broadcast also carried the Invest Telangana tally of 5.75 lakh crore rupees in proposals, an invitation to Tokyo Electron, 56 newly verified capability centres, Kerala legislators using public chatbots on draft bills, a rare earth magnet plant, Emergent's new agents, a driver-camera company whose name did not come through cleanly, a Toronto student's search of public telescope images, Brad Smith's warning on agent messages, and Oxford's word of the year, heard as sloaganda. Several spoken names in that broadcast were unclear, and one line put the magnet investment at roughly 250 K rupees after another line had said about 250 crore.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
