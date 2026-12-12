@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 12 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-12.xml</link>
+    <description>News for Saturday 12 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 01:36:18 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-12">
+      <news:scannedAt>2026-12-12T01:36:18.106992+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-12T07:06:18+05:30</news:scannedAtIst>
+      <news:longFormCount>10</news:longFormCount>
+      <news:shortCount>8</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="BDcFZyC5MSU" published="2026-12-11T14:30:38Z">India led a Bengaluru AI startup's round mostly in GPU time</news:latestLongForm>
+      <news:method>Saturday 12 December 2026, retrieved at 07:06:18 IST.</news:method>
+      <news:briefing>
+Saturday 12 December 2026, retrieved at 07:06:18 IST. The IndiaAI Mission led a $27 million round in a Bengaluru startup the written account calls Soket AI and the spoken account calls Socket. About $21 million of the government's support is computing and storage. Cash is about $1.6 million, which the presenters calculate as about 8 percent. TechCrunch is cited for up to about 1,500 Nvidia H100s for a year, run by Yotta, and for about $152,000 received so far. The spoken account says there is no paying customer yet.
+
+Digi Yatra's chief executive, Suresh Khadakbhavi, says an international trial can cut the check of a ticket and a physical passport to five seconds, using an e-passport credential and a boarding pass shared in advance. Immigration is still left as it is, and a failed face match falls back to the boarding pass. The written account says 26.5 million users and 110 million journeys across 39 airports. The spoken introduction says 29 million users and more than 125 million journeys across 41 airports. He says 125 million journeys have been enabled.
+
+A zoning commission in Cochise County voted 7-2 for SpaceX's Colossus 3 campus, planned at 6 gigawatts and $50 billion. The spoken account first hears the county as Conchis. Two further approvals remain. SpaceX pledged $3.6 billion in grid upgrades and dry cooling. The spoken account says bills for one local cooperative could fall 10 to 40 percent. The written account says only that local co-op bills would be lower.
+
+Reuters is cited for a DeepSeek plan to file on Shanghai's STAR Market before 6 February 2027, at about $250 billion. Reported revenue of about $1 billion puts that at roughly 250 times sales. The spoken account says the timetable and the numbers are not final.
+
+DeepMind, with EMBL-EBI, is releasing more than 150 million kinase predictions free for non-commercial research. The written account calls the model AlphaFold Kinome. The spoken account hears other names. On human sites it ranks the right kinase in its top 12 on average, against the top 33 for peptide screens.
+
+Andhra Pradesh's cabinet cleared Bay Tech City on the Visakhapatnam coast. The approval has no job count. The spoken account says the district is 57 square kilometres, and that separate TCS and Cognizant job figures are projections for the wider city.
+
+The Navy chief wants modular warships that can take new sensors and software. The longer written account names Admiral Swaminathan. The spoken account first names Admiral R. Hari Kumar and later says Swaminathan. A separate written line names Admiral Krishna Swaminathan. The plan cited is a 230-ship fleet.
+
+In Prague on 10 December, Narendra Modi and the Czech prime minister raised ties to a strategic partnership. The written account spells him Andrej Babiš. The joint statement aims to at least double trade by 2030 from about $4 billion. The spoken account says Modi spoke of tripling trade over five years. Funding for joint AI work is still to be agreed.
+
+TCS signed a multi-year deal to run Agfa's global IT at more than 85 sites. The value and the timeline were not disclosed. An AI layer would trigger policy-controlled fixes for repeat faults. Later in the spoken account the client is called Aviva.
+
+The morning's longer account also carried Hyundai's Telangana proving ground, an RBI committee plan for post-quantum cryptography, Coforge's 17 percent margin target, Sumitomo Chemical's possible materials plant, unconfirmed Foxconn server talks in Chennai, a capability-centre interview, a Google quantum computer planned for MIT, a UK comparison of an open-weight Moonshot model with a restricted Claude model, Anthropic's new limit on encryption research, and a closing argument about AI search and AI-generated clips.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
