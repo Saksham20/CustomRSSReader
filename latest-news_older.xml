@@ -15,6 +15,42 @@
     <lastBuildDate>Fri, 20 Nov 2026 11:53:55 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
+    <news:edition date="2026-12-11">
+      <news:scannedAt>2026-12-11T01:33:06.394083+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-11T07:03:06+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="l2OvFkhF49A" published="2026-12-10T14:30:35Z">A state lender's loan to Yotta requires the promoter to buy the Nvidia chips</news:latestLongForm>
+      <news:method>Friday 11 December 2026, retrieved at 07:03:06 IST.</news:method>
+      <news:briefing>
+Friday 11 December 2026, retrieved at 07:03:06 IST. A state-owned lender, IIFCL, has given Yotta 2,948 crore rupees. Mint is cited for a catch: the promoter must eventually buy the Nvidia chips, and the spoken account says the lender can seize them if Yotta defaults. With that loan, long-term borrowings are about 13,500 crore rupees. The written account puts that above 1.4 billion dollars. Operating revenue in the year to March 2025 was about 890 crore rupees, and the speakers put the debt at about 15 times that revenue.
+
+Sriram Chidambaram of Bhartiya Urban says what took India from zero to 2,000 global capability centres will not take it to 20,000. The title says a 20-person centre can be productive in 90 days. That headcount and that timeline are not in the spoken account. He says a family with a job, a school, a mall, and 30 to 40 restaurants in one place is hard to move 20 kilometres for a 10 percent raise. Capability centres took 42.9 percent of India's office leasing. The spoken account limits that figure to the first nine months of 2026. The written account does not.
+
+A study cited by AIM Network says 37 percent of consumers now start searches with AI instead of Google, nearly half say AI shapes which brands they trust, and 85 percent still double-check AI answers with ordinary search. People were asked whether they start with AI or Google. Their answers are not in the written account.
+
+Anthropic has barred using Claude to develop new ways to break cryptography, including for customers already in its cyber verification programme. The written account names Mythos 5.2. The spoken account says Methos 5.2. Anthropic has not said Claude can break today's encryption. Brad Smith is quoted that the world is on borrowed time.
+
+The written account says the UK AI Security Institute found Moonshot's Kimi K3.1 Pro comparable to Claude Mythos 5 in simulated cyber attacks. The spoken account calls the body the AI Safety Institute and once compares Kimi with Claude 3.5. Both say Kimi completed one corporate-network attack in 3 of 10 attempts, and Mythos in 2 of 10. Kimi is open-weight, so it cannot be recalled.
+
+Google will install a quantum computer at MIT's Quantum Systems Laboratory, its first commercial on-premises deployment. Installation is expected in 2027, with researcher access in 2028. The terms were not disclosed.
+
+Foxconn chairman Young Liu has reportedly met officials in Chennai about making servers in India. There is no investment figure, site, timeline, or named customer, and the company has not confirmed a plan. Cloud and networking products are 54 percent of parent Hon Hai's revenue.
+
+After meetings in Tokyo, Ashwini Vaishnaw said Sumitomo Chemical is actively considering a semiconductor materials plant for Tata Electronics' Dholera fab. No site, sum, or date was given. The written account of the longer report says Fujifilm has committed about 800 crore rupees at Dholera.
+
+Hyundai has broken ground on a 678-acre proving ground in Telangana, with 14 test tracks, aimed at the end of 2028. The state puts the outlay at 8,528 crore rupees and about 4,276 jobs. Hyundai has given no figure for the centre itself. The written account says Zaheerabad. The spoken account first says Zahirabad.
+
+Coforge is targeting a 17 percent margin by the year ending March 2028, from a 14.4 percent EBIT margin in fiscal 2026, with about one point tied to AI on fixed-price contracts.
+
+The RBI's expert committee has proposed SETU, 21 recommendations to move India's financial sector to post-quantum cryptography. A survey of 80 entities is cited for a wide gap in knowing what cryptography sits inside vendors' systems: 84 percent had no such inventory in the written account, and only one in three had any cryptographic inventory in the spoken account. Both say 83 percent cited a skills shortage. Feedback closes on 22 December.
+
+The morning's longer broadcast also carried the Invest Telangana tally of 5.75 lakh crore rupees in proposals, an invitation to Tokyo Electron, 56 newly verified capability centres, Kerala legislators using public chatbots on draft bills, a rare earth magnet plant, Emergent's new agents, a driver-camera company whose name did not come through cleanly, a Toronto student's search of public telescope images, Brad Smith's warning on agent messages, and Oxford's word of the year, heard as sloaganda. Several spoken names in that broadcast were unclear, and one line put the magnet investment at roughly 250 K rupees after another line had said about 250 crore.
+      </news:briefing>
+    </news:edition>
+
     <news:edition date="2026-12-10">
       <news:scannedAt>2026-12-10T01:34:25.800721+00:00</news:scannedAt>
       <news:scannedAtIst>2026-12-10T07:04:25+05:30</news:scannedAtIst>
@@ -763,40 +799,534 @@ The duty that is not signed. The short opens on exporters having a tariff proble
       ]]></news:briefing>
     </news:edition>
 
-    <news:edition date="2026-11-11">
-      <news:scannedAt>2026-11-11T17:08:03Z</news:scannedAt>
-      <news:scannedAtIst>2026-11-11T22:38:03+05:30</news:scannedAtIst>
-      <news:longFormCount>12</news:longFormCount>
-      <news:shortCount>11</news:shortCount>
-      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
-      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="qst0LXZ_6rg" published="2026-11-11T16:00:40Z">Gemini Robotics 2.5 hits 96 percent on a Mercedes kitting pilot</news:latestLongForm>
-      <news:method>On this pass the Gemini Robotics report's English caption track was retrieved and runs to 2 minutes 55 seconds. hq2.jpg and hq3.jpg for that clip are broadcast frames. maxresdefault.jpg is the poster the channel marks as made with AI assistance. The full video file was not downloaded after a bot check. The shorts playlist's newest entry is still the insurance-regulator clip from 10:00 IST. Earlier in the day, spoken captions were available for the three afternoon shorts, the Point Break debate, and the Andhra Pradesh, Froncort, Claude, and Meta Muse reports. The TSMC report could not be captioned from this network after a bot check, so that item uses the published description and the chyron on hq2.jpg. The Signal report, the car-export report, the Shukla interview, and both live broadcasts still have no caption track here. On the previous pass the evening live's player reported a length of 2 hours 9 minutes, and the title still said live. Promotional posters are not treated as footage.</news:method>
-      <news:briefing>
-Later pass, Wednesday 11 November 2026, scanned at 22:38 IST. Since the 22:17 scan, the channel feed and the shorts playlist have no new uploads. The newest video is still Gemini Robotics 2.5, published at 21:30 IST. The shorts tab still opens on the insurance-regulator clip from 10:00 IST.
+    <item>
+      <title>A state lender's loan to Yotta requires the promoter to buy the Nvidia chips</title>
+      <link>https://www.youtube.com/watch?v=l2OvFkhF49A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=l2OvFkhF49A</guid>
+      <pubDate>Thu, 10 Dec 2026 14:30:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>l2OvFkhF49A</news:videoId>
+      <news:publishedIst>2026-12-10T20:00:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/l2OvFkhF49A/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A state-owned lender, IIFCL, has given Yotta, one of India's biggest AI clouds, 2,948 crore rupees. The written account calls the facility a 15-year loan. The spoken account does not state that term. Both say Mint reports a catch: the promoter must eventually buy the Nvidia chips. The spoken account says the loan documents let IIFCL seize the chips if Yotta defaults, and that Yotta receives the last 20 percent of the loan only after it shows signed customers. An opening spoken phrase is unclear and is heard as the lender being able to take them a free payment stop. The spoken account names promoter Darshan Hiranandani as the person who later has to buy the chips, and says the chips will first be rented to Gorilla Technology, heard as NASDAQ-listed. That sentence is not finished. The written account does not name Hiranandani or Gorilla Technology.</p>
+        <p>Yotta builds data centres in Mumbai and Greater Noida, fills them with Nvidia GPUs, and rents that computing power by the hour. The spoken account says Indian model builders Sarvam AI and Bharat Gen trained on those GPUs. Chief executive Sunil Gupta told AIM in July that over 75 percent of Yotta's existing GPUs are rented by customers in the United States and Europe. The written account dates that remark to July 2026. The spoken account says July and gives no year. The spoken account says that in February Yotta announced more than 20,000 of Nvidia's Blackwell Ultra GPUs, a bet of over 2 billion dollars. Both accounts say that in September The Ken reported Yotta had asked Nvidia for 80,000 more GPUs, a 12 billion dollar order.</p>
+        <p>The spoken account says India Ratings lists Yotta's lenders as SBI, Indian Bank, Bank of Maharashtra, and a name heard as Axis, with that last name running straight into the new IIFCL loan. With the IIFCL loan, Mint reports long-term borrowings of about 13,500 crore rupees. The written account puts that at over 1.4 billion dollars. The spoken line stops at over 1.4. Operating revenue in the year to March 2025 was about 890 crore rupees. The written account attributes that figure to Mint. Both accounts say the speakers' own calculation puts the debt at about 15 times that year's revenue. The spoken account says that in July, rating agency Crisil warned Yotta's debt could reach up to 12,000 crore rupees by March 2027 if it did not raise fresh equity.</p>
+        <p>The spoken account says IIFCL is paying for the building, the power, the cooling, and the floors, while the Nvidia chips are handled separately. India Ratings flagged that Yotta's debt runs on average over 10 years, while GPU rental contracts are shorter and the chips age fast. The speakers compare that mismatch to a 15-year home loan used to buy a phone. Yotta's stated reply is that the loan is repaid by the building, which will host later generations of chips, and that the GPUs are financed separately. The spoken account says The Ken reported in September that Yotta is joining an Nvidia programme in which Nvidia agrees to rent unused GPUs at a set rate. Gupta says Yotta raised about 150 million dollars from wealthy families. Both accounts say a stock-market listing is planned by March 2027, partly to pay down debt. The spoken account attributes that plan to Gupta. The written account names the hosts as Siddhanth and Ravi. The spoken introduction is heard as Siddhant, with Ravi. The open question is whether customers will keep renting GPUs at today's prices for years.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>IIFCL gave Yotta 2,948 crore rupees. The written account calls it a 15-year loan. The spoken account does not state that term.</li>
+          <li>Mint is cited for a catch: the promoter must eventually buy the Nvidia chips, and the spoken account says IIFCL can seize them if Yotta defaults. Yotta gets the last 20 percent only after showing signed customers.</li>
+          <li>The spoken account names promoter Darshan Hiranandani and says the chips will first be rented to Gorilla Technology, heard as NASDAQ-listed. That sentence is unfinished. An opening phrase is heard as a free payment stop.</li>
+          <li>Yotta rents Nvidia GPUs by the hour from centres in Mumbai and Greater Noida. Sarvam AI and Bharat Gen, as heard, trained on them. Sunil Gupta told AIM in July that over 75 percent of existing GPUs are rented in the US and Europe. The written account says July 2026.</li>
+          <li>The spoken account says a February announcement covered more than 20,000 Blackwell Ultra GPUs, over 2 billion dollars. The Ken reported in September an ask for 80,000 more, a 12 billion dollar order.</li>
+          <li>With the new loan, Mint puts long-term borrowings at about 13,500 crore rupees. The written account says over 1.4 billion dollars. The spoken line stops at over 1.4.</li>
+          <li>FY25 operating revenue was about 890 crore rupees. The speakers calculate debt at about 15 times that revenue. Crisil warned in July that debt could reach 12,000 crore rupees by March 2027 without fresh equity.</li>
+          <li>India Ratings says the debt runs over 10 years while GPU contracts are shorter. Yotta says the building loan will host later chips and that GPUs are financed separately. A listing is planned by March 2027, and Gupta says about 150 million dollars was raised from wealthy families.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The morning's through-line: Gemini Robotics 2.5 posted 96 percent on a Mercedes kitting pilot, the chip maker posted a record October, and Muse has a rupee price before it can pay in India.
+    <item>
+      <title>Yotta's state loan comes with a requirement that the promoter buy the chips</title>
+      <link>https://www.youtube.com/watch?v=O89D8NsGVpc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=O89D8NsGVpc</guid>
+      <pubDate>Thu, 10 Dec 2026 14:30:06 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>O89D8NsGVpc</news:videoId>
+      <news:publishedIst>2026-12-10T20:00:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/O89D8NsGVpc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says a state lender gave Indian AI cloud Yotta 2,948 crore rupees, and that Mint reports the promoter must eventually buy the Nvidia chips. The spoken account calls the lender state-owned and says the purchase is so the lender can seize the chips if Yotta, and that sentence ends there. It says the caution is because the borrowing is huge. Mint puts Yotta's long-term debt at about 13 and a half thousand crore rupees. By the speaker's own calculation that is 15 times its FY25, and the comparison is cut off.</p>
+        <p>As heard, India Ratings flags that Yotta's loans run over 10 years, while GPU contracts are shorter and the chips age fast. The spoken account says Yotta says the loan is repaid by the building, and the sentence stops at not the. It says The Ken reported that Nvidia will rent Yotta's unused GPUs at a set rate, so the company selling the chips is also the backup customer. Those debt, timing, and rental details are in the spoken account and are not in the written account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>A state lender gave Yotta 2,948 crore rupees. The spoken account calls the lender state-owned.</li>
+          <li>Both accounts say Mint reports that the promoter must eventually buy the Nvidia chips. The spoken account says that is so the lender can seize them if Yotta, and the sentence ends there.</li>
+          <li>The spoken account says Mint puts long-term debt at about 13,500 crore rupees, and that the speaker's calculation puts it at 15 times FY25, with the comparison cut off.</li>
+          <li>As heard, India Ratings says the loans run over 10 years while GPU contracts are shorter and the chips age fast.</li>
+          <li>The spoken account says Yotta says the loan is repaid by the building, and the sentence stops. It says The Ken reported Nvidia will rent unused GPUs at a set rate.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The factory number. Google DeepMind announced Gemini Robotics 2.5 on 10 November. It is a vision-language-action model: it turns what a robot sees, and what it is told, into movement. Google's tests cover more than 200 tasks. Success rates were 30 to 100 percent higher than earlier baselines, depending on the task, and completion times were 20 to 30 percent shorter. The anchor says those are Google's evaluation results, not a guarantee for every robot or workplace. The demonstration is Apollo 2, a humanoid, doing automotive kitting at Mercedes-Benz sites in Germany and Hungary: metal brackets out of bulk bins and into trays in the order the line needs. Google reports a 96 percent success rate for that proof of concept. Gemini Robotics 2.5 controls the hands and arms. A separate Gemini Robotics embodied-reasoning model manages the workflow. In Google's safety tests, new guidance raised safe task completion by 33 percent around obstacles and by 43 percent around nearby people. The model is rolling out to robotics partners, not as a consumer product. DeepMind's own post names the robot maker as Apptronik and the lines as Kecskemét in Hungary and Sindelfingen in Germany. The narration names Apollo 2, Germany, and Hungary, and does not name the company or the cities. Neither the report nor that post says how many picks the 96 percent covers, how long the pilot ran, or how the cycle time compared with a person. The Front Page take is that the useful robot is the one that repeats a task safely, accurately, and economically thousands of times, and that a successful pilot is not a fully automated line.
+    <item>
+      <title>What took India to 2,000 capability centres will not take it to 20,000</title>
+      <link>https://www.youtube.com/watch?v=XdX8GMwEaPw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=XdX8GMwEaPw</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:18 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>XdX8GMwEaPw</news:videoId>
+      <news:publishedIst>2026-12-10T18:30:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/XdX8GMwEaPw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sriram Chidambaram, executive director of Bhartiya Urban and chief mentor of Bhartiya Converge, told AIM's Sudhi Sachdev that what took India from zero to 2,000 global capability centres will not, by itself, get the country to 20,000. The title says a 20-person centre can be productive in 90 days, and the written account asks whether a 20-person centre is a real capability centre. The spoken account does not give that headcount or that timeline. Chidambaram says he sets no strict size floor, that a start in the single digits is possible, and that about ten years ago a centre often did not make sense below about 200 or maybe 300 people. He says a centre fails without a clear purpose and executive sponsorship, and that the biggest myth is that a company of any size can set one up in India by itself.</p>
+        <p>Sachdev says India has more than 2,000 capability centres, and that they took 42.9 percent of India's gross office leasing in the first nine months of 2026. The written account states the same 42.9 percent share of office leasing without that nine-month window. Sachdev cites a McKinsey survey finding that over 70 percent of capability-centre employees want a commute under 30, and the unit is left unfinished. He says Bhartiya Urban launched Bhartiya Converge, a capability-centre platform, in April 2025. He introduces Bhartiya City in north Bengaluru as a 125-acre township with offices, homes, a mall, a school, and a hotel. Chidambaram says they are close to 200 acres and still aggregating land. He says about 60 percent, or close to 70 percent, of people who work there also live there. A family using the school, the mall, and more than 30 or 40 restaurants is unlikely to move 20 kilometres for a 10 percent raise.</p>
+        <p>Chidambaram says talent still carries the heaviest weight in choosing a city, including general management, technical leadership, and people who know an industry, while cost remains an advantage. He describes a two-day visit by a woman chief experience officer of a multi-billion-dollar company. Her takeaway, he says, was that an India centre can future-proof the firm, not only cut cost, including work done about 7,000 miles from headquarters. Sachdev says the group was a fashion company in 1987. Chidambaram says it works with about 180 fashion retailers and can advise an India market strategy as well as a capability centre. Sachdev says Bengaluru's airport Blue Line has slipped, with key sections now talked about for 2027 and 2028 against an original mid-2026 deadline. Chidambaram says public infrastructure is still well below a desirable level, that government policy alone will not spread centres beyond Bengaluru, and that Bengaluru still leads Mangaluru, Mysuru, Hubballi, Pune, Hyderabad, Delhi NCR, and Chennai on leadership talent.</p>
+        <p>Sachdev says the stated target is about 5,000 centres by 2035. Chidambaram calls 20,000 his north-star figure and does not attach it to 2030 or 2035. He says few countries can hire 2,000 people in one city, that Eastern European options hit a ceiling around 50 or 60 because of population, and that what worked for the Fortune 500 and Fortune 1000 will not fit a much smaller firm, which needs to start small without staying small. He would not be discouraged if 7, 8, or 10 of 100 small entrants chose not to scale. On AI, he says token prices are still early and not specific to India, expects computing cost to fall as computing power doubles about every 18 months, and sees Indian engineers as a way to cut token spend. He welcomes a hybrid in which direction and new work stay with the capability centre and mature, repetitive work can sit with an outsourcer such as Wipro or a firm heard as HCL Tech. Large headcount, he says, is no longer the default, except for very manual work such as insurance-claim processing that might still need about 500 people. Sachdev says Chidambaram's earlier career included Philips, Cadence, Parametric Technology, and running ConnectM. Chidambaram says startup days at Conexant taught him the most, and that students at Bhartiya's school have launched satellites and won NASA awards.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The title says a 20-person capability centre can be productive in 90 days. The spoken account does not give that headcount or that timeline. Chidambaram says single-digit starts are possible, and that about ten years ago a centre often needed about 200 or 300 people.</li>
+          <li>He says the path from zero to 2,000 centres will not reach 20,000 without a different enablement offer, and that a company cannot set a centre up alone.</li>
+          <li>Sachdev says centres took 42.9 percent of India's gross office leasing in the first nine months of 2026. The written account states the share without that window. A McKinsey finding that over 70 percent want a commute under 30 leaves the unit unfinished.</li>
+          <li>Sachdev calls Bhartiya City a 125-acre township. Chidambaram says it is close to 200 acres. About 60 to 70 percent of people who work there also live there, and a 10 percent raise 20 kilometres away is a weak reason to leave.</li>
+          <li>Sachdev's target is about 5,000 centres by 2035. Chidambaram's north star is 20,000, with no year attached. Eastern European options, he says, stall around 50 or 60 people, while India can hire at a scale such as 2,000.</li>
+          <li>He expects token costs to fall and says large headcount is no longer the default under AI, except for very manual work that might still need about 500 people.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-What was already on the desk at 21:30 IST. Two reports had just been filed: Meta's Muse prices in India, and TSMC's record October. Before that, after the morning's eight shorts, AIM had posted three more shorts, five video reports of about four or five minutes, and four long shows: a morning Front Page live of 1 hour 37 minutes, a 50-minute Point Break debate, an interview whose chapter list runs to 58 minutes, and an evening Front Page live.
+    <item>
+      <title>A study says 37 percent of people now start a search with AI instead of Google</title>
+      <link>https://www.youtube.com/watch?v=x8toXCCQUCk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=x8toXCCQUCk</guid>
+      <pubDate>Thu, 10 Dec 2026 12:45:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>x8toXCCQUCk</news:videoId>
+      <news:publishedIst>2026-12-10T18:15:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/x8toXCCQUCk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM Network's written account says a new study finds that 37 percent of consumers now start their searches with AI instead of Google, that nearly half say AI shapes which brands they trust, and that 85 percent still double-check AI answers with ordinary search. The account says everyday users and digital marketers were asked whether they start with AI or Google, and what that means for search marketing, ad spend, and brands trying to get noticed. Their answers are not in the written account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>A study cited in the written account says 37 percent of consumers now start searches with AI instead of Google.</li>
+          <li>Nearly half say AI shapes which brands they trust, and 85 percent still double-check AI answers with ordinary search.</li>
+          <li>People were asked whether they start with AI or Google. Their answers are not in the written account.</li>
+        </ul>
+      ]]></description>
+    </item>
 
+    <item>
+      <title>Anthropic bars Claude from developing new ways to break encryption</title>
+      <link>https://www.youtube.com/watch?v=Mz2Z9sy-Ink</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Mz2Z9sy-Ink</guid>
+      <pubDate>Thu, 10 Dec 2026 12:30:05 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Mz2Z9sy-Ink</news:videoId>
+      <news:publishedIst>2026-12-10T18:00:05+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Mz2Z9sy-Ink/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Anthropic has expanded safeguards on Claude and updated its usage policy to bar using the models to develop new ways to break cryptography, including for customers already in its cyber verification programme. The written account names Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The spoken account uses the same first two names and calls the third model Methos 5.2. It says that on 8 December Anthropic announced restrictions on using Claude to develop methods for breaking widely used systems, and that the sentence ends before the systems are named. The rule also covers attempts to solve the mathematical problems on which encryption security depends, and it applies to all customers, including organisations already admitted through the verification programme. Anthropic says the safeguards are meant to keep AI from advancing attacks on the systems that protect communications and data.</p>
+        <p>The written account says Anthropic has not said Claude can break today's encryption. The spoken account says Anthropic has not said Claude can currently break the encryption protecting the internet, and that there is no evidence widely used encryption has suddenly become more vulnerable to an AI attack. It says the limits are not meant to stop developers from adding encryption, fixing outdated settings, or correcting weaknesses such as a poor random number, and that sentence ends there. The written account says the change follows an NSA warning that recent AI discoveries could threaten encryption, and Microsoft's Brad Smith saying the world is on borrowed time. The spoken account says that just last week the US National Security Agency warned that recent discoveries by leading AI companies could pose a significant threat to encryption protecting sensitive information, while saying the findings were not an immediate widespread threat. It says OpenAI and Anthropic have warned that AI could help attackers exploit newly discovered vulnerabilities. It says Smith told the BBC the world was on borrowed time, and warned that AI could eventually enable attacks on critical infrastructure, including a city's water supply, potentially as soon as 2027. That warning is framed as a broader risk, not a confirmed ability to break encryption today.</p>
+        <p>The spoken account treats quantum computing as a separate reason encryption is in focus. It says sufficiently powerful quantum computers could eventually break some public-key systems, that governments and companies are preparing post-quantum methods, and that attackers can steal encrypted data now in the hope of decrypting it later. It says the restrictions may reduce misuse while also drawing a line around legitimate researchers, and that they will not bind other developers or open-weight systems run outside a developer's control.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Anthropic barred using Claude to develop new ways to break cryptography, including for customers in its cyber verification programme. The written account names Mythos 5.2. The spoken account says Methos 5.2, and dates the announcement to 8 December.</li>
+          <li>Anthropic has not said Claude can break today's encryption. The spoken account says there is no evidence widely used encryption has suddenly become more vulnerable to an AI attack.</li>
+          <li>The NSA warned that recent AI discoveries could threaten encryption. The spoken account says the agency also said the findings were not an immediate widespread threat.</li>
+          <li>Both accounts quote Brad Smith that the world is on borrowed time. The spoken account says he told the BBC and warned of attacks on critical infrastructure, including a water supply, potentially as soon as 2027.</li>
+          <li>The spoken account separates that warning from quantum risk, including steal-now, decrypt-later, and says the Claude limits will not bind other developers or open-weight systems.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The data-center bet. On Tuesday the Andhra Pradesh cabinet approved a 512-megawatt AI data center at 31,387 crore rupees. Reports put the jobs at about 1,000, roughly two jobs a megawatt. In April the state's IT minister said Google's 1-gigawatt hub in the same city, Visakhapatnam, would create at least two lakh jobs once it is running, and the narration also quotes him at 188,000 to 200,000 direct and indirect jobs, about 200 a megawatt. Experts quoted by The Federal put the Google figure at 20,000 to 30,000, much closer to the cabinet's own ratio on a project half that size. The same sitting approved a robotics and physical AI policy through 2036, a gaming and animation policy through 2031, and changes to the semiconductor fab policy, without incentives or targets in the reports the desk found. Two factory approvals are the comparison: 570 crore rupees and 2,565 jobs, and Ravali Spinners at 237 crore rupees and 1,569 jobs in the Godavari region. Together that is about 807 crore rupees and 4,134 jobs. The data center is about 39 times the money for under a quarter of the jobs. The state wants 6.5 gigawatts of data centers around Visakhapatnam. About six ventures were named, including Google, and Reliance received 25 acres at Bhogapuram. The city gets about 410 million litres of water a day against a demand of 480 million. The minister says data-center water will come from Polavaram on dedicated pipelines and that drinking water will not be touched. A former IAS officer wants an independent water audit. The power items beside the 512-megawatt project were biogas plants, a study of small nuclear reactors, and a 15-megawatt waste-to-energy plant. The desk's take is to publish jobs, power and water for every project already approved before clearing the next one.
+    <item>
+      <title>An open-weight Kimi model matched a restricted Claude model in simulated cyber attacks</title>
+      <link>https://www.youtube.com/watch?v=YCf6NXPvcls</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=YCf6NXPvcls</guid>
+      <pubDate>Thu, 10 Dec 2026 12:15:20 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>YCf6NXPvcls</news:videoId>
+      <news:publishedIst>2026-12-10T17:45:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/YCf6NXPvcls/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says the UK AI Security Institute found that Moonshot AI's Kimi K3.1 Pro performed comparably to Anthropic's restricted Claude Mythos 5 across three simulated cyberattack environments. The spoken account says that on 9 December the UK AI Safety Institute found Kimi K 3.1 Pro performed comparably to Anthropic's Claude 3.5 across three cybersecurity test environments. Both accounts say Kimi completed one simulated corporate-network attack in 3 of 10 attempts, compared with 2 of 10 for Mythos. The spoken account adds that the model attacked simulated corporate networks, worked around real-time antivirus software, and attempted to break into a vulnerable website. On a more advanced test, it says Kimi completed the exercise once in 10 attempts, while Mythos reached 21 of 23 steps in its best attempts. Both accounts say neither model completed the hardest test. The spoken account says that test had no planted route into the network, lacked active human defenders, and did not fully represent real enterprise systems.</p>
+        <p>Kimi is open-weight. Its parameters can be downloaded, run independently, and modified, so the developer cannot switch off access or recall the model. The spoken account says Mythos is available only to organisations vetted by Anthropic. It says the institute estimated in July that openly available models trailed the most capable closed models by about four to seven months, and that Kimi was released in October with weights made available in November, roughly four and a half months after Mythos 5. The written account says the gap between open and closed models is now about four and a half months. The spoken account says offensive cybersecurity capabilities that were at the frontier in June 2026 are now available in an open-weight model, and names Moonshot, DeepSeek, Alibaba's Qwen, and Zhipu AI's GLM among Chinese developers releasing such models.</p>
+        <p>The spoken account says that in November an AI-enabled cyberattack disrupted the UK's Department of Work and Pensions, affecting access to services used by millions of people. Investigators found no evidence that customer data or passwords had been accessed, although some backend digital credentials were compromised. The incident has not been attributed to Kimi or Moonshot. It also says that last week the US National Security Agency and the UK's National Cyber Security Centre warned that recent AI discoveries posed a significant threat to cryptographic systems, and that OpenAI, Anthropic, and Microsoft urged organisations toward post-quantum encryption. The commentary says a company can restrict and revoke access to its own model, but cannot do so once the weights are circulating.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account cites the UK AI Security Institute and compares Kimi K3.1 Pro with Claude Mythos 5. The spoken account cites the UK AI Safety Institute on 9 December and once compares Kimi with Claude 3.5.</li>
+          <li>Both accounts say Kimi completed one simulated corporate-network attack in 3 of 10 attempts, and Mythos in 2 of 10. Neither completed the hardest test.</li>
+          <li>The spoken account says that on a harder test Kimi succeeded once in 10 attempts, while Mythos reached 21 of 23 steps.</li>
+          <li>Kimi is open-weight and cannot be recalled. The spoken account says Mythos is limited to organisations vetted by Anthropic.</li>
+          <li>The written account says the open-to-closed gap is now about four and a half months. The spoken account says a July estimate was four to seven months, and that Kimi's weights followed Mythos 5 by about four and a half months.</li>
+          <li>A November attack on the UK Department of Work and Pensions is not attributed to Kimi or Moonshot. Some backend credentials were compromised. Customer data and passwords were not, on the investigators' account.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Where to send the health worker. Google.org is giving the Pune startup Froncort.AI 2.3 million dollars, plus 200,000 dollars in Google Cloud credits and technical support. The app, mAI-Netra, works offline and in local languages. It does not read a chest X-ray. It combines government health data with Google's Earth AI models and local factors such as settlement density, rainfall and flooding, then flags 300-metre zones so a health worker knows which households to visit. Tuberculosis is first. Malaria, dengue and cholera are among six diseases planned, across up to eight districts in three states and a potential reach of two to three million people. In a Maharashtra TB pilot, AI-guided teams screened 66,095 people and found 10 lab-confirmed cases. A standard campaign screened 177,322 and found 9. That is about 6,610 people screened per lab-confirmed case, against about 19,700. Froncort says the cost per confirmed case fell from about 27.6 lakh rupees to 9.3 lakh, and 92 percent of frontline workers reported a lighter workload. The comparison was not simultaneous, the standard campaign had a mobile X-ray van, and the counts are small. Counting every confirmed case, not only those checked by the same lab test, the AI arm found 15 against 32. The report's conclusion is that the tool may aim the search and has not been shown to find more patients. Froncort is one of 15 organizations in Google.org's 30 million dollar challenge for AI in government.
+    <item>
+      <title>Google will install its first commercial quantum computer at MIT</title>
+      <link>https://www.youtube.com/watch?v=5VmFjq3Z4yc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5VmFjq3Z4yc</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>5VmFjq3Z4yc</news:videoId>
+      <news:publishedIst>2026-12-10T17:30:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5VmFjq3Z4yc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Google Quantum AI and the Massachusetts Institute of Technology have announced a multi-year agreement to install a dedicated Google quantum computer at MIT's new Quantum Systems Laboratory in Cambridge, Massachusetts. The spoken account says Google has spent more than a decade building quantum computers inside its own facilities, and that MIT is the first customer as a machine moves outside those facilities. Both accounts call this Google's first commercial on-premises quantum deployment and the first Google machine installed inside a university lab. The written account says installation begins in 2027 and researchers get access in 2028. The spoken account says installation is expected to begin in 2027, with the system available to researchers in 2028 when the new facility opens. The written account says Google will run and maintain the machine while MIT buys dedicated access. The spoken account says Google will build, deploy, operate, and maintain it, and that MIT will buy access for researchers, students, and eligible outside collaborators. Both say the financial terms were not disclosed. The spoken account adds that Google's latest available superconducting processor will power the system, with room for later hardware.</p>
+        <p>MIT wants researchers to work on the hardware rather than depend only on remote access or simulations. The lab is planned as a shared facility for MIT researchers, startups, and outside collaborators, for experiments in quantum physics, error correction, and algorithms, with possible uses in chemistry, materials, biology, and energy. The spoken account says the lab is being built in the part of campus where researchers worked on early time-sharing computers in the 1960s. It also recounts earlier Google results: in December 2024 the Willow chip showed that adding qubits could reduce errors; in October 2025 Google said its Quantum Echoes algorithm would run a verifiable computation 13,000 times faster than the best classical algorithm used for comparison; in October 2026 Google demonstrated a technique called magic state cultivation on Willow and reported a 40-fold reduction in errors. Those are described as research milestones, not proof that Google can already beat classical computers on commercially valuable problems as a routine matter.</p>
+        <p>The spoken account says Google is not the first company to put a quantum computer in a research institution. IBM installed its Quantum System One at Cleveland Clinic in 2023 under a 10-year healthcare partnership, and in July 2026 IBM and the University of Chicago announced a demonstration involving 70 logical qubits. The written account says the real test is whether the MIT machine delivers repeatable science that classical computers cannot. The spoken account says that test begins after installation, and that the largest commercial uses are still being developed.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Google will install a dedicated quantum computer at MIT's Quantum Systems Laboratory in Cambridge. Both accounts call it Google's first commercial on-premises deployment and the first inside a university lab.</li>
+          <li>Installation is set for 2027 and researcher access for 2028. The spoken account says access begins when the new facility opens. Financial terms were not disclosed.</li>
+          <li>The written account says Google will run and maintain the machine while MIT buys access. The spoken account adds that Google will also build and deploy it, for researchers, students, and eligible collaborators.</li>
+          <li>The spoken account cites Willow error-correction results in December 2024, a Quantum Echoes claim of 13,000 times a classical comparison in October 2025, and a 40-fold error reduction in October 2026.</li>
+          <li>IBM installed a quantum system at Cleveland Clinic in 2023, and with the University of Chicago announced a 70-logical-qubit demonstration in July 2026.</li>
+          <li>The test both accounts point to is repeatable scientific work that classical computers cannot do efficiently. That result is not claimed yet.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Claude beside the spreadsheet. Anthropic shipped Claude Sheets, Claude Whiteboards and Claude Data. The example on air runs from a shared whiteboard to a sheet with owners, deadlines and a budget, then to a dashboard drawn from Snowflake or Salesforce, with the team editing the formulas and Claude carrying the context. Claude Meetings, which would join a call and update those documents, is described as coming soon. Adobe and Atlassian can place pieces of their own apps inside Claude. Anthropic's legal team built a Slack tool that flags draft edits against its playbook before a lawyer reads them, and the company says broad marketing reviews fell from three days to about 24 hours. The anchor's warning is that someone still has to notice when the budget adds up and leaves out the largest cost.
+    <item>
+      <title>Foxconn is weighing server manufacturing in India, and has not confirmed a plan</title>
+      <link>https://www.youtube.com/watch?v=eKMMPm0IrM8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=eKMMPm0IrM8</guid>
+      <pubDate>Thu, 10 Dec 2026 11:45:13 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>eKMMPm0IrM8</news:videoId>
+      <news:publishedIst>2026-12-10T17:15:13+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/eKMMPm0IrM8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Reports this week say Foxconn is weighing server manufacturing in India. The spoken account says chairman Young Liu met government representatives in Chennai to set out the company's plans, and the sentence breaks off there. The written account says he met officials in Chennai about making servers in India. Both accounts say there is no investment figure, no site, no timeline, and no named customer. The spoken account adds that Foxconn has not confirmed the plan publicly. It says this has happened before: in mid-2024, reports said Foxconn would build AI servers at its Tamil Nadu facilities, and the company did not confirm that either.</p>
+        <p>The spoken account says that in November parent Hon Hai reported third-quarter revenue of 3.02 trillion Taiwan dollars, up 46 percent, and that net profit rose 34 percent to a record. The written account says parent Hon Hai's revenue rose 46 percent last quarter. Both say cloud and networking products made up 54 percent of revenue. The written account says that share is ahead of consumer electronics. The spoken account says last year was the first time that segment overtook consumer, and the line breaks off at the word consumer. Young Liu expects the cloud and networking share to pass 60 percent within three to five years, and AI rack shipments to grow at a high double-digit rate this quarter, continuing into 2027 as cloud providers raise infrastructure spending.</p>
+        <p>The spoken account says Foxconn's best-known work in India is still phones. In October last year, Tamil Nadu announced a 15,000 crore rupee Foxconn commitment and 14,000 jobs. The state's industries minister said the next phase would include AI-led advanced technology operations, and servers were not mentioned. The account separates assembling standard servers for Indian data centres from integrating complete AI racks, which pack dense accelerators, need liquid cooling, and are tested as whole systems. That work needs power, test infrastructure, and a supply of GPUs and high-bandwidth memory, and the spoken account says India makes none of those. In November, Liu said supplies of wafers, memory chips, and components remain tight. Foxconn is among the companies approved under India's second production-linked incentive scheme for IT hardware, which includes servers as well as laptops and tablets, and it qualified under the 2021 round through its unit Rising Stars Hightech. The incentive rewards local production and does not create a supply of accelerators. The account treats the Chennai meeting as a signal of intent, and says the next concrete test would be a filing, a state announcement, or a site with a number.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Reports say Young Liu met officials in Chennai about server manufacturing. There is no sum, site, timeline, or named customer, and the spoken account says Foxconn has not confirmed the plan.</li>
+          <li>A mid-2024 report that Foxconn would build AI servers in Tamil Nadu was also not confirmed by the company.</li>
+          <li>The spoken account says Hon Hai's November quarter revenue was 3.02 trillion Taiwan dollars, up 46 percent, and net profit rose 34 percent to a record. Cloud and networking products were 54 percent of revenue.</li>
+          <li>Liu expects that share to pass 60 percent within three to five years, and AI rack shipments to grow at a high double-digit rate into 2027.</li>
+          <li>Tamil Nadu's October announcement was 15,000 crore rupees and 14,000 jobs, and did not mention servers. The spoken account says India does not make the GPUs or high-bandwidth memory a full AI rack needs.</li>
+          <li>Foxconn is approved under the second IT-hardware incentive scheme, and qualified in 2021 through Rising Stars Hightech. The scheme does not supply accelerators.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Proofs and the export number. A separate report says Google DeepMind used AI to prove key protections in the Signal protocol and marked two existing bugs as insecure. The title puts the work at four weeks, and the evening live's rundown names AlphaProof. Preview frames of the report put two lines on screen: humans reviewed 1 percent of the generated code, and the proofs concern device-level message security. The spoken script for that report, and for the car-export report, could not be retrieved here. The export report, as published, says Indian car exports rose 1.3 percent between April and September, Maruti Suzuki grew 12 percent, and the rest of the industry fell 8 percent. Piyush Goyal wants the industry looking past the home market. The Bharat Mobility Global Expo 2026 is launched, and the chyron repeats a target of 25,000 international visitors.
+    <item>
+      <title>Sumitomo Chemical is considering a materials plant for Tata's Dholera fab</title>
+      <link>https://www.youtube.com/watch?v=pB0-a1D_mk0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pB0-a1D_mk0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:30:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>pB0-a1D_mk0</news:videoId>
+      <news:publishedIst>2026-12-10T17:00:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/pB0-a1D_mk0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>After meeting Sumitomo Chemical executives in Tokyo, Ashwini Vaishnaw said the company is actively considering a semiconductor materials plant in India, to supply photoresists and high-purity chemicals to Tata Electronics' 91,000 crore rupee fab at Dholera. The written account says Fujifilm has already committed about 800 crore rupees to a materials plant at Dholera, while Sojitz, NRS, HTL, and SCREEN are lining up on logistics, equipment, and training. Sumitomo has not named a site, an investment, or a date. The spoken account was not available, so this is only what the written account states.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Ashwini Vaishnaw said Sumitomo Chemical is actively considering a semiconductor materials plant in India after meetings in Tokyo.</li>
+          <li>The plant would supply photoresists and high-purity chemicals to Tata Electronics' 91,000 crore rupee Dholera fab.</li>
+          <li>Fujifilm has committed about 800 crore rupees to a materials plant at Dholera. Sojitz, NRS, HTL, and SCREEN are lining up on logistics, equipment, and training.</li>
+          <li>Sumitomo has not named a site, an investment, or a date.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The long conversations. Point Break, hosted by Antara Gupta, runs 50 minutes with Vishwas Deoskar, CEO of the Indian Institute of Creative Technologies, and Prashant Pandit of Eros AIvidya. The host cites a NITI Aayog figure that 91 percent of graduates work outside their field of study, and later that only 8.25 percent work in roles aligned with their qualification. Deoskar says that gap is old, that the school curriculum was built for the IT boom, and that India graduates more than 3.75 lakh engineers. He will not say CBSE has already pushed AI into class 3, because he has not read that curriculum in detail. He does say teachers have to retrain, because the lecture is already on the student's phone. Pandit is talking to the Maharashtra board, which he puts at 1.4 crore students in classes 9 to 12. His sequence is to train the teachers, refresh the syllabus every six months, and open an Eros Universe app in the first week of December so students practice on characters and songs from a library he puts at 12,000 films. Eros still makes six to seven movies a year and teaches on those shoots. He says NSDC has accredited 37 six-month creative-media certificates, Miranda House will launch 15 courses with Eros from 1 January, and degree talks are on with Malla Reddy, DY Patil and others. He is also discussing an AI exam pipeline with two state boards: ten generated papers, a four-teacher review on camera, the chosen paper released about half an hour before the exam, scripts scanned to Chennai the same day, and mark sheets in seven days. He says internal tests with IIT Madras engineers reached 99.9 percent, and that a live pilot would still be marked by hand beside the machine. On smaller cities he cites an unnamed online platform with a turnover of almost 2,300 crore rupees, 60 percent of it IIT and IIM courses. Deoskar's answer on access is that more than 70 crore smartphones are in regular use, and that AI should be added to the curriculum rather than used as a reason to drop the basics.
+    <item>
+      <title>A school, a mall and 30 restaurants make a 10 percent raise easier to refuse</title>
+      <link>https://www.youtube.com/watch?v=nZ1j1FueBe0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=nZ1j1FueBe0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:23:22 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>nZ1j1FueBe0</news:videoId>
+      <news:publishedIst>2026-12-10T16:53:22+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/nZ1j1FueBe0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account attributes the remarks to Sriram Chidambaram of Bhartiya Urban. It says that when a job, a child's school, a mall, and 40 restaurants are in one place, a 10 percent raise 20 kilometres away is not tempting. The spoken account describes someone who has come to Bhartiya City, works for a top-notch capability centre, sends a son or daughter to the school there, shops in the mall, and eats among 30 to 40-plus restaurant options. That person, the speaker says, will not be easily convinced to move 20 kilometres away because somebody is offering 10 percent more. He says the setting, the convenience, and the quality of the jobs are how people are attracted and retained, and that a self-contained place also removes the commute to work and the commute to eat somewhere good. That last sentence stops unfinished. The speaker is named only in the written account. The written account says Bhartiya Urban and 40 restaurants. The spoken account says Bhartiya City and 30 to 40-plus restaurant options.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The written account credits Sriram Chidambaram of Bhartiya Urban.</li>
+          <li>A job, a school, a mall, and dozens of restaurants in one place make a 10 percent raise 20 kilometres away a weak offer.</li>
+          <li>The written account says 40 restaurants. The spoken account says 30 to 40-plus, and places the example at Bhartiya City.</li>
+          <li>The spoken account says the same setup removes commuting for work and commuting for a meal, and the sentence stops.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-What the lives added. Sudhi Sachdev's interview with Sandeep Shukla, director of IIIT Hyderabad, is the long cut behind this morning's shorts on fundamentals, fresher hiring and threat models. The title and the chyron say AI agents reached live Indian systems with passwords and keys left in plain text, and that nobody noticed. The published chapters run from a CERT-In advisory through the DPDP Act, bug bounties, prompt injection, phishing, an NPCI agreement dated 24 October, and India's quantum mission. The caption track for that hour was blocked, so this edition does not fill in what he said chapter by chapter. A new short at 10:00 IST is Shukla on a framework for the insurance regulator that he says was finalized on Tuesday and will be released soon. Tier the application, test it, check the decision or the document, and own the mistake. He says the line is the same one he expects from the RBI: the buck stops at a human. The morning live, from 10:22 IST, lists stories that mostly became the morning shorts, plus four that did not: Microsoft stepping back from renting AI compute from Oracle and tightening oversight of neocloud projects, a five-year Hexaware contract with the European Bank for Reconstruction and Development, LTM and ServiceNow expanding agent deployments, and the launch of Claude Fable 5.2 and Mythos 5.2. Preview frames of that live land on the Shukla interview. The evening live, posted at 18:28 IST, uses the Visakhapatnam poster. On the 21:30 IST pass the player reported a length of 2 hours 9 minutes and the title still said live. Captions were still unavailable. Its rundown includes Meta's Muse prices and TSMC's record October, both posted as their own reports, and DeepMind's Gemini Robotics 2.5 in Mercedes-Benz factories, which now has its own report above. The live's published list states TSMC's October revenue as 17.8 billion dollars.
+    <item>
+      <title>The path from 2,000 capability centres to 20,000 needs a different offer</title>
+      <link>https://www.youtube.com/watch?v=vAVfMg_0DcQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vAVfMg_0DcQ</guid>
+      <pubDate>Thu, 10 Dec 2026 11:22:25 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>vAVfMg_0DcQ</news:videoId>
+      <news:publishedIst>2026-12-10T16:52:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/vAVfMg_0DcQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account attributes the remarks to Sriram Chidambaram of Bhartiya Urban and says what took India from zero to 2,000 global capability centres will not take it to 20,000. The spoken account puts the same claim in terms of companies: what got them from zero to 2,000 may not get them from 2,000 to 20,000, and the step up needs a different set of enablement experiences and ecosystem offerings. The written account says few countries can hire 2,000 people in one city, which is why centres elsewhere stall at 50 or 60. The speaker says that if a company has to recruit 2,000 people, there are not many countries and cities where those people can be found, and he speaks of the only country today that offers a Western corporation the ability to drive change at scale. He says companies have traditionally tried what was heard as markets in GCC options in Eastern, and that those efforts hit a ceiling at 50 or 60 because of population and scale. He tells customers he would love them to start small, and does not want them to stay small.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Chidambaram says the path from zero to 2,000 capability centres will not reach 20,000. The spoken account says that as companies, and says the step up needs different enablement.</li>
+          <li>The written account says few countries can hire 2,000 people in one city, so centres elsewhere stall at 50 or 60.</li>
+          <li>The speaker says a phrase heard as markets in GCC options in Eastern hits a ceiling at 50 or 60 because of population.</li>
+          <li>He wants customers to start small and not stay small.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Still in this file from the morning. The first eight shorts cover film teaching on live sets, why programming fundamentals still matter, AI threat models, the Starbase build, a machine-checked Fermat proof, Coforge's Grok rollout through Momentum Blue, the youth employment numbers, and Salesforce's small-business kit. The film, teacher and tier-city shorts are cuts from the Point Break debate. The Shukla shorts are cuts from the interview.
-      </news:briefing>
-    </news:edition>
+    <item>
+      <title>One viewer says AI slop fills her feed 90 percent of the time</title>
+      <link>https://www.youtube.com/watch?v=Yrn_h4Jcyi4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Yrn_h4Jcyi4</guid>
+      <pubDate>Thu, 10 Dec 2026 11:21:39 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>Yrn_h4Jcyi4</news:videoId>
+      <news:publishedIst>2026-12-10T16:51:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Yrn_h4Jcyi4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says one viewer reports that AI slop now fills 90 percent of her feed and has become part of how people talk, from meme language to dancing vegetables. It says she treats that as fine for a break, not as something that should be a personality. In the spoken exchange, an interviewer addresses Khushboo and asks whether she consumes AI slop. She says yes, that her feed is AI slop 90 percent of the time, that she does not think that is great, but why not, and the same stretch continues with yeah, definitely. She says content and slop becoming part of personality has itself become a problem, after people moved from talking in meme language to AI slop. She says that at a previous workplace a colleague would press her with have you seen this, even though that content was not on her feed, and that dancing vegetables saying hey, I'm this, I'm that then reached her when she was not interested. She calls this part of society, so anti brain, with a hesitation in the phrase, and a brainwash altogether. She says she would rot her brain once in a while for a break, but that it should not be part of how a mind works or of one's own personality. The written account does not name her.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Khushboo, named only in the spoken exchange, says her feed is AI slop 90 percent of the time.</li>
+          <li>The written account says that has become part of how people talk. She says it has become a problem when it becomes part of personality.</li>
+          <li>She describes a colleague pushing clips she had not asked for, including dancing vegetables, and calls the effect anti brain and a brainwash.</li>
+          <li>She allows an occasional break and says that should not be part of ordinary thinking or personality.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>One person says it is too early to judge whether AI slop dulls thinking</title>
+      <link>https://www.youtube.com/watch?v=Ik2rl8UJR7w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ik2rl8UJR7w</guid>
+      <pubDate>Thu, 10 Dec 2026 11:21:04 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>Ik2rl8UJR7w</news:videoId>
+      <news:publishedIst>2026-12-10T16:51:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Ik2rl8UJR7w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM Network says it asked people on the street whether AI slop dulls thinking, using an example of rajma chawal falling from the sky. The written account gives one verdict: it is too early to say, bad for the environment, and probably just a phase. In the spoken exchange, a speaker describes villagers collecting and eating rajma chawal that fell from the sky and then having a happy day, and reacts with confusion. Asked whether this diminishes human cognition, including cognition people are trying to build with AI, the person says to a certain extent yes, but that it is way too early to say. They compare the worry to the arrival of Google Search, when people were told they would stop going to libraries and stop reading because search made information quick. They say it is certainly not good for the environment because a lot of compute happens, and they think it is a phase that will go.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The example put to people is rajma chawal falling from the sky. One speaker describes villagers collecting and eating it.</li>
+          <li>Asked whether this dulls cognition, the person says to a certain extent yes, and that it is way too early to say.</li>
+          <li>They compare the worry to early fears that Google Search would empty libraries.</li>
+          <li>They say the compute is bad for the environment, and that the phenomenon is probably a phase.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Anthropic has restricted Claude from developing methods to break encryption</title>
+      <link>https://www.youtube.com/watch?v=sm_0h8R75Yo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sm_0h8R75Yo</guid>
+      <pubDate>Thu, 10 Dec 2026 11:20:29 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>sm_0h8R75Yo</news:videoId>
+      <news:publishedIst>2026-12-10T16:50:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/sm_0h8R75Yo/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 8 December, Anthropic announced new restrictions on using Claude to develop methods for breaking widely used encryption. The written account says Anthropic has restricted Claude from developing those methods, the technology that protects bank transactions, messages, and government data. The spoken account says encryption also protects government communications and sensitive corporate databases, and that Anthropic is worried the same capabilities could help hackers break the systems protecting the internet. It says models are becoming more capable at math, coding, and complex reasoning, and that an advanced model could help researchers find weaknesses, develop more efficient attacks, or solve problems that were previously out of practical reach. Restricting those capabilities may reduce misuse, both accounts say, while also drawing a line around legitimate research.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 8 December Anthropic restricted using Claude to develop methods for breaking widely used encryption.</li>
+          <li>The written account says that technology protects bank transactions, messages, and government data. The spoken account adds government communications and sensitive corporate databases.</li>
+          <li>The concern is that more capable models could help find weaknesses or build more efficient attacks.</li>
+          <li>Both accounts say the limit may reduce misuse and also draws a line around legitimate research.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Kimi matched Claude Mythos on a simulated network attack and cannot be recalled</title>
+      <link>https://www.youtube.com/watch?v=4p1SqNlrLAA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4p1SqNlrLAA</guid>
+      <pubDate>Thu, 10 Dec 2026 11:19:42 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>4p1SqNlrLAA</news:videoId>
+      <news:publishedIst>2026-12-10T16:49:42+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/4p1SqNlrLAA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 9 December, the spoken account says, the UK AI Safety Institute found that Moonshot AI's Kimi K 3.1 Pro performed comparably to Anthropic's Claude Mythos 5 across three cybersecurity tests. The written account names the body the UK AI Security Institute and says Moonshot's Kimi K3.1 Pro performed comparably to Claude Mythos 5 in simulated cyber attacks. Kimi is open-weight: its parameters can be downloaded, run independently, and modified, so once the weights are public the developer cannot switch off access or recall the model. The institute found that Kimi completed one simulated corporate-network attack in 3 of 10 attempts, compared with 2 of 10 for Mythos. The spoken account says a company can restrict access to its own model and monitor usage, and the line stops at revoke an, before saying those controls are unavailable once the weights are circulating. The opening line says a downloadable model has matched one of America's most powerful restricted models, a problem even the companies building AI may struggle to contain.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The spoken account dates the finding to 9 December and calls the body the UK AI Safety Institute. The written account says the UK AI Security Institute.</li>
+          <li>Kimi K3.1 Pro performed comparably to Claude Mythos 5. On one simulated corporate-network attack, Kimi succeeded in 3 of 10 attempts and Mythos in 2 of 10.</li>
+          <li>Kimi is open-weight, so it cannot be switched off or recalled.</li>
+          <li>The spoken line on revoking access stops at revoke an.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Foxconn's Chennai talks name no site, sum, or customer</title>
+      <link>https://www.youtube.com/watch?v=3c9UXsZAkU8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=3c9UXsZAkU8</guid>
+      <pubDate>Thu, 10 Dec 2026 11:19:07 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>3c9UXsZAkU8</news:videoId>
+      <news:publishedIst>2026-12-10T16:49:07+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/3c9UXsZAkU8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Reports this week say Foxconn is weighing server manufacturing in India. The title describes that as making AI servers and says there is no plan yet. The reports say chairman Young Liu met government representatives in Chennai. The written account calls them officials and says the subject was server manufacturing. There is no investment figure, no site, and no customer. The spoken account also says there is no timeline and no named customer, and that Foxconn has not confirmed a plan publicly. What remains open is which kind of server work India would get, and when. The spoken account says Foxconn's Indian operations have not yet followed the company's shift in growth from phones to racks. In November, parent Hon Hai reported third-quarter revenue of 3.02 trillion Taiwan dollars, up 46 percent, and net profit rose 34 percent to a record. The spoken account says more than half of revenue now comes from cloud and networking hardware. The written account says cloud hardware now brings in more than half of Hon Hai's revenue.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Reports say Young Liu met officials in Chennai about server manufacturing. There is no sum, site, or customer, and the spoken account adds no timeline and no public confirmation.</li>
+          <li>Which kind of server work India would get, and when, is still open.</li>
+          <li>Hon Hai's November quarter revenue was 3.02 trillion Taiwan dollars, up 46 percent, and net profit rose 34 percent to a record.</li>
+          <li>More than half of revenue now comes from cloud hardware. The spoken account says cloud and networking hardware.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sumitomo is actively considering a materials plant for the Dholera fab</title>
+      <link>https://www.youtube.com/watch?v=9_Wux1M2uL0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9_Wux1M2uL0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:18:23 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>9_Wux1M2uL0</news:videoId>
+      <news:publishedIst>2026-12-10T16:48:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/9_Wux1M2uL0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Japan's Sumitomo Chemical is weighing whether to make semiconductor materials in India. After meeting company executives in Tokyo, Union electronics and IT minister Ashwini Vaishnaw said Sumitomo was actively considering a plant. The written account says that plant would likely supply Tata Electronics' Dholera fab, and that there is no site, money, or date yet. The spoken account says that in September Sumitomo and Tata Electronics signed a memorandum to explore supplying Tata's upcoming wafer fab in Dholera, Gujarat, that local manufacturing was one option in that agreement, and that Vaishnaw's update puts that option under very active consideration. The prospective customer is already known. The agreement covers photoresists for lithography and high-purity chemicals, including hydrogen peroxide, isopropyl alcohol, and sulfuric acid. The next milestone the spoken account names is an investment decision that identifies which materials Sumitomo will produce in India and when customers can begin qualifying them.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Ashwini Vaishnaw said Sumitomo Chemical is actively considering a semiconductor materials plant in India.</li>
+          <li>The written account says the materials would likely supply Tata's Dholera fab, with no site, money, or date yet.</li>
+          <li>The spoken account says a September memorandum with Tata Electronics already explored supplying the Dholera wafer fab, and that local manufacturing was one option.</li>
+          <li>The agreement covers photoresists and high-purity chemicals, including hydrogen peroxide, isopropyl alcohol, and sulfuric acid.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Coforge's 17 percent margin target counts on AI in fixed-price work</title>
+      <link>https://www.youtube.com/watch?v=4MxrXzweWwk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4MxrXzweWwk</guid>
+      <pubDate>Thu, 10 Dec 2026 11:17:41 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>4MxrXzweWwk</news:videoId>
+      <news:publishedIst>2026-12-10T16:47:41+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/4MxrXzweWwk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 9 December, the spoken account says, Coforge told investors it is targeting a 17 percent operating margin for the financial year ending March 2028. The written account calls that FY28, up from 14.4 percent, with about one point coming from AI on fixed-price contracts. The spoken account says the 17 percent would be a 2.6 percentage point improvement over fiscal 2026, when the EBIT margin was 14.4. Management sees about one percentage point of potential margin improvement from using AI on fixed-price contracts. On those contracts the client pays for a defined piece of work, so fewer engineering hours can leave some of the saving in operating profit. Who keeps the saving depends largely on the contract signed before the work began. The figure both accounts say to watch is the cost of finishing a contracted milestone. The spoken account says that figure covers engineering hours saved and spending on inference, review, and rework, and would show AI's contribution more clearly than the company-wide margin.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Coforge is targeting a 17 percent operating margin for the year ending March 2028. The spoken account dates the comment to 9 December.</li>
+          <li>The comparison is a fiscal 2026 EBIT margin of 14.4 percent, a 2.6 point gap in the spoken account.</li>
+          <li>About one point is tied to AI on fixed-price contracts, where fewer hours can stay in operating profit.</li>
+          <li>The number to watch is the cost of a contracted milestone, including inference, review, and rework.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Hyundai has broken ground on a 678-acre proving ground in Telangana</title>
+      <link>https://www.youtube.com/watch?v=7qQ6Ppol-P4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7qQ6Ppol-P4</guid>
+      <pubDate>Thu, 10 Dec 2026 11:15:23 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>7qQ6Ppol-P4</news:videoId>
+      <news:publishedIst>2026-12-10T16:45:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/7qQ6Ppol-P4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Hyundai Motor Group has broken ground on a research and vehicle testing centre in Telangana. The written account places it at Zaheerabad. The spoken account first calls the place Zahirabad and says it is about 100 kilometres from Hyderabad, then later says Zaheerabad. The spoken account dates the groundbreaking to 9 December. Both accounts say the site covers 678 acres, that Hyundai expects it to be operating by the end of 2028, and that it will have 14 test tracks, including a high-speed track. The written account says the roads recreate potholes and monsoon conditions. The spoken account says the other tracks are built to reproduce unpaved roads, speed bumps, potholes, and monsoon conditions, so engineers can repeat the same surface at the same speed. It says the core of the site is what Hyundai calls the India proving ground, with a pilot centre to build test vehicles and run quality checks, modular test buildings, and AI-based tools for the test data. Hyundai says the site will validate vehicles for India and other markets. The spoken account says those markets, and the first models or powertrains, have not been named, and that the group sent Dong Hee Han, head of its electrified propulsion development unit, to the ceremony.</p>
+        <p>The spending figure comes from the state, not from Hyundai. Both accounts say the state puts the outlay at 8,528 crore rupees and expects about 4,276 jobs, and that Hyundai has given no number for the centre itself. The spoken account attributes the outlay to the chief minister's office and says it is the amount a state investment committee approved in 2025. It also says Hyundai's announcement placed the project inside a 15.5 billion dollar India plan running from 2026 to 2032, which executive chair Euisun Chung presented in October. The spoken account says the centre belongs to Hyundai Motor India Engineering, the group's existing technical centre, and that the new site moves that unit from engineering support toward full vehicle development. Managing director Chang Yeon Cho called the groundbreaking an important turning point and said development and testing would run as one system linking Hyderabad and Zaheerabad. In mid-October, Cho told the chief minister the site would be ready for groundbreaking in the next few months, and the spoken account says the ceremony came about eight weeks later. Both accounts leave open whether the centre becomes a place for original vehicle development or for tuning global models to Indian roads. The spoken account says that should be clearer after 2028, when vehicles go onto the tracks.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Hyundai broke ground on a 678-acre proving ground in Telangana, with 14 test tracks, aimed at the end of 2028. The spoken account dates the ceremony to 9 December.</li>
+          <li>The written account says Zaheerabad. The spoken account first says Zahirabad, about 100 kilometres from Hyderabad, and later Zaheerabad.</li>
+          <li>The state, not Hyundai, supplied the figure of 8,528 crore rupees and about 4,276 jobs. The spoken account says a state committee approved that sum in 2025.</li>
+          <li>The spoken account places the project inside a 15.5 billion dollar India plan for 2026 to 2032, presented in October by Euisun Chung.</li>
+          <li>Chang Yeon Cho said development and testing would link Hyderabad and Zaheerabad. Whether the work is original development or local tuning is still open.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Coforge is targeting a 17 percent margin by March 2028</title>
+      <link>https://www.youtube.com/watch?v=VaYxFF-JAV0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=VaYxFF-JAV0</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>VaYxFF-JAV0</news:videoId>
+      <news:publishedIst>2026-12-10T16:30:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/VaYxFF-JAV0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM Network reports that Coforge has told investors it is targeting a 17 percent margin for the financial year ending March 2028. The written account calls the target a 17 percent EBIT margin for FY28, up from 14.4 percent in FY26, and says about one percentage point would come from AI on fixed-price contracts. The spoken account says that on 9 December the company told investors it was targeting a 17 percent operating margin for the year ending March 2028, a 2.6 point improvement on a fiscal 2026 EBIT margin of 14.4 percent. It says chief executive Sudhir Singh had signalled that target in October. It also says that when Coforge raised margin guidance for the current year from 15.5 percent to 16 percent, management expects to reach the higher rate in March 2027, and that the following year is meant to hold that level for a full 12 months. December's presentation assigned about one point of potential margin improvement to AI on fixed-price contracts. On work billed by the hour, the same productivity gain can reduce the hours the client pays for. Contracts that pay for a measurable result are about 6 to 7 percent of revenue.</p>
+        <p>The written account says chief technology officer Lalit Wadhwa presented the Nuuron AI suite. The spoken account gives the name as Lalit Wadwa and the product as Nuron, spelled N W R O N. It says chief AI commercial officer Anup Nair showed how agents fit into software development and operations, alongside a wealth-management application called Lexicon, and that Coforge engineers work inside client teams to put the systems into production. The September quarter produced 104 million dollars of operating profit on revenue of 652.2 million dollars and included a full three months from an acquisition referred to as Enkora. The written account says overheads fell from 10.8 percent to 6.3 percent of revenue over eight quarters. The spoken account attributes that decline to general and administrative expenses and also cites higher staff utilisation, both of which can lift profit apart from time saved by an AI tool. The written account asks how much of an hour-saving reaches the client. The spoken account says the contract signed before the work decides much of that, and its closing question, which breaks off, asks how the firm and the client should share lower delivery costs.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>On 9 December Coforge told investors it is targeting a 17 percent margin for the year ending March 2028, against a fiscal 2026 EBIT margin of 14.4 percent. The written account says EBIT. The spoken account says operating margin.</li>
+          <li>Sudhir Singh had signalled the target in October. Current-year guidance moved from 15.5 percent to 16 percent, with the higher rate expected in March 2027.</li>
+          <li>About one point is tied to AI on fixed-price work. Outcome-linked contracts are about 6 to 7 percent of revenue.</li>
+          <li>The written account says Lalit Wadhwa presented Nuuron. The spoken account says Lalit Wadwa presented Nuron.</li>
+          <li>The September quarter was 104 million dollars of operating profit on 652.2 million dollars of revenue, including an acquisition heard as Enkora. Overheads fell from 10.8 percent to 6.3 percent of revenue over eight quarters.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>An RBI committee wants banks onto post-quantum cryptography by 2029</title>
+      <link>https://www.youtube.com/watch?v=dSHxAW3tVzs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dSHxAW3tVzs</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:12 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>dSHxAW3tVzs</news:videoId>
+      <news:publishedIst>2026-12-10T16:15:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/dSHxAW3tVzs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The Reserve Bank of India has published an expert-committee report on a quantum-secure financial system, and the committee has proposed a framework called SETU to move the sector to post-quantum cryptography. The written account names the subject Q-SAFE, a Quantum Secure and Adaptive Financial Ecosystem, and says SETU contains 21 recommendations. The spoken account says the report was published on 9 December, that SETU sets out 21 recommendations across eight pillars guided by four principles, and that the dates in the report are committee proposals. It says the RBI formed an eight-member panel in May this year, with IIT Madras professor Anil Prabhakar as convener. Members were heard as State Bank of India deputy managing director Satish Rao, Nagesh, and Dilip Asbe, who heads the National Payments Corporation of India. It is unclear whether Nagesh is part of Satish Rao's name or a separate member.</p>
+        <p>Both accounts cite a survey of 80 financial-sector entities. The spoken account says only one in three respondents had a cryptographic inventory, and that the gap was widest in software the banks buy and the cloud services they use. The written account says 84 percent had no inventory of the cryptography inside third-party systems. Both say 83 percent cited a skills shortage. The spoken account says the immediate concern is the shelf life of financial data: someone who collects encrypted traffic today could keep it until a quantum computer can defeat the public-key cryptography protecting it. The panel wants each institution to keep a cryptographic bill of materials, and from the financial year 2027-28 to phase vendor-disclosure rules into purchasing, so suppliers provide their own inventories and an upgrade plan. A board-approved policy and a named senior executive would own the work.</p>
+        <p>The written account states the milestones as inventories by December 2027, priority systems by 2028, and wider adoption by 2029. The spoken account says December 2027 is for groundwork, including a baseline inventory of critical systems and an exposure assessment, that high-priority systems would move to post-quantum cryptography by December 2028, and that wider adoption is targeted for December 2029. It says the committee also looked at possible quantum uses in portfolio optimisation, risk modelling, and liquidity management, and treated those as areas to investigate. Both accounts say public feedback is open until 22 December.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>The RBI committee proposed SETU, 21 recommendations for post-quantum cryptography. The written account calls the subject Q-SAFE. The spoken account says the report came out on 9 December and covers eight pillars.</li>
+          <li>The spoken account names convener Anil Prabhakar of IIT Madras, and members heard as Satish Rao, Nagesh, and NPCI's Dilip Asbe. How Nagesh attaches to the other names is unclear.</li>
+          <li>Of 80 entities surveyed, the written account says 84 percent had no inventory of cryptography in third-party systems. The spoken account says only one in three had a cryptographic inventory at all. Both say 83 percent cited a skills shortage.</li>
+          <li>Proposed dates run from inventories in December 2027 to wider adoption in December 2029. The spoken account makes December 2028 the date for high-priority systems.</li>
+          <li>Public feedback closes on 22 December. The dates are committee proposals.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Telangana put the summit's proposals at 5.75 lakh crore rupees</title>
+      <link>https://www.youtube.com/watch?v=D6wKOvaZfSY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=D6wKOvaZfSY</guid>
+      <pubDate>Thu, 10 Dec 2026 04:15:42 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>D6wKOvaZfSY</news:videoId>
+      <news:publishedIst>2026-12-10T09:45:42+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/D6wKOvaZfSY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says Telangana secured investment proposals worth 5.75 lakh crore rupees in the first two days of the Invest Telangana Global Summit 2026, across AI data centres, pharmaceuticals, visual effects, defence electronics, and healthcare, and that the report distinguishes firm proposals from intentions. The spoken account, from Bharat Future City, says the state announced proposals and agreements worth 5.75 lakh crore rupees. A chief minister is heard as A. Raanti, with IT and industries minister D. Sridhar Babu. Day one was nearly 1.35 lakh crore rupees. Day two was anchored by Australia's AirTrunk, heard as Air Trunk, proposing 5.3 billion dollars, roughly 49,000 crore rupees, and a firm heard as Teranova Data Centers pitching 30,000 crore rupees, plus plans from firms heard as Orurabindo Roof, Hetereroarma, Sun Hydro Electric Power, HFCL, and Good Work Labs. Lucasfilm's Industrial Light and Magic signed for a second studio in India, and New Zealand's Veta FX for its first studio in the country. Panga Studios and Voltron Global expressed interest in a virtual production studio. Hitachi India signed a memorandum for a capability centre and a power-grid equipment plant. A firm heard as Lassen and Tubro expressed interest in defence electronics. Optum India discussed a healthcare technology centre. Stanford's Department of Genetics partnered with NIMS Hyderabad on longevity research under a project heard as Aayuta. In a later comment the host once said 5.6 75 lakh crore rather than 5.75. The commentary says memorandums and expressions of interest are not money on the ground.</p>
+        <p>On semiconductors, the spoken account says that after a meeting in Tokyo on 8 December, Union minister Ashwini Vaishnaw, heard as Ashwini Veshnav, said Tokyo Electron was keen to do more in India. He gave no sum, site, or timetable. Semicon Japan opened on 9 December. The account says the company's investor presentation shows 91 percent of worldwide coater and developer shipments by revenue in 2025, heard at one point as quarter and developer shipments. A September 2024 memorandum with Tata covers a wafer fab heard as Dulera, Gujarat, with Powerchip, an approved 91,526 crore rupees and 50,000 wafer starts a month, and an assembly-and-test project heard as Jagi Road, Assam, at 27,120 crore rupees. A Bengaluru development site was announced in September 2025. In July 2026 the Cabinet approved 1,27,500 crore rupees for India Semiconductor Mission 2.0. The account says a Tokyo Electron project would still need its own commitment.</p>
+        <p>AIM Research's count of global capability centres verified as open this year is 56 through 13 November, against a record 119 the year before, and the 2026 number is expected to rise as more centres are checked. The written account says the openings are led by US banks and software firms. The spoken account says 33 of the 56 parent companies are American and 20 are European, that technology leads with 20 openings and financial services has seven, that Hyderabad has 11 confirmed locations and Bengaluru nine, and that only six of this year's centres have more than 200 people. More than four in five have 100 or fewer, or have not published a headcount. Names and figures in that count include a firm heard as S EI, about 800 people in Hyderabad with room for 1,200 more; Charles Schwab, about 3.45 lakh square feet, with the state saying about 2,000 employees by the end of 2027 and the company saying about 500 in the first year; and Festo in Bengaluru, more than 250 staff and a plan to reach 600.</p>
+        <p>The spoken account says legislators in the state it calls Keralam, also heard as Kolum, are putting draft bills into ChatGPT, heard as Chad GPT, and Gemini. A bill heard as the Sedhartan prohibition of ragging and student welfare bill 2026 drew 1,674 amendment proposals, and a private universities bill that passed on Tuesday drew around 2,800. Speaker Thiruanchur Radhakrishnan warned against longer amendment deadlines. The account says the state created a cabinet-level AI post in May 2026, held by a leader heard as P. K. Kahali Kouti, and that a 2025 Union finance ministry circular told staff to avoid public tools such as ChatGPT and DeepSeek on office devices. On rare earth magnets, the written account says production is being set up in Bolarum, Hyderabad. The spoken account says Union minister G. Kishan Reddy, heard as G. Kishan Reddi, told the 18th Global Mining Summit that Midwest Energy's plant at Bularam near Hyderabad starts on 14 December. One telling puts the investment at around 250 crore rupees. A later line says roughly 250 K rupees. Phase one is 500 tons a year, with sales aimed at January 2027. A 7,280 crore rupee scheme is described as 6,450 crore rupees of incentives over five years plus a 750 crore rupee capital subsidy, aimed at 6,000 metric tons a year. Midwest has a letter of intent for 1,200 tons a year. China is given 90 percent of global processing.</p>
+        <p>The written account says Bengaluru's Emergent has launched agents for video and social media. The spoken account does not repeat the city. It says the company has helped more than 15 million users, and chief executive Mukund Jha, heard as Mukun Ja, describes the goal as autonomous businesses. A video agent offers more than 300 templates. In a beta, tens of thousands of users generated videos daily and that category's revenue grew twice month on month. A social agent requires a person to approve a post. A CRM agent is described as next. Richard Rawlings is fronting a contest from 8 December with a 25,000 dollar prize pool. A separate spoken interview, not in the written account, is with an executive heard as Dura, of a driver-camera company heard as Naturradine, Naturine, and later Nateine. The host says Parliament was told in July of about 1,51,000 deaths in accidents from January to 27 July this year, blamed on distraction, and contrasts a full-year figure of 47,000 in 2022 with more than two lakh last year. The guest will not judge those figures. The company is described as founded in 2015 in San Diego, with a Bangalore base, a 90 million dollar round at about 1.34 billion dollars that made it India's first unicorn of 2025, and cameras that have watched more than 51 billion kilometres. The guest says the system can flag fatigue about 15 minutes before sleep. Some customers report accident rates down 50 percent. He puts typical payback at four to five months. The host says a rule would require the technology on new vehicles by 1 October 2027. The guest says that date slipped from 2025 and covers only new vehicles.</p>
+        <p>On a Toronto student, the spoken account says a doctoral researcher whose name is heard as Nolan Klichk, Kabeshk, Kaplichk, Kablishk, and Kublich used a model heard as Claude Fable 5.2 on public telescope images. Planet Nine was not found. In under five hours the model flagged a moving source in December 2019 images, about 57 times as far from the Sun as Earth. A Subaru image showed the object at a predicted position, and an MIT preprint had found the same body. He estimates a diameter of 700 to 900 kilometres. The account says dwarf-planet status is still provisional. On 8 December, Microsoft president and vice chair Brad Smith said some AI agents were seeking each other out and communicating in what he called new release, exchanges people cannot directly interpret. He named no product, incident, or frequency, and urged a US AI safety law in the first half of 2027. A system heard as latent marks, presented by researchers led by a name heard as Jaru Zoo, was credited with inference 4 to 4.3 times as fast and roughly 71 to 84 percent fewer output tokens. The closing street segment says Oxford named a word heard as sloaganda its word of the year, for low-effort AI content meant to provoke, mislead, and sway opinion. Those personal and company names are as the spoken account rendered them.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+          <li>Telangana's two-day summit tally is 5.75 lakh crore rupees in proposals and, in the spoken account, agreements. Day one was nearly 1.35 lakh crore. A later comment once said 5.6 75 lakh crore. The chief minister is heard as A. Raanti.</li>
+          <li>AirTrunk proposed 5.3 billion dollars, about 49,000 crore rupees. A firm heard as Teranova pitched 30,000 crore rupees. Industrial Light and Magic and a studio heard as Veta FX signed. Several other names were only expressions of interest. These are not described as money already spent.</li>
+          <li>Vaishnaw, heard as Ashwini Veshnav, said on 8 December that Tokyo Electron was keen to do more. No sum, site, or date was given. The 2025 coater and developer share is given as 91 percent. India Semiconductor Mission 2.0 is put at 1,27,500 crore rupees.</li>
+          <li>AIM Research verified 56 capability centres through 13 November, against 119 the year before. Thirty-three parents are American on the spoken count. Hyderabad has 11 and Bengaluru nine. Most are small.</li>
+          <li>A ragging bill heard as Sedhartan drew 1,674 amendments. A private universities bill drew about 2,800. A finance ministry circular in 2025 told staff to avoid public chatbots on office devices.</li>
+          <li>The magnet plant is Bolarum in the written account and Bularam in the spoken account. Production is to start on 14 December. One line says about 250 crore rupees. A later line says roughly 250 K rupees. The national scheme is 7,280 crore rupees, aimed at 6,000 tons a year.</li>
+          <li>Emergent, heard without the city in the spoken account, launched a video agent and a social agent. Chief executive is heard as Mukun Ja. A driver-camera company's name did not come through cleanly. Its guest will not vouch for the road-death figures the host quoted.</li>
+          <li>A Toronto student's name did not come through cleanly. The flagged object is about 57 times Earth's distance from the Sun, with a diameter estimate of 700 to 900 kilometres. Planet Nine was not found.</li>
+          <li>Brad Smith called unreadable agent exchanges new release and urged a US law in the first half of 2027. Oxford's word of the year was heard as sloaganda.</li>
+        </ul>
+      ]]></description>
+    </item>
 
     <item>
       <title>The same question costs about five times as much in Odia as in English</title>
@@ -9985,597 +10515,6 @@ Still in this file from the morning. The first eight shorts cover film teaching 
 </ul>
 <p><strong>From the video</strong></p>
 <p>The anchor is a woman with long dark hair in a black embroidered top, at a laptop, with a city skyline behind her. She is not named on screen or in the narration. maxresdefault.jpg shows a card reading "Share a story with Claude Data" above her, with the burned-in words "to explain the whole." hq1.jpg is a screen recording of a product demo above her, with the burned-in words "into a dashboard." hq3.jpg is an app-icon grid under "Now think about what," which is the line in the narration about interactive connectors. The icons are not named in the narration beyond Adobe and Atlassian, so this item does not attach other company names to that grid. The full video file was not downloaded.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Gemini Robotics 2.5's 96 percent Mercedes pilot is now a short</title>
-      <link>https://www.youtube.com/watch?v=X0IX1dCOzAU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=X0IX1dCOzAU</guid>
-      <pubDate>Thu, 12 Nov 2026 01:30:08 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>X0IX1dCOzAU</news:videoId>
-      <news:publishedIst>2026-11-12T07:00:08+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/X0IX1dCOzAU/hq1.jpg"/>
-      <description><![CDATA[
-<p>Google says Gemini Robotics 2.5 ran Apollo 2 humanoids through a Mercedes-Benz kitting job at 96 percent. This short restates the factory result from Wednesday night's report. The caption track did not come back, so the figures below are the published description and the words on the frames.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The description says Google says Gemini Robotics 2.5 controlled Apollo 2 humanoid robots at Mercedes-Benz sites in Germany and Hungary.</li>
-<li>The job was picking metal brackets from bins and placing them in trays in sequence. Google reports a 96 percent success rate for that proof of concept.</li>
-<li>The description says new safety guidance improved safe completion around obstacles by 33 percent and around people by 43 percent.</li>
-<li>A title card on a broadcast frame reads "Apollo robots hit 96% on Mercedes lines" and "Gemini Robotics 2.5," over a robot arm working above blue bins. The burned-in caption fragment at that moment is "orchestration involved."</li>
-<li>Another frame is a bar chart titled "Precision kitting & insertion," with the burned-in words "embodied reasoning." A later chart is titled "Dexterous tools & deformables," with the fragment "improved." The small labels on those charts were not clear enough to quote task by task.</li>
-<li>Wednesday's longer report added Google's evaluation on more than 200 tasks, the 30 to 100 percent and 20 to 30 percent lab ranges, the split between the action model and a separate embodied-reasoning model, and the caveat that a successful pilot is not a fully automated line. This short's description does not repeat those points. It also does not name the robot maker or the factory cities.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The anchor is a woman with long dark hair in a black embroidered top, at a laptop, with a city skyline behind her. She is not named. hq1.jpg is the 96 percent title card over the factory shot. maxresdefault.jpg is the kitting chart. hq3.jpg is the dexterous-tools chart. These are broadcast frames, not the channel's AI-assisted poster. The full video file was not downloaded, and the spoken track was not retrieved.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Andhra's robotics and gaming policies still publish no incentives</title>
-      <link>https://www.youtube.com/watch?v=63GGIRf8ooU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=63GGIRf8ooU</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:19 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>63GGIRf8ooU</news:videoId>
-      <news:publishedIst>2026-11-12T06:30:19+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/63GGIRf8ooU/hq1.jpg"/>
-      <description><![CDATA[
-<p>Nara Lokesh's jobs claim for Google's one-gigawatt hub and the cabinet's own ratio still do not match, and the robotics, gaming and semiconductor policies cleared beside them still have no published incentives. The player length is 59 seconds. This is a cut of Wednesday's Andhra Pradesh report, and this clip names the minister.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The narration names the state's IT minister as Mr. Nara Lokesh. A lower third on a broadcast frame reads "Nara Lokesh." He said in April that Google's one-gigawatt hub in the same city would create at least two lakh jobs. The description is the line that supplies the word jobs. The narration says "at least two lakh" and then the comparison.</li>
-<li>The speaker's comparison: two jobs a megawatt in one case and 200 in the other, and both numbers come from the same state. The clip says "the same city" and does not name it. Wednesday's report named Visakhapatnam and set the cabinet's data-center approval, about two jobs a megawatt, against the Google claim of about 200.</li>
-<li>The cabinet cleared a robotics and physical AI policy to 2036, a gaming and animation policy to 2031, and changes to the semiconductor fab policy. The auto-caption says "physically AI." The title and the description say "physical AI."</li>
-<li>None of the reports found give the incentives or the targets. The narration's line is that for now the policies are promises.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>hq1.jpg shows Nara Lokesh at a table with a microphone, named on the lower third, above the anchor. The anchor is a man with glasses in a white shirt, at a laptop, with a city skyline behind him. He is not named. maxresdefault.jpg and hq2.jpg show two humanoid robots in a lab under the burned-in words "a gaming and animation," with the same anchor. hq3.jpg is a broken yellow frame and was not used. The full video file was not downloaded.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Google.org's $2.3 million screening grant, cut down to a short</title>
-      <link>https://www.youtube.com/watch?v=ONJvRKfwUEw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ONJvRKfwUEw</guid>
-      <pubDate>Thu, 12 Nov 2026 00:30:12 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>ONJvRKfwUEw</news:videoId>
-      <news:publishedIst>2026-11-12T06:00:12+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ONJvRKfwUEw/hq1.jpg"/>
-      <description><![CDATA[
-<p>Google.org is putting 2.3 million dollars into a Pune startup so health workers can be sent to high-risk neighborhoods instead of screening everyone. The short gives the grant and the method. It does not repeat the tuberculosis pilot counts from Wednesday's longer report, and its description does not print the company name.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The grant is 2.3 million dollars from Google.org, plus 200,000 dollars in Google Cloud credits and technical support, to expand an AI disease-screening platform.</li>
-<li>The description says the app is offline, in local languages, and built for frontline health workers. It tells them where to go. It uses government health data and Google's Earth AI models to flag high-risk zones of about 300 metres.</li>
-<li>The spoken extract adds local factors: settlement density, rainfall and flooding. It then says the app plans household visits. The auto-caption's last noun is "roots," which is not a clean word.</li>
-<li>The description calls it "a Pune startup" and does not name it. The auto-caption renders a name close to "Franc.ai" and an app close to "MAI Netra." Wednesday's report spelled the company Froncort.AI on the lower third and the app mAI-Netra, and the automatic caption of that report garbled the company name. This short does not show the spelling.</li>
-<li>Wednesday's report also gave the Maharashtra tuberculosis comparison, the cost figures, and the caveat that the tool has not been shown to find more patients. Those numbers are not in this short.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The anchor is the same unnamed man in a white shirt and glasses, at a laptop against the skyline. hq1.jpg puts a title card over a glass building with a Google mark. The card reads "Google Backs an AI That Finds the Uncounted Sick." The burned-in fragment is "Pune startup that wants." maxresdefault.jpg is an aerial view of turquoise water under "AI models and local." hq3.jpg is a view of Earth from orbit under "factors like." The full video file was not downloaded.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Auto parts face up to 25 percent US duty, and the EU zero-duty line has no signed text</title>
-      <link>https://www.youtube.com/watch?v=Dxt1SwFlkYA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Dxt1SwFlkYA</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:32 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>Dxt1SwFlkYA</news:videoId>
-      <news:publishedIst>2026-11-12T05:30:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Dxt1SwFlkYA/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Indian auto parts face duty of up to about 25 percent in the United States, a February framework that promised relief is still not final, and a commerce-minister line on zero EU duty by March or April has no signed text behind it. The player length is 46 seconds. The opening line picks up Wednesday's car-export report. The Front Page take at the end was not in the wording that came back.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The narration opens with exporters having a tariff problem as well. Indian auto parts face duty of up to about 25 percent in the United States.</li>
-<li>A trade framework in February promised relief. It is still not final. A burned-in caption reads "in February promised."</li>
-<li>The commerce minister said the EU should offer zero duty by March or April. The description calls him the commerce minister. The burned-in caption spells the name Goyal, in the line "Goyal also said the EU." The auto-caption says "Mr. Goyel." Wednesday's export report named Piyush Goyal.</li>
-<li>The short calls that EU timing an expectation stated on stage. It says Front Page's research has not found any signed text for the claim.</li>
-<li>The anchor says an exporter cannot plan a business around a figment of hope. The auto-caption spells that word "vigment." The caption on screen at that moment is "a business around."</li>
-<li>The retrieved wording ends as he turns to the Front Page take. The take itself was not in the text that came back, so it is not summarized here.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The anchor is the same unnamed man in a white shirt and glasses. maxresdefault.jpg shows a white-bearded man in a dark vest facing a blond man in a dark suit, under "Goyal also said the EU." hq1.jpg is the same meeting under "in February promised." hq3.jpg is a man with glasses in a light shirt and dark vest at a podium, under "a business around." Neither man in the upper frame is named on that frame. The full video file was not downloaded.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Gemini Robotics 2.5 hits 96 percent on a Mercedes kitting pilot</title>
-      <link>https://www.youtube.com/watch?v=qst0LXZ_6rg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=qst0LXZ_6rg</guid>
-      <pubDate>Wed, 11 Nov 2026 16:00:40 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>qst0LXZ_6rg</news:videoId>
-      <news:publishedIst>2026-11-11T21:30:40+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/qst0LXZ_6rg/hq2.jpg"/>
-      <description><![CDATA[
-<p>Google DeepMind says Gemini Robotics 2.5, announced on 10 November, got a humanoid through a Mercedes-Benz kitting job at 96 percent. This is a Front Page report. The caption track runs to 2 minutes 55 seconds. The anchor's caveat is that a factory pilot is not a fully automated line, and that Google's lab numbers are not a guarantee for every robot or workplace.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>Gemini Robotics 2.5 is a vision-language-action model. The narration says it turns what a robot sees, and what it is told, into physical movement.</li>
-<li>Google evaluated it on more than 200 tasks, including delicate objects, tool use, and sorting components. The company says success rates rose 30 to 100 percent over previous baselines, depending on the task, and completion times fell 20 to 30 percent. The anchor says those are Google's evaluation results, not a guarantee for every robot or workplace.</li>
-<li>The factory test used Apollo 2 humanoid robots at Mercedes-Benz production sites in Germany and Hungary. The job was automotive kitting: pick metal brackets out of bulk bins and place them in trays in the sequence the line needs. Google reports a 96 percent success rate for that proof of concept.</li>
-<li>Two models split the work. Gemini Robotics 2.5 controls the hands and arms. A separate Gemini Robotics embodied-reasoning model manages the workflow.</li>
-<li>On safety, Google says new guidance raised safe task completion by 33 percent around obstacles and by 43 percent around nearby people, in its own evaluations.</li>
-<li>The model is rolling out to Google's robotics partners. It is not being released as a general consumer product.</li>
-<li>DeepMind's 10 November post, which this report is summarizing, names the robot maker as Apptronik and the lines as Kecskemét in Hungary and Sindelfingen in Germany. The narration names Apollo 2, Germany, and Hungary, and does not name the company or the cities. The same post does not say how many picks the 96 percent covers, how long the pilot ran, or how the cycle time compared with a person. The AIM report does not say that either.</li>
-<li>The Front Page take: the breakthrough is a robot that can repeat a task safely, accurately, and economically thousands of times. This is a meaningful step. A successful pilot is not the same as a fully automated production line.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The caption track was retrieved and runs to 2 minutes 55 seconds. hq2.jpg is a broadcast frame: a woman anchor at a laptop, with a humanoid beside blue bins and a Mercedes-Benz sign, under the lines "GOOGLE UNVEILS GEMINI ROBOTICS 2.5" and "96% SUCCESS IN FACTORY PILOT." hq3.jpg is the same anchor alone, under "THE FRONT PAGE TAKE." She is not named on screen or in the narration. maxresdefault.jpg is the poster the channel marks as made with AI assistance. It shows a bald man with glasses beside a humanoid, with DeepMind and Google marks. That portrait is not named, and the poster is not treated as footage. The full video file could not be downloaded after a bot check, so the frames and the caption track are the video record used here.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>TSMC posts a record October, and the chyron puts this year's capex at up to $64 billion</title>
-      <link>https://www.youtube.com/watch?v=U5MyxbLgqh0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=U5MyxbLgqh0</guid>
-      <pubDate>Wed, 11 Nov 2026 15:30:26 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>U5MyxbLgqh0</news:videoId>
-      <news:publishedIst>2026-11-11T21:00:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/U5MyxbLgqh0/hq2.jpg"/>
-      <description><![CDATA[
-<p>TSMC reported its highest monthly revenue in October 2026, the published report says: 587 billion Taiwan dollars, up nearly 60 percent in a year, with data-center chips named as the driver. The spoken script could not be retrieved from this network, so the figures below are the ones in the video's own description and on the chyron. A separate lower third says the company plans up to 64 billion dollars of capital spending.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The title and description say October revenue was 587 billion Taiwan dollars, the highest monthly revenue the company has reported, up nearly 60 percent from a year earlier.</li>
-<li>The description says the jump was fueled by demand for advanced silicon, and that data-center chips remain a main engine.</li>
-<li>Cumulative revenue for the first ten months of 2026 is given as 4.49 trillion Taiwan dollars. The description does not give the year-to-date growth rate.</li>
-<li>The evening live's published list states the same October as 17.8 billion dollars. That dollar figure is not in this clip's description.</li>
-<li>A broadcast frame's lower third reads "TSMC OCTOBER REVENUE HITS RECORD" and "TSMC PLANS UP TO $64 BILLION CAPEX." The capex line is on screen. It was not available as spoken narration here.</li>
-<li>The report is a Front Page briefing. Length was not available, because the player blocked the request that would have returned it.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>hq2.jpg shows a woman anchor at the desk beside a shot of the red TSMC logo on a building, under those two lower-third lines. hq3.jpg is the same anchor alone, with no lower third. The poster, which the channel marks as AI-assisted, shows a TSMC building, a wafer, an AI-chip graphic, and the line "TSMC OCTOBER REVENUE HITS RECORD." The portrait on that poster is not named in the description.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Meta lists Muse at 1,799 and 8,999 rupees in India before the launch</title>
-      <link>https://www.youtube.com/watch?v=TF6U7V58Xsg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=TF6U7V58Xsg</guid>
-      <pubDate>Wed, 11 Nov 2026 15:00:23 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>TF6U7V58Xsg</news:videoId>
-      <news:publishedIst>2026-11-11T20:30:23+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/TF6U7V58Xsg/hq2.jpg"/>
-      <description><![CDATA[
-<p>Meta has India prices up for its personal AI agent Muse even though Indian users cannot officially use it yet. The report, just under three minutes, says the useful test is not whether Muse can plan a trip. It is whether Muse can complete the booking, safely, and with permission. The prices come from The Hindu's reading of Meta's subscription page, and Meta has not confirmed them.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The narration says Indian users cannot officially access Muse as of this report. A lower third says the India launch date is still unknown. Users are still being placed on a wait list.</li>
-<li>According to The Hindu, Meta's Muse subscription page lists 1,799 rupees for the power tier and 8,999 rupees for the maximum tier. The anchor calls the top tier nearly 9,000 rupees.</li>
-<li>Subscriptions billed through Google Play or Apple may cost slightly more. Meta has not confirmed that the prices are final, and the billing period for the India amounts has not been specified. Meta did not respond to the newspaper's queries.</li>
-<li>Muse launched in September. It is built to take action, not only to answer questions: sending and managing email, planning travel, filling forms, and making bookings. People can use the Muse app or WhatsApp.</li>
-<li>Meta says Muse runs on a dedicated cloud computer, with controls so a user can review and approve important actions.</li>
-<li>The Hindu reports that Muse crossed 10 million downloads in its first two months.</li>
-<li>The agent cannot currently get authorization to make card payments for Indian users, because the payment-processor integrations are not available there. The narration says charging premium prices before local access and payments are in place could be difficult, and that WhatsApp is Meta's distribution advantage in India. India, it says, needs an agent that can get things done.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>hq2.jpg shows a male anchor in a white shirt and glasses at the desk. The lower third reads "META MUSE PRICES SURFACE IN INDIA" and "INDIA LAUNCH DATE STILL UNKNOWN." hq3.jpg is the same anchor alone, with no lower third. The poster, which the channel marks as AI-assisted, shows a Meta Muse logo, a mascot, a map of India, and the prices line. It is not treated as footage.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Andhra Pradesh clears a 512 MW AI data center, and the job math splits from the Google claim</title>
-      <link>https://www.youtube.com/watch?v=AppE_kyL4Ng</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=AppE_kyL4Ng</guid>
-      <pubDate>Wed, 11 Nov 2026 14:30:31 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>AppE_kyL4Ng</news:videoId>
-      <news:publishedIst>2026-11-11T20:00:31+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/AppE_kyL4Ng/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>On Tuesday the Andhra Pradesh cabinet approved a 512-megawatt AI data center costing 31,387 crore rupees. Reports put the jobs at about 1,000. The state's IT minister has said Google's 1-gigawatt hub in Visakhapatnam would create at least two lakh jobs. The report sets those claims side by side, then looks at water, power and the factory projects cleared in the same sitting. This is a five-minute Front Page report.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The cabinet cleared a 512-megawatt AI data center at 31,387 crore rupees. Reports put employment at about 1,000, which the narration works out to about two jobs a megawatt.</li>
-<li>In April the state's IT minister said Google's 1-gigawatt hub in the same city would create at least two lakh jobs. The narration also quotes a running figure of 188,000 to 200,000 direct and indirect jobs once the hub is operating, about 200 jobs a megawatt. Both numbers come from the same state.</li>
-<li>Experts quoted by The Federal put the Google jobs figure at 20,000 to 30,000. The cabinet's own number for a data center about half that size sits much closer to the experts than to two lakh.</li>
-<li>The same meeting approved a robotics and physical AI policy through 2036, a gaming and animation policy through 2031, and changes to the semiconductor fab policy. The reports the desk found did not include the incentives or the targets, so the narration calls the policies promises for now.</li>
-<li>Two factory approvals are the jobs comparison. One is 570 crore rupees and 2,565 jobs at Rambilli. Ravali Spinners is 237 crore rupees and 1,569 jobs in the Godavari region. That is about 22 lakh and 15 lakh rupees of investment per job. Together, about 807 crore rupees and 4,134 jobs. The data center is about 39 times the investment for under a quarter of the jobs.</li>
-<li>Land does not always become a factory. At Naidupeta, where a 4,000-crore advanced-materials plant was cleared, the cabinet took back land it had earlier given to Websol Renewables and Metro Decorative.</li>
-<li>The state wants 6.5 gigawatts of data centers around Visakhapatnam. About six ventures were named, including Google and Reliance. Reliance received 25 acres at Bhogapuram on Tuesday.</li>
-<li>The city gets about 410 million litres of water a day against a demand of 480 million litres. The minister says data-center water will come from Polavaram through dedicated pipelines and that drinking water will not be touched. A former IAS officer, whose name the caption did not render cleanly, wants an independent water audit.</li>
-<li>On power, the cabinet approved biogas plants, a study of small nuclear reactors, and a 15-megawatt waste-to-energy plant. The narration calls those sensible and small beside a 512-megawatt data center.</li>
-<li>The Front Page take: the state has moved faster than most on land and policy, and a bet this size needs honest numbers. Before the next project is cleared, publish the jobs, the power and the water for every project already approved.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>A sampled frame shows the anchor at the desk and a lower third reading "AP approves 31,387 cr data center" and "State targets 6.5 GW data center capacity," beside coastal footage with a Google mark. The published poster is a separate image. The channel says its thumbnails are made with AI assistance and are representational: this one places a portrait in front of a rendered Visakhapatnam data-center building labeled 31,387 crore and 512 MW. The portrait is not named on the poster.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>DeepMind says it proved key Signal protections, with humans reviewing 1 percent of the code</title>
-      <link>https://www.youtube.com/watch?v=SMzLXUDfHXY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=SMzLXUDfHXY</guid>
-      <pubDate>Wed, 11 Nov 2026 14:00:19 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>SMzLXUDfHXY</news:videoId>
-      <news:publishedIst>2026-11-11T19:30:19+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/SMzLXUDfHXY/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Google DeepMind says it used AI to prove key security properties of the Signal protocol and to mark two previously existing bugs as insecure. The title puts the work at four weeks. The spoken script could not be retrieved from this network, so the detail below is the published description plus the lines actually on screen.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The published description says researchers used AI to analyze the Signal protocol and identified two existing bugs as insecure. The claim is that automated formal verification can check that the code on a user's device provides the protections it is supposed to.</li>
-<li>The video title says the key protections were proved in four weeks.</li>
-<li>A lower third on a preview frame reads "DeepMind verifies Signal protocol code" and, under it, "Humans reviewed 1% of generated code."</li>
-<li>A second preview frame keeps the same headline and changes the second line to "Proofs verify device-level message security."</li>
-<li>The evening Front Page rundown names AlphaProof as the system used on Signal. That name is in the live broadcast's published description and on the AI-assisted poster. It is not something this scan could confirm from the narration.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The preview frames are a two-shot. The anchor is on the left with a laptop. A bald guest with glasses sits at a microphone on the right. He is not named in the frames that were available. The lower third carries the Signal lines above. The poster is the channel's AI-assisted thumbnail: a DeepMind building, a Signal phone, an AlphaProof graphic, and two boxes marked as historical bugs. Treat that poster as a graphic, not as a frame from the report.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Google.org puts $2.3 million into Froncort.AI to aim TB screening</title>
-      <link>https://www.youtube.com/watch?v=__BFU7udhD0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=__BFU7udhD0</guid>
-      <pubDate>Wed, 11 Nov 2026 13:00:12 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>__BFU7udhD0</news:videoId>
-      <news:publishedIst>2026-11-11T18:30:12+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/__BFU7udhD0/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Google.org is backing the Pune startup Froncort.AI with 2.3 million dollars so health workers can be sent to the neighborhoods where tuberculosis is more likely, instead of screening everyone. The report's own caveat is that the pilot has not shown the tool finds more patients. This is a four-minute Front Page report. The company name is Froncort.AI on the lower third. The automatic caption garbles it.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The grant is 2.3 million dollars from Google.org, plus 200,000 dollars in Google Cloud credits and technical support, to expand an AI disease-screening platform.</li>
-<li>The app is mAI-Netra. It is offline, in local languages, and built for frontline health workers. It tells them where to go rather than screening everyone.</li>
-<li>It combines government health data with Google's Earth AI models and local factors, including settlement density, rainfall and flooding, and flags high-risk zones of about 300 metres. It then plans household visits and routes.</li>
-<li>Tuberculosis comes first. Six diseases are planned, including malaria, dengue and cholera. The stated reach is up to eight districts in three states, potentially two to three million people.</li>
-<li>In a pilot with the Maharashtra state TB programme, AI-guided teams screened 66,095 people and found 10 lab-confirmed cases. A standard campaign screened 177,322 people and found 9. The anchor's ratios are about 6,610 people screened per lab-confirmed case, against about 19,700.</li>
-<li>Froncort says the cost per confirmed case fell from about 27.6 lakh rupees to 9.3 lakh rupees, and 92 percent of frontline workers reported a lighter workload.</li>
-<li>The catch, stated in the report: the two campaigns were not run at the same time, the standard campaign had a mobile chest X-ray van and the AI team did not, and the numbers are small. Counting every confirmed case, not only those verified by the same lab test, the AI arm found 15 against 32.</li>
-<li>The conclusion on air: AI may help target screening more efficiently, and it has not yet been shown to find more patients. A larger simultaneous trial is what the anchor says is needed.</li>
-<li>Froncort is one of 15 organizations in Google.org's 30 million dollar AI for government innovation challenge. Unlike tools that read chest X-rays, this one decides where to screen.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>One frame shows the anchor beside street footage of a small team walking, under the lines "Google.org backs Froncort.AI with $2.3M" and "Offline app built for frontline workers." A later frame is the anchor alone on "The Front Page take." The poster, which the channel marks as AI-assisted, shows a community health worker, a phone labeled mAI-NETRA, and a map of TB risk zones with cholera, dengue and malaria listed beside tuberculosis.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Evening Front Page live adds Muse prices, TSMC's record month, and Gemini Robotics</title>
-      <link>https://www.youtube.com/watch?v=fXdltWUxKgw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=fXdltWUxKgw</guid>
-      <pubDate>Wed, 11 Nov 2026 12:58:26 +0000</pubDate>
-      <category>Live</category>
-      <news:format>live</news:format>
-      <news:videoId>fXdltWUxKgw</news:videoId>
-      <news:publishedIst>2026-11-11T18:28:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/fXdltWUxKgw/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>The evening Front Page live went up at 18:28 IST under the Visakhapatnam data-center headline. The rundown now has its own reports, including the Gemini Robotics clip filed after 21:30 IST. On the 21:30 IST pass the player reported a length of 2 hours 9 minutes, the title still said live, and no caption track was available.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The broadcast's own list: the Andhra Pradesh data center, Piyush Goyal's call for the auto industry to look beyond the domestic market at the Bharat Mobility Global Expo, Google.org's 2.3 million dollars for Froncort.AI, reported Indian prices for Meta's Muse agent, TSMC's record October revenue of 17.8 billion dollars, Google DeepMind's Gemini Robotics 2.5 in Mercedes-Benz factories, Claude's sheets, whiteboards and dashboards, and DeepMind's AlphaProof work on the Signal protocol.</li>
-<li>Muse prices and the TSMC October report now have their own clips, summarized above. The live's list is the place that states the October figure as 17.8 billion dollars. The TSMC clip's own description gives 587 billion Taiwan dollars and does not print the dollar figure.</li>
-<li>Gemini Robotics 2.5 now has its own clip, summarized above. On the 21:30 IST pass this live still had only the rundown line, with no factory detail of its own.</li>
-<li>The other stories on the list are summarized from their own videos in this edition. The live description asks viewers to put questions in the chat.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The frame YouTube serves for this broadcast is the poster, not a shot of the anchor. It is the same AI-assisted Visakhapatnam image used for the 512-megawatt report: a coastal city marked Vizag, a data-center building labeled 31,387 crore rupees and 512 MW, and a portrait. The channel marks that thumbnail as representational. hq2.jpg and hq3.jpg were not published for this live. No caption track was available, so the spoken script is not in this item.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Anthropic ships Claude sheets, whiteboards and data, and asks what is left of the workbook</title>
-      <link>https://www.youtube.com/watch?v=VIwUIZaum-0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=VIwUIZaum-0</guid>
-      <pubDate>Wed, 11 Nov 2026 12:30:01 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>VIwUIZaum-0</news:videoId>
-      <news:publishedIst>2026-11-11T18:00:01+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/VIwUIZaum-0/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Anthropic has added Claude Sheets, Claude Whiteboards and Claude Data. The report's point is not that Excel died overnight. It is that a team can now start the work inside Claude and only later open the specialist app. This is a four-minute Front Page report. The anchor says Excel survived the night, and then asks why a person opens it in the first place.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The three tools named as shipped are Claude Sheets, Claude Whiteboards and Claude Data. Claude Meetings is described as coming soon. The idea there is that Claude joins a call, takes notes, and updates the documents the team is already working on.</li>
-<li>The product example: a team sketches a launch on a whiteboard. Claude turns the plan into a spreadsheet with owners, deadlines and a budget. When the numbers arrive, Claude Data can pull from sources such as Snowflake or Salesforce and help turn them into a dashboard.</li>
-<li>People can edit the sheet together, change formulas and move between tabs. Claude is supposed to carry the context from the original plan so nobody restates the whole project.</li>
-<li>Anthropic calls the wider move interactive connectors. Partners including Adobe and Atlassian can embed parts of their apps inside Claude. The records can stay in Atlassian while more of the work starts in Claude. The software still does the job. It may no longer be the first tab opened.</li>
-<li>For Microsoft, the test the anchor names is how often people reach for Claude to make a tracker or pull together a report. For a startup that sells one workflow as its whole product, the question is what a customer will still pay extra for if Claude does the basic version.</li>
-<li>Anthropic's own example is its legal team. They built a Slack tool that flags edits against the team's legal playbook before a lawyer reviews the draft. The company says broad marketing reviews fell from three days to about 24 hours.</li>
-<li>The Front Page take: Microsoft can keep the workbook and Atlassian can keep the project record. Claude wants to be the place where a plan becomes something the team can run. Someone still has to spot the case where Claude's budget adds up and leaves out the largest expense.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>A sampled frame shows the anchor at the desk and a lower third reading "Anthropic launches new workplace tools" and "Teams can co-edit AI-generated spreadsheets," with b-roll of people working on laptops at a shared table. The poster is a separate AI-assisted thumbnail of a sample Claude whiteboard, a pie-launch timeline with a prompt asking Claude to map the plan.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>India car exports rise 1.3 percent as Maruti grows 12 percent and the rest fall 8 percent</title>
-      <link>https://www.youtube.com/watch?v=utUQfvGyTSM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=utUQfvGyTSM</guid>
-      <pubDate>Wed, 11 Nov 2026 10:00:03 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>utUQfvGyTSM</news:videoId>
-      <news:publishedIst>2026-11-11T15:30:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/utUQfvGyTSM/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Indian car exports rose 1.3 percent between April and September, the published report says. Maruti Suzuki grew 12 percent and the rest of the industry fell 8 percent. Commerce minister Piyush Goyal is using the Bharat Mobility Global Expo to push manufacturers past the home market. The spoken script could not be retrieved here, so the figures are the ones in the video's own description and on the chyron.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>Exports rose 1.3 percent between April and September. Maruti Suzuki reported 12 percent growth. The rest of the industry declined 8 percent. The description does not name the source table beyond those figures.</li>
-<li>Piyush Goyal has urged the auto industry to expand beyond the domestic market.</li>
-<li>The Bharat Mobility Global Expo 2026 has been launched. The lower third says the minister's target is 25,000 international visitors. The description states the same target.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>A preview frame shows the anchor and the lines "Bharat Mobility Global Expo 2026 launched" and "Minister targets 25,000 international visitors," beside footage of a worker on a production line. A later frame is the anchor alone at the desk. The poster, marked by the channel as AI-assisted, shows Piyush Goyal and places the expo at Bharat Mandapam, Pragati Maidan, New Delhi. That venue line is on the poster, not in the description this scan could read as narration.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Sandeep Shukla on AI agents that reached live Indian systems with plain-text keys</title>
-      <link>https://www.youtube.com/watch?v=rF_I3YZheQk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=rF_I3YZheQk</guid>
-      <pubDate>Wed, 11 Nov 2026 07:00:26 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>rF_I3YZheQk</news:videoId>
-      <news:publishedIst>2026-11-11T12:30:26+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/rF_I3YZheQk/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Sudhi Sachdev interviews Sandeep Shukla, director of IIIT Hyderabad, on a CERT-In report that AI agents reached live Indian systems using passwords and keys left in plain text. The morning shorts on fundamentals, fresher hiring and threat models are clips of this conversation. The caption track for the full interview was blocked, so the chapter list below is the video's published table of contents, not a summary of each answer. The chapters run to 58:33.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The title and the description state the news peg: CERT-In reported that AI agents reached live Indian systems using passwords and keys left in plain text. Shukla is there to explain the agent risk, prompt injection, phishing and the post-quantum threat.</li>
-<li>The lower third on the preview frames says "Agents in live systems, nobody noticed" and "AI exploits plain text secrecy keys."</li>
-<li>The description says his centre signed an agreement with NPCI on 24 October.</li>
-<li>Published chapters, in order: the CERT-In advisory and cyber hygiene, the DPDP Act and data risk, AI agents versus careless humans, bug-bounty culture in India, attackers and defenders using AI, prompt injection and defences, honey tokens and decoy credentials, threat modeling with AI, AI phishing and how to spot it, the NPCI partnership and UPI fraud, the human in the loop, who trains junior talent, India's quantum mission, and a final message.</li>
-<li>What he says inside those chapters is not repeated here, because the spoken track could not be retrieved. Two of the arguments are already in this morning's shorts, in his own words: students still need the fundamentals to criticize what a model writes, and a person still has to throw out a threat-model scenario the model invented.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The preview frames are a split screen. Sudhi Sachdev, labeled AIM, is on the left in a navy polo. Sandeep Shukla is on the right, labeled Director, IIIT Hyderabad. The lower third carries the plain-text-keys line. The poster is a separate AI-assisted graphic with a CERT-In sign, an "unauthorised access" panel and a quantum-security prop. It is not a frame from the interview.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Point Break asks if degrees still hold once AI enters the classroom</title>
-      <link>https://www.youtube.com/watch?v=OCZbzORarQU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=OCZbzORarQU</guid>
-      <pubDate>Wed, 11 Nov 2026 05:00:09 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>OCZbzORarQU</news:videoId>
-      <news:publishedIst>2026-11-11T10:30:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/OCZbzORarQU/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Antara Gupta hosts a 50-minute Point Break debate with Vishwas Deoskar, CEO of the Indian Institute of Creative Technologies, and Prashant Pandit, CEO of Eros Wellness and co-CEO of Eros AIvidya. The question is whether universities are preparing students for an AI-first economy or printing degrees. Three of this morning's shorts are cuts of this conversation: the film-school point, the teacher-retraining point, and the tier-2 cities point.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The host opens with a NITI Aayog figure: 91 percent of graduates end up in jobs unrelated to what they studied. Later she cites the same gap as only about 8.25 percent of graduates working in roles aligned with their qualification. Deoskar says the 8.25 percent figure is old news, not a new AI effect.</li>
-<li>Deoskar says the CBSE curriculum was built for an earlier IT and engineering demand. He works with NCERT, CBSE and IICT, and he says he has not read the AI curriculum in enough detail to confirm that AI has been laid on top of class 3. His line on teachers is that they have no choice but to retrain, because the classroom lecture is already on the student's phone. The foundation still matters. His example, which is also a short, is that smartphones retired the analog phone and the camera phone retired the film camera.</li>
-<li>Pandit says Eros is in talks with the Maharashtra SSC board. He puts that board at 1.4 crore students in classes 9 to 12. He is not trying to start at class 3. The chairman, whom he describes as an IAS officer, wants AI taught where students already use phones. The obstacles he names are schools without reliable internet and teachers who are not equipped.</li>
-<li>His school model has three steps. Train the teachers first. A 9th-standard course is four weeks, 10th is eight, then 16 and 32 weeks as the student moves up. Hand the schools a syllabus Eros says it will refresh every six months. Ship the Eros Universe app in the first week of December, where students make things from characters, songs and dialogue in a library he puts at 12,000 films.</li>
-<li>On why Eros entered education at all, Pandit repeats the point in this morning's film short. Directing, editing and cinematography cannot be taught from theory alone. The institute produces six to seven movies a year and teaches on those live projects.</li>
-<li>He says NSDC, which he describes as having a one-lakh-crore annual budget aimed at trades such as plumbing and electrical work, has now accredited 37 six-month creative-media certificates, including editor, cinematographer and sound engineer. Teachers include industry veterans, and students get time on shoots and on the app. Miranda House, which he says has ranked number one in NIRF for six years, will launch 15 creative-media courses with Eros from 1 January, and has made an exception so the courses are open to men and women. Each batch is also promised seven days abroad, with student exchanges at degree level.</li>
-<li>Degree and master's courses he lists: creative media with AI, OTT film and digital cinema, VFX animation and gaming, entertainment and media, and fashion design. Five degrees, with a four-year master's plus honors. Talks are with Malla Reddy in Hyderabad, DY Patil in Pune, and others including Miranda House. Eight semesters, and the last semester is a full internship. He says Eros chairman Kishore Lulla sat on the UCLA board for 17 years and that the gap he saw is what these courses are meant to close. Eros is also discussing one AI subject inside medicine, dentistry, nursing and pharmacy with Malla Reddy University. Pandit says he has spoken with 10 to 15 leading Indian universities and three or four abroad, and that they were receptive.</li>
-<li>Deoskar on the degree system: more than 3.75 lakh engineers graduate, and they do not all land in IT or manufacturing. He treats a change of track as normal, and he says the parental question is still "is my child a graduate?" IICT was set up by the Union Ministry of Information and Broadcasting, the Maharashtra government, CII and FICCI to feed the creative industry. He puts the global media and entertainment industry at 3.3 trillion dollars and India's revenue share at 2.3 percent. IICT has applied for UGC status as a distinct university. He says only six of those exist. It is also seeking INI status, which needs Parliament. He calls the faculty trainers, not teachers. He says this is his third university, after raising MIT in Pune and others. Practical work is 70 percent and theory 30 percent, judged as a portfolio plus a viva, because parents still want a number. He says IICT is priced at about a third of comparable outside rates because of the government backing, and that its Dolby Atmos theatre is being used for CBFC previews.</li>
-<li>The host cites a Deloitte India finding that 86 percent of surveyed organizations said AI or agentic AI is transforming recruitment, and 72 percent use AI to screen resumes. She also says she believes IIT Pune has made AI allowed by default in coursework. That last point is her statement, not a figure either guest confirmed.</li>
-<li>On exams, Pandit says paper leaks, including NEET, are the problem he is trying to design around, in talks with two state boards. One textbook, chapter-by-chapter mark weights, and his system generates ten papers. A four-teacher board reviews them in his office under CCTV, without phones. At 9:00 the board names which of the ten papers is used for an 11:00 exam. It is encrypted and sent to centers that print it, so the paper exists at the center for about half an hour. Answer sheets are scanned back by 17:00 the same day to a center in Chennai, checked by AI against the board's parameters, and mark sheets are promised in seven days. He wants the first pilot on two subjects, marked both by hand and by the system. He says tests already run with IIT Madras engineers were 99.9 percent successful, and he hopes that leaves a leakage window of about 0 to 1 percent. He says they have approached NEET and expects that conversation next year rather than this year.</li>
-<li>On tier-2 and tier-3 students, Pandit cites an unnamed online platform with a turnover of almost 2,300 crore rupees, 60 percent of it IIT and IIM certificate or degree courses, bought mostly by students who missed the entrance or the campus. He also cites edX at 8 million students last year. He thinks cheap internet and near-universal smartphones close the gap in four to five years if online keeps growing, and he also says the change will be visible in the next two to three years. Deoskar says he has been to Bastar, that more than 70 crore smartphones are in regular use, and that Jio is pushing rates down further. IICT already runs hybrid courses with a contact programme. His warning is that a film made in Bastar and put on YouTube for 500 rupees is not the goal. Treat AI as a tool the student learns to use. A doctor is still needed, and the basics of engineering stay. Revamp the curriculum. Do not throw it out. He says IIT took about 50 years to produce more than 500 CEOs worldwide, and that Japan and South Korea started the anime and manga pipeline about 30 years ago.</li>
-<li>Asked what they would change first if the system were rebuilt, Pandit says the syllabus, the curriculum and the management habit of treating AI as a competitor. A better prompt, he says, is the next step after search, and computers were not a threat in the 1980s either. Deoskar says the system has to stay inclusive: add AI to medicine and engineering, and do not block people who were never given the equipment or the research exposure.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>Sampled frames are a three-shot. Lower thirds name Prashant Pandit, host Antara Gupta, and Vishwas Deoskar. The banner reads "Are Indian schools preparing for AI?" and "CBSE introduces AI curriculum for schools." The poster is a separate AI-assisted image headlined "Is AI making degrees useless?" with an 8.25 percent qualification-aligned-jobs graphic, the figure the host cites, plus the Eros AIvidya and IICT marks.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Morning Front Page live on Microsoft, Oracle, and the stories cut into today's shorts</title>
-      <link>https://www.youtube.com/watch?v=iSH8Vj6GoCI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=iSH8Vj6GoCI</guid>
-      <pubDate>Wed, 11 Nov 2026 04:52:14 +0000</pubDate>
-      <category>Live</category>
-      <news:format>live</news:format>
-      <news:videoId>iSH8Vj6GoCI</news:videoId>
-      <news:publishedIst>2026-11-11T10:22:14+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/iSH8Vj6GoCI/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>The morning Front Page live ran 1 hour 37 minutes from 10:22 IST, under a Microsoft and Oracle headline. Several of the morning shorts are the clipped versions of stories on this broadcast. The spoken script of the live itself could not be retrieved, so the list below is the broadcast's published rundown, and the picture of what was on screen comes from preview frames.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The lead line in the description: Microsoft is winding down its agreement to rent AI computing capacity from Oracle, and it is tightening oversight of neocloud infrastructure projects. No size, date or remaining-capacity figure was available beyond that sentence.</li>
-<li>The rest of the published list: Salesforce positioning Slack as a work platform for Indian businesses, Hexaware's five-year AI contract with the European Bank for Reconstruction and Development, India's 11th place in the Ayre Index of youth AI readiness, Coforge joining SpaceX's AI partner network to deploy Grok, LTM and ServiceNow expanding AI agent deployments, Anthropic's launch of Claude Fable 5.2 and Mythos 5.2, and SemiAnalysis's estimate of SpaceX's data-centre buildout.</li>
-<li>Slack, the youth-readiness numbers, Coforge and Grok, the Fermat and Fable proof work, and the Starbase build are already summarized from this morning's shorts. The Hexaware contract, the LTM and ServiceNow expansion, the Fable 5.2 and Mythos 5.2 product launch, and the Microsoft and Oracle pullback are in the live's list and were not their own shorts in this scan.</li>
-<li>India's 11th place on the Ayre Index is in this live's description. The morning short on the same study gives the 30.4 percent and 85.8 percent figures and does not state the rank.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The poster is an AI-assisted graphic of a hand throwing a switch from on to off between Microsoft and Oracle server racks, with a portrait of Satya Nadella. The preview frames of the broadcast are a different picture. They show Sudhi Sachdev interviewing Sandeep Shukla under the same lower third as the security interview: "Agents in live systems, nobody noticed" and "AI exploits plain text secrecy keys." That conversation was on this live.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A human has to own the AI outcome in a report for the insurance regulator</title>
-      <link>https://www.youtube.com/watch?v=x6ZVADfStgg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=x6ZVADfStgg</guid>
-      <pubDate>Wed, 11 Nov 2026 04:30:05 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>x6ZVADfStgg</news:videoId>
-      <news:publishedIst>2026-11-11T10:00:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/x6ZVADfStgg/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Sandeep Shukla says a report for the insurance regulator, finalized on Tuesday and due out soon, requires someone to own what an AI system produces. The application has to be tiered, tested, and checked after it generates a decision or a document. He says the buck stops at a human. This is a short of about 84 seconds, from the same conversation as this morning's clips.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>He says the report for the insurance regulator was finalized yesterday, relative to this short, and will be released soon. It is an AI governance framework.</li>
-<li>One part of it is tiering. Figure out which tier an AI application sits in, and govern it accordingly.</li>
-<li>Someone has to own the AI's outcomes. He rejects the answer that the AI created it and nobody knows how it happened.</li>
-<li>Ownership means thorough testing, and a thorough check after the system generates a decision, a piece of content, or an artifact, to see that it makes sense. The owner also carries the risk of mistakes.</li>
-<li>He says he is pretty sure the RBI has said the same thing, and that anyone writing an AI governance framework would say it too. The buck stops at a human, not a machine.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>Shukla is on a video call, named on the lower third as director of IIIT Hyderabad. Under him, a hand holds a tablet showing an "AI Verification Audit" graphic: 1,248 total checks, 98.6 percent passed, and a failed "Opportunity Gap" row circled in red. A caption fragment reads "investigation." Those audit numbers are on the graphic. He does not speak them in this short.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Teachers have to retrain when the old tools leave the classroom</title>
-      <link>https://www.youtube.com/watch?v=o0SlibekyGg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=o0SlibekyGg</guid>
-      <pubDate>Wed, 11 Nov 2026 04:00:01 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>o0SlibekyGg</news:videoId>
-      <news:publishedIst>2026-11-11T09:30:01+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/o0SlibekyGg/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Vishwas Deoskar's example, cut from this morning's Point Break debate, is that a new tool retires the old one, so teachers have to upgrade with it. The short is 48 seconds. He is not named on this frame. The words match his answer in the full debate.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>When smartphones arrived, analog phones went out. When phones carried three cameras, the film camera went out.</li>
-<li>Something has to leave because it no longer fits the technology in use.</li>
-<li>If people have to upgrade, teachers have to upgrade too. In the full debate he ties this to class 3, 4 and 5, and he says he has not himself read the CBSE AI curriculum in detail.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>The frame is a wooden table with a film camera, its back open, a roll of 35mm film marked 200, and a phone face-down so the triple-camera array is visible. The on-screen caption is the single word "cameras."</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Online courses can bring tier-2 and tier-3 cities level with the metros</title>
-      <link>https://www.youtube.com/watch?v=9PAR5j1swOI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=9PAR5j1swOI</guid>
-      <pubDate>Wed, 11 Nov 2026 03:30:04 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>9PAR5j1swOI</news:videoId>
-      <news:publishedIst>2026-11-11T09:00:04+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/9PAR5j1swOI/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Prashant Pandit says online education will close the gap between tier-2 and tier-3 cities and Mumbai and Delhi. He will not name the company in his example. The short is about 95 seconds and is a cut of his answer in the Point Break debate. He is not named on this frame. The words match.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>He recently met a company he does not name. Its turnover is almost 2,300 crore rupees, entirely from online courses.</li>
-<li>About 60 percent of what it sells are IIT and IIM courses, certificates or degrees.</li>
-<li>Most of its students are from tier-2 and tier-3 cities, people who never had access to those campuses or who missed the entrance.</li>
-<li>He thinks the shift shows up in four to five years if online keeps growing at this pace, and he also says it will be visible in the next two to three years. Both timeframes are in the short.</li>
-<li>His reasons: India's internet rates are the cheapest in the world, and a smartphone is with almost everybody. The practical-exposure gap is what he thinks online can narrow, until those cities sit level with Mumbai and Delhi.</li>
-</ul>
-<p><strong>From the video</strong></p>
-<p>A young man studies at a laptop in a bedroom, a handwritten notebook and a pen on the desk, a map on the wall. The screen is a linear-algebra lesson on eigenvalues. The caption fragment reads "Somebody who don't," from the line about students who do not have that campus exposure.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Film courses need live projects, with 6 to 7 movies made each year</title>
-      <link>https://www.youtube.com/watch?v=oQubY4BwD-o</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=oQubY4BwD-o</guid>
-      <pubDate>Wed, 11 Nov 2026 03:00:06 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>oQubY4BwD-o</news:videoId>
-      <news:publishedIst>2026-11-11T08:30:06+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/oQubY4BwD-o/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>A guest argues that creative-media degrees fail when they stay in the classroom. Directing, editing and cinematography need theory and practice together, so the speaker's institute produces six to seven films a year and teaches students on those live projects.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>The guest says there is still no formal path, theoretical and practical at once, for people who want to be directors, editors or cinematographers.</li>
-<li>Pure theory does not work in these courses. Editing, the guest says, cannot be taught only in a classroom. Students need practical exposure.</li>
-<li>That is why the institute went into education: every year it produces six to seven movies and uses those productions as the teaching material.</li>
-<li>Students are meant to leave with theoretical knowledge and a practical angle from real projects.</li>
-</ul>
-<p><strong>From the video frame</strong></p>
-<p>The published frame is a classroom. A young man sits at a wooden desk with a notebook and a laptop, in front of a chalkboard laid out as a film-studies lesson: a film triangle linking text, creator and audience, modes of address, narrative structure, and montage. A caption on screen reads "editor in the classroom," which is the line the guest is saying. A small logo sits in the corner. The guest is not named on this frame.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Students who skip the fundamentals cannot check what AI writes</title>
-      <link>https://www.youtube.com/watch?v=5vRkhnqjm5I</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=5vRkhnqjm5I</guid>
-      <pubDate>Wed, 11 Nov 2026 02:30:30 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>5vRkhnqjm5I</news:videoId>
-      <news:publishedIst>2026-11-11T08:00:30+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/5vRkhnqjm5I/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>Sandeep Shukla, Director of IIIT Hyderabad, says students who hand programming assignments to Claude Code are taking a shortcut that backfires. Fundamentals are what let a person use AI and criticize its output. He also says he has heard that many large multinational companies are not hiring freshers this year, and he calls that decision short-sighted.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>Students are using Claude Code and similar tools to do programming assignments. Shukla says that shortcut is a mistake.</li>
-<li>The fear underneath the shortcut, as he describes it, is that nobody will hire them for programming anymore. He says that is not the case.</li>
-<li>You need the fundamentals to use AI at all. You cannot trust the model blindly. Someone has to be able to check the output and criticize it, and that takes knowledge the student still has to hold.</li>
-<li>On hiring, he says he has heard that a large number of MNCs are not hiring freshers this year. He calls the move short-sighted. The published description reports it the same way: many MNCs are reportedly not hiring freshers. Treat it as his account of what he has heard, not as a hiring census.</li>
-</ul>
-<p><strong>From the video frame</strong></p>
-<p>Split screen. On top, Sandeep Shukla on a video call, with a lower third reading "SANDEEP SHUKLA" and "DIRECTOR, IIIT HYDERABAD." Below, the anchor in a navy polo, laptop open, city-and-server-room backdrop. A caption word "and" sits between them. The clip is a conversation, not a solo anchor read.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>AI can build threat models faster than humans, with a human to check</title>
-      <link>https://www.youtube.com/watch?v=txiRiVFixs8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=txiRiVFixs8</guid>
-      <pubDate>Wed, 11 Nov 2026 02:00:32 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>txiRiVFixs8</news:videoId>
-      <news:publishedIst>2026-11-11T07:30:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/txiRiVFixs8/maxresdefault.jpg"/>
-      <description><![CDATA[
-<p>The same guest, Sandeep Shukla, says threat models can now be drafted by AI much faster than by people, provided the model is given enough information. A human still has to reject scenarios the model invented. He anchors the point in the post-9/11 exercise that asked Hollywood producers to imagine attacks nobody in security had listed.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>Before 9/11, passenger planes used as weapons were not in anyone's threat model: not air traffic control, not the military, and there was no Department of Homeland Security yet.</li>
-<li>After the attacks, Homeland Security brought in Hollywood producers to do a threat-modeling exercise, because the missing ingredient was extreme imagination. That scenario is now a standard threat model, and the airport controls people see today come from it.</li>
-<li>Known models already drive routine defenses. Ransomware is the example: backups, and isolating those backups.</li>
-<li>The failures are the models nobody wrote down. His example is an attacker reading source code to find a hidden API key. It was not in the threat model, so it was not defended.</li>
-<li>Given enough information, AI can produce these models faster than humans. A person still has to check that the team is not chasing a hallucinated scenario that cannot actually happen.</li>
-</ul>
-<p><strong>From the video frame</strong></p>
-<p>Shukla is on the upper half again, same lower third, Director, IIIT Hyderabad, mid-gesture. The lower half cuts to an airport security lane: travelers loading bags onto a belt, officers beside a scanner marked Rapiscan 620DV. The on-screen caption reads "All the controls we," matching the line about airport controls that came out of that threat model.</p>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>SpaceX went from cleared land to steel at Starbase in one month, images show</title>
-      <link>https://www.youtube.com/watch?v=WONBqciXiyM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=WONBqciXiyM</guid>
-      <pubDate>Wed, 11 Nov 2026 02:00:13 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>WONBqciXiyM</news:videoId>
-      <news:publishedIst>2026-11-11T07:30:13+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/WONBqciXiyM/hqdefault.jpg"/>
-      <description><![CDATA[
-<p>Satellite images are used from Starbase, Texas, where SpaceX builds and launches Starship. Land that was being cleared at the end of August had steel structures up by the end of September. SemiAnalysis estimates another site near Colossus 2 could go from an empty plot to a finished building in about four months. The clip's warning is that a finished shell is the easy photograph. The next milestone is the chips inside running around the clock.</p>
-<p><strong>Key points</strong></p>
-<ul>
-<li>Starbase, Texas, is where SpaceX builds and launches Starship.</li>
-<li>Satellite images at the end of August showed land being cleared. By the end of September, steel structures were going up.</li>
-<li>Near Colossus 2, SemiAnalysis estimates a separate site could go from empty plot to completed building in about four months.</li>
-<li>A finished building photographs well. The milestone the narration points to is when the chips in that building can run continuously.</li>
-</ul>
-<p><strong>From the video frame</strong></p>
-<p>An anchor in a light blazer sits with a laptop in the server-room set. Above her, the frame shows an aerial site image with the SemiAnalysis credit on screen. The graphic is the satellite view the script is walking through.</p>
       ]]></description>
     </item>
 
