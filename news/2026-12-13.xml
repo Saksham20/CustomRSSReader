@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Sunday 13 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-13.xml</link>
+    <description>News for Sunday 13 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 13 Dec 2026 01:32:12 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-13">
+      <news:scannedAt>2026-12-13T01:32:12.479455+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-13T07:02:12+05:30</news:scannedAtIst>
+      <news:longFormCount>1</news:longFormCount>
+      <news:shortCount>0</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="kRCumyykAXg" published="2026-12-12T03:58:03Z">TCS will run a Belgian imaging group's global IT as DeepSeek, SpaceX, and an Indian lab followed</news:latestLongForm>
+      <news:method>Sunday 13 December 2026, retrieved at 07:02:12 IST.</news:method>
+      <news:briefing>
+Sunday 13 December 2026, retrieved at 07:02:12 IST. The written lineup says TCS is taking over Agfa-Gevaert's global IT across more than 85 sites. The spoken account hears the Belgian imaging group as AFKA Gart, the AVA Gavat, AGAR, and AFGA. The deal, announced on 10 December, covers cloud, enterprise applications, a service desk, and digital workplace services. Neither side disclosed the value, the length, or the timeline. A chief executive heard as Pascal Jury said TCS stood out for transformation, talent, and scale. Recurring fixes are described as policy-controlled, on a platform heard as Cognus. A November TCS study of more than 300 senior leaders in 25 countries found that only 10 percent of organizations let AI agents act across several functions without human approval. Continuing-operations revenue was given as 631 million euros for the first nine months, with a comparison heard as down 2 and a half percent.
+
+On 10 December, Narendra Modi and a Czech prime minister heard as Andre Barbis raised ties to a strategic partnership. The spoken account names joint AI work in manufacturing, healthcare, agriculture, and public services. Modi spoke of tripling trade over five years. The joint statement, as described, aims to at least double trade by 2030 from about 4 billion dollars a year. Funding for the research is still to be agreed.
+
+The written lineup names Admiral Krishna Swaminathan and modular, plug-and-play warships for a 230-ship fleet. The spoken account hears Swaminatan and later Swami Natan. On 9 December in Hyderabad he said ships outlast the sensors and software they carry. On 2 December the plan was given as 230 ships and about 500 aircraft, against 154 ships and about 269 aircraft now, with 46 platforms under construction. No AI program, contract, or budget was named.
+
+Andhra Pradesh's cabinet cleared Bay Tech City, 57 square kilometres on a coast heard as Vishaka Patnam, between places heard as Kelasagiri and Bhimuni Patnam. The written lineup calls it Vizag's Bay Tech City. The approval has no job count. Google's roughly 15 billion dollar program from 2026 to 2030, including an April groundbreaking with partners heard as Adani ConX and Nexra by ETA, is described as separate. A 1 December announcement covers light assembly of racks in a place heard as Visac. Figures of 12,000 potential TCS jobs and 8,000 Cognizant jobs are city-level projections.
+
+A platform heard as DJ Atra, which the lineup does not name, is said to have 29 million users and more than 125 million journeys at 41 airports. A chief executive heard as Sur Karakhavi says an international trial can cut a ticket-and-passport check to 5 seconds, and that a failed face match falls back to the boarding pass. Immigration is still left as it is. Passengers in the trial still go to the check-in counter.
+
+DeepMind, with an institute heard as EMPL's European Bioinformatics Institute, is releasing more than 150 million signaling predictions free for non-commercial research. The written lineup calls the model AlphaFold Kinome. The spoken account hears Alpha Fold Kome and Alpha Fold Kyn. On human sites it ranks the known enzyme in its top 12 on average, against the top 33 for peptide screens. A later line limits coverage to a count heard as 309, after an earlier 372.
+
+Reuters is cited for a DeepSeek filing on Shanghai's Star Market before 6 February 2027, at about 250 billion dollars. Reported revenue of about 1 billion dollars is put at 250 times sales. The timetable was heard as still unfaled.
+
+A commission heard as the Conchise County planning and zoning commission voted 7 to 2 for SpaceX's Colossus 3 campus, planned at 6 gigawatts and 50 billion dollars. A later line calls the same vote a 72 vote in a county heard as Cshai. Two further approvals remain. SpaceX pledged 3.6 billion dollars in grid upgrades and dry cooling. The spoken account says bills for the Sulfur Springs Valley Electric Cooperative could fall 10 to 40 percent.
+
+A professor heard as Mayang Singh, of a lab heard as socket AI and Soet AI, says the raise is 6 million dollars and 27 million dollars in total, not the 4 million dollars a host first stated. The open model is described as a 26b and, as heard, maybe 3.6 6 billion active parameters. Indian-language data in the training set was brought close to about 40 percent, from a usual 1 to 5 percent. Investors are heard as Bajage Finance and Penant.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
