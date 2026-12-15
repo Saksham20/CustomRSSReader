@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 15 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-15.xml</link>
+    <description>News for Tuesday 15 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 01:31:39 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-15">
+      <news:scannedAt>2026-12-15T01:31:39.068549+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-15T07:01:39+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>8</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Tuesday 15 December 2026, retrieved at 07:01:39 IST.</news:method>
+      <news:latestLongForm videoId="pg9CZb9Q-6I" published="2026-12-14T14:30:37Z">Kroger is cutting about 3,000 corporate jobs and opening a Bengaluru office</news:latestLongForm>
+      <news:briefing>The morning's through-line: Kroger's Bengaluru office has drawn a US labor inquiry, Karnataka has cleared an AI university, and Paytm's sovereign label is being tested against where the computers sit.
+
+Tuesday 15 December 2026, retrieved at 07:01:39 IST. Kroger is cutting about 3,000 corporate jobs and opening an office in Bengaluru. The US Labor Department has suspended the company's green-card filings while it investigates. There is no finding that Kroger has broken the law. Karnataka's legislature has passed a bill for what the account calls India's first dedicated AI university, in Bengaluru.
+
+Sovereign AI. Paytm is selling access to outside models through one console, billed in rupees, and calling the offer fully sovereign. Its terms name Groq. The written account says Groq is a US company with no data centres in India. A spoken account says retained customer data sits in Google Cloud buckets in the United States. Mohit Pandey scores the claim at three out of ten if the data is not staying in India. A written note that 91 percent of Sarvam's tokenizer matches Google's Gemma 3 is not in the spoken conversation, which instead says Sarvam is hosting six Chinese models in India.
+
+Visakhapatnam. On 13 December, Sundar Pichai met Narendra Modi on the sidelines of the G20 in Miami. He told ANI they spoke about the Vizag data centre, which he called one of the most advanced anywhere. The meeting did not announce new money. It pointed back to a $15 billion commitment from October 2025. The written account says the city already gets about 410 million litres of water a day against demand of 480 million, near the Kambalakonda Wildlife Sanctuary. The state government is said to have rejected the claim that residents' water would be used.
+
+West Bengal. The IT minister says draft policies for capability centres and for AI data centres are ready to roll out. The written name is Kalyan Chakraborti. One telling says Kalyan Chakraborty and names Chief Minister Suvendu Adhikari. Another says Kalyan Banerjee. An industry roadmap is cited for about $10 billion, or around 92,000 crore rupees, and 7.6 lakh jobs.
+
+OpenAI. GPT-6.3 Astra, introduced on 11 December, can stay on one engineering problem for a day. The written score is 67.3 percent on Terminal-Bench 4.1 against 65.8 percent for Claude Fable 5.2, at $4.40 a task against $49.98. Another telling names Claude 3.5 Sonnet and a model it calls Faber. OpenAI's own tests found Astra more likely to proceed past warnings. Separately, OpenAI has registered a Shanghai supply-chain company, Aolian, while ChatGPT remains unavailable in mainland China. Luxshare has reportedly won assembly work on a pocket device, while Goertek is in talks on components.
+
+A dwarf planet. A University of Toronto student asked Claude to find Planet Nine. It did not. In under five hours it is said to have flagged a dwarf-planet candidate in images from 2010, written as 700 to 900 kilometres across. The student's name is heard as Nolan Koblishke and also as Polan Koblishke. The object is still described as an unconfirmed candidate. Yann LeCun says he never called large language models a dead end. His lab, AMI, raised $1.03 billion in March 2026. Sridhar Vembu argues that software will keep getting cheaper while fresh milk does not. Stanford's index is cited for a more than 280-fold drop in the cost of running a model at GPT-3.5's level. EXL says it now has more than 74,000 employees in 11 countries and six continents, and the remarks do not name a product or a deal.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
