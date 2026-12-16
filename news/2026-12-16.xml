@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Wednesday 16 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-16.xml</link>
+    <description>News for Wednesday 16 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Dec 2026 01:32:06 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-16">
+      <news:scannedAt>2026-12-16T01:32:06.970036+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-16T07:02:06+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>17</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Wednesday 16 December 2026, retrieved at 07:02:06 IST.</news:method>
+      <news:latestLongForm videoId="VLWyfDIFGtg" published="2026-12-15T14:30:26Z">On Deel's platform, the median AI engineer in India earns more than double a software engineer</news:latestLongForm>
+      <news:briefing><![CDATA[The morning's through-line: on Deel's platform an AI engineer in India is paid more than double a software engineer, Anthropic's India presence is scored a friend of government and a landlord for Indian IT, and a $500 billion India-US buy list puts American GPUs on the page.
+
+Wednesday 16 December 2026, retrieved at 07:02:06 IST. Deel and Carta put the median AI engineer on that platform at $46,000 a year in base pay, against $21,900 for a software engineer. The spoken account calls the payroll company Deal. The figures cover workers paid through the platform. AI engineers who stayed in their jobs saw pay rise 16 percent. Once new hires are counted, the median fell 6.5 percent.
+
+Siddharth Jindal of AIM scores Anthropic a friend of the Indian government, a five for startups, and a landlord for Indian IT. The India office, described as opening in early 2027, applies models the company has already made. He later calls it a sales office. When Claude Code was shown on COBOL, the Nifty IT index fell 3.7 percent. A shorter telling names the company as Ensoppic. Gartner is cited for more than 70 percent of mainframe-exit projects started in 2026 failing to deliver.
+
+ElevenLabs opened its first India office in Bengaluru on 14 December, inaugurated by Priyank Kharge. The written pledge is about $5.5 million in credits for up to 1,000 Karnataka startups. The spoken account also says each of those startups will receive $33 million in credits. India is called its second-largest market outside the United States, with more than 80 million voice-agent minutes this year and 47 percent in Indian languages.
+
+OpenAI is preparing an investment roadmap for computing in Telangana after a 12 December meeting with Chief Minister A. Revanth Reddy. One spelling of the delegation lead is Uday Ruddarraju. Another is Uday Reddaju. The state is described as having 200 megawatts operating, 4.7 gigawatts in the pipeline, and a target of 8 to 10 gigawatts. A signing is expected at Davos in January 2027. On two of the day's accounts, the written story and the spoken story trade places: one pairs the Telangana write-up with a spoken account of the India-US buy list, and the other does the reverse.
+
+That buy list, where it is stated, is $500 billion of American goods over five years, including GPUs and data-centre equipment, after Narendra Modi met Donald Trump at the G20 in Miami. The longer spoken telling names Commerce Minister Piyush Goyal and US trade representative Jameson Greer at a signing ceremony in Florida on 15 December, and says the text still has to be signed and cleared at home. The written coal is coking coal. The spoken list says cooking coal. The same telling says Google's $15 billion Visakhapatnam hub, announced in October 2025, broke ground in April, and that Modi asked Sundar Pichai for an update and met Apple's Tim Cook.
+
+Nvidia has taken 14.04 percent of L&T's LTN Compute for 218.60 crore rupees. Vyoma keeps 85.96 percent. The written account says Vyoma added 1,238.50 crore rupees, about 1,457 crore rupees of fresh equity in all. A shorter spoken account puts that 1,457 crore into LTIMindtree.
+
+Oracle says Microsoft will not renew a GPU cluster. The written account says it powered Bing and was resold at a 12 percent premium, live for the new customer 6.5 hours after it came back. The longer spoken account says the cluster was to power bank, was resold before Microsoft handed it back, and calls the negative $24.4 billion fee cash flow. The written account calls it free cash flow. Second-quarter revenue rose 38 percent to $22.1 billion. Cloud infrastructure revenue rose 146 percent to $10 billion. The GPU fleet ran at 98 percent.
+
+Perplexity chief executive Aravind Srinivas says the company closed a round at a $35 billion valuation, 75 percent above $20 billion in September 2025, with a substantial Nvidia investment whose size was not disclosed. Enterprise is 48 percent of revenue, 52 of the Fortune 100 are customers, and annual recurring revenue is $1 billion.
+
+On 14 December OpenAI launched Skydive, which drives a Mac while the user talks, and Google launched a Gemini agent for errands in a cloud sandbox. The title of the longer account says ChatGPT's US share fell from 67 percent to 52 percent. The spoken account, citing First Page Sage, says about two-thirds of monthly US chatbot users in January and just over half by November, with Gemini nearly doubling to about a quarter.
+
+Junhan Sun, a first-year PhD student at Zhejiang University, posted on 13 December that he has completely solved JEPA and will open-source it. Yann LeCun replied with a pair of eyes. The spoken account adds that LeCun said he will see the results. There is no paper or code yet for the new claim.
+
+WhatsApp, Instagram, and Facebook were down for just over two hours. The written account adds Meta's AI tools. Meta says the cause was internal, not a cyberattack. A post on X claiming a 42-hour internet shutdown went viral. In Bengaluru, Nikhil said a 48-hour outage would be a nightmare. Aditya said the break let him get work done.
+
+A Front Page account returns to Google's $15 billion Visakhapatnam hub, Paytm's sovereign claim, West Bengal's draft policies, Sridhar Vembu on cheaper software, Karnataka's AI university bill, a dwarf-planet candidate, OpenAI's Shanghai company, GPT-6.3 Astra, and the LeCun-Altman exchange. Mohit Pandey again scores the Paytm claim at three out of ten.]]></news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

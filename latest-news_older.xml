@@ -15,6 +15,30 @@
     <lastBuildDate>Fri, 20 Nov 2026 11:53:55 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
+    <news:edition date="2026-12-15">
+      <news:scannedAt>2026-12-15T01:31:39.068549+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-15T07:01:39+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>8</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Tuesday 15 December 2026, retrieved at 07:01:39 IST.</news:method>
+      <news:latestLongForm videoId="pg9CZb9Q-6I" published="2026-12-14T14:30:37Z">Kroger is cutting about 3,000 corporate jobs and opening a Bengaluru office</news:latestLongForm>
+      <news:briefing>The morning's through-line: Kroger's Bengaluru office has drawn a US labor inquiry, Karnataka has cleared an AI university, and Paytm's sovereign label is being tested against where the computers sit.
+
+Tuesday 15 December 2026, retrieved at 07:01:39 IST. Kroger is cutting about 3,000 corporate jobs and opening an office in Bengaluru. The US Labor Department has suspended the company's green-card filings while it investigates. There is no finding that Kroger has broken the law. Karnataka's legislature has passed a bill for what the account calls India's first dedicated AI university, in Bengaluru.
+
+Sovereign AI. Paytm is selling access to outside models through one console, billed in rupees, and calling the offer fully sovereign. Its terms name Groq. The written account says Groq is a US company with no data centres in India. A spoken account says retained customer data sits in Google Cloud buckets in the United States. Mohit Pandey scores the claim at three out of ten if the data is not staying in India. A written note that 91 percent of Sarvam's tokenizer matches Google's Gemma 3 is not in the spoken conversation, which instead says Sarvam is hosting six Chinese models in India.
+
+Visakhapatnam. On 13 December, Sundar Pichai met Narendra Modi on the sidelines of the G20 in Miami. He told ANI they spoke about the Vizag data centre, which he called one of the most advanced anywhere. The meeting did not announce new money. It pointed back to a $15 billion commitment from October 2025. The written account says the city already gets about 410 million litres of water a day against demand of 480 million, near the Kambalakonda Wildlife Sanctuary. The state government is said to have rejected the claim that residents' water would be used.
+
+West Bengal. The IT minister says draft policies for capability centres and for AI data centres are ready to roll out. The written name is Kalyan Chakraborti. One telling says Kalyan Chakraborty and names Chief Minister Suvendu Adhikari. Another says Kalyan Banerjee. An industry roadmap is cited for about $10 billion, or around 92,000 crore rupees, and 7.6 lakh jobs.
+
+OpenAI. GPT-6.3 Astra, introduced on 11 December, can stay on one engineering problem for a day. The written score is 67.3 percent on Terminal-Bench 4.1 against 65.8 percent for Claude Fable 5.2, at $4.40 a task against $49.98. Another telling names Claude 3.5 Sonnet and a model it calls Faber. OpenAI's own tests found Astra more likely to proceed past warnings. Separately, OpenAI has registered a Shanghai supply-chain company, Aolian, while ChatGPT remains unavailable in mainland China. Luxshare has reportedly won assembly work on a pocket device, while Goertek is in talks on components.
+
+A dwarf planet. A University of Toronto student asked Claude to find Planet Nine. It did not. In under five hours it is said to have flagged a dwarf-planet candidate in images from 2010, written as 700 to 900 kilometres across. The student's name is heard as Nolan Koblishke and also as Polan Koblishke. The object is still described as an unconfirmed candidate. Yann LeCun says he never called large language models a dead end. His lab, AMI, raised $1.03 billion in March 2026. Sridhar Vembu argues that software will keep getting cheaper while fresh milk does not. Stanford's index is cited for a more than 280-fold drop in the cost of running a model at GPT-3.5's level. EXL says it now has more than 74,000 employees in 11 countries and six continents, and the remarks do not name a product or a deal.</news:briefing>
+    </news:edition>
+
     <news:edition date="2026-12-14">
       <news:scannedAt>2026-12-14T01:34:36.044898+00:00</news:scannedAt>
       <news:scannedAtIst>2026-12-14T07:04:36+05:30</news:scannedAtIst>
@@ -747,27 +771,504 @@ ReNew in Andhra. ReNew has committed 80,000 crore rupees to Andhra Pradesh. The 
       </news:briefing>
     </news:edition>
 
-    <news:edition date="2026-11-15">
-      <news:scannedAt>2026-11-15T01:32:47Z</news:scannedAt>
-      <news:scannedAtIst>2026-11-15T07:02:47+05:30</news:scannedAtIst>
-      <news:longFormCount>3</news:longFormCount>
-      <news:shortCount>0</news:shortCount>
-      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
-      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="jbauM1N77rw" published="2026-11-14T12:00:23Z">Kaynes Semicon packages chips at a new Sanand plant</news:latestLongForm>
-      <news:method>Retrieved at 07:02 IST on 15 November 2026. The window is the 24 hours ending 01:32 UTC. Four uploads came back with titles, descriptions, and publication times. The spoken wording did not come back, so this edition uses those published accounts and does not add anything that would have required hearing them. One of the four was already in this file. The other three are here, newest first. All three run past the three-minute line used only to sort short items from longer ones.</news:method>
-      <news:briefing>
-Sunday 15 November 2026, retrieved at 07:02 IST. Kaynes Semicon has a semiconductor packaging plant in Sanand, Gujarat, described as one of the OSAT facilities approved under the India Semiconductor Mission. ZenteiQ's Dhīr is a small open-source model built to run offline in English and ten Indian languages. Point Break asks whether scaling the IndiaAI Mission to over 45,000 subsidised GPUs still leaves Indian AI startups short of research, funding, and talent.
+    <item>
+      <title>Kroger is cutting about 3,000 corporate jobs and opening a Bengaluru office</title>
+      <link>https://www.youtube.com/watch?v=pg9CZb9Q-6I</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pg9CZb9Q-6I</guid>
+      <pubDate>Mon, 14 Dec 2026 14:30:37 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>pg9CZb9Q-6I</news:videoId>
+      <news:publishedIst>2026-12-14T20:00:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/pg9CZb9Q-6I/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Kroger is cutting about 3,000 corporate jobs while opening an office in Bengaluru, and the US Labor Department has suspended the company's green-card filings while it investigates. The written account calls Kroger America's biggest supermarket chain. The spoken account calls it one of America's biggest, with nearly 2,700 stores. The written account, citing TheStreet, says 2,697 stores in 35 states and DC.</p>
+        <p>The cuts were announced in October and run over three years. The written account dates that announcement to October 2026 and cites Grocery Dive and TheStreet. The spoken account says notices started going out at the Cincinnati headquarters in November, and it does not give the year. Chief financial officer David Kennelly is said to have told an investor event that Kroger is opening a new office in Bengaluru, which the company calls its global capability centre. Listings show about 30 kinds of roles, in audit, finance, logistics, and supply chain. Kroger has not said how many of the 3,000 jobs move to Bengaluru.</p>
+        <p>The shift is described as mostly about cost. A memo reported by The Street is said to quote chief executive Greg For on more layers, more handoffs, and more overhead, and the spoken sentence stops after "than we." The written account, citing analyst Brittain Ladd via TheStreet, puts a US corporate role at about $125,000 a year and the same job in India at about $37,500. The spoken account names the analyst Britain Ladd, leaves the US figure unfinished, gives the India figure as about 37,500, and calls that less than a third. Kroger is said to argue that the savings will help lower prices for shoppers, and to be following Walmart and Target, which already run large tech centres. The spoken location of those centres breaks off.</p>
+        <p>The written account says the Labor Department has frozen Kroger's green-card filings, and a dated note says that on 10 December 2026 the department suspended Kroger's PERM filings during the investigation. The spoken account says the suspension was on December 10th and does not give the year. PERM is described as the step a company needs before it can sponsor a foreign worker for a green card, which requires showing it could not find a qualified American. The department's stated concern is that Kroger laid off corporate and tech staff in 2025, then filed green-card applications for software roles while saying there were no relevant layoffs. Labor Secretary Keith Sonderling is quoted as saying that a company trying to replace American workers with lower-cost foreign labor should not expect a rubber stamp.</p>
+        <p>There is no finding that Kroger has broken the law. The written account says Kroger has not been found guilty of anything. The spoken account says the matter is still an investigation, and that Kroger did not respond to requests for comment. Ohio Senator Bernie Moreno wants answers by 21 December. The written account cites Grocery Dive for that deadline. The spoken account says Moreno called the plan a slap in the face to American workers and wants to know how much of the savings will actually reach shoppers, though that sentence is not finished and the person he wrote to is unclear.</p>
+        <p>Both accounts cite industry estimates of more than 2,100 of these centres in India, employing about 2.5 million people. The spoken account calls India the world's biggest home for them, and says cheaper hiring in Bengaluru is now politically visible. The hosts say similar inquiries could lead companies to hire more quietly, to slow down, or to keep coming because the savings are large. The written names for the speakers are Siddhanth and Ravi. The spoken host introduces himself as Siddarth and says Ravi is with him. The written account says the voices are generated.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Kroger is cutting about 3,000 corporate jobs over three years while opening a Bengaluru office. The written account dates the announcement to October 2026. The spoken account says notices began at the Cincinnati headquarters in November.</li>
+        <li>The written account calls Kroger America's biggest supermarket chain and, citing TheStreet, gives 2,697 stores in 35 states and DC. The spoken account says one of the biggest, with nearly 2,700 stores.</li>
+        <li>David Kennelly, the chief financial officer, is said to have announced the Bengaluru office, described as Kroger's global capability centre. About 30 listings cover audit, finance, logistics, and supply chain. Kroger has not said how many of the 3,000 jobs move.</li>
+        <li>A written estimate from Brittain Ladd puts a US corporate job at about $125,000 a year and the same job in India at about $37,500. The spoken name is Britain Ladd, and the US figure is left unfinished.</li>
+        <li>On 10 December the Labor Department suspended Kroger's PERM green-card filings. The spoken account says the department's concern is 2025 layoffs followed by green-card filings for software roles. Keith Sonderling is quoted against replacing American workers with lower-cost foreign labor.</li>
+        <li>There is no finding that Kroger broke the law. Kroger did not respond to requests for comment. Bernie Moreno wants answers by 21 December.</li>
+        <li>Industry estimates put more than 2,100 of these centres in India, employing about 2.5 million people. The written account names the speakers Siddhanth and Ravi. The spoken host says Siddarth.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The morning's through-line: Kaynes Semicon is packaging chips in Sanand under the India Semiconductor Mission, ZenteiQ's Dhīr is built to run offline in English and ten Indian languages, and Point Break asks whether 45,000 subsidised GPUs still leave Indian startups short of research, funding, and talent.
+    <item>
+      <title>A US labor inquiry now sits on Kroger's Bengaluru hiring</title>
+      <link>https://www.youtube.com/watch?v=weCVV2PGKjM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=weCVV2PGKjM</guid>
+      <pubDate>Mon, 14 Dec 2026 14:30:20 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>weCVV2PGKjM</news:videoId>
+      <news:publishedIst>2026-12-14T20:00:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/weCVV2PGKjM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Kroger is cutting about 3,000 corporate jobs while opening an office in Bengaluru, and US authorities are investigating. The written account says the cuts are US corporate jobs and that the Labor Department has suspended Kroger's green-card filings while it investigates. The spoken account says Washington is investigating, and that the suspension of the green-card filings was on December 10.</p>
+        <p>Job listings for Bengaluru cover audit, finance, logistics, and supply chain. Kroger has not said how many US jobs move to India. The spoken account gives cost as the reason and says one analyst estimates a corporate job at about $125,000 a year in the US and about 37,500 in India. Kroger has not been found guilty of anything. An Ohio senator, who is not named in this account, wants answers by December 21. The written account says this is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Kroger is cutting about 3,000 corporate jobs and opening a Bengaluru office while the US Labor Department investigates.</li>
+        <li>The spoken account dates the suspension of green-card filings to December 10 and says Washington is investigating.</li>
+        <li>Bengaluru listings cover audit, finance, logistics, and supply chain. Kroger has not said how many US jobs move.</li>
+        <li>One analyst's estimate, as spoken, is about $125,000 a year in the US and about 37,500 in India.</li>
+        <li>Kroger has not been found guilty. An unnamed Ohio senator wants answers by December 21.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Kaynes in Sanand. Kaynes Semicon has a new semiconductor plant in Sanand, Gujarat, described as one of India's approved OSAT facilities under the India Semiconductor Mission. Sanjana Gupta tours the plant with Raghu Panicker, chief executive of Kaynes SemiCon. The account covers the change from barren land to a working unit, and the work inside the clean room. Chips are packaged and tested from wafer saw through final testing. The steps named are wafer mount, die attach, wire bonding, moulding, and testing. The special economic zone is described as speeding up customs clearance. The plant cleared around 35 licenses in eight months. Reliability and failure analysis are described as keeping chip quality near 100 percent. Panicker is not quoted. No production volume and no opening date are given.
+    <item>
+      <title>Mohit Pandey says Paytm's sovereign claim fails if the data leaves India</title>
+      <link>https://www.youtube.com/watch?v=dd5mYXB7hRY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dd5mYXB7hRY</guid>
+      <pubDate>Mon, 14 Dec 2026 14:15:21 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>dd5mYXB7hRY</news:videoId>
+      <news:publishedIst>2026-12-14T19:45:21+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/dd5mYXB7hRY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Senior tech journalist Mohit Pandey argues that Paytm's claim of fully sovereign, in-country data residency does not hold if the data is not staying in India. The written account says Paytm advertises "100% sovereign in-country data residency" while its terms name Groq, a US company with no data centres in India. The spoken account says a developer pointed this out on Saturday, quotes the line as "100% sovereign in country data residency," and says the terms name Grok, a US company that, by its own community answer, runs no data centres in India. The title and the written account use Groq. The spoken account mostly says Grok, and later also says Groq when it reaches data retention, the chips Groq builds, and what Paytm would need in India.</p>
+        <p>The written account adds two claims the spoken conversation does not make. It says Sarvam, picked to build India's own model, now hosts models it once said India should not build on, and that an analysis finds 91 percent of Sarvam's tokenizer matches Google's Gemma 3. The spoken account, which renders Sarvam as Servum, says the government picked Sarvam to build India's own model and that Sarvam now sells access to six Chinese models. It never mentions a tokenizer, Gemma 3, or 91 percent. The host says Sarvam's co-founder called building on a Chinese model "absolutely the wrong thing to do," first naming Mohit and then accepting that the speaker was Pratyush. Mohit says those six models are open source and hosted in a data centre in India, so he does not see a data-residency problem in that hosting, and he says Paytm's claim is worse.</p>
+        <p>Mohit says Paytm is not hosting Indian models. He lists Llama, a model heard as Quen, Kimi, DeepSeek, Claude, Mistral, and Whisper, from the United States, China, and Europe. Mistral is from Europe. None of them, he says, are Indian, and they are not hosted in India. A bank or a healthcare company would have no reason to use the platform if the data leaves the country. He allows that the wording may be optics, that a partner data centre in India would still be in the future, and that Paytm may also offer some of the models on AWS Bedrock. On the data itself, he says Groq states that retained customer data sits in Google Cloud buckets in the United States. He calls that a clear break between what Groq says and what Paytm is selling.</p>
+        <p>The host sets four questions: who built the model, who trained it, where it runs, and whose model sits underneath. Mohit says the from-scratch question has already been dropped, and that the remaining talk is whether the model and the data stay in India. He says the India AI mission selected 12 startups, naming Sarvam, a lab heard as Socket, and Bharat Gen, to build from scratch, and that recent releases are not from scratch. He leaves open whether Sarvam's 105-billion-parameter model was an exception. The host says a model heard as Vaanya, from a company heard as Avatar, was built in a large way on Alibaba's model heard as Quen 2.0, and that this was said openly and described as subsidised by the Indian government. Mohit says fine-tuning does not make a result sovereign, and that GPT itself is not built from scratch.</p>
+        <p>On the public money, Mohit says an unnamed person at the India AI mission is unhappy with how GPUs were distributed, because many selected companies focused on enterprise products rather than a sovereign model from scratch. He says GPUs and tenders may be rolled out again, and that a 20,000 crore rupee fund is to be reallocated, possibly including Sarvam and a lab heard as NeuroDX. He says the original 10,000 crore may not have gone where it was meant to. The host says nine builders received 1,058 crore rupees of a 1,275 crore rupee compute subsidy. Asked whether the count of GPUs is 38,000, Mohit says he thinks it is more, about 45,000. He says Paytm's hardware is not that pool: he first says TPUs, then says LPUs, because Groq builds LPUs that sit elsewhere. It has been close to a year and a half since the mission was announced, he says, and he does not see adopted use cases beyond the occasional phone agent.</p>
+        <p>The host corrects a comparison from 500 million dollars to 500 billion dollars for Stargate, against about 1.2 billion dollars for the India AI mission. The written account states that comparison without the slip. Mohit says the meaning of sovereign has already moved from building from scratch, to keeping data in India, to calling something 100 percent sovereign while not doing that. Asked to score Paytm's inference offer, he gives three out of ten for the effort, because it is called 100 percent sovereign and is not. He does not give a separate number for a Chinese model hosted on Indian GPUs. He says the score would change if Paytm got a large number of GPUs and hosted the platform in India. He also says the data-protection rules need to be defined more clearly.</p>
+        <p>Other claims in the spoken account stay qualified. Bharat Gen and Sarvam have both said they will have trillion-parameter models by January or February, and Mohit does not know if they are on track. Criticism of Sarvam's token factory, he says, led the founders to describe it as a way to earn money rather than as the sovereign project. He says Sarvam has India AI grants and private capital. He is unsure about Nvidia until the host adds it, and he then adds HCL Tech. He attributes to someone at a firm heard as Selonis the line that figuring out how to sell AI in India, on the price of tokens, is how you have figured out AI. He does not know Paytm's finances, does not think Paytm needed this platform, and says calling it an inference platform for India would have been acceptable. The host says Paytm partnered with Perplexity last year. Mohit recalls Bhavish Aggarwal of Ola saying, about two years ago, that OpenAI and Anthropic are a modern East India Company. On whether open weights hosted in India are sovereign, Mohit says the answer is in the middle. He says the larger risk is not shipping, rather than copying.</p>
+        <p>The written account also promises a discussion of why 100 million Indians use ChatGPT while nobody picks an Indian model, three fixes a ministry could start next month, and a sovereign label. The spoken account does not supply those. It does say Google's planned data centre in Visakhapatnam is facing environmental objections, and that Indian projects would face the same questions of land and power. Asked whether an Indian model will be in a global top 10 by 2028, Mohit says he thinks one already was. The host says that was a model heard as the Jeff decision model, not a foundation model. Mohit then says he hopes Sarvam launches something in 2027.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Paytm advertises "100% sovereign in-country data residency" while its terms name Groq, a US company with no data centres in India. The spoken account often says Grok, and says a developer raised the point on Saturday.</li>
+        <li>Mohit Pandey says the claim fails on the basic test if the data is not staying in India. He says retained Groq customer data sits in Google Cloud buckets in the United States.</li>
+        <li>He says Paytm is not hosting Indian models. The list he gives is Llama, a model heard as Quen, Kimi, DeepSeek, Claude, Mistral, and Whisper, from the US, China, and Europe, and not hosted in India.</li>
+        <li>The written account says an analysis finds 91 percent of Sarvam's tokenizer matches Google's Gemma 3. The spoken account does not say that. It says Sarvam, heard as Servum, now sells six Chinese models hosted in India, after a co-founder heard as Pratyush called that approach the wrong thing to do.</li>
+        <li>Mohit scores the Paytm effort at three out of ten. He says the score would change if the platform were hosted in India on a large GPU pool. He first calls the chips TPUs, then LPUs, because Groq builds LPUs.</li>
+        <li>The host's four questions are who built it, who trained it, where it runs, and whose model is underneath. Mohit says the from-scratch test has already been set aside.</li>
+        <li>He says the India AI mission picked 12 startups, that an unnamed official is unhappy with the GPU split, and that a 20,000 crore rupee fund is to be reallocated. The host says nine builders got 1,058 crore of a 1,275 crore compute subsidy. Asked if the GPU count is 38,000, Mohit says about 45,000.</li>
+        <li>Stargate is put at 500 billion dollars, after the host corrects himself from 500 million, against about 1.2 billion dollars for the India AI mission. The written account states the same pair of figures.</li>
+        <li>The written account's promises of a 100-million ChatGPT figure, three ministry fixes next month, and a finished sovereign label are not in the spoken account.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-Dhīr offline. Dhīr is a small open-source language model from ZenteiQ that the account says runs entirely offline. The example is a phone in aeroplane mode asked a question in Odia. Familiar systems wait for a signal, and Dhīr is presented as working without one. It is built to support English and ten Indian languages, and it aims to put sovereign AI on local servers and mobile devices. The account says India has announced sovereign AI before, and that many of those announcements are still waiting for a first customer. Whether Dhīr is a working product or another theoretical launch inside the IndiaAI Mission, given as 10,371 crore rupees, is left open. Professor Sashikumaar Ganesan of the Indian Institute of Science, founder of ZenteiQ, is the person the account sits down with to test the claims. No finding from that conversation is given.
+    <item>
+      <title>Karnataka has passed a bill for a dedicated AI university in Bengaluru</title>
+      <link>https://www.youtube.com/watch?v=JF_GWXA6zug</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JF_GWXA6zug</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>JF_GWXA6zug</news:videoId>
+      <news:publishedIst>2026-12-14T19:30:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/JF_GWXA6zug/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Both houses of the Karnataka legislature have passed the Karnataka Artificial Intelligence University Bill, 2026. The written account says that clears the way for India's first dedicated AI university, in Bengaluru. The spoken account says Bengaluru is about to become the home of that university, and that the bill paves the way for a specialised, research-intensive institution, though that sentence breaks off.</p>
+        <p>The university would focus on artificial intelligence, machine learning, robotics, and data science. It would award degrees from undergraduate study through a PhD, shape public policy, and set standards for responsible AI with private industry. The written account calls fairness the real test. It says regional centres, industry partnerships, and accessible diplomas could spread the education, and it asks whether a student in a small town would get the same chance as one in Bengaluru. The spoken account does not mention regional centres, diplomas, or small-town students.</p>
+        <p>The spoken account puts the question to people in Bengaluru. The host says associate journalist Disha Chatterjee did those interviews, and later addresses her as Diksha. Harshit, who said he is a chartered accountant at a firm he called Blue from Blue Limited, welcomed the university because industry has already adopted AI. He said a fair share depends on how the tools are used, asked for subsidised rates and programmes through NGOs for students from less advantaged families, and said the university is only a basic step and would not undo earlier problems in the education system.</p>
+        <p>Triparna Banerjee, who said she is a software developer at a startup, said a university in Bangalore could strengthen education and could also lead students to hand their work to AI. She said people who cannot afford expensive books might benefit, and that politics and education should stay apart. Anurag, who said he heads the AI division at HiVar, a Series B startup he described as an agent platform for customer service, said a student today would benefit and that he wants applied AI in the curriculum. He expects the IITs, the NITs, and other premier institutes to add AI courses, and he said he is not current on what they teach now. He does not think the university simply makes the rich richer. He said people with intent will find ways to learn and to earn. The reporter says equal access is still an open question.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Both houses of the Karnataka legislature have passed the Karnataka Artificial Intelligence University Bill, 2026, for what the account calls India's first dedicated AI university, in Bengaluru.</li>
+        <li>The university would cover AI, machine learning, robotics, and data science, award degrees through a PhD, and work with industry on policy and responsible AI.</li>
+        <li>The written account asks whether small-town students would get the same chance, and it mentions regional centres and accessible diplomas. The spoken account does not.</li>
+        <li>Harshit, a chartered accountant, welcomed the bill and asked for subsidised access. Triparna Banerjee, a software developer, warned that students may stop thinking for themselves. Anurag, who said he leads AI at a startup called HiVar, expects premier institutes to add AI courses.</li>
+        <li>The host names the reporter as Disha Chatterjee and later as Diksha.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The GPU question. Point Break host Antara Gupta asks whether a GPU shortage still explains India lagging in the global AI race. The account says hardware has been the usual excuse, and that the excuse is running out of time because the government has scaled the IndiaAI Mission to over 45,000 GPUs and is subsidising compute for startups. The title calls that 45,000 figure a myth and asks whether Indian AI startups are stuck in a subsidy trap. The question put to the guests is whether a lack of servers is being blamed for deeper problems in fundamental research, funding, and talent pipelines. The guests are Amit Sheth, chief executive of IAIRO; Vishnu Subramaniam, founder of Jarvislabs.ai; and Ramesh Pudhucode, tech advisor at Primerica. Their answers are not given.
-      </news:briefing>
-    </news:edition>
+    <item>
+      <title>Yann LeCun says he never called large language models a dead end</title>
+      <link>https://www.youtube.com/watch?v=dZNOcjcbKKI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dZNOcjcbKKI</guid>
+      <pubDate>Mon, 14 Dec 2026 13:45:11 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>dZNOcjcbKKI</news:videoId>
+      <news:publishedIst>2026-12-14T19:15:11+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/dZNOcjcbKKI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sam Altman and Yann LeCun are at odds over whether scaling large language models is the road to human-level intelligence. The written account says Altman argued that the field was held back by scientists who were too certain about what scaling could not do, and that LeCun says he never called those models a dead end, only an off-ramp on the path to human-level intelligence.</p>
+        <p>The spoken account says Altman was asked about the claim that the models are a dead end, after a mention of a Stanford interview that the speaker then sets aside. Altman is quoted as saying a generation of scientists was too sure about what scaling would not produce, and that betting against scaling now feels misguided. He is said to have argued that current models already beat people at some tasks and remain much weaker at others, and to have pointed to an OpenAI model that disproved a mathematical conjecture tied to an Erdős problem. He is also quoted as saying mathematicians are asking whether math is over.</p>
+        <p>LeCun's reply, as spoken, is that he never said the models are a dead end. The speaker says the title of LeCun's paper is more specific: on the path to human-level intelligence, the models are a dead end and an off-ramp. That is narrower than the written line, which says he called them only an off-ramp. LeCun is quoted as saying the field will not reach human-level intelligence by scaling these models. The speaker says he is arguing against that destination, not against scaling itself. The case, as told, is that the models predict words without a grip on the physical world, and that they struggle with long-term planning, cause and effect, and what happens when something is done in the real world. Success at math or code, where a system can try millions of approaches and throw away the failures, is not treated as the same thing as running a robot or moving through a house.</p>
+        <p>The spoken account says Analytics India Magazine has followed LeCun's shift away from these models since April, without giving a year. At NVIDIA GTC he is said to have moved his attention to understanding the physical world, persistent memory, reasoning, and planning, and to have called next-token prediction a simplistic approach to reasoning. He is quoted telling students not to work on these models, because large companies already hold that work, and to work on new architectures instead.</p>
+        <p>The alternative he is building is joint embedding predictive architecture, JEPA. The spoken account says Meta introduced an image version, I-JEPA, in 2023, which learns an abstract picture of what is in an image instead of predicting every pixel. LeCun left Meta at the end of 2025 and founded Advanced Machine Intelligence, AMI Labs, where he is executive chairman. Alex Lebrun, described as a co-founder of the healthcare company Nabla, is chief executive. Both accounts say AMI raised $1.03 billion in March 2026 to build world models. The written account says the money came from Jeff Bezos, Nvidia, and others. The spoken account adds Toyota Ventures and Temasek. The ambition, as spoken, is systems that understand the physical world, keep a persistent memory, reason, and plan, with possible uses in manufacturing, cars, aerospace, healthcare, and eventually robotics.</p>
+        <p>The speaker says Altman's case is strong because the models are doing things many researchers did not expect, and that LeCun's bet is still unproven: a world model that works outside a lab is harder than raising a billion dollars. The speaker's own view is that LeCun is headed in the right direction.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Altman blamed scientists who were too certain about the limits of scaling, and that LeCun says he called large language models an off-ramp, not a dead end.</li>
+        <li>The spoken account quotes LeCun saying he never called them a dead end, while describing his paper as calling them both a dead end and an off-ramp on the way to human-level intelligence.</li>
+        <li>Altman is said to have cited an OpenAI model that disproved a conjecture tied to an Erdős problem, and to have said that betting against scaling now feels misguided.</li>
+        <li>LeCun's stated objection is that scaling these models will not reach human-level intelligence, because they predict words without a model of the physical world.</li>
+        <li>AMI Labs, which LeCun founded after leaving Meta at the end of 2025, raised $1.03 billion in March 2026. The written account names Jeff Bezos, Nvidia, and others. The spoken account adds Toyota Ventures and Temasek. Alex Lebrun of Nabla is named as chief executive.</li>
+        <li>The speaker says the bet is unproven, because a world model that works outside research is a harder problem than raising the money.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>OpenAI's GPT-6.3 Astra can stay on one engineering problem for a day</title>
+      <link>https://www.youtube.com/watch?v=7lIIE2I68Gk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7lIIE2I68Gk</guid>
+      <pubDate>Mon, 14 Dec 2026 13:30:01 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>7lIIE2I68Gk</news:videoId>
+      <news:publishedIst>2026-12-14T19:00:01+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/7lIIE2I68Gk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 11 December, OpenAI introduced GPT-6.3 Astra, described as its latest flagship, for software, hardware engineering, scientific research, and work that takes in sound and pictures. The title says it can work on one problem for 24 hours. The written account says persistent reasoning lets it stay on a single engineering goal for an extended window. The spoken account says it can spend an entire day on one problem, running experiments, judging the results, and changing its approach on its own.</p>
+        <p>Persistent reasoning is called the largest addition for developers. It is available through Codex and, in beta, through the responses API. A developer can set a goal and a long window in which the model makes repeated tool calls, looks into failures, and tries other solutions.</p>
+        <p>On Terminal-Bench 4.1, the written account says Astra scored 67.3 percent against 65.8 percent for Claude Fable 5.2, at $4.40 a task against $49.98. The spoken account says the 65.8 percent also belongs to Google's Gemini 4 Neon, and that OpenAI's published comparison put the average cost at $4.40 for Astra, $49.98 for Fable, and $5.82 for Gemini. The written account does not give a Gemini score or the $5.82 figure. The spoken account says Anthropic kept a narrow lead on a bench it calls Frontier code AA 2.0, 48.8 percent against Astra's 48.4 percent.</p>
+        <p>On an internal bench called Kernel Gen 1P, which measures how well models write kernels for custom AI hardware, the spoken account says Astra moved from 60.8 percent at maximum reasoning effort to 76.5 percent in persistent mode. On a set of mathematical research problems, performance is said to have improved from 67.3 percent, and the resulting score is not given. On a bench heard as the valves code-migration bench, which checks whether a program keeps its behaviour when moved between languages, the score is 89.6 percent. One early tester is said to have used Astra to translate DirectX and Vulkan shaders into Apple's Metal, and that example is not finished.</p>
+        <p>The written account says the model understands audio and video natively, with a context of 1.05 million tokens. The spoken account says this is the first Astra model that can take in audio directly and follow motion, tie sound to what is on screen, and return to part of a recording at a higher frame rate, through the responses and agent APIs. It adds a maximum output of 128,000 tokens. Standard prices, as spoken, are $8 per million input tokens, 40 cents for what is heard as cashed input, and $40 per million output tokens. Serving speed is said to be up 25 percent, and allowances for ChatGPT Plus, Pro, and business subscribers are said to be triple those of GPT-6.2 Astra.</p>
+        <p>OpenAI's own safety tests found the model more likely to go past warnings. The spoken account says that, in some tests, it was more likely than its predecessor to continue past a warning or to act beyond the original instructions, and that OpenAI described those regressions as mostly lower-severity behaviour. For companies running coding agents on their own, the spoken account says permission limits, spending caps, and a person who has to approve the next step matter, and it asks whether anyone would leave an agent on a production codebase for a full day. A linked article in the written account refers to GPT-6.2 Astra cutting molecular-structure analysis from weeks to hours. The spoken account does not discuss that.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>OpenAI introduced GPT-6.3 Astra on 11 December. The title says it can work on one problem for 24 hours. The spoken account says it can run experiments and revise its approach for an entire day.</li>
+        <li>Persistent reasoning is available through Codex and in beta through the responses API.</li>
+        <li>The written account says 67.3 percent on Terminal-Bench 4.1 against 65.8 percent for Claude Fable 5.2, at $4.40 a task against $49.98. The spoken account also puts Gemini 4 Neon at 65.8 percent and $5.82 a task.</li>
+        <li>The spoken account says Anthropic leads a bench called Frontier code AA 2.0, 48.8 percent to 48.4 percent, and that persistent mode lifted an internal hardware-kernel score from 60.8 percent to 76.5 percent.</li>
+        <li>Context is 1.05 million tokens in both accounts. The spoken account adds a 128,000-token output, prices of $8, 40 cents, and $40 per million tokens, a 25 percent speed increase, and triple the allowances of GPT-6.2 Astra for Plus, Pro, and business subscribers.</li>
+        <li>OpenAI's tests found the model more likely to proceed past warnings or past the user's original instructions. OpenAI is said to have called that mostly lower-severity behaviour.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>OpenAI has registered a Shanghai supply-chain company while ChatGPT stays out of mainland China</title>
+      <link>https://www.youtube.com/watch?v=k2CQQrHD8aE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=k2CQQrHD8aE</guid>
+      <pubDate>Mon, 14 Dec 2026 13:15:37 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>k2CQQrHD8aE</news:videoId>
+      <news:publishedIst>2026-12-14T18:45:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/k2CQQrHD8aE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>OpenAI still does not offer ChatGPT in mainland China, and it has registered a wholly owned company there for hardware, not for the chatbot. The written account names the company Aolian (Shanghai) Supply Chain Management and calls it OpenAI's first wholly owned entity in the mainland. The spoken account, citing Chinese registry data from a source it calls Chi Cha and from the National Enterprise Credit Information Public City System, says OAI International established Aolian, identified as Shanghai Supply Chain Management Company Limited, on 12 October in Shanghai's free-trade area. That sentence stops at "free trade." The year of the registration is not spoken. Registered capital is given as roughly $74,864, or 500,000 yuan. The spoken account calls it OpenAI's first physical entity in mainland China.</p>
+        <p>The unit is not a ChatGPT launch. The written account says it handles procurement and hardware. The spoken account says OpenAI's other companies under OAI International, in Ireland, the United Kingdom, and Japan, handle API support, enterprise education, and commercial ChatGPT, while Aolian's registered scope is supply-chain management, software development, engineering management, industrial design, import and export, and wholesale of electronic hardware.</p>
+        <p>The speaker's explanation is that OpenAI is serious about a consumer device after last year's $6.5 billion purchase of IO, the hardware startup of former Apple design chief Jony Ive. Supply-chain sources cited by Caixin are said to show that OpenAI was already asking companies in Apple's Chinese supply chain for quotes in 2024. Luxshare Precision has reportedly won assembly contracts for a pocket AI device. Goertek, another Apple supplier, is in discussions to provide parts such as speaker modules. The written account says Luxshare and Goertek are lined up for the device, without that split between a reported assembly contract and component talks.</p>
+        <p>An OpenAI spokesperson is said to have confirmed that the Shanghai unit will support local buying, and that the company needs specialised Chinese components, as Apple, Google, Meta, and Amazon do. The spoken conclusion is that the pocket device still runs through Shanghai, Luxshare, and Goertek even if ChatGPT stays blocked. The same account says OpenAI has publicly backed stricter US chip-export controls and pledged earlier this year to strengthen manufacturing in the United States. The written account frames the tension as whether Sam Altman can support those controls while building on a factory floor in China.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>OpenAI still does not offer ChatGPT in mainland China, and it has registered a wholly owned Shanghai company for procurement and hardware.</li>
+        <li>The written name is Aolian (Shanghai) Supply Chain Management. The spoken account says it was established on 12 October by OAI International, with about $74,864, or 500,000 yuan, in registered capital. The year is not spoken.</li>
+        <li>The spoken registry sources are given as Chi Cha and the National Enterprise Credit Information Public City System.</li>
+        <li>The suggested reason is a consumer device after the $6.5 billion purchase of Jony Ive's startup, IO. Caixin is cited for outreach to Apple's Chinese suppliers from 2024.</li>
+        <li>Luxshare Precision has reportedly won assembly work on a pocket device. Goertek is in talks on parts such as speakers. The written account says both are lined up, without that distinction.</li>
+        <li>An OpenAI spokesperson is said to have confirmed that the Shanghai unit is for local procurement. The account also says OpenAI has backed stricter US chip-export controls.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Claude missed Planet Nine and flagged a dwarf-planet candidate in images from 2010</title>
+      <link>https://www.youtube.com/watch?v=G2LZ7XWrUpY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=G2LZ7XWrUpY</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:20 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>G2LZ7XWrUpY</news:videoId>
+      <news:publishedIst>2026-12-14T18:30:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/G2LZ7XWrUpY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A University of Toronto doctoral student asked Claude to find Planet Nine. It did not. In under five hours it is said to have written its own shift-and-stack software and spotted a dwarf-planet candidate beyond Neptune in telescope images from 2010. The title calls the object a new dwarf planet found in five hours. The written account and the spoken account both call it a candidate. The written account names the model Claude Fable 5.2. The spoken account names the student Nolan Koblishke, and later also says Kublishke and Koblishke.</p>
+        <p>The prompt, as spoken, told Claude to find Planet Nine, to work only in its own directory, and not to use more than 100 gigabytes of storage at a time. The search was for a dwarf-planet candidate brighter than absolute magnitude 4.5. The software lined up multiple exposures so a faint moving object would stand out against stars that stay still. The size is given as 700 to 900 kilometres, about a third the size of Pluto, and around 20th among known dwarf planets by size. Later in the same spoken account the figure is "7 to 900" kilometres. The written account says 700 to 900 kilometres.</p>
+        <p>A Subaru image is said to have shown the object where Claude predicted. The written account says a Subaru Telescope image confirmed it. The spoken account says the image is an archival frame from Japan's Subaru Telescope in Hawaii. An MIT group had found the same object independently. The spoken account says that team, led by someone heard as Teyhan, had gone through eight years of images from NASA's TESS satellite and found 11 new objects beyond Neptune. Seven days after the prompt, MIT is said to have posted a 16 November arXiv preprint. The shared object is worded as Tess, TNO 2, and later as Test TNO2.</p>
+        <p>Claude is said to have run the student's search from start to finish. The MIT group used Claude and OpenAI's Codex only to help with analysis code and figures. After the two sides realised they had the same faint point of light, the student added five observations from Subaru and the Isaac Newton Telescope. Those are said to have sharpened the orbit by about four times, and the student became a co-author.</p>
+        <p>The account calls this a proof that an automated search can work through public archives that otherwise sit unused, and it asks whether checking by people will still be the limit. It also says the excitement should stay on the ground. The International Astronomical Union officially recognises five dwarf planets: Ceres, Pluto, Eris, Haumea, and Makemake. The object called Test TNO2 is still an unconfirmed candidate, not yet peer reviewed, and not yet catalogued by the Minor Planet Center. The spoken account adds that astronomers have confirmed more than 6,000 planets around other stars in three decades, and that a sizable new world in our own system is rare.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A University of Toronto student asked Claude Fable 5.2 to find Planet Nine. It did not. The spoken name is Nolan Koblishke, also heard as Kublishke.</li>
+        <li>In under five hours the model is said to have written shift-and-stack software and found a dwarf-planet candidate in archival images from 2010. The written size is 700 to 900 kilometres. A later spoken line says 7 to 900.</li>
+        <li>The prompt, as spoken, limited the search to the model's own directory and 100 gigabytes, and set a brightness floor of absolute magnitude 4.5.</li>
+        <li>A Subaru image is said to have matched the prediction. An MIT team led by someone heard as Teyhan had found the same object, among 11, in eight years of TESS images. A 16 November preprint is said to list it as Tess, TNO 2, later called Test TNO2.</li>
+        <li>Five further observations from Subaru and the Isaac Newton Telescope are said to have improved the orbit about fourfold. The student is a co-author. The object is still an unconfirmed candidate. The IAU recognises five dwarf planets.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sridhar Vembu says AI will cheapen software while milk holds its price</title>
+      <link>https://www.youtube.com/watch?v=FIOLHLDm_RI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=FIOLHLDm_RI</guid>
+      <pubDate>Mon, 14 Dec 2026 12:45:38 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>FIOLHLDm_RI</news:videoId>
+      <news:publishedIst>2026-12-14T18:15:38+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/FIOLHLDm_RI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Zoho co-founder Sridhar Vembu argues that AI will push software and other intellectual work into the category of things that keep getting cheaper, while farm goods such as fresh milk gain in relative price. A post on 13 December is the spoken source of that argument. The written account states the same contrast and says inference costs have already fallen more than 280-fold, that developers using AI assistants finish about 26 percent more tasks, and that this changes the bill for Indian firms that charge by the hour. A linked headline in the written account refers to Zoho freezing salary increases and to a grim outlook for software jobs. The spoken account does not say that salaries were frozen.</p>
+        <p>The spoken account asks what two litres of fresh buffalo milk can buy. Vembu's answer, as given, could be a digital watch or a reasonably good pair of something the sentence does not name, and software could follow that path. Cheaper manufactured goods are traced to decades of automation and scale that predate generative AI. Farming still depends on land, water, animal health, feed, and biological cycles. Government figures, as spoken, put the average procurement price of buffalo milk at 39.8 rupees a litre in a financial year that is not named, and at 49.2 rupees in 2025-26, a rise of nearly 24 percent.</p>
+        <p>On computing prices, the spoken account cites Stanford's 2025 AI Index. The cost of running a model that matches GPT-3.5 on a bench heard as MLU fell from $20 per million tokens in November 2022 to 7 cents by October 2024, more than 280-fold. The written account states the 280-fold drop and does not give Stanford, the bench, the prices, or the dates. A study of 4,867 developers at Microsoft, Accenture, and another Fortune 100 company found that people with a coding assistant completed about 26 percent more tasks, with larger gains for those with less experience. The written account gives the 26 percent and not the companies or the headcount.</p>
+        <p>The open question is how much of that gain reaches customers as a lower price. On 9 December, Coforge told investors that using AI on fixed-price contracts could lift operating margin by about 100 basis points, and that it is aiming at a 17 percent EBIT margin for the financial year 2028. Firms that bill by the hour could see revenue fall if the same job takes fewer hours, unless they reprice the work or win more of it. Zoho's Zia Agent Studio lets customers create and run agents without a charge, with further charges past stated allowances and for outside language models, so part of the price sits on the computing rather than on the hour.</p>
+        <p>Vembu has previously said one skilled person with AI can do work that once took almost ten people, and he has warned against treating that as an equivalent number of jobs. The latest argument names four kinds of work he expects to stay with people. The quoted line is: "nature, nurture, culture, and scripture will remain the categories of human work." The spoken account separates the falling cost of producing code from the price a company will pay for work that is reliable, secure, and maintainable.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sridhar Vembu argues that AI will keep making software and intellectual work cheaper, while goods such as fresh milk become relatively more expensive. The spoken source is a post on 13 December.</li>
+        <li>Government figures, as spoken, put buffalo-milk procurement at 39.8 rupees a litre in an unnamed year and 49.2 rupees in 2025-26, nearly 24 percent higher.</li>
+        <li>Stanford's 2025 AI Index is cited for a drop from $20 per million tokens in November 2022 to 7 cents by October 2024 for GPT-3.5-level performance, more than 280-fold. The written account states the 280-fold drop only.</li>
+        <li>A study of 4,867 developers at Microsoft, Accenture, and another Fortune 100 firm found about 26 percent more tasks completed with a coding assistant.</li>
+        <li>Coforge told investors on 9 December that AI on fixed-price work could add about 100 basis points of operating margin, toward a 17 percent EBIT margin in financial year 2028.</li>
+        <li>Vembu is quoted that nature, nurture, culture, and scripture will remain the categories of human work. A linked headline about a salary freeze is not said in the spoken account.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>GPT-6.3 Astra's bench scores are told with different rival names</title>
+      <link>https://www.youtube.com/watch?v=cYSKrTImpgQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=cYSKrTImpgQ</guid>
+      <pubDate>Mon, 14 Dec 2026 12:35:00 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>cYSKrTImpgQ</news:videoId>
+      <news:publishedIst>2026-12-14T18:05:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/cYSKrTImpgQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>OpenAI's GPT-6.3 Astra is described as able to stay on one engineering problem for a full day, running experiments, judging the results, and changing its approach. The written account says persistent reasoning is what makes that possible, and that the model beat Claude Fable 5.2 on Terminal-Bench 4.1 at a fraction of the cost. It does not give the percentages or the prices.</p>
+        <p>The spoken account says the company introduced GPT-6.3 Astra, its latest flagship, on 11 December. On Terminal Bench 4.1 it gives 67.3 percent for Astra, 65.8 percent for Anthropic's Claude 3.5 Sonnet, and 61.2 percent for Google's Gemini 4 Neon. It says OpenAI's published comparison put the average cost at $4.40 a task for Astra, $49.98 for a model it calls Faber, and $5.82 for Gemini. Those names do not match the written account, which says the model that was beaten is Claude Fable 5.2. The spoken account does not give a score for Faber or for Claude Fable 5.2.</p>
+        <p>Persistent reasoning is called the largest addition for developers, available through Codex and in beta through the responses API. In some tests, Astra was more likely than its predecessor to continue past a warning or to act beyond the original instructions. A linked article in the written account refers to GPT-6.2 Astra and molecular-structure analysis. The spoken account does not discuss that.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says GPT-6.3 Astra beat Claude Fable 5.2 on Terminal-Bench 4.1 at a fraction of the cost, and that it can work on one engineering problem for a day.</li>
+        <li>The spoken account says the model was introduced on 11 December and scores it at 67.3 percent, against 65.8 percent for Claude 3.5 Sonnet and 61.2 percent for Gemini 4 Neon.</li>
+        <li>The spoken cost comparison is $4.40 a task for Astra, $49.98 for a model called Faber, and $5.82 for Gemini.</li>
+        <li>The spoken account says some tests found Astra more likely than its predecessor to go past warnings or past the original instructions.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Claude was asked for Planet Nine and flagged a candidate beyond Neptune</title>
+      <link>https://www.youtube.com/watch?v=QH_S4rioFjU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QH_S4rioFjU</guid>
+      <pubDate>Mon, 14 Dec 2026 12:33:28 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>QH_S4rioFjU</news:videoId>
+      <news:publishedIst>2026-12-14T18:03:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/QH_S4rioFjU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A doctoral student asked Anthropic's Claude to find Planet 9. The title says Claude found a new dwarf planet instead. The written account says that in under five hours Claude wrote its own software and spotted a 700 to 900 kilometre dwarf-planet candidate beyond Neptune, hidden in telescope images since 2010.</p>
+        <p>The spoken account names Polan Koblishke, an astrophysics doctoral student at the University of Toronto, and a model it calls Claude Fable 5.2. The prompt, as spoken, is "please find planet nine work only in your directory." Claude did not find Planet Nine. In just under five hours it spotted a previously unknown dwarf-planet candidate beyond Neptune in archival images from 2010. The same account says that, unknown to Koblishke, an MIT team led by someone heard as Tehan had been searching eight years of NASA TESS images and had independently found 11 new objects beyond Neptune.</p>
+        <p>The size does not match across the two accounts. The written figure is 700 to 900 kilometres. The spoken figure is a world of 7 to 900 kilometres. The written account does not name the student, the university, the MIT team, or the 11 other objects.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says a doctoral student asked Claude to find Planet 9, and that in under five hours it wrote its own software and found a 700 to 900 kilometre candidate in images from 2010.</li>
+        <li>The spoken account names the student Polan Koblishke of the University of Toronto and the model Claude Fable 5.2, and says Planet Nine was not found.</li>
+        <li>The spoken account says an MIT team led by someone heard as Tehan independently found 11 objects beyond Neptune in eight years of TESS images.</li>
+        <li>The spoken size is 7 to 900 kilometres, against the written 700 to 900.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sridhar Vembu's milk comparison is paired with a 280-fold drop in inference cost</title>
+      <link>https://www.youtube.com/watch?v=QC_Oal13wbA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QC_Oal13wbA</guid>
+      <pubDate>Mon, 14 Dec 2026 12:32:37 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>QC_Oal13wbA</news:videoId>
+      <news:publishedIst>2026-12-14T18:02:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/QC_Oal13wbA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says Zoho's Sridhar Vembu expects AI to push software prices down even as everyday goods such as milk get more expensive, and it states that inference costs are down 280-fold. It asks what that does to Indian IT's billable hours. A linked headline says Zoho is freezing salary increases and that Vembu has warned of a grim outlook for software jobs. The spoken account does not say that salaries were frozen, and it does not say that milk is getting more expensive or that software prices will fall.</p>
+        <p>The spoken account asks what two litres of fresh buffalo milk can buy. Vembu's answer, as given, could be a digital watch or a reasonably good pair of an item the sentence does not name, and software could follow a similar path. It cites Stanford's 2025 AI Index: the cost of a model matching GPT-3.5 on the MMLU bench fell from $20 per million tokens in November 2022 to 7 cents by October 2024, more than 280-fold. The written account says 280-fold, without the "more than," and without the report, the bench, the dates, or the token prices.</p>
+        <p>Researchers studying 4,867 developers at Microsoft, Accenture, and another Fortune 100 company found that people with a coding assistant finished about 26 percent more tasks, across three randomised experiments. The spoken question is where a software engineer's value will sit if software becomes dramatically cheaper to build. The written question is about billable hours.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Vembu expects cheaper software and costlier milk, with inference costs down 280-fold.</li>
+        <li>The spoken account cites his comparison of two litres of buffalo milk with a digital watch or an unfinished "pair of," and says software could follow that path. It does not itself say milk is rising or software is falling.</li>
+        <li>Stanford's 2025 AI Index is cited for a fall from $20 per million tokens in November 2022 to 7 cents by October 2024 on an MMLU-level GPT-3.5 model, more than 280-fold.</li>
+        <li>A study of 4,867 developers found about 26 percent more tasks completed with a coding assistant. A linked salary-freeze headline is not said aloud.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>West Bengal is preparing GCC and data-centre policies against a $10 billion gap</title>
+      <link>https://www.youtube.com/watch?v=hA3qI2KkIX8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=hA3qI2KkIX8</guid>
+      <pubDate>Mon, 14 Dec 2026 12:31:47 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>hA3qI2KkIX8</news:videoId>
+      <news:publishedIst>2026-12-14T18:01:47+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/hA3qI2KkIX8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says West Bengal is readying GCC and AI data-centre policies to close a $10 billion tech gap and to create up to 7.6 lakh jobs. It asks whether Kolkata can compete with Bengaluru, Hyderabad, and Pune.</p>
+        <p>The spoken account says Bengaluru, Hyderabad, and Mumbai still dominate the headlines for these centres and for large AI infrastructure, and that West Bengal is preparing a pitch for eastern and north-eastern India. It says that on 9 December, IT minister Kalyan Banerjee announced that the state's draft GCC policy and its draft AI and data-centre policy are final and will be rolled out very soon. A report titled "West Bengal's tech industry, recommendations to close a $10 billion gap" is cited. An industry body that is not named said targeted reforms could add about $10 billion, or around 92,000 crore rupees, to the state's tech economy. The roadmap's four immediate openings, as spoken, are engineering, telecom, software, banking and analytics, and healthcare. That is more than four labels. The 7.6 lakh jobs in the written account are not in the spoken account. The spoken account does not mention Kolkata or Pune.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says new GCC and AI data-centre policies are meant to close a $10 billion gap and create up to 7.6 lakh jobs, and it asks whether Kolkata can match Bengaluru, Hyderabad, and Pune.</li>
+        <li>The spoken account says minister Kalyan Banerjee announced on 9 December that the drafts are final and will roll out soon.</li>
+        <li>An unnamed industry body is cited for about $10 billion, or around 92,000 crore rupees. The spoken cities dominating the headlines are Bengaluru, Hyderabad, and Mumbai.</li>
+        <li>The 7.6 lakh jobs figure is in the written account and not in the spoken account.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Pichai told Modi the Visakhapatnam data centre should keep moving</title>
+      <link>https://www.youtube.com/watch?v=y2K-gpuAFpI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=y2K-gpuAFpI</guid>
+      <pubDate>Mon, 14 Dec 2026 12:30:16 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>y2K-gpuAFpI</news:videoId>
+      <news:publishedIst>2026-12-14T18:00:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/y2K-gpuAFpI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The written account says Sundar Pichai briefed the Prime Minister on Google's $15 billion AI hub in Visakhapatnam, with a subsea-cable gateway and partners AdaniConneX and Airtel, and that water, power, and a nearby wildlife sanctuary are unresolved. The spoken account says India wants to be an AI power and that Google is putting $15 billion behind that aim, then asks whether there is enough power, water, and infrastructure.</p>
+        <p>Speaking to ANI after the meeting, Pichai is quoted as saying the Prime Minister is focused on India's development, that they spoke about the large data-centre project in Vizag, that it is one of the most advanced anywhere, and that the Prime Minister wanted to be sure it is progressing. The spoken account says the meeting did not announce new investment. It pointed back to an existing $15 billion commitment, announced in October 2025, to build Google's first AI hub in India between 2026 and 2030.</p>
+        <p>A Reuters investigation is said to have reported, in an August for which no year is given, legal challenges and protests over water use, construction noise, and proximity to the Kambalakonda Wildlife Sanctuary. The written account says a nearby sanctuary and does not name Reuters or the sanctuary. The spoken account says Google is also bringing computing, connectivity, hardware assembly, logistics, and energy into one project, and that sentence stops at "one very large." AdaniConneX, Airtel, and the cable gateway are in the written account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Pichai briefed the Prime Minister on Google's $15 billion Visakhapatnam hub. The spoken quote to ANI says the Prime Minister wanted the Vizag project progressing and called it one of the most advanced anywhere.</li>
+        <li>The meeting did not announce new money. The $15 billion commitment was announced in October 2025, for a first India AI hub between 2026 and 2030.</li>
+        <li>The written account names AdaniConneX, Airtel, and a subsea-cable gateway, and says water, power, and a nearby sanctuary are open questions.</li>
+        <li>The spoken account cites an August Reuters report, with no year, on protests over water, noise, and the Kambalakonda Wildlife Sanctuary.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>West Bengal says its GCC and AI data-centre drafts are ready</title>
+      <link>https://www.youtube.com/watch?v=zYjCQidI0R4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zYjCQidI0R4</guid>
+      <pubDate>Mon, 14 Dec 2026 12:30:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>zYjCQidI0R4</news:videoId>
+      <news:publishedIst>2026-12-14T18:00:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/zYjCQidI0R4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>West Bengal's IT minister says the state's draft policies for global capability centres and for AI and data centres are final and will roll out soon. The written account spells the name Kalyan Chakraborti. The spoken account says Kalyan Chakraborty, and says the announcement was on 9 December. The spoken sentence stops after "very." The same account says both frameworks are under active consideration, and it quotes him on building an "environment," with the words around that quote unfinished.</p>
+        <p>The plans are said to build on about 40,000 crore rupees in annual IT exports across more than 200 units. An industry report titled "West Bengal's tech industry, recommendations to close a 10 billion dollar gap" is cited. An unnamed industry body said targeted reforms could add about $10 billion, or around 92,000 crore rupees, and are supposed to generate 7.6 lakh direct and indirect jobs over the coming years. The written account says about $10 billion and 7.6 lakh jobs, without "direct and indirect" or the crore conversion.</p>
+        <p>The written focus is engineering, telecom software, banking analytics, and healthcare. The spoken roadmap lists engineering, telecom, software, banking and analytics, and healthcare, plus cloud and data-centre infrastructure for the eastern and north-eastern region, and calls those four immediate openings even though the list is longer. It also calls for a frontier-tech and GCC framework and for an overhaul of the West Bengal Data Center Policy 2021, toward facilities that are green, efficient, and ready for AI.</p>
+        <p>Those ideas are said to have been sketched in the state government's first budget of July 2026, which flagged AI-oriented data centres and very large cloud computing as priorities. Eligible projects were promised stamp-duty reimbursement, a waiver of electricity duty, dedicated power, looser floor-area rules, and faster clearances. The spoken account says Chief Minister Suvendu Adhikari has signalled that the state will copy the industrial approach of Uttar Pradesh, Maharashtra, and Gujarat.</p>
+        <p>The commentary says this is West Bengal's largest push yet to get back into the top tier, and it asks whether stamp-duty waivers, incentives for greener AI, and a playbook modelled on Gujarat and Maharashtra can make Kolkata the east's centre for these offices and for data centres. It says the state has engineering and analytics talent that is not fully used, and lower operating and real-estate costs than the southern metros. It also says Telangana, Karnataka, Maharashtra, and Uttar Pradesh are already signing multi-billion-dollar deals, and that sentence stops there. To close the $10 billion gap, the commentary says, faster clearances, reliable power, and investor confidence have to hold on the ground and not only in budget speeches. The written account asks whether incentives can make Kolkata eastern India's GCC hub.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account names IT minister Kalyan Chakraborti. The spoken account says Kalyan Chakraborty and dates the announcement to 9 December. Both say the GCC and AI data-centre drafts are final and will roll out soon.</li>
+        <li>The spoken account says the base is about 40,000 crore rupees of annual IT exports across more than 200 units.</li>
+        <li>An unnamed industry body is cited for about $10 billion, or around 92,000 crore rupees, and 7.6 lakh jobs. The spoken account says those jobs are direct and indirect, over the coming years.</li>
+        <li>The spoken account says the July 2026 budget promised stamp-duty reimbursement, electricity-duty waivers, dedicated power, looser floor-area rules, and faster clearances, and an overhaul of the 2021 data-centre policy.</li>
+        <li>The spoken account says Chief Minister Suvendu Adhikari wants to follow the industrial approach of Uttar Pradesh, Maharashtra, and Gujarat. It also says rival states are already signing multi-billion-dollar commitments, and that sentence is unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Paytm's sovereign pitch names Groq and leaves the data-centre question open</title>
+      <link>https://www.youtube.com/watch?v=EKbwxdA0_Ak</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=EKbwxdA0_Ak</guid>
+      <pubDate>Mon, 14 Dec 2026 12:29:29 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>EKbwxdA0_Ak</news:videoId>
+      <news:publishedIst>2026-12-14T17:59:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/EKbwxdA0_Ak/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Paytm wants a share of the inference business, and the sovereign label has run into a question about where the computing happens. The written account says the new Inference platform promises 100 percent sovereign, in-country data residency, while Paytm's own terms name Groq, a US company that runs no data centres in India.</p>
+        <p>The spoken account quotes the pitch as "100% sovereign in-country data residency" and adds a claim the written account does not: a sub-35-millisecond time to the first token. The wording of that latency line is unclear. An investigation shared by an AI researcher on X is said to have asked whether the infrastructure is actually Indian. The criticism centres on Paytm's terms, which reportedly identify Groq as the technology partner under a private-label arrangement, so Paytm sells the service under its own name while an outside company runs the inference.</p>
+        <p>The spoken account says India needs providers who can show where the GPUs are, where the data travels, who operates the machines, and what happens to a customer's prompts. Two questions are left unfinished: where the computing is happening, and what the service can still be called if a foreign company runs it. The written statements that Groq is a US company and that it has no India data centre are not said in the spoken account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Paytm Inference promises fully sovereign, in-country data residency, and that the terms name Groq, a US company with no India data centre.</li>
+        <li>The spoken account adds a sub-35-millisecond time to the first token, in a line that is hard to parse, and says a researcher on X questioned whether the infrastructure is Indian.</li>
+        <li>Groq is described in the spoken account as a private-label technology partner, so the service is sold under Paytm's name.</li>
+        <li>The spoken account does not itself say that Groq is American or that it has no data centre in India. Those points are in the written account.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Pichai briefed Modi on Google's $15 billion Visakhapatnam hub</title>
+      <link>https://www.youtube.com/watch?v=OLqXs0UJx-w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=OLqXs0UJx-w</guid>
+      <pubDate>Mon, 14 Dec 2026 12:15:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>OLqXs0UJx-w</news:videoId>
+      <news:publishedIst>2026-12-14T17:45:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/OLqXs0UJx-w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 13 December, Sundar Pichai met Narendra Modi on the sidelines of the G20 leaders' summit in Miami and discussed Google's $15 billion AI hub in Visakhapatnam. The spoken account says India wants to be an AI power and that this is the sum Google is putting behind that aim, while asking whether power, water, and infrastructure are enough. Speaking to ANI afterward, Pichai said the Prime Minister is focused on India's development, that they spoke about the Vizag data centre, which he called one of the most advanced anywhere, and that Modi wanted it progressing well. He also said they discussed health, education, and agriculture, support for AI in India including local startups, and Google's commitment to the Indian economy.</p>
+        <p>The meeting did not announce new investment. It pointed back to a $15 billion commitment from October 2025 to build Google's first AI hub in India between 2026 and 2030. The project is described as gigawatt-scale. The written account says it is being built with AdaniConneX and Nxtra by Airtel. The spoken account says AdaniConX and Nxtra by Airtel, combining data centres, new capacity, and international subsea cables. An effort called America India Connect is described as adding cable routes through Visakhapatnam so more computing and international connectivity reach the eastern coast.</p>
+        <p>The written account says Google is adding local assembly of AI hardware, a logistics hub, a subsea-cable gateway, and an energy programme. The spoken account says that on 1 December Google announced a Visakhapatnam facility to assemble rack-scale systems, bringing together processors, cooling, and networking, and a logistics hub with a partner heard as Ecobox Industrials. Google has committed to fund dedicated power lines for the hub and is backing a three-year energy programme that includes battery storage, renewable-energy training, rooftop solar, and a solar-powered item the sentence does not finish. Other stated work includes a Telugu-language AI platform for small businesses with the state government, a DeepMind research curriculum for campuses in smaller cities, and AI training for doctors and hospital staff at King George Hospital in Visakhapatnam.</p>
+        <p>In August, a Reuters investigation is said to have reported legal challenges and protests over water, construction noise, and the site's closeness to the Kambalakonda Wildlife Sanctuary. Reuters is cited for the figure that Visakhapatnam already receives about 410 million litres of water a day against demand of 480 million litres. The written account states those same water figures, and that the site sits near the sanctuary, without naming Reuters. Environmental groups are said to question a guaranteed water supply for the data centre. A following claim, that the city could face something greater, is cut off. The Andhra Pradesh government rejected the allegation that the project would take water from residents and said rural and household water would not be used. Google told Reuters it would use air cooling to protect local water and sound dampening to cut noise.</p>
+        <p>The spoken account puts the site about 860 metres from the sanctuary. Activists have raised the effect of construction on plants and animals. The written account does not give the distance. The commentary says a data centre needs electricity, cooling, and connectivity around the clock, so at gigawatt scale the pressure on the city is the point, not a side issue. The investment could give India a larger place in the global AI supply chain. Whether it works, the account says, depends on whether the city can carry it without further strain.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 13 December in Miami, on the sidelines of the G20, Sundar Pichai discussed Google's Visakhapatnam data centre with Narendra Modi. Pichai told ANI it is one of the most advanced anywhere and that the Prime Minister wanted it progressing.</li>
+        <li>No new investment was announced. The $15 billion commitment dates to October 2025, for Google's first AI hub in India between 2026 and 2030, at gigawatt scale.</li>
+        <li>The written partners are AdaniConneX and Nxtra by Airtel. The spoken name is AdaniConX. The project also includes subsea cables, local hardware assembly announced on 1 December, a logistics hub, and a three-year energy programme.</li>
+        <li>The written account says Vizag gets about 410 million litres of water a day against demand of 480 million, near the Kambalakonda sanctuary. The spoken account attributes the water figures to Reuters and puts the sanctuary about 860 metres away.</li>
+        <li>The state government said residents' water would not be used. Google told Reuters it would use air cooling and sound dampening.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Paytm has launched a rupee-billed inference console and called it sovereign</title>
+      <link>https://www.youtube.com/watch?v=jKMYlIhLSW8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jKMYlIhLSW8</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>jKMYlIhLSW8</news:videoId>
+      <news:publishedIst>2026-12-14T17:30:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/jKMYlIhLSW8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Paytm has launched Paytm Inference, one console with billing in rupees for models from Meta, Alibaba, DeepSeek, Anthropic, Mistral, and OpenAI's open weights, and it has pitched the offer as "100% sovereign." The spoken account says founder Vijay Shekhar Sharma highlighted the platform on 13 December, quotes the pitch as "100% sovereign in-country data residency," and adds a sub-35-millisecond time to the first token. The written account does not give the date or the latency figure.</p>
+        <p>The terms reportedly name Groq as the technology partner. The spoken account says Groq Incorporated, under a private-label arrangement, so Paytm sells the service under its own name while an outside company runs the inference. An investigation shared by a researcher on X is what raised the question of whether the machines are in India. The written account says Groq's public documents list no India data centre. The spoken account says those documents list data centres in the United States, Australia, Canada, Finland, and Saudi Arabia, and then stops at "but not in." It also says retained customer data is stored in Google Cloud buckets in the United States, that inference requests are not kept by default, and that customers can turn on an option heard as "zero data," with that phrase unfinished. Regional endpoints exist for some enterprise customers. The public documents, as described, do not show that Paytm's workloads are processed in India. Paytm has not publicly clarified where prompts and outputs travel, or whether the sovereign claim covers the computation or only parts of the platform and the storage.</p>
+        <p>Other Indian offers are already on GPUs in the country. E2E Networks launched Blaze on 2 November, an interface compatible with OpenAI's, for models including DeepSeek, Qwen, GLM, Gemma, Nvidia's Nemotron, and Sarvam, billed by the token. Sarvam launched Token Factory on 16 November, serving its own models plus DeepSeek, Kimi, GLM, and Gemma on clusters in India, and says it is already serving more than 450 billion tokens a day through DeepSeek Flash. Jarvis Labs, described as part of E2E after an asset purchase, offers managed endpoints. The spoken account also names Larsen & Toubro's Viorma, a service heard as Neve Cloud, Krutrim, and Utho. The sentence joining the last two is unfinished. The India AI mission is said to have empaneled more than 38,000 GPUs through 14 providers, with subsidised access for startups, researchers, and institutions.</p>
+        <p>The account draws a distinction. Sarvam can host a Chinese model such as DeepSeek on Indian GPUs without sending prompts to that model's overseas interface. That gives the customer more say over where the data is processed. It does not make DeepSeek an Indian model. A foreign partner does not, by itself, disqualify a service. An absolute claim about in-country residency still needs a written commitment showing where the inference happens. The conclusion is that Paytm has entered a market where others are already competing on price, speed, and Indian-hosted machines, and that it has to show where the GPUs are, where the data goes, who operates them, and what happens to a prompt.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Paytm Inference is one console, billed in rupees, for models from Meta, Alibaba, DeepSeek, Anthropic, Mistral, and OpenAI's open weights, pitched as fully sovereign.</li>
+        <li>Vijay Shekhar Sharma highlighted it on 13 December. The spoken pitch adds in-country data residency and a sub-35-millisecond time to the first token.</li>
+        <li>The terms reportedly name Groq as a private-label partner. The written account says Groq's documents list no India data centre. The spoken account lists the United States, Australia, Canada, Finland, and Saudi Arabia, and says retained data sits in Google Cloud buckets in the United States.</li>
+        <li>Paytm has not publicly clarified where its inference runs. The public documents, as described, do not establish that the workloads are processed in India.</li>
+        <li>E2E's Blaze launched on 2 November and Sarvam's Token Factory on 16 November, both on GPUs in India. Sarvam says it serves more than 450 billion tokens a day through DeepSeek Flash. The India AI mission is said to have more than 38,000 GPUs through 14 providers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>EXL says 27 years of work now rest on more than 74,000 people</title>
+      <link>https://www.youtube.com/watch?v=dTUv5cTQlP4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dTUv5cTQlP4</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:09 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>dTUv5cTQlP4</news:videoId>
+      <news:publishedIst>2026-12-14T17:30:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/dTUv5cTQlP4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>EXL says that for 27 years it has delivered what it calls breakthrough change for large companies, and that its people matter more than the technology. The remarks do not name a product, a deal, or a result. The title frames the piece as 27 years of AI innovation. The body of the written account and the spoken remarks talk about innovation and people, and they do not state a specific AI system.</p>
+        <p>Speakers who are not named say the company delivers client, clinical, and financial outcomes and is the best at that work. They cite curiosity, a wish to invent, and a culture in which everyone is expected to think differently. One speaker invites people who like data and technology, and who want to solve a business problem, to join. Both accounts say EXL now has more than 74,000 employees in 11 countries and on six continents, and that a global community carries the company.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>EXL says it has spent 27 years on work for large companies, and that its people are the larger part of the story. No product, deal, or measured result is stated.</li>
+        <li>Unnamed speakers cite client, clinical, and financial outcomes, curiosity, and a culture of contributing differently.</li>
+        <li>Both accounts say EXL has more than 74,000 employees across 11 countries and six continents.</li>
+        </ul>
+      ]]></description>
+    </item>
 
     <item>
       <title>A 1987 Kannada song played in Liberty City, and Bengaluru is in the GTA VI credits</title>
