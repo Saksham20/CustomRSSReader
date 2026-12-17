@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Thursday 17 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-17.xml</link>
+    <description>News for Thursday 17 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 17 Dec 2026 01:32:14 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-17">
+      <news:scannedAt>2026-12-17T01:32:14.121403+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-17T07:02:14+05:30</news:scannedAtIst>
+      <news:longFormCount>13</news:longFormCount>
+      <news:shortCount>15</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Thursday 17 December 2026, retrieved at 07:02:14 IST.</news:method>
+      <news:latestLongForm videoId="EMsnDs5Adp0" published="2026-12-16T15:30:03Z">India has the engineers and a 10,000-crore mission, and its labs are still outside foundational AI</news:latestLongForm>
+      <news:briefing><![CDATA[The morning's through-line: a shortage of GPUs is the wrong excuse for India's missing AI breakthroughs, a PhD stipend of 37,000 rupees a month is sending researchers abroad, and Narendra Modi's request that the G20 fund computing for the Global South did not make the declaration.
+
+Thursday 17 December 2026, retrieved at 07:02:14 IST. Nitish Kumar, scientist and AI lead at ISRO, says compute helps and can still be an excuse. Falling behind in thinking is worse than falling behind in compute. The title of the longer discussion says India has the engineers and 45,000 GPUs. That count is in the title. The discussion itself names a 10,000-crore IndiaAI Mission and labs still on the sidelines of foundational research. Achal Agrawal, founder of India Research Watch, says that even at premier institutes the PhD stipend is 37,000 rupees a month, that some students get 8,000, and that it has not changed for 14 or 15 years.
+
+At the G20 in Miami on 15 December, Modi proposed computing credits for AI builders in emerging economies, with India offering its own facilities, datasets and models. One name for it is an AI Compute Access Partnership. Another is an AI compute access initiative. High-income countries hold 77 percent of global colocation data-centre capacity. The IndiaAI Mission is described as having more than 45,000 shared GPUs. The declaration did not set up the partnership or his proposed G20 startup fund.
+
+Donald Trump said the United States totally rejects any global regime to restrict what he calls superintelligence, and pointed to talks with Beijing. He then hosted Xi Jinping for a two-and-a-half-hour dinner. Xi avoided a commitment to multinational talks.
+
+Westpac wants AI agents to replace some of about 12,000 offshore contractors. It has not said how many, or how many are in India. The longer account names finance chief Nathan Goonan: some technical work that needed 10 to 12 people can now be done by three.
+
+From 1 January 2027, Infosys will count an office day only after six hours at the designated office, up from three and a half. The 10-day monthly minimum stays, so the floor rises from 35 hours to 60, called a 71 percent increase. The company says 79 percent of the workforce is hybrid.
+
+Google will cap outside AI agents that call Gmail, Calendar and Drive directly at 5,000 requests a day from 1 February 2027. From 1 April 2027, in the spoken account, those agents are billed from the first request on Google's own servers. At 25 cents per 1,000 Calendar calls, a million a day is about 7,500 dollars a month. A traditional app gets that volume free.
+
+Hygon unveiled an accelerator with 288 GB of memory that draws up to 3,000 watts. The same day, Reuters reported that Nvidia had suspended shipments of several chips approved for sale in China. Hygon holds about 3 percent of China's accelerator market. The chip has not shown it can match Nvidia.
+
+Toyota is putting 1 trillion yen a year, about 6.4 billion dollars, into factory automation. China is said to hold more than 80 percent of the humanoid market.
+
+The Indian Army showcased a bipedal humanoid from Bengaluru's General Autonomy. The written name is Taara. The spoken name is Tara. No procurement order has been announced.
+
+Keralam Chief Minister V. D. Satheesan met SpaceX's India representatives about using advanced AI, including xAI, in public services. No contract, pilot or budget has been named.
+
+Karta AI says its voice agent fully resolves about 70 percent of borrower calls at one home loan company. Resolved means the same issue is not raised again within 48 hours. Chief executive Vijaypal Singh says he would not buy the product without an audit trail. A shorter spoken account calls the company Carta.
+
+A Front Page account returns to the 500 billion dollar India-US purchase list, ElevenLabs in Bengaluru, OpenAI in Telangana, Nvidia beside L&T, Oracle's resold cluster, a claim to have solved JEPA, OpenAI's Skydive, Perplexity at 35 billion dollars, and a scorecard for Anthropic in India.]]></news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
