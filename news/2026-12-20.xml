@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Sunday 20 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-20.xml</link>
+    <description>News for Sunday 20 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 20 Dec 2026 01:31:03 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-20">
+      <news:scannedAt>2026-12-20T01:31:03.803040+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-20T07:01:03+05:30</news:scannedAtIst>
+      <news:longFormCount>3</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Sunday 20 December 2026, retrieved at 07:01:03 IST.</news:method>
+      <news:latestLongForm videoId="5Ba5at-KFpc" published="2026-12-19T12:00:28Z">Texas Instruments needed 26 rules bent to put a software centre in Bengaluru</news:latestLongForm>
+      <news:briefing>Sunday 20 December 2026, retrieved at 07:01:03 IST. Texas Instruments needed 26 rules bent to open a software centre in Bengaluru, India's semiconductor and related hardware exports crossed $989 million from April to September, and Accenture now books more than 65 percent of its work as fixed-price and outcome-based deals.
+
+The Rajiv Gandhi government helped US companies break 26 rules to set up centres. Texas Instruments reportedly went first to Tamil Nadu and Maharashtra, and both said no. Karnataka agreed land near HAL airport. The local partner is spoken as C. Waliappa, through Sona Towers. The 1984 inauguration was attended by Ramakrishna Hegde. N. S. Seshagiri, additional secretary at the Department of Electronics, is quoted as saying they broke 26 separate rules and were willing to break more. A 64 Kbps circuit cost as much as 45 lakh rupees a year. The 1986 software policy and later STPI followed. The spoken close says 48 lakh people are employed as software engineers, and the sentence stops there. The 1982 chief minister is spoken only as R. Gundu.
+
+Between April and September 2026, exports across five semiconductor-related categories crossed $989 million, against $133.6 million a year earlier, about 640 percent. The opening line says more than sevenfold. Memory integrated-circuit exports rose from $23.1 million to $562.4 million. The written account says memory-chip shipments jumped more than 2,300 percent. The spoken memory line stops at "more than." Malaysia took about $391 million of those memory exports, Singapore $102.4 million and Hong Kong $25.2 million.
+
+Accenture's first-quarter fiscal 2027 revenue was $19.44 billion. CFO Angie Park said more than 65 percent of bookings now come from fixed-price and outcome-based work. Free cash flow fell 48 percent to $780 million. HSBC said AI-led deflation could hit up to 75 percent of Indian IT's existing business by the end of fiscal 27. Infosys cut fiscal 27 constant-currency growth guidance to 1 to 2 percent even as its AI revenue jumped 29 percent sequentially.
+
+On 9 December, authentication service agencies were ordered to move Aadhaar authentication links to post-quantum cryptography by 15 January 2027. The written account names UIDAI. The spoken order sentence does not name the issuer at that point. The standard is spoken as m l k e m, described as the US NIST FIPS 203 key-establishment standard over TLS 1.3.
+
+President Droupadi Murmu inaugurated the Army's Pratham model on 15 December. The written name is PRATHAM. Neuralix AI built the 10-billion-parameter model. The 50-crore project was split 25 crore each with the Ministry of Defence. No comparative benchmark has been released.
+
+On 13 of 14 Saturdays from June through August 2024, more India-tagged GitHub accounts pushed code at 11 pm than at 8 pm. The exception was 29 June, the night India won the men's T20 World Cup. A worldwide jump after 11:30 was 89 percent bots. On the final, 449 India-tagged accounts were active at 11, against an average of 662 on seven comparison Saturdays.
+
+A Bengaluru Metro planner for 88 stations takes 2,282 bytes, against 4,514,592 bytes for the official map image. The spoken account says 4 and a half million bytes, names Majestic as the station that appears twice, and says the planner fits in one QR code with 49 bytes to spare.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
