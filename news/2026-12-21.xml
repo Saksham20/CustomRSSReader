@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Monday 21 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-21.xml</link>
+    <description>News for Monday 21 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 21 Dec 2026 01:33:36 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-21">
+      <news:scannedAt>2026-12-21T01:33:36.787047+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-21T07:03:36+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>0</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Monday 21 December 2026, retrieved at 07:03:36 IST.</news:method>
+      <news:latestLongForm videoId="1TzsmY7D2dM" published="2026-12-20T12:00:05Z">Rajan Anandan says India entered the AI race in 2026 and still has no public AI stock</news:latestLongForm>
+      <news:briefing>Monday 21 December 2026, retrieved at 07:03:36 IST. Peak XV's Rajan Anandan said India entered the AI race in 2026 after active GPUs rose from fewer than 10,000 at the end of 2025 toward nearly 100,000, and that Indian AI companies will not raise the $90 billion he attributed to Anthropic's IPO. A separate AIM test found that a random forest could name the city for 179 of 384 road-only squares from six Indian cities, still more wrong answers than right.
+
+Anandan, managing director at Peak XV Partners, told Siddharth Jindal that India has no listed pure-play semiconductor, AI-model, or AI-native application company, while private markets are further along. He said Sarvam launched models in February, six or seven companies now have models, and India has more consumer AI startups than the United States. He argued that 90 to 95 percent of enterprise work can run on 30 billion to 100 billion parameter models, and that mass AI video in India needs a price near one paisa a second rather than 5 to 20 rupees. Jindal challenged the 2026 claim, citing weak frontier models, a shutdown named as rocket.ai, low Indian startup GPU use reported by Yotta's Sunil Gupta, and a Sarvam token factory offering Chinese models for inference.
+
+Anandan said almost all of Sarvam's India revenue comes from private-sector customers, that Peak XV was Sarvam's first institutional investor, and that the India AI Mission, which he put at 10,000 crore rupees or $1 billion, should do more of the same and use government as a customer. He predicted Indian firms will hold the top five AI voice-model places in five years, while saying the current leader is not Indian. He said Indian AI listings will take time because the race began in 2026.
+
+AIM took 384 one-kilometre squares from Bengaluru, Chandigarh, Chennai, Delhi, Jaipur and Kolkata, stripped names, landmarks and coordinates, and asked a random forest to choose among those six cities from road shape alone. Chance would give about 64 correct answers. The model got 179. A forest trained on road length alone got 75. Chandigarh was the easiest city, with 51 of 64 squares recognised. Jaipur was the hardest, with 7 of 64, and 22 of those squares were called Kolkata. Turning one Bengaluru map made the model say Delhi. Across all maps, 62 answers changed and the score rose by seven. Pairing each direction with the one a quarter turn away and retraining produced 189 correct answers that stayed the same when the maps were turned. The results apply to these six areas. Coverage and the way roads are mapped can affect the scores.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
