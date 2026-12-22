@@ -10,93 +10,374 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 21 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <description>News of relevance. The 22 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:33:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:33:13 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-21">
-      <news:scannedAt>2026-12-21T01:33:36.787047+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-21T07:03:36+05:30</news:scannedAtIst>
-      <news:longFormCount>2</news:longFormCount>
-      <news:shortCount>0</news:shortCount>
+    <news:edition date="2026-12-22">
+      <news:scannedAt>2026-12-22T01:33:13.902861+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-22T07:03:13+05:30</news:scannedAtIst>
+      <news:longFormCount>9</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:method>Monday 21 December 2026, retrieved at 07:03:36 IST.</news:method>
-      <news:latestLongForm videoId="1TzsmY7D2dM" published="2026-12-20T12:00:05Z">Rajan Anandan says India entered the AI race in 2026 and still has no public AI stock</news:latestLongForm>
-      <news:briefing>Monday 21 December 2026, retrieved at 07:03:36 IST. Peak XV's Rajan Anandan said India entered the AI race in 2026 after active GPUs rose from fewer than 10,000 at the end of 2025 toward nearly 100,000, and that Indian AI companies will not raise the $90 billion he attributed to Anthropic's IPO. A separate AIM test found that a random forest could name the city for 179 of 384 road-only squares from six Indian cities, still more wrong answers than right.
+      <news:method>Tuesday 22 December 2026, retrieved at 07:03:13 IST.</news:method>
+      <news:latestLongForm videoId="YJE_WTFqUGU" published="2026-12-21T15:15:16Z">On the morning Lalbagh Express, the quieter window is left in December and right in June</news:latestLongForm>
+      <news:briefing>Tuesday 22 December 2026, retrieved at 07:03:13 IST. Cybercriminals allegedly moved more than 92 crore rupees out of Bank of Maharashtra through 1,113 transactions across 57 banks between 14 and 17 December, hitting a Maharashtra rural roads scheme and the BCCI. Pune Police say the attackers compromised the maker-checker approval system on MahaPay. The bank has restored 90.06 crore rupees.
 
-Anandan, managing director at Peak XV Partners, told Siddharth Jindal that India has no listed pure-play semiconductor, AI-model, or AI-native application company, while private markets are further along. He said Sarvam launched models in February, six or seven companies now have models, and India has more consumer AI startups than the United States. He argued that 90 to 95 percent of enterprise work can run on 30 billion to 100 billion parameter models, and that mass AI video in India needs a price near one paisa a second rather than 5 to 20 rupees. Jindal challenged the 2026 claim, citing weak frontier models, a shutdown named as rocket.ai, low Indian startup GPU use reported by Yotta's Sunil Gupta, and a Sarvam token factory offering Chinese models for inference.
+The Centre notified a special economic zone for Reliance Industries' proposed 17,500 crore rupee AI data centre in Jamnagar, with 28,800 crore rupees in projected exports over five years. Andhra Pradesh Chief Minister N. Chandrababu Naidu unveiled a 10-qubit superconducting quantum processor designed in Amaravati; gate fidelity, coherence times and readout error rates are not public. Gujarat's GCC Policy 2.0 doubles the investment target to 20,000 crore rupees and can pay back up to 35 percent of some operating costs, including cloud, AI compute and GPU bills. TeamLease data put Indian tech returns from the United States at an estimated 13,000 to 14,000 in 2026, with many joining India's GCCs at 19 to 30 lakh rupees rather than 105,000 dollars.
 
-Anandan said almost all of Sarvam's India revenue comes from private-sector customers, that Peak XV was Sarvam's first institutional investor, and that the India AI Mission, which he put at 10,000 crore rupees or $1 billion, should do more of the same and use government as a customer. He predicted Indian firms will hold the top five AI voice-model places in five years, while saying the current leader is not Indian. He said Indian AI listings will take time because the race began in 2026.
-
-AIM took 384 one-kilometre squares from Bengaluru, Chandigarh, Chennai, Delhi, Jaipur and Kolkata, stripped names, landmarks and coordinates, and asked a random forest to choose among those six cities from road shape alone. Chance would give about 64 correct answers. The model got 179. A forest trained on road length alone got 75. Chandigarh was the easiest city, with 51 of 64 squares recognised. Jaipur was the hardest, with 7 of 64, and 22 of those squares were called Kolkata. Turning one Bengaluru map made the model say Delhi. Across all maps, 62 answers changed and the score rose by seven. Pairing each direction with the one a quarter turn away and retraining produced 189 correct answers that stayed the same when the maps were turned. The results apply to these six areas. Coverage and the way roads are mapped can affect the scores.</news:briefing>
+CLAT 2027 is under fire after a FixCLAT audit by two NLSIU students said three AI detectors flagged 23 passages at a 96 percent average AI score. A score of 102.5 that won rank 113 last year now lands at rank 5,142. Relanto's Yeshwant Nayak said the same enterprise AI task can burn 4 to 100 times more tokens depending on the model. Bullet Microdrama co-founder Saurabh Kushwah said people pay for emotion, and that Bullet is not yet profitable. On the morning Lalbagh Express from Bengaluru to Chennai, the quieter window seat is left in December and right in June. EXL marked 27 years with claims of 74,000 employees, a 92 percent first-pass ratio in payment integrity, and 4 billion dollars in client savings.</news:briefing>
     </news:edition>
 
     <item>
-      <title>Rajan Anandan says India entered the AI race in 2026 and still has no public AI stock</title>
-      <link>https://www.youtube.com/watch?v=1TzsmY7D2dM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=1TzsmY7D2dM</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:05 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>1TzsmY7D2dM</news:videoId>
-      <news:publishedIst>2026-12-20T17:30:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/1TzsmY7D2dM/hqdefault.jpg"/>
+      <title>Bullet tracks show revenue, and Saurabh Kushwah says people pay for emotion</title>
+      <link>https://www.youtube.com/watch?v=Bqw-cJRPi-k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Bqw-cJRPi-k</guid>
+      <pubDate>Mon, 21 Dec 2026 15:30:08 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>Bqw-cJRPi-k</news:videoId>
+      <news:publishedIst>2026-12-21T21:00:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Bqw-cJRPi-k/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Rajan Anandan, managing director at Peak XV Partners, said India entered the AI race in 2026 because it did not have GPUs. He told Siddharth Jindal, senior tech journalist at AIM, that at the end of 2025 India had fewer than 10,000 active GPUs, and later put the same shortage in December 2025. Without that compute, he said, models cannot be trained and inference stays too costly. In the first seven months of 2026, he said, more than $300 billion of AI capital spending was announced by Tata, Reliance, Adani, the hyperscalers GCP and AWS, and Indian companies including Neysa and Yotta. India is now getting close to 100,000 active GPUs.</p>
-        <p>Anandan agreed that India has missed the bus on AI in public markets. He said the country has no publicly traded semiconductor companies, pure-play AI model companies, or pure-play agentic or AI-native application companies. He named one or two cloud companies, including E2E, which he said is today largely an AI compute company. He rejected the same missed-bus story for private markets. Sarvam, he said, was the first company to launch models, in February. Six or seven companies now have models. There are 12 funded companies under the AI mission. At the application layer, he said, India has more consumer AI startups than the United States. Enterprise companies are building for the United States, the world, and India. Semiconductor work has started: he named a company as Arrani for inference GPUs and a company as C2i for power chips. He said asking why India lacked GPUs is like asking why India had the Licence Raj from independence until 1991, which he called the single biggest reason India lags on research and development.</p>
-        <p>Jindal disagreed that 2026 is India's year of AI. He said startups such as Sarvam and Gnani still have no competitive frontier model, that India is still on the path to a parameter model, and that application-layer results are weak. He said a startup named as rocket.ai shut down because the AI was not good and false numbers were reported. He said Yotta founder Sunil Gupta told him utilisation from Indian startups is low compared with global customers, that US startups order more and pay upfront, and that the issue is not only GPU supply. He also said India is betting on Sarvam, and that a recently announced token factory offering Chinese models for inference sends a wrong signal. Anandan answered that India's $4 trillion GDP cannot support investing trillions of dollars a year on compute. India, he said, became a digital-payments leader by building UPI on open-source, bank-to-bank, free or ultra-low-cost networks rather than copying Visa and Mastercard.</p>
-        <p>Anandan said 90 to 95 percent of what enterprises need does not require multi-trillion-parameter models. A 30 billion, 50 billion, or 100 billion parameter model is enough, he said. The only two things that need a 1 trillion parameter model, in his account, are cybersecurity and coding, and that is why Sarvam is building that model. He compared using a frontier model for an accounts-payable agent to asking an ISRO scientist to do accounts payable: the work would cost about 10 times more, and the scientist would reinvent a straightforward process. He said Sarvam's 30 billion and 100 billion models, and other companies' 10 billion, 30 billion, and 50 billion models, cover most enterprise work. For consumers, he named products as Instinct and Muse and said they do not need a 5 trillion parameter model. When a system named as Jeb launched a system-one model, he said, many companies moved to it because it was faster, cheaper, and did the job, and it was not a frontier model. Peak XV, he said, believes AI in India will be won by Indian companies if products work for the intended task at extremely low cost.</p>
-        <p>AI video creation, Anandan said, currently costs between 5 and 20 rupees a second, with one Indian company as the exception. He put the average at about 8 rupees a second. India, he said, has 900 million monthly active internet users, and the average user spends seven and a half hours a day online. Population-scale adoption, he said, requires a product to be free or no more than 99 rupees a month. At 8 rupees a second, 10 seconds of video would be out of reach. The needed price, he said, is about one hundredth of current pricing, or one paisa a second. That price is also given as one picer per second. He named a Bangalore founder as Shamraant, from a company named as Avata, who launched a product named as Maria, at about 50 paisa a second, with the next model going to 10 paisa. Indian models, he said, will not yet discover a new cancer molecule or a new semiconductor material, which is where frontier models create large value. Just as TSMC, GlobalFoundries, and other foundries coexist, he said, there can be many $10 billion, $20 billion, $50 billion, or $100 billion model companies even if Anthropic is a trillion-dollar company.</p>
-        <p>Jindal asked why India is the second-largest market for Anthropic and ChatGPT if Indian companies can compete. Anandan first said nobody has launched a product yet, then said a co-work product has a large user base because it works for what people need and is more affordable. He later named Sarvam's co-work product. Almost all of Sarvam's India revenue, he said, comes from the private sector, including financial services, digital natives, and industrial companies, not from government. Peak XV, he said, was the first institutional investor in Sarvam, and the firm would like more government contracts. Jindal said a 1.2 billion raise by Neysa was India's highest round, while OpenAI alone raised 122 billion, more than Indian startups combined. The currency on those two figures was not stated in that exchange. Anandan compared a US economy of over $30 trillion GDP, with GDP per capita around $90,000, with an Indian economy of $4 trillion and GDP per capita of $2,800. Indian AI needs more capital, he said. Anthropic, he said, raised $90 billion in an IPO. Indian AI companies will not raise $90 billion, and India does not need that sum for what it needs. Pratyush at Sarvam, he said, has said a much smaller sum would suffice and, at a Saturday event named as the bro event, stated the cost of building a trillion-parameter model.</p>
-        <p>Jindal said no Indian AI product makes his life easier. Anandan said a product answers his calls, and he did not name it. Peak XV's portfolio, he said, has about 15 AI-first consumer products across healthcare, education, travel, e-commerce, and fintech, plus an AI astrology app. He described a wearable he was wearing as Temple, said it is not yet launched, and said astrology and that wearable are not for everyone. On the India AI Mission, he called the programme extremely strategic and said companies such as Sarvam exist because of it. A model named as chariot was launched a couple of days earlier, he said, associated with a person named as subat whose previous company, Gnani.ai, Peak XV had invested in. The mission's first focus, he said, was compute grants, datasets, and scaling. He put the mission at 10,000 crore rupees, or a billion dollars, against Anthropic's $90 billion IPO raise, and said the next step is to do more of the same. In five years, he predicted, the top five AI voice-model companies will be Indian, because India has the world's largest voice market. The current number one, he said, is not Indian, while numbers 2, 3, 4, 5, and 6 are Indian. Beyond large language models and voice, image, and video models, he wants the mission to support cybersecurity, materials, biotech, and life-sciences companies, and to use government as a customer across central ministries, states, and defence.</p>
-        <p>On Yotta utilisation, Anandan said Sunil Gupta is right, and that the GPU shortage is why training a model named as S1 took so long. He described Sarvam as a full-stack company with models, voice agents, a coding agent, co-work, and inference. When Jindal asked why a company named in that question as cyber mentoring should enter inference before prioritising training, Anandan said Indian companies should not be limited to one thing. Skyroot, he said, proved India can build rockets, and five companies are now building rockets, including Astrobase. Earlier he had said Peak XV that morning led a $75 million Series A in a company named as astrobase, which he described as building reusable rockets. Integrated enterprise deals covering models, applications, and inference, he said, will start to be heard about next year. He compared that range to Google doing Gemini, Android, YouTube, inference, and its own chips rather than only search.</p>
-        <p>Asked whether any Indian AI company will go public soon, Anandan said 2026 is when India entered the AI race, that India is 10 months in, and that companies cannot go public within two years of entering. India, he said, has been first in the world by number of IPOs in 2024, 2025, and 2026 year to date, though not by capital raised. Peak XV had six IPOs in 2025, including five in five weeks, which he called a first for a venture firm. Those listings, he said, were consumer, fintech, healthcare, and manufacturing companies. One manufacturing company went from founding to IPO in eight years at a 25,000 crore market cap. He did not name that company.</p>
-        <p>Anandan said Peak XV has invested in India for 20 years, was Sequoia India and Southeast Asia, and became independent three and a half years ago. India, he said, has 25 fintech unicorns, and Peak XV was an early investor in 15 of them, including Groww and Pine Labs. He joined seven years ago. A partner named as moaga led the Series A in Zomato, now Eternal, which he called India's most valuable venture-funded public company, at over $30 billion of market cap. At seed, he said, 40 percent of the companies Peak XV backs have not written a line of code. He cited Arintra, whose co-founders named as Prity and Nitesh use AI to automate medical coding in a $4 trillion US healthcare market. He also cited Superleap, a Bangalore AI CRM that launched 18 months earlier after a gaming pivot, and said it replaced Salesforce at Razorpay. Founders, he said, should work on a pain they know well for 10 or 15 years, because successful startups average five near-death moments. He urged more coverage of startup failure. For 2027 he said the big idea continues to be India and the book Liftoff Nation, written with Saurabh Srivastava, and that the open question is when the country enters orbit.</p>
-        <p>Anandan also described a wider startup boom. He said 40 percent of new seed-funded startups in 2025 were building for a $120 trillion global economy from day zero, up from less than 10 percent six or seven years earlier, and earlier put the older share at less than 5 percent. Venture capital, he said, is up fivefold over a decade. The first fund of funds, at 10,000 crore rupees, led to more than 100 new venture funds. He also named a 1 lakh crore RDI fund for private deep-tech investment and a 50,000 crore ANRF fund for basic research. In 2016, he said, India had maybe fewer than 10 unicorns. In digital payments, India was not in the top 100 companies in 2016 and now has 55 percent of global real-time payments. Space, he said, was deregulated six years ago, and also in 2020. India had one spacetech startup in 2015 and 400 today. The United States, he said, has had deregulated space for decades and has 900 companies, with SpaceX as a trillion-dollar company. Five of the top 10 IT services companies by market cap globally are Indian, he said, and two of the top five vaccine companies globally are Indian. These figures are Anandan's claims in the interview.</p>
+        <p>Bullet Microdrama tracks revenue show by show, according to the written account. Co-founder Saurabh Kushwah says data alone does not make a hit, because people pay for emotion. The spoken account does not name the speaker, Bullet, Kushwah, or Zee. It says attention has not disappeared and has become more democratic, impatient, and extremely expensive to acquire. Data never lies, the speaker says, and it is useful for seeing what is not working rather than guessing. The company, the speaker says, knows which show is giving how much money now and what money it will make in the next 30, 60, and 90 days. Marrying both of those and building a framework could let a company shape the entertainment industry; the two things being married are not named. The speaker says they are not shortening stories, but reducing the distance between two emotions. People do not pay for content, the speaker says. They pay for emotions.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Rajan Anandan said India entered the AI race in 2026 because active GPUs were fewer than 10,000 at the end of 2025 and are now close to 100,000, after more than $300 billion of AI capital spending was announced in the first seven months of 2026.</li>
-        <li>He said India has no listed pure-play semiconductor, AI-model, or AI-native application company, while private markets have six or seven companies with models and more consumer AI startups than the United States.</li>
-        <li>Siddharth Jindal challenged the 2026 claim, citing weak frontier models, a shutdown named as rocket.ai, low Indian startup GPU use reported by Yotta's Sunil Gupta, and a Sarvam token factory offering Chinese models for inference.</li>
-        <li>Anandan said 90 to 95 percent of enterprise work can run on 30 billion to 100 billion parameter models, and that mass AI video in India needs about one paisa a second rather than 5 to 20 rupees a second.</li>
-        <li>He said Indian AI companies will not raise the $90 billion he attributed to Anthropic's IPO, and that India does not need that sum. Almost all of Sarvam's India revenue, he said, comes from private-sector customers.</li>
-        <li>He put the India AI Mission at 10,000 crore rupees, or $1 billion, and said it should scale support and use government as a customer. He predicted Indian firms will hold the top five AI voice-model places in five years.</li>
-        <li>He said Indian AI listings will take time because the race began in 2026. Peak XV, he said, had six IPOs in 2025, including five in five weeks.</li>
-        <li>Several company and product names are given only as Arrani, C2i, Shamraant, Avata, Maria, Jeb, chariot, subat, S1, Temple, Instinct, Muse, astrobase, and moaga.</li>
+        <li>The written account says Bullet Microdrama tracks revenue show by show, and that co-founder Saurabh Kushwah says data alone does not make a hit because people pay for emotion.</li>
+        <li>The spoken account does not name the speaker, Bullet, Kushwah, or Zee.</li>
+        <li>The speaker says attention has become more democratic, impatient, and extremely expensive to acquire.</li>
+        <li>The speaker says the company knows which show earns money now and what it will make over the next 30, 60, and 90 days.</li>
+        <li>The speaker says people do not pay for content; they pay for emotions.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>A road-only model named the city for 179 of 384 squares from six Indian cities</title>
-      <link>https://www.youtube.com/watch?v=dnBYo9hI_zc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=dnBYo9hI_zc</guid>
-      <pubDate>Sun, 20 Dec 2026 08:05:20 +0000</pubDate>
+      <title>On the morning Lalbagh Express, the quieter window is left in December and right in June</title>
+      <link>https://www.youtube.com/watch?v=YJE_WTFqUGU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=YJE_WTFqUGU</guid>
+      <pubDate>Mon, 21 Dec 2026 15:15:16 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>dnBYo9hI_zc</news:videoId>
-      <news:publishedIst>2026-12-20T13:35:20+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/dnBYo9hI_zc/hqdefault.jpg"/>
+      <news:videoId>YJE_WTFqUGU</news:videoId>
+      <news:publishedIst>2026-12-21T20:45:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/YJE_WTFqUGU/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AIM asked whether a person or a machine can identify an Indian city from the shape of its roads alone. The test used 384 one-kilometre squares from Bengaluru, Chandigarh, Chennai, Delhi, Jaipur and Kolkata. Street names, landmarks, GPS coordinates, and the difference between a motorway and a residential street were stripped away. A machine-learning model was given the same six choices. Roads came from OpenStreetMap. AIM studied one 8 kilometre by 8 kilometre area per city, cut into 64 pieces. The results apply to these six areas. Coverage and the way roads are mapped can affect the scores.</p>
-        <p>The opening example is Connaught Place in New Delhi. At street level, a meeting point described only as the white building with the pillars is not enough, because every corner looks familiar. From above, with shop signs, cars, and buildings removed, the rings identify the place. Sliding the map about 3 kilometres still yields Delhi, because of a recognised roundabout. A grid alone is not enough either: three grids appear in three different cities. A clue is tied to a 1953 plan for a new capital, Chandigarh, whose long roads divide the city into sectors. With north at the top, that mapped grid sits at an angle.</p>
-        <p>Street tilt was measured by putting one end of a straight road stretch at the centre of a compass. Because a road runs both ways, north and south were grouped. Similar angles were grouped, metres in each group were added, and the same was done for every line in the square. A longer spoke means a larger share of road pointing that way. The model received those 36 directional shares plus total road length, and nothing else. It is a random forest of 500 decision trees. The trees learn rules from labelled examples, and on a new map their scores are averaged. The highest score wins.</p>
-        <p>A street can run off one square onto its neighbour. Training on one square and testing on the next could reward the model for seeing the same street twice. A whole quarter of each map was held out, with a kilometre of space between the training examples and the test. The test quarter was then moved to the next corner, and training was repeated, for four rounds. Every square received one guess. The rotation check reused those squares.</p>
-        <p>With six cities, picking at random should get about 64 right out of 384. The model got 179, nearly three times what chance would give, and still more wrong answers than right. A second forest trained on road length alone got 75. The model recognised 51 of Chandigarh's 64 squares. For Jaipur it got 7 right out of 64, and called 22 of those same squares Kolkata. One Jaipur square was completely blank, with no roads in the selected categories. It was kept in, and the model guessed Chandigarh. A second square was Bengaluru, and the model got it right.</p>
-        <p>Turning that Bengaluru map, with the same roads, lengths, and turns, made the model say Delhi. Across all maps, 62 answers changed. Twelve correct guesses became mistakes, 19 mistakes went the other way, and the score rose by seven. That result is limited to these squares. There is no reason to expect a sideways map to work better everywhere. Pairing every direction with the one a quarter turn away kept the combined length the same when those two swapped. After retraining, the model got 189 right, and either way up every answer stayed put, including the wrong ones. The answer to the title question is sometimes. One kind of model had six options and only a small part of each city. The model could not be dropped anywhere in India. A second Delhi square, just down the road from Connaught Place, is then given with the line "Our first mall picked Bengaluru." Recognising a place is not the same as recognising the shape of one street.</p>
-        <p>Map data are credited to OpenStreetMap contributors for 16 and 17 December 2026, with extracts from Geofabrik and Overpass, under ODbL 1.0. Further reading listed with the test includes a Chandigarh Administration city plan and Geoff Boeing's paper Urban spatial order. The maps in the experiment were drawn from real road data.</p>
+        <p>AIM asked which side of a window seat on the morning Lalbagh Express from Bengaluru to Chennai gets less sun. The written account identifies the service as train 12608 and says it was traced minute by minute on 21 December and 21 June, later specified as 21 December 2026 and 21 June 2027. The comparison uses a 06:25 to 12:20 timetable, mapped track directions, and the sun's position. Left and right assume the passenger faces the direction of travel. The estimates measure which side faces the sun. Trees, roofs, clouds, and curtains can still change how much light reaches a seat.</p>
+        <p>The spoken account says that in December the pick is the left, and that six months later that is the side to avoid. Chennai is almost due east of Bengaluru, but the track is not a straight line, including a bend just before Jolarpettai. In 4 minutes the train turns 166 degrees, while the sun's compass direction changes by less than half a, with that spoken figure cut off. At 7:30 in December the train points 144 degrees clockwise from north and the sun sits at 118, so the turn toward the sun is left. At 8:45 the train is heading almost due north and the turn is right.</p>
+        <p>For 21 December the spoken account says the right window faces the sun for "4 and 47" and the left for 53 minutes; unlike the June totals, it does not spell out hours on that December line. The journey is 5 hours and 55 minutes. The two window totals are 15 minutes short, because in the first 15 minutes the sun is still below the horizon. In southern India the sun rises south of east in December and north of east in June. At Katpadi at 9:48, the December sun is on the right and on 21 June it is on the left. Over the June trip the left side faces the sun for 4 hours and 36 minutes and the right for an hour and 19. An hour's delay drops December's 53 left-side minutes to 44 and raises June's right-side time from 79 minutes to 88, without changing the seat choice. Facing the direction of travel, with the curtain open, the pick is left in December and right in June.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>AIM tested 384 one-kilometre road-only squares from Bengaluru, Chandigarh, Chennai, Delhi, Jaipur and Kolkata, with names, landmarks, and coordinates removed.</li>
-        <li>A random forest of 500 trees received only 36 directional road-length shares plus total road length for each square.</li>
-        <li>A quarter of each city map was held out, with a one-kilometre gap, and testing was rotated across four rounds so each square got one guess.</li>
-        <li>Chance would give about 64 correct answers out of 384. The model got 179, still more wrong than right. A length-only forest got 75.</li>
-        <li>The model recognised 51 of Chandigarh's 64 squares. For Jaipur it got 7 of 64 right and labelled 22 of those squares as Kolkata. One blank Jaipur square was kept and guessed as Chandigarh.</li>
-        <li>Turning a Bengaluru square made the model say Delhi. Across all maps, 62 answers changed and the score rose by seven.</li>
-        <li>Pairing each direction with the one a quarter turn away and retraining produced 189 correct answers that stayed the same when the maps were turned.</li>
-        <li>The results apply to these six areas. Coverage and mapping can affect the scores. One line says "Our first mall picked Bengaluru."</li>
+        <li>The question is which window seat on the morning Lalbagh Express, train 12608, from Bengaluru to Chennai gets less sun.</li>
+        <li>The comparison uses 21 December 2026 and 21 June 2027, a 06:25 to 12:20 timetable, and assumes the passenger faces the direction of travel.</li>
+        <li>In December the pick is the left. In June the left is the side to avoid.</li>
+        <li>At Katpadi at 9:48, the December sun is on the right and the 21 June sun is on the left.</li>
+        <li>June totals are 4 hours and 36 minutes on the left and an hour and 19 on the right. The December right-side total is given as "4 and 47", without hours spelled out, and the left as 53 minutes.</li>
+        <li>An hour's delay changes the minute counts and does not change the seat choice. Trees, roofs, clouds, and curtains can still change the light at a seat.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Saurabh Kushwah says Bullet's 90-second soaps still have to prove they pay</title>
+      <link>https://www.youtube.com/watch?v=QEhQVVEFKfM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QEhQVVEFKfM</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:38 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>QEhQVVEFKfM</news:videoId>
+      <news:publishedIst>2026-12-21T20:30:38+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/QEhQVVEFKfM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Saurabh Kushwah, co-founder and chief product and technology officer of Bullet Microdrama and co-founder of Trinetra AI, spoke about whether the phone replaces television, how software scores a story before it is shot, what AI does to writers, and whether Bullet can pay for itself without Zee's cheques. The written account uses Trinetra AI. The spoken account also uses Trineitrai, Trinethra, and Trinetra. Kushwah is said to have built Bullet with Azeem Lalani. He thanked a host named in speech as Sudhie and later Sudhir. The written account does not name the host or Azeem Lalani.</p>
+        <p>Micro drama is described as a vertical serial of about one to two minutes, with a 90-second cliffhanger and a button to pay for the next episode. The opening spoken figures say Bullet has passed 28 million downloads, has about 7 million monthly users, and that people watch for more than 30 minutes at a time. Later the host says Bullet reported close to 20 million downloads and around 300,000 monthly paying users. Launch timing also disagrees: the host says Bullet launched in India in October 2025 and that Zee announced its stake that June; Kushwah says they started and launched last year on 5 August, then 15 August. The host later says Trinetra AI, described as the foundation Bullet runs on, launched in June, without a year.</p>
+        <p>Kushwah said the audience includes daily-soap viewers in tier two and tier three cities and some tier one cities, including Gen Z women and men and millennials. He called micro drama a ruthless attention-economy business. Attention has not gone down, he said; people have less patience for mediocre content, and attention has become more democratic, impatient, and extremely expensive to acquire. He described a new storytelling grammar of hooks, cliffhangers, short setup, and monetisation, and said they are not shortening stories but reducing the distance between two emotions. AI and social-sentiment data in the Trinetra programme, he said, give audience intelligence before a title is made. Generative AI helps build content. They test demand on Meta and Google and can scrap or change a title without spending crores of rupees. They are not in a volume game of making 100 or 500 titles, he said, because data also saves money on what not to build.</p>
+        <p>He named three user tests: the first 10 seconds, whether the next 10 minutes are worth the time, and whether it is worth paying. Mobile data is not the money issue, he said, because bandwidth is cheap after 4G and 5G. The money question is urge to watch versus worth to pay, including subscription. He named Trishul, which evaluates a script, suggests hooks, and gives a green-light score from more than 400 data sets before airing; Dumru voice and Dumru music; and Rudra, an image, lip-sync, and video-generation model. He claimed they are the only company in the Indian space, apart from Chinese or American companies, with their own video generation model. An agent named Vidya covers cinematography, lights, production, and edits, with human specialists validating and intervening. Writers and Vidya both propose hooks, he said, and data decides. He called downloads and viewership vanity metrics and said willingness to pay is the moat. Copying what already works, he said, is the penguin effect. They split work into adaptation micro dramas and experimentation micro dramas.</p>
+        <p>The host cited a producer claim that no major Indian micro drama platform is profitable. Kushwah's spoken reply is "we won't get shy away that you're also not a profitable company for now." He said they can forecast which show is earning now and expected money over the next 30, 60, and 90 days. The host said Kuku TV's subscription or viewers fell from almost 3 million to 1.03, adding that the figure was from memory; later speech spells Cucutv. Kushwah said he has worked on micro drama since 2014 and previously launched OTT platforms for Zee. The host said Zee's profit fell 48 percent in the April to June quarter and asked how long Zee will fund Bullet. Kushwah said the path to profitability, unit economics, marketing cost versus lifetime value, content cost, and profit after tax have been the agenda, and that they will grow slow and steadily.</p>
+        <p>In rapid fire, Kushwah said the longest micro drama he watched in one go was 30 to 35 minutes, a title made using Vidya. Asked which Zee soap he would shrink to 90 seconds first, the spoken answer is incomplete. On television in 2030 he said both, and that tokenomics may mean paying audiences to watch. On Pocket FM shutting its video app after five months, he called it a possible learning or a lack of conviction. He said viewers are accepting AI-written romance, that micro drama is not a fad, and that Kannada is the biggest language on Bullet after an unfinished prompt. He closed by saying people pay for emotions rather than content.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Saurabh Kushwah, co-founder and chief product and technology officer of Bullet Microdrama, said people pay for emotion and that Bullet is not yet a profitable company.</li>
+        <li>Opening spoken figures put Bullet past 28 million downloads and about 7 million monthly users. Later the host said close to 20 million downloads and around 300,000 monthly paying users.</li>
+        <li>Launch dates disagree: October 2025 in one spoken account, and 5 August then 15 August of last year in Kushwah's account.</li>
+        <li>Kushwah named Trishul for pre-airing script scores, Dumru for voice and music, Rudra for video generation, and an agent named Vidya, with humans still validating.</li>
+        <li>The host said Zee's profit fell 48 percent in the April to June quarter. Kushwah said unit economics and willingness to pay are the path, and that they will grow slow and steadily.</li>
+        <li>The written name is Trinetra AI. Spoken names include Trineitrai, Trinethra, and Trinetra. The host is named in speech as Sudhie and Sudhir.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Reliance's proposed Jamnagar AI data centre has its own special economic zone</title>
+      <link>https://www.youtube.com/watch?v=2JwumXq_jlQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2JwumXq_jlQ</guid>
+      <pubDate>Mon, 21 Dec 2026 14:30:21 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>2JwumXq_jlQ</news:videoId>
+      <news:publishedIst>2026-12-21T20:00:21+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2JwumXq_jlQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>UNI reports that the Centre has notified a special economic zone for Reliance's proposed 17,500 crore rupee AI data centre in Jamnagar. Commerce Ministry records, as cited in the written account, project 28,800 crore rupees in exports over five years. The written account says the first 120 megawatt phase is due by the end of 2026. The spoken account says the same UNI and Commerce Ministry figures, and explains the export as selling computing: companies abroad run their AI on servers in India. Inside the zone, servers and equipment come in without import duty. The facility is not yet running. Reliance says its first 120 megawatt phase in Jamnagar should be commissioned by the end of this year. Meta has signed up to lease 168 megawatts there; that Meta figure is in the spoken account and not in the written note. Later the spoken account says the end of the month is the real test, which differs from the end of 2026 and from the earlier end-of-year line.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>UNI reports that the Centre has notified an SEZ for Reliance's proposed 17,500 crore rupee AI data centre in Jamnagar.</li>
+        <li>Commerce Ministry records project 28,800 crore rupees in exports over five years.</li>
+        <li>The spoken account says computing sold to companies abroad is the export, and that servers and equipment enter the zone without import duty.</li>
+        <li>The first 120 megawatt phase is due by the end of 2026 in writing, by the end of this year in one spoken line, and the end of the month is later called the real test.</li>
+        <li>The spoken account says Meta has signed up to lease 168 megawatts. The written note does not give that figure.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Why India gave Reliance's 17,500 crore rupee Jamnagar AI data centre its own zone</title>
+      <link>https://www.youtube.com/watch?v=1rlaUiZlsFY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1rlaUiZlsFY</guid>
+      <pubDate>Mon, 21 Dec 2026 14:30:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>1rlaUiZlsFY</news:videoId>
+      <news:publishedIst>2026-12-21T20:00:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/1rlaUiZlsFY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On Saturday, news agency UNI reported that the Centre had notified a special economic zone for Reliance Industries' proposed 17,500 crore rupee AI data centre in Jamnagar, Gujarat. The written account names the hosts as Siddhanth and Ravi. The spoken account names the speaker as Siddhant, with Ravi as co-host. The zone covers about 85 hectares, about 211 acres in writing and nearly 211 acres in speech, at Navagam village in Jamnagar district. Commerce Ministry Board of Approval records, cited by UNI, put expected exports at 28,800 crore rupees over five years, with 4,250 direct jobs and 16,000 indirect jobs. The spoken account says a data centre exports by selling computing as a service when a company abroad trains or runs AI on servers in Jamnagar.</p>
+        <p>AI data centres need land, power, and water, and Reliance already has all three in Jamnagar next to its refinery, the spoken account says. In February, at the India AI Impact Summit, Mukesh Ambani announced about 110 billion dollars of AI and data centre investment over seven; that spoken figure is cut off after "seven" and is not in the written key numbers. In June, at Reliance's annual general meeting, Akash Ambani said the first 120 megawatt phase in Jamnagar should be commissioned by the end of this year. The written account dates that phase to the end of 2026. Later the spoken account says the first 120 megawatts are due by the end of this month. In June, Meta said Reliance will build it a 168 megawatt data centre in Jamnagar, which Meta will lease. The spoken account adds that Meta says it will run on renewable energy and be cooled with desalinated, with that line cut off. The reports did not say which of these projects the new zone will hold.</p>
+        <p>An SEZ is described as a piece of India treated like foreign soil for trade, where units can bring in goods for their work without import duty, including servers, cooling, and power equipment. Under the SEZ Act, selling from the zone into the rest of India counts as an import, so the zone works best for serving customers; that spoken sentence is cut off. Finance Minister Nirmala Sitharaman announced a tax holiday until 2047 for foreign cloud companies that serve customers worldwide from data centres in India, for their global business if they meet the conditions, while Indian customers have to be served through an Indian; that last phrase is also cut off.</p>
+        <p>Cushman and Wakefield counts about 1,800 megawatts of operating data centre capacity across India's top seven markets. The written account dates that figure to the first half of 2026; the spoken account says as of June. A 2025 Bloomberg report said Reliance was considering up to 3 gigawatts in Jamnagar alone. AIM's calculation is that this is more than one and a half times India's operating capacity today, in one town. Google is building an AI hub in Visakhapatnam, and Nvidia just bought a stake in L&amp;T's AI computing arm, the spoken account says. AIM's own analysis this month found that most of India's planned data centre pipeline is still at the land stage. Three gigawatts is still only a target, and Reliance has not said when it will get there. A data centre runs round the clock and needs steady electricity and cooling, not just land. Whether a refinery town becomes India's AI capital depends on what actually switches on.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>UNI reported that the Centre notified an SEZ for Reliance's proposed 17,500 crore rupee AI data centre in Jamnagar, covering about 85 hectares at Navagam village.</li>
+        <li>Projected exports are 28,800 crore rupees over five years, with 4,250 direct and 16,000 indirect jobs.</li>
+        <li>Akash Ambani is cited for a first 120 megawatt phase: end of 2026 in writing, end of this year and later end of this month in speech.</li>
+        <li>Meta is cited for a 168 megawatt data centre in Jamnagar that Reliance will build and Meta will lease.</li>
+        <li>Cushman and Wakefield puts operating capacity in India's top seven markets at about 1,800 megawatts. A 2025 Bloomberg report said Reliance was considering up to 3 gigawatts in Jamnagar.</li>
+        <li>The written host name is Siddhanth. The spoken name is Siddhant. The reports did not say which Jamnagar projects the new zone will hold.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Gujarat's GCC Policy 2.0 can refund up to 35 percent of some GPU and cloud bills</title>
+      <link>https://www.youtube.com/watch?v=9CO0RUoCOGo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9CO0RUoCOGo</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:35 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>9CO0RUoCOGo</news:videoId>
+      <news:publishedIst>2026-12-21T19:30:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/9CO0RUoCOGo/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Gujarat's GCC Policy 2.0 doubles the investment target to 20,000 crore rupees and can pay back up to 35 percent of operating costs, including cloud, AI compute and GPU bills, the written account says. The spoken account does not name Policy 2.0. It states targets of at least 250 new GCC units, more than 50,000 jobs, and 20,000 crore rupees in investment. The investment goal is double the earlier one. The unit and job targets are unchanged. Companies now choose one of three incentive models.</p>
+        <p>The first model supports both building and running a centre. The state will reimburse a quarter of eligible capital spending up to 400 crore rupees, paid over five years. The old cap was 200 crore rupees. Alongside office lease, bandwidth and power, the policy lists cloud rental including AI compute credits, software subscriptions, and "GPU related," with the spoken line cut off after those words. Under the asset-light model, up to 35 percent of that bill could come back from the state within the ceiling. The third model is not named or described. Gujarat has more than 45 centres in Ahmedabad and over 35 in Vadodara, according to the state government. A report back by the Karnataka government, as spoken, puts Karnataka's count at more than a thousand. The investment target works out to about 80 crore rupees per unit, up from 40 crore rupees, which points to larger centres rather than more of them. The closing question is whether a third of the GPU and cloud bill coming back from the state would decide where the next engineering centre goes, or whether talent still decides the city.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Gujarat's GCC Policy 2.0 doubles the investment target to 20,000 crore rupees and can pay back up to 35 percent of operating costs, including cloud, AI compute and GPU bills.</li>
+        <li>Spoken targets are at least 250 new GCC units, more than 50,000 jobs, and 20,000 crore rupees in investment.</li>
+        <li>The first spoken model reimburses a quarter of eligible capital spending up to 400 crore rupees over five years. The old cap was 200 crore rupees.</li>
+        <li>Under the asset-light model, up to 35 percent of that bill could come back within the ceiling. The third model is not described.</li>
+        <li>Gujarat has more than 45 centres in Ahmedabad and over 35 in Vadodara, according to the state government. Karnataka's count is put at more than a thousand.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Andhra Pradesh's 10-qubit processor still has no public performance numbers</title>
+      <link>https://www.youtube.com/watch?v=fyvLh4S3rGY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=fyvLh4S3rGY</guid>
+      <pubDate>Mon, 21 Dec 2026 13:30:35 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>fyvLh4S3rGY</news:videoId>
+      <news:publishedIst>2026-12-21T19:00:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/fyvLh4S3rGY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Andhra Pradesh has unveiled a 10-qubit superconducting quantum processor designed in Amaravati, plus plans for quantum hardware exports and an open quantum foundry, the written account says. The benchmarks are not public yet. The spoken account asks whether India could become a global manufacturing hub for quantum hardware before it builds a commercially competitive large-scale quantum computer. It says the processor was designed in Amaravati as part of the state's quantum valley programme, and it calls the chip a 10 qubit processor without the word superconducting. Commercial export of quantum hardware manufactured by two Amaravati-based companies, Qubit Force and QNu Labs, is named as among the most significant developments. The written account presents exports as plans and does not name those companies. The state is also expected to unveil domestically developed quantum control and readout electronics, specialised power systems, and plans for an open quantum foundry. Public announcements about the new processor have yet to disclose gate fidelity, coherence times, and readout error rates. The next indicators named are independently verified processor benchmarks, repeat international orders, and commissioning of the proposed quantum foundry.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account says Andhra Pradesh unveiled a 10-qubit superconducting quantum processor designed in Amaravati, with plans for hardware exports and an open quantum foundry.</li>
+        <li>The spoken account names Qubit Force and QNu Labs for commercial export of quantum hardware. The written account does not name those companies.</li>
+        <li>Gate fidelity, coherence times, and readout error rates have not been disclosed.</li>
+        <li>The next tests named are independently verified benchmarks, repeat international orders, and commissioning of the proposed foundry.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>N. Chandrababu Naidu unveiled a 10-qubit processor designed in Amaravati</title>
+      <link>https://www.youtube.com/watch?v=uKOR4_lKGjA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=uKOR4_lKGjA</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:25 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>uKOR4_lKGjA</news:videoId>
+      <news:publishedIst>2026-12-21T18:30:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/uKOR4_lKGjA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Andhra Pradesh Chief Minister N. Chandrababu Naidu unveiled a 10-qubit superconducting quantum processor designed in Amaravati, alongside plans for an open quantum foundry, Bharat Quantum OS, and quantum hardware exports to the United States and Europe from Qubit Force and Qubitech, the written account says. India has built quantum processors before, from the DRDO-TIFR six-qubit chip to QpiAI's 25 qubits. The new chip's performance numbers are not public yet. The spoken account dates the unveiling to 21 December at Quantum Leap Day in Vijayawada, and says the processor was designed in Amaravati under the state's Quantum Valley programme. It names Andhra Pradesh IT Minister Nara Lokesh and representatives from IBM Research, the National Quantum Mission, C-DAC, and several Indian research institutions as participants. The state government's latest announcement is credited with 17 technology initiatives and 24 proposed memoranda of understanding.</p>
+        <p>On exports, the written account names Qubit Force and Qubitech. The spoken account first names Qubit Force and "QB", then later "QB Tech". Qubit Force's Amaravati One U and Q Shiva cryogenic systems are listed in the export portfolio. QB Tech's specialised cryolink DC wire harnesses are scheduled for export to Winston-Salem State University in North Carolina. Those components carry electrical signals into quantum computing systems at extremely low temperatures. The state is also expected to unveil domestically developed quantum control and readout electronics, specialised power systems, and an open quantum foundry that would give Indian researchers and startups domestic chip fabrication access. Amaravati Quantum Valley is promoting an open-source initiative called Bharat Quantum OS. The programme included live demonstrations of two quantum algorithms in collaboration with IBM. Another initiative would establish seven specialised quantum research hubs under a name spoken incompletely as "Amaravati Quantum and AI Innovation." Andhra University is expected to receive a Q-shiva cryogenic system for student research.</p>
+        <p>The announcement is being positioned as a national first, the spoken account says, then notes earlier Indian processors. In August 2024, scientists from DRDO and the Tata Institute of Fundamental Research completed end-to-end testing of a six-qubit superconducting system, with the rest of that phrase cut off. Qubits were designed and fabricated at TIFR in Mumbai, and Tata Consultancy Services developed the cloud interface. In April 2025, Bengaluru-based QPi AI unveiled a quantum computer with 25 superconducting qubits under the National Quantum Mission. The written spelling is QpiAI. Andhra Pradesh is also pursuing a separate IBM and TCS partnership announced in May last year to install an IBM quantum system two in Amaravati. Public announcements about the new 10-qubit processor have not disclosed gate fidelity, coherence times, or readout error rates.</p>
+        <p>The stated take is that the most commercially significant Amaravati development could be export of specialised quantum components, giving India a chance to supply international quantum companies while domestic processor technology matures. Proof would come from independently verified processor benchmarks, repeat international orders, and commissioning of the proposed quantum foundry. One spoken line spells the city Amravati.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>N. Chandrababu Naidu unveiled a 10-qubit superconducting quantum processor designed in Amaravati. The spoken account dates the unveiling to 21 December at Quantum Leap Day in Vijayawada.</li>
+        <li>The written export partners are Qubit Force and Qubitech. Speech first says QB, then QB Tech.</li>
+        <li>QB Tech's cryolink DC wire harnesses are scheduled for export to Winston-Salem State University in North Carolina.</li>
+        <li>Plans include an open quantum foundry, Bharat Quantum OS, domestic control and readout electronics, and specialised power systems.</li>
+        <li>Earlier Indian processors cited are a DRDO-TIFR six-qubit system tested in August 2024 and QpiAI's 25-qubit computer in April 2025.</li>
+        <li>Gate fidelity, coherence times, and readout error rates for the new processor are not public.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Bank of Maharashtra restored 90.06 crore rupees after an alleged 92 crore rupee cyber theft</title>
+      <link>https://www.youtube.com/watch?v=9qX9DCz9pxg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9qX9DCz9pxg</guid>
+      <pubDate>Mon, 21 Dec 2026 12:30:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>9qX9DCz9pxg</news:videoId>
+      <news:publishedIst>2026-12-21T18:00:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/9qX9DCz9pxg/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Cybercriminals allegedly moved more than 92 crore rupees out of Bank of Maharashtra through 1,113 transactions across 57 banks between 14 and 17 December. Affected accounts included a Maharashtra rural roads scheme and the BCCI. Pune Police say the attackers compromised the bank's maker-checker approval system on its MahaPay platform. The bank has restored 90.06 crore rupees, while police and I4C trace the money. The spoken account says the attack went undetected for nearly three days at the Pune-headquartered bank, which it calls one of India's largest public sector banks. It places the breach between the 14th and 17th of December and names the Maharashtra government's rural road development programme and the Board of Control for Cricket in India. The year of those December dates is not stated. The spoken "1,113" is not followed by the word transactions.</p>
+        <p>The incident came to light after a corporate customer reported an unauthorised debit of 4.5 lakh rupees. Examination then found suspicious activity within MahaPay, described as the bank's corporate payment platform for high-value and bulk payments. By 18 December, the bank's IT department had filed a complaint with Pune cyber police. Pune police preliminary investigations, as spoken, say the attackers compromised the maker-checker mechanism itself, the dual authorisation architecture that separates payment initiation from approval. Additional Commissioner of Police for Crime Tejashree Satpute is quoted as saying the intruders had allegedly manipulated administrative privileges associated with the payment verification system. Investigators suspect the compromise allowed fraudulent transactions to proceed without approval from authorised corporate representatives, and they are examining irregularities in user permissions and authentication controls. The precise initial entry point, the extent of the infrastructure compromise, and the identity of those responsible are still under investigation. Police have identified a network of suspected mule accounts, some reportedly opened two to three months before the incident, and are examining whether forged identification documents were used. The spoken account names the investigating Home Ministry cyber body as "14C"; the written account names I4C.</p>
+        <p>On 20 December, Bank of Maharashtra restored 90.06 crore rupees across the two major affected accounts: 86.14 crore rupees credited to the Mukhyamantri Gram Sadak Yojana account and 3.92 crore rupees returned to the BCCI. The cricket board confirmed that it suffered no financial loss and maintained that the incident originated within the bank's systems. Police confirmed that individual customer accounts were affected, while the total number and financial exposure had not yet been disclosed. Reimbursing customers is not the same as recovering stolen funds, and investigators are still tracing the diverted money. In a 19 December regulatory disclosure to the stock exchanges, the bank said its preliminary assessment indicated no material impact on operations or business continuity, with a detailed assessment and remedial measures underway. The commentary treats the most concerning aspect as the apparent compromise of the mechanism meant to prevent unauthorised payments. A forthcoming forensic investigation could establish whether this was an isolated access-control failure or a broader weakness in the bank's security architecture. The open question is whether banks should have to disclose detailed findings after major cyber incidents.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Cybercriminals allegedly moved more than 92 crore rupees out of Bank of Maharashtra through 1,113 transactions across 57 banks between 14 and 17 December.</li>
+        <li>Pune Police say the attackers compromised the maker-checker approval system on MahaPay. Additional Commissioner Tejashree Satpute said administrative privileges on the payment verification system were allegedly manipulated.</li>
+        <li>The incident came to light after a corporate customer reported an unauthorised debit of 4.5 lakh rupees. The bank complained to Pune cyber police by 18 December.</li>
+        <li>On 20 December the bank restored 90.06 crore rupees: 86.14 crore to the Mukhyamantri Gram Sadak Yojana account and 3.92 crore to the BCCI.</li>
+        <li>The BCCI said it suffered no financial loss. Individual customer accounts were also affected, with totals still undisclosed. Police and the cyber coordination centre are tracing the money.</li>
+        <li>The written account names I4C. The spoken account says "14C". The year of the December dates is not stated.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Relanto says the same enterprise AI task can burn 4 to 100 times more tokens by model</title>
+      <link>https://www.youtube.com/watch?v=w1E1cr0kqFg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=w1E1cr0kqFg</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>w1E1cr0kqFg</news:videoId>
+      <news:publishedIst>2026-12-21T17:30:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/w1E1cr0kqFg/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sudhi Sachdev, principal host at AIM, spoke with Relanto co-founder and chief executive Rajan Gaur and co-founder and chief operating officer Yeshwant Nayak about token governance, agent cancellations, and what boards should track. The spoken account names both guests and does not name the host. Relanto was started in January 2021 after the founders got together in mid-2020. Rajan, who also calls Yeshwant Yash, said they were partners at another startup and had consulting backgrounds. Their first customer in the first quarter was a large high-tech company. The host first said Relanto has 40-plus Fortune 500 customers, then later more than 45. Rajan said the firm grew from that 2021 first customer to about 40-plus large Fortune 500 customers.</p>
+        <p>Yeshwant said the same task can consume anywhere between 4 and 100 times as many tokens depending on the model, and that success depends on token governance and on agent governance for accuracy, cache management, and memory management. Relanto's own AI-first lab saw frontier-model costs rise almost fourfold in month one and eightfold in month two, after which he demanded spend visibility. An AI leader produced a simple Excel dashboard that became TokenomIQ, which tracks tokens a company consumes. LiveMeasure benchmarks and tests agent performance, gives an accuracy score, and indicates what is needed in a scaled environment. An agentic sales framework is named CS assist. The host cited a 2026 survey of 500 enterprises in which 79 percent had AI costs overrun. The host also said Uber ran out of its entire annual budget in four or five months; that is the host's statement, not a guest confirmation. The host uttered "9,574 things were not envisaged," a figure that is not explained.</p>
+        <p>A Gartner forecast cited in the conversation says that by the end of 2027, 40 percent of agents will be cancelled. Yeshwant said 40 percent is less and he expects more, and that Gartner is right. Companies that raced in the last 18 months built an org chart of agents, he said, while agents should be tied to a business intent. Early agents were built when token cost was almost 200 to 300 percent more than today. Another Gartner report, as spoken, quotes token cost reduced almost from 200 to 250 percent while consumption is predicted to increase 300 to 400 percent; those percentage figures are ambiguous. Rajan said a sales agent requesting budget and a finance agent refusing it may lead to agent-to-agent negotiation in 18 to 24 months, and that this is already the reality in places. In the short term, humans should still validate, approve, and sign off.</p>
+        <p>The host recounted a conversation with Pat Casey, described as chief technology officer of ServiceNow, about an internal HR agent that people liked until they asked it to increase their salary and it started to consider those requests. Yeshwant said an agent can have the capability to change salary if guardrails are missing, and that accountability sits with the builder. After TokenomIQ outreach, one customer replied in less than 10 minutes and met the next day. An enterprise architect later said the product saved their jobs because for the last three days they had been burning 9,000 dollars a night on token use and did not know where it was going. The written account calls this a Fortune 500 firm. The spoken account does not name the company or state that it is Fortune 500. The host cited Gartner that a third, or 33 percent, of enterprise software will be agentic by 2028. Yeshwant said the data part of SaaS remains and the application part goes away. Rajan said companies will buy outcomes through an agentic enterprise.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Yeshwant Nayak said the same enterprise AI task can consume 4 to 100 times as many tokens depending on the model and on governance.</li>
+        <li>Relanto products named are TokenomIQ for token spend, LiveMeasure for agent performance, and CS assist for sales.</li>
+        <li>A Gartner forecast says 40 percent of agents will be cancelled by the end of 2027. Nayak said he expects more than 40 percent.</li>
+        <li>One customer, after a TokenomIQ meeting, said it had been burning 9,000 dollars a night on tokens for three days. The written account calls the firm Fortune 500; the spoken account does not.</li>
+        <li>Rajan Gaur said agent-to-agent budget negotiation may arrive in 18 to 24 months, while near-term sign-off should remain with humans.</li>
+        <li>The written account names host Sudhi Sachdev. The spoken account does not name the host.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>TeamLease puts 2026 Indian tech returns from the US at 13,000 to 14,000</title>
+      <link>https://www.youtube.com/watch?v=sxZWJtTBfEM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sxZWJtTBfEM</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:37 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>sxZWJtTBfEM</news:videoId>
+      <news:publishedIst>2026-12-21T17:30:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/sxZWJtTBfEM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>An estimated 13,000 to 14,000 Indian tech professionals have returned from the United States in 2026, according to TeamLease data. The spoken account says through December of 2026. That follows a 56 percent jump in returnees between 2024 and 2025. The spoken account says the count rose from roughly 9,700, then cuts off before the later figure. The written account does not give those year counts. A separate eight-month study by CIEL HR, as named in speech, tracked more than 13,500 US-to-India job transitions. Technology and IT accounted for 45.5 percent of that wave, led by software engineering at 20.2 percent and data, AI, and analytics at 13.3 percent.</p>
+        <p>TeamLease Digital's Neeti Sharma, speaking with news agency ANI, attributed 50 to 60 percent of the move to H-1B visa uncertainty and US tech layoffs. Later speech spells the name Niti Sharma and reuses 50 to 60 percent for returns tied to India's GCC boom. The written account says the 100,000 dollar H-1B fee is extended. The spoken account says a payment requirement on certain new H-1B petitions was extended until September of 2027, that federal courts blocked its collection, and that there is a 103,265 dollar fee proposal, higher wage thresholds, and suspended green-card labour certification processing. Last month IBM ended H-1B and green-card sponsorship for most US consulting roles, gave affected staff three weeks to relocate or quit, and Vice President JD Vance praised the move. The written account says IBM ends most consulting visa sponsorships.</p>
+        <p>The stated angle is that Washington expects US companies to hire local replacements, while American multinationals instead move work to where the talent has landed. Returnees are described as taking roles in Bengaluru, Hyderabad, and Pune. According to TeamLease, a full-stack engineer making 105,000 dollars a year in the United States can expect about 19 lakh to 30 lakh rupees annually in India, even in the top 1 percent of skill. Lower living costs narrow the purchasing-power gap, and specialised AI, cloud, and cybersecurity talent can command a stronger premium. The closing questions are whether America is losing the AI talent race, or whether the pay gap will push India's best toward Europe, Canada, Dubai, or other hubs. The spoken opinion is that visa-free work and faster career growth in India may outweigh a six-figure US salary, while 19 to 30 lakh pay could still send talent elsewhere.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>TeamLease data put Indian tech returns from the United States at an estimated 13,000 to 14,000 in 2026, after a 56 percent jump between 2024 and 2025.</li>
+        <li>Neeti Sharma of TeamLease Digital linked 50 to 60 percent of the move to H-1B uncertainty and US layoffs. Speech also spells the name Niti Sharma.</li>
+        <li>The written account says the 100,000 dollar H-1B fee is extended. Speech cites a September 2027 extension, court blocks on collection, and a 103,265 dollar fee proposal.</li>
+        <li>IBM ended most consulting visa sponsorships. JD Vance praised the move, according to the spoken account.</li>
+        <li>A US full-stack salary of 105,000 dollars is set against about 19 to 30 lakh rupees in India, even for top-percentile skill.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A 102.5 CLAT score that won rank 113 last year now lands at rank 5,142</title>
+      <link>https://www.youtube.com/watch?v=2FCiczCJuTk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2FCiczCJuTk</guid>
+      <pubDate>Mon, 21 Dec 2026 11:30:18 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>2FCiczCJuTk</news:videoId>
+      <news:publishedIst>2026-12-21T17:00:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2FCiczCJuTk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>CLAT 2027 is under fire. A FixCLAT audit by two NLSIU students says three AI detectors flagged the paper's 23 passages at a 96 percent average AI score, 15 passages carried no source, and many general-knowledge answers sat inside the passages. A score of 102.5 that won rank 113 last year now lands at rank 5,142. The convener told The Times of India no AI test was run. Detectors cannot prove authorship on their own. The spoken account says the protesting students admit that limit. These figures are the claims in this account, not independently verified findings.</p>
+        <p>The spoken account asks viewers to imagine 16 months of teenage preparation and nearly 1.7 lakh rupees in coaching fees. A candidate who scored 102.5 out of 120 would have received all-India rank 113 last year and a place at NLSIU, then opened a scorecard on 18 December this year to all-India rank 5,142. After the 6 December exam, two fifth-year NLSIU Bengaluru students, named in speech as Prem Vinod Parvani and Kedar Manoj Amanji, launched fixclat.in and reviewed the paper. The written account does not name the students. They ran all 23 passages through three commercial detectors named Pangram, originality.ai, and GPTZero. Fifteen of the 23 passages printed no source. After a spoken correction, the audit found answers to at least 22 of 28 general-knowledge questions sitting inside the passages; the written account only says many GK answers sat inside the passages. Fill-in-the-blank questions had the missing words printed in the paragraph above. Picking the longest answer option worked 60 percent of the time across the exam and 75 percent of the time in English. The first legal-reasoning passage allegedly defined the tort phrase "frolic of his own" as to behave in a playful way.</p>
+        <p>With Karnataka domicile, 96.5 marks would have gotten a candidate into NLSIU last year; this year that score lands past rank, with the rank number missing from speech. Coaching heads report 30 to 50 students jammed onto the exact same score, with futures decided by tiebreakers and date of birth. Four undergraduate answer keys were modified after objections with zero questions dropped. FixCLAT alleges only one of those four changes was actually right. The spoken account names the CLAT 2027 convener as Professor Nandi Math Om Prakash V of WBNUJS and quotes him as saying a plagiarism check was run and, "however, we did not run any tests for AI. We would not be worried about the AI factor." The written account says the convener told The Times of India that no AI test was run, and does not name the convener. Officials defended the unusually easy paper by invoking rural inclusivity and a score range from 116 down to minus six. The consortium opened a grievance portal until 24 December and, according to speech, barred students from challenging the final answer key because an oversight committee under former Justice Krishna S. Dixit had already signed it off.</p>
+        <p>The FixCLAT petition drew over 500 signatures, including judges and lawyers, within just two, with the time unit cut off. Student body ABVP demanded immediate suspension of counselling and revised results. Parents and student groups are preparing public-interest litigation. The open question is whether India should mandate human-authorship audits for national entrance exams. Speech also asks for public disclosure, warns that Class 12 board exams start in February, and says a court-ordered re-exam would split thousands of 17-year-olds between boards and a second CLAT. If nothing changes, years of work could turn on a 0.25 mark lottery.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A FixCLAT audit by two NLSIU students says three AI detectors flagged CLAT 2027's 23 passages at a 96 percent average AI score, and that 15 passages carried no source.</li>
+        <li>A score of 102.5 that won all-India rank 113 last year now lands at rank 5,142.</li>
+        <li>Speech names the students as Prem Vinod Parvani and Kedar Manoj Amanji, and the detectors as Pangram, originality.ai, and GPTZero. The written account does not name them.</li>
+        <li>Speech, after a correction, says answers to at least 22 of 28 general-knowledge questions sat inside the passages. Writing says many GK answers sat inside the passages.</li>
+        <li>The convener told The Times of India that no AI test was run. Speech names Professor Nandi Math Om Prakash V of WBNUJS.</li>
+        <li>Detectors cannot prove authorship on their own. The open question is whether India should mandate human-authorship audits for national entrance exams.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>EXL marks 27 years with claims of a 92 percent first-pass ratio and 4 billion dollars in client savings</title>
+      <link>https://www.youtube.com/watch?v=-iqZV3TK6es</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-iqZV3TK6es</guid>
+      <pubDate>Mon, 21 Dec 2026 09:30:26 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>-iqZV3TK6es</news:videoId>
+      <news:publishedIst>2026-12-21T15:00:26+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/-iqZV3TK6es/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>EXL is marking 27 years. Leaders and employees describe the company as making humans into superhumans using AI, powered by data, AI, and domain context. No speaker is named. An opening speaker compares the work to Iron Man and the Avengers. Another says that in EXL's 27th year the company is celebrating much of the industry's AI pivot, delivers client, clinical, and financial outcomes, and is making a big pivot toward AI. Tenure claims include about 16 years and 18 years. One speaker started as a predictive modeller and founding member of the analytics team and now leads the overall AI and analytics team. Speech twice renders the company as Excel; the written name is EXL.</p>
+        <p>A speaker cites a 92 percent first-pass ratio as key to success in payment integrity. Another says EXL's north star is real results and measurable outcomes, grounded in trust in data and use of AI in workflows. Speech attributes 4 billion dollars of client savings last year to "my business unit" through a vertically integrated structure of data, AI, domain, and business context. The written account states 4 billion dollars in client savings without that business-unit or last-year framing. The talent pool includes doctors, nurses, data scientists, AI PhD scientists, technologists, and operators, with teams in the United States, the Philippines, and India. Culture words offered include opportunity, continuous learning, energy, happiness, impact driven, success driven, collaborative, adaptive, and growth oriented. The company says it orchestrates data, AI, and human expertise in healthcare, payment integrity, and beyond. These figures are EXL's own claims.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>EXL is marking 27 years and describes its work as combining data, AI, domain context, and people. Speakers are unnamed.</li>
+        <li>A speaker cites a 92 percent first-pass ratio in payment integrity.</li>
+        <li>Speech attributes 4 billion dollars of client savings last year to one business unit. The written account states 4 billion dollars in client savings without that framing.</li>
+        <li>The talent pool is described as doctors, nurses, data scientists, AI PhD scientists, technologists, and operators in the United States, the Philippines, and India.</li>
+        <li>Speech twice says Excel. The written name is EXL.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>EXL says it has over 74,000 employees across 11 countries and six continents</title>
+      <link>https://www.youtube.com/watch?v=row2iGd2g7c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=row2iGd2g7c</guid>
+      <pubDate>Mon, 21 Dec 2026 08:30:00 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>row2iGd2g7c</news:videoId>
+      <news:publishedIst>2026-12-21T14:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/row2iGd2g7c/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>EXL says that for 27 years it has delivered breakthrough transformation for global enterprises through innovation, and that beyond the innovation lies its people. Leaders share curiosity, passion for innovation, and a culture where everybody is empowered to think and contribute differently. No speaker is named. A speaker says they deliver client, clinical, and financial outcomes and are the best in the business to do that. Another line names curiosity, a love of innovating, and passion for the work. A speaker invites people who love data, technology, solving a business problem, and making an impact to join. Today, with over 74,000 employees across 11 countries and six continents, EXL's journey is powered by a global community. These figures are EXL's own claims.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>EXL says it has spent 27 years on transformation for global enterprises, and that its people are the distinguishing claim.</li>
+        <li>The company states over 74,000 employees across 11 countries and six continents.</li>
+        <li>Speakers are unnamed. Claims include client, clinical, and financial outcomes, curiosity, and empowerment to contribute differently.</li>
         </ul>
       ]]></description>
     </item>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 22 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-22.xml</link>
+    <description>News for Tuesday 22 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2026 01:33:13 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-22">
+      <news:scannedAt>2026-12-22T01:33:13.902861+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-22T07:03:13+05:30</news:scannedAtIst>
+      <news:longFormCount>9</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Tuesday 22 December 2026, retrieved at 07:03:13 IST.</news:method>
+      <news:latestLongForm videoId="YJE_WTFqUGU" published="2026-12-21T15:15:16Z">On the morning Lalbagh Express, the quieter window is left in December and right in June</news:latestLongForm>
+      <news:briefing>Tuesday 22 December 2026, retrieved at 07:03:13 IST. Cybercriminals allegedly moved more than 92 crore rupees out of Bank of Maharashtra through 1,113 transactions across 57 banks between 14 and 17 December, hitting a Maharashtra rural roads scheme and the BCCI. Pune Police say the attackers compromised the maker-checker approval system on MahaPay. The bank has restored 90.06 crore rupees.
+
+The Centre notified a special economic zone for Reliance Industries' proposed 17,500 crore rupee AI data centre in Jamnagar, with 28,800 crore rupees in projected exports over five years. Andhra Pradesh Chief Minister N. Chandrababu Naidu unveiled a 10-qubit superconducting quantum processor designed in Amaravati; gate fidelity, coherence times and readout error rates are not public. Gujarat's GCC Policy 2.0 doubles the investment target to 20,000 crore rupees and can pay back up to 35 percent of some operating costs, including cloud, AI compute and GPU bills. TeamLease data put Indian tech returns from the United States at an estimated 13,000 to 14,000 in 2026, with many joining India's GCCs at 19 to 30 lakh rupees rather than 105,000 dollars.
+
+CLAT 2027 is under fire after a FixCLAT audit by two NLSIU students said three AI detectors flagged 23 passages at a 96 percent average AI score. A score of 102.5 that won rank 113 last year now lands at rank 5,142. Relanto's Yeshwant Nayak said the same enterprise AI task can burn 4 to 100 times more tokens depending on the model. Bullet Microdrama co-founder Saurabh Kushwah said people pay for emotion, and that Bullet is not yet profitable. On the morning Lalbagh Express from Bengaluru to Chennai, the quieter window seat is left in December and right in June. EXL marked 27 years with claims of 74,000 employees, a 92 percent first-pass ratio in payment integrity, and 4 billion dollars in client savings.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
