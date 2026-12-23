@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Wednesday 23 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-23.xml</link>
+    <description>News for Wednesday 23 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 23 Dec 2026 01:34:42 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-23">
+      <news:scannedAt>2026-12-23T01:34:42.841787+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-23T07:04:42+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Wednesday 23 December 2026, retrieved at 07:04:42 IST.</news:method>
+      <news:latestLongForm videoId="IltLVSO517w" published="2026-12-22T15:00:18Z">Street interviews in Bengaluru ask whether the H-1B route is still worth it</news:latestLongForm>
+      <news:briefing>Wednesday 23 December 2026, retrieved at 07:04:42 IST. Indians lost a record 1,701.29 crore rupees to UPI fraud across 19.45 lakh cases between April and November, according to figures tabled in the Lok Sabha. That already tops the 1,300.43 crore rupees lost in the whole of last year. Case growth slowed to 12.8 percent, while the value stolen jumped 30.8 percent.
+
+India imports all of its rare-earth magnets, and 90 percent come from China. A 7,280 crore rupee scheme aims to build 6,000 tonnes of magnet capacity at home, with most of the money paid only once magnets are sold. Scimplify co-founder Sachin Santhosh expects a Chinese price and a non-Chinese price, and says buyers now want a second source more than the cheapest one.
+
+On 15 December, Prime Minister Narendra Modi hosted Australia's Anthony Albanese and Canada's Mark Carney in Miami for the first ACITI leaders' summit. The six proposed activities for 2027-28 are still marked tentative, and no funding figure was announced. Gujarat launched Semiconductor Policy 2.0, with 30 percent of capital costs for the first five approved projects in each category. India plans incentives of up to 24,000 crore rupees for 200 chip design companies under Semicon 2.0.
+
+Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December. A refused request to write a tokenizer spread among developers. Flash, the Bengaluru AI shopping startup backed by Binny Bansal, Kunal Shah and Lalit Keshre, is shutting down after 12.5 million dollars raised. DRDO is offering three licences to integrate a tactical surface-to-surface missile system, with a turnover bar of at least 1,130 crore rupees. Astrology apps passed 190 million downloads in India. Indian IT revenue grew 6.1 percent to 315 billion dollars while campus hiring fell. TeamLease still puts 2026 returns from the United States at 13,000 to 14,000.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
