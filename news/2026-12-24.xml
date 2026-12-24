@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Thursday 24 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-24.xml</link>
+    <description>News for Thursday 24 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 24 Dec 2026 01:32:20 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-24">
+      <news:scannedAt>2026-12-24T01:32:20.265548+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-24T07:02:20+05:30</news:scannedAtIst>
+      <news:longFormCount>12</news:longFormCount>
+      <news:shortCount>9</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Thursday 24 December 2026, retrieved at 07:02:20 IST.</news:method>
+      <news:latestLongForm videoId="fok28d2664U" published="2026-12-23T15:00:03Z">Pulse Check asks whether India will leave ChatGPT for homegrown AI</news:latestLongForm>
+      <news:briefing>Thursday 24 December 2026, retrieved at 07:02:20 IST. From 1 January 2027, an office day at Infosys will reportedly count only after at least 6 hours, up from 3.5, according to an internal notice first reported by Moneycontrol. The 10-day monthly rule stays, but the monthly minimum rises from 35 hours to 60.
+
+India's global capability centres have cut an estimated 8,000 to 10,000 jobs across 15 to 20 companies in a year, according to The Economic Times. Banking and financial services took the biggest hit. Active GCC tech openings still rose 33 percent to around 20,000. AI now brings in about a tenth of revenue at TCS and Infosys, while India's IT workforce grew just over 2 percent in FY26. TeamLease counts about 40,000 tech job losses in 11 months, down from about 70,000 the year before.
+
+Andhra Pradesh cleared a 1.03 lakh crore rupee data centre project in Anakapalli, promising about 3,120 jobs. Near Mumbai, Amazon's 422 MW Thane data centre is on hold while the city runs short of water. MeitY has summoned Meta over takedowns on Facebook and Instagram. On 14 December, WhatsApp cut off rival general-purpose AI agents in India; two days later Meta launched Muse with UPI payments. HCLTech opened an AMD AI Factory Hub in Chennai and has not published benchmarks.
+
+OpenAI says India is ChatGPT's biggest market by weekly users. Street interviews found some people unsure Indian models even exist. One account says SpaceX recovered both stages of Starship Flight 16. Another account says ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island chips worth 16 to 22 billion dollars, pending a US export decision. Those two accounts do not match the titles attached to the same two reports.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
