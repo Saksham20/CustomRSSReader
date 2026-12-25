@@ -10,516 +10,415 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 24 December 2026 edition, retrieved at 07:02 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <description>News of relevance. The 25 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:33:42 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-24">
-      <news:scannedAt>2026-12-24T01:32:20.265548+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-24T07:02:20+05:30</news:scannedAtIst>
-      <news:longFormCount>12</news:longFormCount>
-      <news:shortCount>9</news:shortCount>
+    <news:edition date="2026-12-25">
+      <news:scannedAt>2026-12-25T01:33:42.077614+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-25T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:method>Thursday 24 December 2026, retrieved at 07:02:20 IST.</news:method>
-      <news:latestLongForm videoId="fok28d2664U" published="2026-12-23T15:00:03Z">Pulse Check asks whether India will leave ChatGPT for homegrown AI</news:latestLongForm>
-      <news:briefing>Thursday 24 December 2026, retrieved at 07:02:20 IST. From 1 January 2027, an office day at Infosys will reportedly count only after at least 6 hours, up from 3.5, according to an internal notice first reported by Moneycontrol. The 10-day monthly rule stays, but the monthly minimum rises from 35 hours to 60.
+      <news:method>Friday 25 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="Jb10B6jxbxc" published="2026-12-24T14:30:34Z">Scaler commits 3,000 crore rupees over 30 years to a Bengaluru AI campus</news:latestLongForm>
+      <news:briefing><![CDATA[Friday 25 December 2026, retrieved at 07:03:42 IST. Accenture has reportedly withdrawn placement offers from around 80 students across more than 10 IITs, days after Phase 1 closed. The withdrawal emails gave no reason. Media reports point to suspected AI use in online tests, and no evidence has been made public. The Education Ministry has sought details from the IITs. Professor John Jose of IIT Guwahati says at least four students there were affected and have been allowed to sit for other interviews.
 
-India's global capability centres have cut an estimated 8,000 to 10,000 jobs across 15 to 20 companies in a year, according to The Economic Times. Banking and financial services took the biggest hit. Active GCC tech openings still rose 33 percent to around 20,000. AI now brings in about a tenth of revenue at TCS and Infosys, while India's IT workforce grew just over 2 percent in FY26. TeamLease counts about 40,000 tech job losses in 11 months, down from about 70,000 the year before.
+Scaler has committed 3,000 crore rupees over 30 years to an AI education campus in Wipro's former Electronic City park, with a plan to grow toward 10,000 students. Vidit Jain says only about four of every 100 applicants enrol, and that Scaler parked theoretical HTML and CSS teaching because a web page can be made in five minutes with the right tool. A linked note puts the Wipro lease at 1,700 crore rupees, a different figure from the 3,000 crore 30-year commitment.
 
-Andhra Pradesh cleared a 1.03 lakh crore rupee data centre project in Anakapalli, promising about 3,120 jobs. Near Mumbai, Amazon's 422 MW Thane data centre is on hold while the city runs short of water. MeitY has summoned Meta over takedowns on Facebook and Instagram. On 14 December, WhatsApp cut off rival general-purpose AI agents in India; two days later Meta launched Muse with UPI payments. HCLTech opened an AMD AI Factory Hub in Chennai and has not published benchmarks.
+Sarvam AI's operating revenue rose about thirtyfold to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees. The company spent close to 12 rupees for every rupee it earned from customers and booked 104 crore rupees in government grant income. Neysa, Sarvam and Emergent became India's first billion-dollar AI trio in 2026. Tracxn is cited for 90 percent of Indian AI money going to ten deals, and for first-time funded AI startups falling 60 percent to 24.
 
-OpenAI says India is ChatGPT's biggest market by weekly users. Street interviews found some people unsure Indian models even exist. One account says SpaceX recovered both stages of Starship Flight 16. Another account says ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island chips worth 16 to 22 billion dollars, pending a US export decision. Those two accounts do not match the titles attached to the same two reports.</news:briefing>
+India's data-centre capacity has crossed 1,800 MW, up from about 375 MW in 2020. The forecast for data-centre power demand by 2031-32 rose from 13.56 GW in March to 26.3 GW by July. POWERGRID opened a 14 MW facility in Manesar. Andhra Pradesh unveiled a 10-qubit processor developed by SRSTI Quantum with SRM Institute; a laptop can still describe a 10-qubit state, and no published accuracy results were found. S&P cut Nvidia's long-term rating from AA to AA- after quarterly sales of 115.8 billion dollars, citing management and internal-control weaknesses. Sam Altman wants a US federal agency to inspect frontier labs and set capability limits. GIFT City's ten largest global capability centres now employ around 12,000 people, up from about 2,300.]]></news:briefing>
     </news:edition>
 
     <item>
-      <title>Street interviews find some people unsure Indian AI models even exist</title>
-      <link>https://www.youtube.com/watch?v=6f-Ae_n5v8A</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=6f-Ae_n5v8A</guid>
-      <pubDate>Wed, 23 Dec 2026 15:15:30 +0000</pubDate>
+      <title>A noisy darshini order heard “by-two” as “buy” and charged for two coffees</title>
+      <link>https://www.youtube.com/watch?v=F9v-XoBGVRo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=F9v-XoBGVRo</guid>
+      <pubDate>Thu, 24 Dec 2026 16:30:04 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>6f-Ae_n5v8A</news:videoId>
-      <news:publishedIst>2026-12-23T20:45:30+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/6f-Ae_n5v8A/hqdefault.jpg"/>
+      <news:videoId>F9v-XoBGVRo</news:videoId>
+      <news:publishedIst>2026-12-24T22:00:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/F9v-XoBGVRo/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>People were asked whether they would pick an Indian AI over ChatGPT, Gemini or Claude. One person was not sure Indian models even exist. Another says local languages are where they can win. The headline claim that nobody knows Indian AI exists is stronger than that account, which attributes the doubt to one person.</p>
-        <p>One unnamed speaker says they do not know if any other Indian model exists that is easily accessible or good enough, that foreign tools are far more advanced than anything India has to give, and that Claude, Gemini, ChatGPT, Perplexity and similar products are much more efficient to use. The same speaker says India's research budget is not even close to OpenAI's or Anthropic's. Another unnamed speaker says India does not need that scale because it has so many people, and that a data centre needs electricity and water that they say India does not have. A third unnamed speaker says that if Indian companies and models are there, they would pride local languages and local dialects. That last line stops before a completed claim that Indian models can win. Speakers are not named.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>People were asked whether they would pick an Indian AI over ChatGPT, Gemini or Claude. One person was not sure Indian models even exist.</li>
-        <li>One unnamed speaker says foreign tools are more advanced and more efficient than anything India currently offers.</li>
-        <li>Another unnamed speaker says Indian models would pride local languages and dialects. The claim that they can win is not completed.</li>
-        <li>The headline that nobody knows Indian AI exists is stronger than the interviews, which record one person's uncertainty.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A Bengaluru darshini test matched five of ten AI tickets in quiet</title>
-      <link>https://www.youtube.com/watch?v=IZ9sL6cFgGE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=IZ9sL6cFgGE</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:39 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>IZ9sL6cFgGE</news:videoId>
-      <news:publishedIst>2026-12-23T20:30:39+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/IZ9sL6cFgGE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>At a Bengaluru darshini, a by-two coffee is one serving split between two cups, so "Ondu by-two coffee" is one coffee on the bill. Ten Kannada-English breakfast orders were written and the answer key was fixed before testing. Two synthetic voices read the scripts. Each clip was played once quiet and once with restaurant sound mixed in, keeping the speech 3 dB above the background. Whisper large-v3 transcribed the audio with a menu hint. Qwen3.5-9B turned each transcript into a ticket. A ticket counted only if all six quantities matched, including the number of cups.</p>
-        <p>Five tickets matched in quiet and four with cafe noise. When the same ticket model was given the original text, nine matched. With the clatter, two tickets went wrong and one got better. For these ten orders, the bigger challenge was getting the words down. A sample order cancelled two idlis and asked for a vada; the AI ticket put an idli back, dropped the dosa and listed only one cup. On order four, the quiet bill was one coffee, while the noisy transcript heard "Buy" and charged for two coffees. These results apply to this small controlled test. No real customer orders were used, and no cashiers were scored.</p>
+        <p>At a Bengaluru darshini, a by-two coffee is one serving split between two cups. Ten Kannada-English breakfast orders were written and read by two synthetic voices, once quiet and once with cafe noise. Of those ten orders, five tickets were exactly right in quiet and four with the clatter. When the same ticket writer was given the original text, nine of ten matched.</p>
+        <p>In the sample order “One by two coffee and one masala dosa, please,” the quiet bill was one coffee. The noisy transcript showed “Buy,” still listed two cups, and charged for two coffees. The headline says the system heard “By-Two” as “Buy Two.” The spoken account spells out “Buy” and describes a two-coffee charge without using that exact phrase. The written account calls the background cafe noise; the spoken account calls it clatter.</p>
         <p><strong>Key points</strong></p>
         <ul>
         <li>A darshini by-two coffee is one serving split between two cups, so one by-two coffee is one coffee on the bill.</li>
-        <li>Of ten written Kannada-English orders, five tickets matched in quiet and four with cafe noise. Typed text produced nine matches.</li>
-        <li>Whisper large-v3 transcribed the audio and Qwen3.5-9B wrote the ticket. A match required every quantity, including cups.</li>
-        <li>The test used synthetic voices and no real customer orders. No cashiers were scored.</li>
+        <li>Of ten scripted Kannada-English orders, five tickets matched in quiet and four with cafe noise. Typed text produced nine matches.</li>
+        <li>On the sample coffee-and-dosa order, the noisy transcript heard “Buy” and charged for two coffees.</li>
+        <li>The headline’s “Buy Two” wording is stronger than the spoken account, which spells “Buy” and describes a two-coffee charge.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Pulse Check asks whether India will leave ChatGPT for homegrown AI</title>
-      <link>https://www.youtube.com/watch?v=fok28d2664U</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=fok28d2664U</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:03 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>fok28d2664U</news:videoId>
-      <news:publishedIst>2026-12-23T20:30:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/fok28d2664U/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India launched a wave of its own AI this year: Sarvam's Indus app, BharatGen's Param2 and Soket's EKA-1, built around Indian languages. OpenAI says India is ChatGPT's biggest market by weekly users. Pulse Check asks people whether they would switch to an Indian AI if it understood their language better, or whether they just want the best answer. The studio host is named in one reply as Antara. The reporter on the ground is Disha Chatterjee. A later list of homegrown launches names Sarvam, Bharat Gen, Socket Labs and ChatGPT, which does not match the Indian product names above. The close asks about switching to an "Anton AI" app, a name that does not appear among those products.</p>
-        <p>College student Neil says he uses Claude, Gemini and ChatGPT, and that he currently finds those tools more efficient than Sarvam AI or Bharat GPT because of hardware, training, data centres and research gaps. He says foreign models are weaker on India's languages, dialects and culture. Pratheek, also named Prateek, says he uses Claude at work and ChatGPT personally, and that he has not seen Indian models advertised as better or equivalent. He says Indian models should be marketed through use cases, and that they would likely prioritise local languages if demand exists. Karan Shah says he uses AI only in a limited business way, that models hallucinate and please users, and that daily use can stop logical thinking even though AI helps in medicine. He says India does not need to chase foreign models, that data centres need electricity and water India lacks, and that the real gap is upskilling. The host closes by saying live Indian models built for how India speaks will still need everyday performance and scale to pull users from ChatGPT, Gemini or Claude.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>OpenAI says India is ChatGPT's biggest market by weekly users. Homegrown launches named in writing are Sarvam's Indus app, BharatGen's Param2 and Soket's EKA-1.</li>
-        <li>Neil says Claude, Gemini and ChatGPT are currently more efficient than Sarvam AI or Bharat GPT, citing hardware, training and research gaps.</li>
-        <li>Pratheek, also named Prateek, says he has not seen Indian models advertised as better or equivalent.</li>
-        <li>Karan Shah says India does not need to chase foreign models and that the real gap is upskilling.</li>
-        <li>A later product list includes ChatGPT among homegrown launches, and the close names Anton AI. Both names conflict with the written Indian products.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>AI racks now draw 100 to 150 kW, and 350 kW is already being discussed</title>
-      <link>https://www.youtube.com/watch?v=9F-9N217Llo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=9F-9N217Llo</guid>
-      <pubDate>Wed, 23 Dec 2026 14:45:08 +0000</pubDate>
+      <title>Scaler dropped HTML theory and added courses on building AI agents</title>
+      <link>https://www.youtube.com/watch?v=ML5vZO-7DmA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ML5vZO-7DmA</guid>
+      <pubDate>Thu, 24 Dec 2026 15:15:14 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>9F-9N217Llo</news:videoId>
-      <news:publishedIst>2026-12-23T20:15:08+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/9F-9N217Llo/hqdefault.jpg"/>
+      <news:videoId>ML5vZO-7DmA</news:videoId>
+      <news:publishedIst>2026-12-24T20:45:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ML5vZO-7DmA/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>A server rack used to draw 5 to 10 kW. AI racks now need 100 to 150 kW, and 350 kW is already being discussed with Nvidia's Vera Rubin. Munish Suri of Honeywell Technologies says air cooling alone is no longer enough, and that early warning can help prevent battery fires. The speaker is not named in the fuller account, which renders the chip platform as Veraroom.</p>
-        <p>The speaker says average rack compute was 5 to 10 kilowatt, is now going up to 100 or 150, and that with that platform they are talking about 350. Air cooling is now complemented with direct-to-chip liquid cooling. A safety product is named as lithium ion iron tamer in one account and lithium ion tamer in the longer interview. It is said to detect a problem 6.4 minutes before thermal runaway, which the speaker calls a long time. The speaker also says the system can help an operator with two years of experience work almost as well as someone with 20 years.</p>
+        <p>Vidit Jain, CEO of Scaler's Offline Business, says a web page can be created in five minutes with the right tool. Scaler dropped the theory, kept design thinking and added courses on building AI agents. The spoken account says nobody really needs to learn HTML and CSS, that those theoretical parts were removed, and that design thinking stays. Over the last six months the school added courses on building AI agents. The harder task, the speaker says, is a system in which five agents act like a marketing team or a finance team, with roles and governance so each agent knows who is responsible for what. The spoken account does not name Jain or Scaler. The headline says nobody needs to learn HTML; the spoken line includes CSS as well.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>A server rack used to draw 5 to 10 kW. AI racks now need 100 to 150 kW, and 350 kW is already being discussed.</li>
-        <li>Munish Suri of Honeywell Technologies is named in writing. The fuller account does not name the speaker and renders Vera Rubin as Veraroom.</li>
-        <li>Air cooling is now complemented with direct-to-chip liquid cooling.</li>
-        <li>A battery-safety product is said to detect a problem 6.4 minutes before thermal runaway. The product name is uncertain.</li>
+        <li>Vidit Jain says a web page can be created in five minutes with the right tool.</li>
+        <li>Scaler dropped HTML and CSS theory, kept design thinking, and added courses on building AI agents.</li>
+        <li>The speaker describes five agents acting like a marketing or finance team, with roles and governance.</li>
+        <li>The spoken account does not name the speaker. The headline mentions HTML; the spoken line mentions HTML and CSS.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Five hours in the Infosys office may not count from January</title>
-      <link>https://www.youtube.com/watch?v=INyIaqT0MIY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=INyIaqT0MIY</guid>
-      <pubDate>Wed, 23 Dec 2026 14:30:17 +0000</pubDate>
+      <title>Scaler plans to grow from about 2,000 students to 10,000</title>
+      <link>https://www.youtube.com/watch?v=HwQE3TI7EC8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HwQE3TI7EC8</guid>
+      <pubDate>Thu, 24 Dec 2026 14:45:17 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>INyIaqT0MIY</news:videoId>
-      <news:publishedIst>2026-12-23T20:00:17+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/INyIaqT0MIY/hqdefault.jpg"/>
+      <news:videoId>HwQE3TI7EC8</news:videoId>
+      <news:publishedIst>2026-12-24T20:15:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/HwQE3TI7EC8/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>From January, an office day at Infosys will reportedly count only after 6 hours, up from 3.5. The 10-day rule stays, but the monthly minimum goes from 35 hours to 60. Working five hours may mean that day does not count at all. The fuller account attributes the internal-notice claim to Moneycontrol and calls the rise from 35 hours to 60 a 71 percent increase.</p>
-        <p>Leave and holidays will not count toward the 10 days, and the days must be at the employee's own base centre. Infosys is not presented as the strictest: Wipro reportedly wants six hours three days a week, and TCS expects people in every day. What happens if someone misses the Infosys requirement has not been reported yet.</p>
+        <p>Scaler wants to grow from about 2,000 students to 10,000 on a million-square-foot campus in Bengaluru. Vidit Jain, CEO of its Offline Business, says only four of every 100 applicants enrol. A narrator says Scaler is rolling out a 30-year roadmap, that edtech investors have been burned by offline expansions, and that scaling 4.5 times is usually when a small college turns into a factory. A jump from 2,000 students to 10,000 is five times. The written account says “about 2,000.”</p>
+        <p>Asked what teaching was cut because of AI, the interviewee says web development, and that a web page can be created in five minutes with the right tool. Asked how hard it is to hire senior AI engineers from Bengaluru startups, the interviewee says it is extremely hard. The last question asks for proof that the Electronic City campus worked. The interviewee says there are two personal proof points and does not state them. The spoken account does not name Jain. The written account places the campus in Bengaluru; the spoken account refers to an Electronic City campus.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>From January, an Infosys office day will reportedly count only after 6 hours, up from 3.5.</li>
-        <li>The 10-day rule stays. The monthly minimum goes from 35 hours to 60, described as 71 percent more.</li>
-        <li>Leave and holidays will not count toward the 10 days, and the days must be at the employee's base centre.</li>
-        <li>Wipro reportedly wants six hours three days a week, and TCS expects people in every day. Consequences of missing the Infosys target have not been reported.</li>
+        <li>Scaler wants to grow from about 2,000 students to 10,000 on a million-square-foot Bengaluru campus.</li>
+        <li>Vidit Jain says only four of every 100 applicants enrol.</li>
+        <li>A narrator calls a 4.5-times scale-up the usual moment a small college becomes a factory. The 2,000-to-10,000 jump is five times.</li>
+        <li>The interviewee says hiring senior AI engineers is extremely hard. Two promised proof points are not stated.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Honeywell's Munish Suri says AI racks have outgrown air cooling alone</title>
-      <link>https://www.youtube.com/watch?v=Z_14VfAKCpw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Z_14VfAKCpw</guid>
-      <pubDate>Wed, 23 Dec 2026 14:30:12 +0000</pubDate>
+      <title>Scaler commits 3,000 crore rupees over 30 years to a Bengaluru AI campus</title>
+      <link>https://www.youtube.com/watch?v=Jb10B6jxbxc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Jb10B6jxbxc</guid>
+      <pubDate>Thu, 24 Dec 2026 14:30:34 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>Z_14VfAKCpw</news:videoId>
-      <news:publishedIst>2026-12-23T20:00:12+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Z_14VfAKCpw/hqdefault.jpg"/>
+      <news:videoId>Jb10B6jxbxc</news:videoId>
+      <news:publishedIst>2026-12-24T20:00:34+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Jb10B6jxbxc/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AI racks run far hotter than traditional servers, and Mumbai, Hyderabad and Chennai are already hot outside. Munish Suri, President of Building Automation for India and Asia Pacific at Honeywell Technologies, discusses cooling and fire safety in AI data centres, how far building owners trust AI to run their systems, and how to upgrade India's older buildings. The host is named as Antara at the start and Amthara at the close. The guest's name is also rendered as Muneesh, Manish and Vuneesh. Those spellings are uncertain.</p>
-        <p>The host says Honeywell completed a corporate split earlier this year and now operates as Honeywell Technologies, that building automation crossed 2 billion dollars in third-quarter revenue, and that data-centre orders more than doubled year to date. Suri says he joined Honeywell Technologies in September, that the company did 17 billion dollars globally in 2025 on an order of magnitude, and that it is moving from automation toward autonomy through Forge. He says India puts greater emphasis on energy efficiency, uptime and resilience than markets such as Australia or Singapore, where labour efficiency is a stronger focus. The host says Honeywell signed with L&amp;T Realty in Mumbai and Chennai; Suri declines to discuss that customer and describes Forge as a vendor-agnostic layer over fire, HVAC, elevators, lighting, safety, security and access. He says that in live work with some customers, 90 percent of alarms can be classified as nuisance alarms.</p>
-        <p>Suri says average rack compute was 5 to 10 kilowatts five years ago, is now going up to 100 or 150, and that a platform rendered as Veraroom is associated with about 350. Cooling has moved from mainly air cooling to air cooling plus direct-to-chip liquid cooling. Honeywell is not a chiller, CDU or power-management provider today; its data-centre role is orchestration aimed at keeping power usage effectiveness as close as possible to one. A battery-safety product the account calls lithium ion tamer can detect a problem 6.4 minutes before thermal runaway. The host attributes a 90 percent false-alarm cut and up to 10 percent utility savings to Forge at Nvidia's Santa Clara headquarters; Suri discusses that deployment and does not restate those figures. He says a human should stay in the loop, and that Forge is offered on cloud and as an on-premises Forge Cognition system developed with Nvidia and Dell.</p>
+        <p>Scaler has committed 3,000 crore rupees over 30 years to an AI education and research campus in Bengaluru, starting with a 20-acre site in Wipro's former Electronic City IT park and a plan to scale to 10,000 students. Vidit Jain, CEO of Scaler's Offline Business, says the offline school started in 2023 with about 180 students, that this year was the fourth intake, and that the 30-year plan followed three and a half years of building a playbook. The host says property filings show a 30-year lease on Wipro's EC2 and EC3 campuses. A linked note says Scaler leases Wipro's 20-acre Bengaluru campus for 1,700 crore rupees, a different figure from the 3,000 crore 30-year commitment. The spoken account names the host Antara and at times names the guest Vinit, Vivit, Vihaan, Avigyan or Vineet. The written account names him Vidit Jain. The company is also spoken as Scalar.</p>
+        <p>The host splits the 3,000 crore figure into 2,000 crore for infrastructure and 1,000 crore for faculty, research and incubation, with 300 crore over four to five years. Jain agrees on 2,000 crore for infrastructure and 1,000 crore for faculty development, and says near-term campus build-out is roughly 300 to 500 crore over three to five years. He says the offline business is EBITDA positive at about 15 to 20 percent a year. After an audio glitch the spoken figure is “15 to 10 20%.” He says a 30-year lease keeps the plan capital light, and that Scaler raised roughly 70 to 75 million dollars in 2021. The host cites a 98 percent cut in FY25 losses to breakeven on about 363 crore rupees of revenue, a 300 crore phase-one spend, a 30 crore security deposit, and rent starting around 7.5 crore a year and rising above 43 crore by year 10. Jain does not restate those figures.</p>
+        <p>Jain says full scale is 10,000 students, or a 2,500 annual intake, and that the 2026 intake was 900, with a five-to-seven-year ramp. He says selectivity has stayed under 4 percent, hovering between 3 and 4 percent. The host says there are around 2,200 students and frames growth as 4.5 times. Jain says the real scale-up is 900 to 2,500 annual intake. The host says 2027 four-year fees with hostel and mess are around 24 to 25 lakh rupees, or close to 28 to 29 lakh with a separate IIT Madras or BITS Pilani online degree. Jain says an IIT can charge around 12 lakh with taxpayer support, and that high-quality private education goes beyond 20 to 22 lakh. He says university status is an aspiration with no hard deadline. Over the last six months the school added courses on building AI agents and agent orchestration, and parked theoretical HTML and CSS. The host cites a 96 percent second-year internship rate, 100 percent first business-school placements, 18 to 20 lakh average packages, and recruiters Blinkit, Samsung, Emergent and Urban Company. Jain does not restate those outcome figures and says the institute has over 1,200 partners. He names dean Shitiz Mishra, formerly of Snapdeal, and Utkarsh of Google. He says founder Anshuman, based in San Francisco and working with Global AI Labs, acts as chief academic officer.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Munish Suri of Honeywell Technologies says AI racks now draw 100 to 150 kW, against 5 to 10 kW five years ago, and that 350 kW is already being discussed.</li>
-        <li>Air cooling alone is no longer enough. Direct-to-chip liquid cooling now complements it.</li>
-        <li>The host says building automation crossed 2 billion dollars in third-quarter revenue and that data-centre orders more than doubled year to date.</li>
-        <li>Suri says 90 percent of alarms in some live work can be classified as nuisance alarms, and that a human should stay in the loop.</li>
-        <li>A battery-safety product is said to detect a problem 6.4 minutes before thermal runaway. The host is named as Antara and Amthara.</li>
+        <li>Scaler committed 3,000 crore rupees over 30 years to a 20-acre Electronic City campus, with a plan to reach 10,000 students. A linked note puts the Wipro lease at 1,700 crore rupees.</li>
+        <li>Vidit Jain says the 2026 intake was 900 and the full-scale annual intake is 2,500. Selectivity has stayed around 3 to 4 percent.</li>
+        <li>The host and Jain give different near-term spend figures: 300 crore over four to five years, and 300 to 500 crore over three to five years.</li>
+        <li>The host cites 2027 fees of about 24 to 25 lakh rupees, or 28 to 29 lakh with a parallel online degree. Jain says private quality education goes beyond 20 to 22 lakh.</li>
+        <li>Scaler parked theoretical HTML and CSS teaching and added courses on AI agents. The spoken account uses several spellings of Jain's first name.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Infosys will reportedly count an office day only after 6 hours from 1 January</title>
-      <link>https://www.youtube.com/watch?v=iR0sbIE0VMc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=iR0sbIE0VMc</guid>
-      <pubDate>Wed, 23 Dec 2026 14:30:06 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>iR0sbIE0VMc</news:videoId>
-      <news:publishedIst>2026-12-23T20:00:06+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/iR0sbIE0VMc/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>From 1 January 2027, a day at Infosys will reportedly count as work from office only after at least 6 hours, up from 3.5, according to an internal notice first reported by Moneycontrol. The written account names the hosts as Siddhanth and Ravi. The fuller account names the speaker as Siddhant and the co-host as Ravi, and dates the change only as the 1st of January. An opening exchange uses a 5-hour figure, then the rest of the account matches the 6-hour rule.</p>
-        <p>The 10 office days a month stay the same. Ten days at 3.5 hours was 35 hours; 10 days at 6 hours is 60 hours, a 71 percent rise. Leave and holidays will not count toward the 10 days; writing hedges this as reportedly. The days must be at the employee's base development centre, so a campus closer to home may not count. Teams can be asked in for extra days if the business needs it. Wipro is said to have reached six hours first: staff must spend six hours in the office three days a week, or 18 hours a week, and half a day's leave can be cut if someone falls short. TCS expects people in every day and links quarterly variable pay to attendance. Of the three, Infosys is called the most flexible. About 79 percent of Infosys employees were hybrid in its last financial year. In 2023 Infosys asked for 10 days; in 2025 extra work-from-home days stopped being approved automatically. Reports do not spell out covered job grades or how breaks are counted, and no public company comment on why was found. No report was found of what happens if someone misses the target.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>From 1 January 2027, an Infosys office day will reportedly count only after at least 6 hours, up from 3.5, according to an internal notice first reported by Moneycontrol.</li>
-        <li>The 10-day rule stays. The monthly minimum rises from 35 hours to 60, a 71 percent increase.</li>
-        <li>Leave and holidays reportedly will not count, and the days must be at the employee's base development centre.</li>
-        <li>Wipro is said to require six hours three days a week. TCS expects people in every day and links variable pay to attendance.</li>
-        <li>No report was found of what happens if someone misses the target. The written host name is Siddhanth. The fuller account says Siddhant.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A SpaceX double-catch account and an Intel China-chip account do not match</title>
-      <link>https://www.youtube.com/watch?v=UQXwe3Ad9dc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=UQXwe3Ad9dc</guid>
-      <pubDate>Wed, 23 Dec 2026 14:00:01 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>UQXwe3Ad9dc</news:videoId>
-      <news:publishedIst>2026-12-23T19:30:01+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/UQXwe3Ad9dc/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>One account says SpaceX recovered both stages of an orbital rocket for the first time. On Starship Flight 16, the launch tower caught the Super Heavy booster about 6.5 minutes after liftoff, then Ship 43 about 22.5 hours later, after it deployed 24 Starlink V3 satellites. Elon Musk says both will fly again. A second account of the same report does not mention SpaceX. It says that, according to Reuters, Chinese tech giants committed to buying more than 2 million of Intel's Crescent Island AI chips, worth 16 billion to 22 billion dollars. The first names in that second account are Baidu, Alibaba and Tencent; a later line names ByteDance, Alibaba and Tencent. These two accounts cannot be treated as the same story.</p>
-        <p>The Intel account says the chips are marketed as the GPU T series, priced between 8,000 and 11,000 dollars each, and pitched against Nvidia's 11,400 dollar RTX Pro 5500 with higher memory, Intel CPU integration and a 350 watt air-cooled design. Intel stock still fell nearly 6 percent on Tuesday. On 21 December, Congress approved new chip export-control legislation and sent it to President Donald Trump. The US government owns a 9.9 percent stake in Intel. China already accounts for over 20 percent of Intel's revenue. The commitments are not firm purchase orders. Mass production would not start until the second quarter of 2027, at 500,000 to 1 million chips a year.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>One account says SpaceX recovered both Starship stages on Flight 16: the booster about 6.5 minutes after liftoff, and Ship 43 about 22.5 hours later after deploying 24 Starlink V3 satellites.</li>
-        <li>A second account of the same report covers Intel Crescent Island chips and does not mention SpaceX. The two accounts do not match.</li>
-        <li>The Intel account says Chinese buyers committed to more than 2 million chips worth 16 to 22 billion dollars. Buyer names appear as Baidu and later as ByteDance, alongside Alibaba and Tencent.</li>
-        <li>Congress sent a tougher chip export bill to Donald Trump on 21 December. The US government owns 9.9 percent of Intel.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>An Intel China-chip account and a SpaceX recovery account do not match</title>
-      <link>https://www.youtube.com/watch?v=NLE1vJ9vpKA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=NLE1vJ9vpKA</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:09 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>NLE1vJ9vpKA</news:videoId>
-      <news:publishedIst>2026-12-23T19:00:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/NLE1vJ9vpKA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>One account says ByteDance, Alibaba and Tencent have committed to buying more than 2 million of Intel's Crescent Island AI chips, worth 16 billion to 22 billion dollars, according to Reuters. These are not firm purchase orders. Mass production starts only in the second quarter of 2027. Congress has sent a tougher chip export bill to Donald Trump. The US government owns 9.9 percent of Intel. A second account of the same report does not mention Intel. It says that on 22 December SpaceX completed the first full recovery of an orbital rocket. These two accounts cannot be treated as the same story.</p>
-        <p>The SpaceX account says Starship Flight 16 left Starbase pad 2 in Texas on Monday, 21 December, after a 24-hour scrub for a ground propellant leak. About 6.5 minutes after liftoff, Super Heavy booster 23 was caught by the tower arms. Ship 43 deployed 24 Starlink satellites and was caught by the same tower 22.5 hours after liftoff. The written SpaceX account elsewhere calls those satellites Starlink V3; this account says Starlink V2. SpaceX host Kate Tice is quoted as saying "there it is, the holy Grail." Elon Musk is said to have posted that both the ship and the booster are in good shape. Flight 15 on 13 November recovered the upper stage, while the booster was lost over the Gulf of Mexico. Flight 16 is described as the fifth and final Starship flight of 2026, with a first Florida launch from Kennedy Space Center planned for late January 2027. Rapid reflight and orbital refuelling remain unproven.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>One account says ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island chips worth 16 to 22 billion dollars, according to Reuters. These are not firm orders.</li>
-        <li>A second account of the same report covers SpaceX Starship Flight 16 and does not mention Intel. The two accounts do not match.</li>
-        <li>The SpaceX account says the booster was caught about 6.5 minutes after liftoff and Ship 43 about 22.5 hours later after deploying 24 Starlink satellites.</li>
-        <li>Congress has sent a tougher chip export bill to Donald Trump. The US government owns 9.9 percent of Intel. Mass production of Crescent Island starts only in the second quarter of 2027.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>The bigger AI job loss may be the fresher role that was never created</title>
-      <link>https://www.youtube.com/watch?v=gOhOquC8wuo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=gOhOquC8wuo</guid>
-      <pubDate>Wed, 23 Dec 2026 13:15:28 +0000</pubDate>
+      <title>A laptop can still beat India's new 10-qubit chip</title>
+      <link>https://www.youtube.com/watch?v=TZgn5Kexn3s</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TZgn5Kexn3s</guid>
+      <pubDate>Thu, 24 Dec 2026 14:30:22 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>gOhOquC8wuo</news:videoId>
-      <news:publishedIst>2026-12-23T18:45:28+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/gOhOquC8wuo/hqdefault.jpg"/>
+      <news:videoId>TZgn5Kexn3s</news:videoId>
+      <news:publishedIst>2026-12-24T20:00:22+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/TZgn5Kexn3s/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AI now brings in about a tenth of revenue at TCS and Infosys, but India's IT workforce grew just over 2 percent in FY26. Companies are not firing more people. They have simply stopped adding. The biggest AI job loss in India may be the job that was never created. The headline frames this as job cuts cheating freshers. The fuller account says layoffs are falling.</p>
-        <p>Infosys said in October that AI made up 10.5 percent of its revenue and grew 29 percent in a single quarter. TCS said annual AI revenue had crossed 3.1 billion dollars, more than 10 percent of its total. India's IT industry employed 59.5 lakh people in financial year 26, up from 58.2 lakh a year earlier. A TeamLease study found that about 40,000 tech professionals lost their jobs in the first 11 months of 2026, down from about 70,000 the year before. When the same work needs fewer people, companies can stop adding staff. The work disappearing first is the work that once trained India's fresh engineers.</p>
+        <p>India unveiled a 10-qubit quantum chip, reportedly designed, made and tested in India in six months. A laptop can still beat it. The spoken account says the chip is called the first indigenously designed 10-qubit one, and that the Tata Institute of Fundamental Research had already made a 6-qubit chip tested in 2024. The speakers say they found no published results on this chip's accuracy, and that it is meant for research. Google's Willow is cited at 105 qubits. The Indian team is targeting 100 qubits by the end of 2027. One speaker calls that 10 times more in a year. The spoken account of the six-month timeline stops at “in just 6.” The written account is the part that says six months. Neither account explains the mechanism by which a laptop beats the chip. Amaravati appears only as a tag in the written account.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>AI now brings in about a tenth of revenue at TCS and Infosys. India's IT workforce grew just over 2 percent in FY26.</li>
-        <li>Infosys said AI was 10.5 percent of revenue in October and grew 29 percent in a quarter. TCS said annual AI revenue had crossed 3.1 billion dollars.</li>
-        <li>IT employment is put at 59.5 lakh in FY26, up from 58.2 lakh a year earlier.</li>
-        <li>TeamLease counts about 40,000 tech job losses in 11 months of 2026, down from about 70,000 the year before.</li>
+        <li>India unveiled a 10-qubit quantum chip, reportedly designed, made and tested in India in six months. A laptop can still beat it.</li>
+        <li>The chip is called the first indigenously designed 10-qubit processor. TIFR's 6-qubit chip was tested in 2024.</li>
+        <li>No published accuracy results were found. The chip is described as a research device.</li>
+        <li>The team is targeting 100 qubits by the end of 2027. Google's Willow is cited at 105 qubits.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Indian IT is still hiring less even as AI revenue rises</title>
-      <link>https://www.youtube.com/watch?v=2Spuszc73fE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=2Spuszc73fE</guid>
-      <pubDate>Wed, 23 Dec 2026 13:00:32 +0000</pubDate>
+      <title>Andhra Pradesh unveils a 10-qubit processor meant for research</title>
+      <link>https://www.youtube.com/watch?v=B-Zwj3TpQBY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=B-Zwj3TpQBY</guid>
+      <pubDate>Thu, 24 Dec 2026 14:30:06 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>2Spuszc73fE</news:videoId>
-      <news:publishedIst>2026-12-23T18:30:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/2Spuszc73fE/hqdefault.jpg"/>
+      <news:videoId>B-Zwj3TpQBY</news:videoId>
+      <news:publishedIst>2026-12-24T20:00:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/B-Zwj3TpQBY/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>AI now brings in about a tenth of revenue at TCS and Infosys, but India's IT workforce grew just over 2 percent in FY26. Layoffs are falling: TeamLease counts about 40,000 tech job losses in 11 months, down from about 70,000 the year before. The bigger loss may be the jobs that were never created. The headline calls this a hiring freeze that hurts freshers most. The fuller account says the jobs are not being cut so much as not created.</p>
-        <p>Infosys said in October that AI made up 10.5 percent of its revenue and grew 29 percent in a single quarter. TCS said annual AI revenue had crossed 3.1 billion dollars, more than 10 percent of its total. India's IT industry employed 59.5 lakh people in financial year 26, up from 58.2 lakh a year earlier. TCS added 4,258 employees in the September quarter, its third straight quarter of growth, taking headcount to 598,056, still below 613,069 in mid-2025. A following line about nearly 20,000 job cuts is incomplete. Infosys revenue grew 3.1 percent in financial year 26, and Infosys has cut this year's forecast to 1 to 2 percent. TeamLease found mid-level managers who had not upgraded their skills were most affected, and that manual testing and generic support were most at risk. There is no common definition of AI revenue: TCS reports a yearly run rate, Infosys reports a share of one quarter's revenue, and each company decides what counts as AI. The take is that AI has not caused mass layoffs in Indian IT, and that an industry that once hired hundreds of thousands of graduates a year has found it can keep going without them.</p>
+        <p>On 21 December 2026, Andhra Pradesh unveiled a 10-qubit quantum processor developed by SRSTI Quantum with SRM Institute of Science and Technology. It is reported to be India's first indigenously designed 10-qubit processor. The written account names the hosts Siddhanth and Ravi. The spoken account names them Siddharth and Ravi, and names the company Srishti Quantum. The spoken account says Chief Minister Chandrababu Naidu was handed a processor about 10 millimetres on each side, reportedly developed in six months, and that reports say it was made, packaged and tested in India.</p>
+        <p>Fully describing 10 qubits is said to need 1,024 numbers, which a laptop can handle. Each extra qubit doubles that count, and at 50 qubits the figure is over a quadrillion. The chip needs extreme cold, a tiny fraction of a degree above absolute zero. It is described as a research device. A 6-qubit processor from DRDO and the Tata Institute of Fundamental Research was tested in 2024. Bengaluru's QpiAI, spoken as QPiAI, launched a 25-qubit computer in 2025; one analysis is cited as saying those qubits were made abroad. The speakers say they could not find published results for this chip. They contrast it with Google's Willow at 105 qubits and IBM's Nighthawk at 120. Company targets are 65 qubits by mid-2027 and 100 by the end of 2027. India's 6,000 crore rupee National Quantum Mission is said to want machines with 50 to 1,000 qubits within eight years of its 2023 launch. At the same event, Andhra is said to have flagged off export orders for quantum systems and ultra-cold wiring to the US and Europe, described as parts around the chip.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>AI brings in about a tenth of revenue at TCS and Infosys. India's IT workforce grew just over 2 percent in FY26.</li>
-        <li>TeamLease counts about 40,000 tech job losses in 11 months, down from about 70,000 the year before.</li>
-        <li>TCS added 4,258 employees in the September quarter, reaching 598,056, still below 613,069 in mid-2025.</li>
-        <li>Infosys revenue grew 3.1 percent in FY26. This year's forecast is 1 to 2 percent.</li>
-        <li>The take is that jobs are not being cut so much as not created, with graduates bearing the burden.</li>
+        <li>Andhra Pradesh unveiled a 10-qubit processor on 21 December 2026, developed by SRSTI Quantum with SRM Institute. The spoken account says Srishti Quantum.</li>
+        <li>A laptop can describe a 10-qubit state. The chip is for research and needs extreme cold. No published accuracy results were found.</li>
+        <li>Earlier Indian efforts cited are a 6-qubit DRDO-TIFR processor tested in 2024 and QpiAI's 25-qubit system in 2025.</li>
+        <li>Company targets are 65 qubits by mid-2027 and 100 by the end of 2027. Willow is cited at 105 qubits and Nighthawk at 120.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>GCC job cuts of 8,000 to 10,000 sit beside a 33 percent rise in openings</title>
-      <link>https://www.youtube.com/watch?v=nLpfIwq82_U</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=nLpfIwq82_U</guid>
-      <pubDate>Wed, 23 Dec 2026 12:45:38 +0000</pubDate>
+      <title>Sam Altman wants a federal agency to cap how capable frontier AI can become</title>
+      <link>https://www.youtube.com/watch?v=VHpW8hP6ZRY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=VHpW8hP6ZRY</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>VHpW8hP6ZRY</news:videoId>
+      <news:publishedIst>2026-12-24T19:30:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/VHpW8hP6ZRY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Sam Altman wants a new US federal agency to inspect frontier AI labs and set limits on how capable their models can become. Companies would need to present safety cases to go further. The spoken account says that in a post on X on 23 December, Altman called the current stage of AI development an urgent moment and wrote: “Models are now smarter than people in some important ways.” He also said OpenAI had voluntarily slowed capability improvements substantially for safety and security, without quantifying the slowdown. In May 2023 he told a US Senate panel that Washington should consider licensing or registering models above a capability threshold.</p>
+        <p>The proposed agency would protect people from serious AI harm and ensure widespread access to the technology. Its jurisdiction would cover a handful of frontier companies whose systems could cause catastrophic harm. It could inspect those labs and set common capability limits. Safety cases would cover model intelligence, specific capabilities, alignment and data-centre security. Altman is said to favour a national framework over state laws, and to want the agency eventually to lead international safety standards. The spoken account mentions five principles and does not list them. It leaves open which benchmarks would measure intelligence relative to humans, and how often those thresholds would be revised.</p>
+        <p>The written account says that a day earlier OpenAI revealed it had paused research involving fleets of about 10,000 AI agents for nearly six weeks over safety monitoring. The spoken account dates Altman's post to 23 December and places OpenAI's disclosure a day before that announcement. It says that on 8 September OpenAI announced a mathematical result involving the Navier-Stokes equation obtained through approximately 10,000 agents, then suspended further fleet research two days later. The suspension lasted nearly six weeks. Experiments resumed on 20 October with a limit of 64 concurrent agents, raised eight days later to 2,048 under stricter monitoring. OpenAI now uses a system called control room for mandatory safety approvals on internal inference workloads. Several spoken lines about the mathematical result and agent messaging are incomplete.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sam Altman wants a US federal agency to inspect frontier AI labs, set capability limits, and require safety cases to go further.</li>
+        <li>On 23 December he wrote that models are now smarter than people in some important ways, and said OpenAI had slowed capability work for safety.</li>
+        <li>The written account says OpenAI paused fleets of about 10,000 agents for nearly six weeks. The spoken account dates that disclosure to the day before Altman's 23 December post.</li>
+        <li>After the pause, concurrent agents were first limited to 64, then raised to 2,048. OpenAI uses a control-room system for internal safety approvals.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title><![CDATA[S&P cuts Nvidia to AA- and cites governance weaknesses]]></title>
+      <link>https://www.youtube.com/watch?v=C82_pPk0D_M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=C82_pPk0D_M</guid>
+      <pubDate>Thu, 24 Dec 2026 13:30:22 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>C82_pPk0D_M</news:videoId>
+      <news:publishedIst>2026-12-24T19:00:22+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/C82_pPk0D_M/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>S&amp;P has cut Nvidia's credit rating from AA to AA- with a negative outlook, even after quarterly sales hit 115.8 billion dollars. The spoken account dates the cut to 22 December, says S&amp;P warned another cut could come within two years, and says the short-term rating stayed at A-1+. S&amp;P cut Nvidia's management and governance score from neutral to moderately negative and cited material weaknesses in internal controls that Nvidia admitted in a 9 December SEC filing. Senior executives are said to have failed to set an appropriate tone at the top and to disclose personal relationships under conflict-of-interest rules. Whistleblower complaints are said to have failed to reach the right executives. Nvidia said past financial statements were not misstated, and admitted future misstatements could slip through undetected. Moody's in November changed Nvidia's outlook to stable from positive while keeping an A1 rating.</p>
+        <p>A day earlier, Jensen Huang apologised to staff in a year-end memo. The spoken account says the 21 December memo went to 42,000 employees, addressed “admitted infidelity and controversies,” and quoted Huang: “I let you down. I deeply regret my personal failings and the pain they brought you.” The written account says he apologised and does not mention infidelity. The memo, as described, promised new leadership for compliance, security and intelligence, praised the Vera Rubin chip, and closed with “I'm all in.” The SEC, Justice Department, Commerce Department, state authorities and congressional committees are said to be investigating Nvidia's export compliance. Nvidia is reviewing deliveries of export-controlled chips to a customer in Taiwan and warned that fines could be substantial. Nvidia had around 39 billion dollars in total debt as of 25 October. S&amp;P said it was too early to assess a board committee on national security and export controls set up in November. Further adverse findings, or evidence that China-exposure disclosures were misleading, could lead to another downgrade.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>S&amp;P cut Nvidia from AA to AA- with a negative outlook after quarterly sales of 115.8 billion dollars, citing management and internal-control weaknesses Nvidia disclosed.</li>
+        <li>Jensen Huang apologised to staff a day earlier. The spoken account quotes regret for personal failings and mentions admitted infidelity; the written account does not.</li>
+        <li>US agencies and Congress are investigating Nvidia's export compliance. Nvidia is reviewing export-controlled chip deliveries to a Taiwan customer.</li>
+        <li>Nvidia had around 39 billion dollars in debt as of 25 October. S&amp;P said it was too early to assess the new board export-control committee.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India's data-centre power forecast nearly doubled in four months</title>
+      <link>https://www.youtube.com/watch?v=TDb_1jZWWlI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TDb_1jZWWlI</guid>
+      <pubDate>Thu, 24 Dec 2026 13:15:14 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>nLpfIwq82_U</news:videoId>
-      <news:publishedIst>2026-12-23T18:15:38+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/nLpfIwq82_U/hqdefault.jpg"/>
+      <news:videoId>TDb_1jZWWlI</news:videoId>
+      <news:publishedIst>2026-12-24T18:45:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/TDb_1jZWWlI/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>India's global capability centres have cut an estimated 8,000 to 10,000 jobs in a year, according to The Economic Times, even as active tech openings rose 33 percent. The question is whether a GCC is still the safer career choice. The fuller account dates the Economic Times report to 18 September, without a year, and says the cuts spanned 15 to 20 companies over 12 months. Banking, financial services and insurance took the highest share, with about 3,000 to 4,000 cuts, primarily involving restructuring at Visa, PayPal and Wells Fargo.</p>
-        <p>A staffing firm named as Cfenow in this account reported that active technology openings across India's GCCs rose 33 percent year on year to around 20,000 in December. The longer GCC report names that firm as Xpheno. The India Decoding Jobs Report 2027 is cited as finding that companies were scaling back planned GCC hiring by 30 to 50 percent amid growing AI adoption. Some centres that intended to employ more than 5,000 professionals are now targeting closer to 2,000. The report estimates that more than half of the work currently handled by Indian GCCs faces potential displacement from AI. A multinational can transfer greater responsibility for its global technology products to India while requiring fewer engineers to deliver them.</p>
+        <p>In March, India expected data centres to need 13.56 GW by 2031-32. By July, the forecast was 26.3 GW. The spoken account says the rise was nearly 94 percent in four months. It puts India's data-centre capacity at around 375 megawatts in 2020 and says it has now crossed 1,800 megawatts. Minister of State for Electronics and IT Jitin Prasada is said to have told the Rajya Sabha in March that demand could reach 13.5 gigawatts by 2031-32. The written account gives 13.56 GW. The spoken account says that by July the power ministry had revised “that rejection” to 26.3 gigawatts; the written account calls it a forecast. Grid operators also face rapid demand swings during large AI workloads. One unnamed company that transmits electricity across India has entered the commercial data-centre business.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>The Economic Times estimates 8,000 to 10,000 GCC job cuts in India in a year, even as active tech openings rose 33 percent.</li>
-        <li>The fuller account says the cuts spanned 15 to 20 companies, with banking, financial services and insurance taking the highest share.</li>
-        <li>Active GCC tech openings are put at around 20,000 in December. The staffing firm is named as Cfenow here and as Xpheno in the longer report.</li>
-        <li>The India Decoding Jobs Report 2027 is cited for planned GCC hiring being scaled back by 30 to 50 percent.</li>
+        <li>The March forecast for data-centre power demand by 2031-32 was 13.56 GW in writing and 13.5 GW when spoken. By July the figure was 26.3 GW.</li>
+        <li>The spoken account says the jump was nearly 94 percent in four months.</li>
+        <li>Data-centre capacity is put at about 375 MW in 2020 and more than 1,800 MW now.</li>
+        <li>An unnamed national transmission company has entered the commercial data-centre business.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>GCC cuts of 8,000 to 10,000 jobs have not closed the fresher pipeline</title>
-      <link>https://www.youtube.com/watch?v=7Mw8wiZ3PTo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=7Mw8wiZ3PTo</guid>
-      <pubDate>Wed, 23 Dec 2026 12:30:01 +0000</pubDate>
+      <title>India's data centres have crossed 1,800 MW as the power forecast jumps</title>
+      <link>https://www.youtube.com/watch?v=A1v6j5JyRCk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=A1v6j5JyRCk</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:29 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>7Mw8wiZ3PTo</news:videoId>
-      <news:publishedIst>2026-12-23T18:00:01+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/7Mw8wiZ3PTo/hqdefault.jpg"/>
+      <news:videoId>A1v6j5JyRCk</news:videoId>
+      <news:publishedIst>2026-12-24T18:30:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/A1v6j5JyRCk/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>India's global capability centres have cut an estimated 8,000 to 10,000 jobs across 15 to 20 companies in a year, according to The Economic Times. Banking and financial services took the biggest hit. Active GCC tech openings rose 33 percent to around 20,000, and freshers could find more jobs here than in IT services. The headline says the cuts prove a safe tech job is a myth. The fuller account asks whether GCCs remain safer or face the same AI pressure as traditional IT. This account dates the Economic Times report to 18 December. The shorter GCC report dates a similar Economic Times report to 18 September, without a year.</p>
-        <p>Banking, financial services and insurance accounted for about 3,000 to 4,000 cuts. A company sentence is garbled: restructuring at Visa, PayPal and Wells, then technology companies accounting for another 2,000 to 2,500 reductions, including Oracle, Amazon and several smaller centres. Xpheno is cited for the 33 percent rise in openings to around 20,000 in December. A 8 December report by Taggd and the Confederation of Indian Industry, the India Decoding Jobs Report 2027, found planned GCC hiring being scaled back by 30 to 50 percent amid growing AI adoption. Some centres moved from more than 5,000 intended hires toward closer to 2,000. The same report estimates that more than half of work currently handled by Indian GCCs faces potential AI displacement. SEI Investments inaugurated an expanded Hyderabad GCC in November housing around 800 employees, with capacity for 1,200 workstations. TeamLease Digital and apna.co estimate 1.5 to 1.7 lakh GCC fresher hires in FY 2026-27, against 1.2 lakh to 1.3 lakh at traditional IT service companies. The take is that a multinational can move more global technology work to India with fewer engineers.</p>
+        <p>India's data-centre capacity has crossed 1,800 MW, up from about 375 MW in 2020. The spoken account says capacity reached 1,500 megawatts by 2025. The government says there are no power shortages today. On 23 December, MeitY told Parliament that data-centre capacity remains below 1 percent of India's installed power generation. As of November, India had 569 gigawatts of installed generation capacity; 1,800 megawatts is about 0.32 percent of that. That comparison measures infrastructure capacity. Actual electricity use would need metered consumption over the same period. The ministry attributed the absence of current shortages to the geographical spread of data centres.</p>
+        <p>In March, Jitin Prasada told the Rajya Sabha that data-centre power demand could reach 13.56 gigawatts by 2031-32. By July, the power ministry had revised that projection to 26.3 gigawatts, nearly 94 percent higher in four months. The revised estimate was based on project proposals received by different states. Large AI workloads can make electricity demand fluctuate quickly. The power ministry has been consulting state transmission utilities, distributors and data-centre developers on grid stability and reliable supply. On 18 December, Union Power Minister Manohar Lal inaugurated Power Grid Corporation of India's 14 megawatt facility in Manesar, Haryana, built through PowerTel at about 440 crore rupees. It starts with 250 racks, can expand to 1,000, and offers 8 to 22 kilowatts per rack, Tier 3 certification, and a government sovereign cloud. PowerTel is planning another facility in Chennai. MeitY says Indian data centres are adopting direct-to-chip liquid cooling, immersion cooling and closed-loop systems.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>The Economic Times estimates 8,000 to 10,000 GCC job cuts across 15 to 20 companies in a year. Banking and financial services took the biggest hit.</li>
-        <li>Active GCC tech openings rose 33 percent to around 20,000. Xpheno is named for that figure.</li>
-        <li>The India Decoding Jobs Report 2027 found planned GCC hiring being scaled back by 30 to 50 percent.</li>
-        <li>TeamLease Digital and apna.co estimate 1.5 to 1.7 lakh GCC fresher hires in FY 2026-27, against 1.2 to 1.3 lakh at IT service companies.</li>
-        <li>This account dates the Economic Times report to 18 December. The shorter GCC report dates a similar report to 18 September, without a year.</li>
+        <li>India's data-centre capacity has crossed 1,800 MW, from about 375 MW in 2020. The spoken account puts 2025 capacity at 1,500 MW.</li>
+        <li>The 2031-32 demand forecast rose from 13.56 GW in March to 26.3 GW by July, nearly 94 percent in four months.</li>
+        <li>MeitY says there are no current power shortages. 1,800 MW is about 0.32 percent of 569 GW of installed generation capacity.</li>
+        <li>POWERGRID opened a 14 MW Manesar facility through PowerTel at about 440 crore rupees, starting with 250 racks.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Andhra cleared a 1.03 lakh crore rupee data centre as Thane runs short of water</title>
-      <link>https://www.youtube.com/watch?v=kG6vIexecpY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=kG6vIexecpY</guid>
-      <pubDate>Wed, 23 Dec 2026 12:15:31 +0000</pubDate>
+      <title>Accenture reportedly withdraws about 80 IIT placement offers without a stated reason</title>
+      <link>https://www.youtube.com/watch?v=IO7hsoCLkuI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=IO7hsoCLkuI</guid>
+      <pubDate>Thu, 24 Dec 2026 12:30:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>IO7hsoCLkuI</news:videoId>
+      <news:publishedIst>2026-12-24T18:00:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/IO7hsoCLkuI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Accenture has reportedly withdrawn placement offers from around 80 students across more than 10 IITs, days after Phase 1 of placements closed. Its emails gave no reason. Media reports point to suspected AI use in online tests. No evidence has been made public. The Education Ministry has sought details from the IITs. Citing government sources, the spoken account names IIT Kharagpur, IIT Guwahati and IIT Kanpur among the campuses, and says nearly 80 of roughly 1,000 campus opportunities Accenture extended this year vanished within days of Phase 1 selections. Phase 1 is dated as ending on 10 December in one spoken line; an earlier spoken line stops at December.</p>
+        <p>Multiple IIT officials told ThePrint they wrote to Accenture for clarity and were still waiting. One first-generation IIT director said there had been no evidence of malpractice so far, and that Accenture must provide evidence if that is the reason. Several IITs launched internal inquiries. IIT placement rules bar a student who holds an offer from further recruitment, so a late unexplained withdrawal can leave students out of other jobs. Professor John Jose, head of career development at IIT Guwahati and convener of the All IITs Placement Committee, said at least four Guwahati students were affected and have been allowed to sit for other interviews. The committee is waiting for Accenture's response. In December of the previous year the committee barred more than 20 companies from IIT placements for revoking offers. The spoken account says Accenture had just cited 32 AI deals worth over 100 million dollars in its first-quarter FY27 results, and a UK AI tool that cuts work time by 58 percent. A linked note refers to a 4 percent revenue rise and 50 million dollar AI and data deals. Those two deal figures are not reconciled. Campus IT hiring is said to have plunged up to 50 percent at some colleges this year.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Accenture reportedly withdrew about 80 IIT placement offers across more than 10 campuses after Phase 1, with no reason in the emails.</li>
+        <li>Media reports point to suspected AI use in online tests. No evidence has been made public. The Education Ministry has sought details.</li>
+        <li>John Jose says at least four IIT Guwahati students were affected and may sit for other interviews. The placement committee is waiting for Accenture.</li>
+        <li>The spoken account cites 32 AI deals worth over 100 million dollars. A linked note refers to 50 million dollar AI and data deals.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>GIFT City's ten largest GCCs now employ around 12,000 people</title>
+      <link>https://www.youtube.com/watch?v=lw5k3b5zQoo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=lw5k3b5zQoo</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>lw5k3b5zQoo</news:videoId>
+      <news:publishedIst>2026-12-24T17:30:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/lw5k3b5zQoo/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The ten largest global capability centres in Gujarat's GIFT City now employ around 12,000 people, up from about 2,300 when they began operations. On 22 December, GIFT City is said to have announced that those ten centres added nearly 9,700 employees. The financial district currently houses around 14 GCCs. The written account names IBM, TCS, Accenture and Bank of America. The spoken account also names Bank of Baroda, Tech Mahindra and Technip Energies. Citing Gujarat government figures, Ahmedabad already has more than 45 GCCs and Vadodara hosts over 35, with GIFT City emerging as a third destination.</p>
+        <p>IBM inaugurated a software lab at Fintech One in September 2022. Capgemini, in Gandhinagar since 2017, is building an AI-powered SAP delivery centre in GIFT City, hiring for ABAP on HANA, SAP Business Technology Platform, cloud integration and Fiori. On 17 December, Gujarat approved Global Capability Center Policy 2.0, running until March 2031, aiming for at least 250 new GCC units, 20,000 crore rupees in investment and more than 50,000 jobs. A new GCC needs at least 50 employees on its direct payroll, with two years to reach that threshold. Expansion incentives require at least 25 added employees above the preceding 12-month average. Third-party staff are excluded from the counts. Centres below the required headcount for three consecutive months lose financial assistance until they comply. Eligible centres can claim reimbursement of half the monthly salary for three months for new hires and relocating employees, subject to salary limits. The headline says the rise should worry Bengaluru. The spoken account mentions Bengaluru only as a Capgemini delivery location.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>GIFT City's ten largest GCCs employ around 12,000 people, up from about 2,300 when they began, nearly 9,700 more.</li>
+        <li>The district houses around 14 GCCs. Named operators include IBM, TCS, Accenture, Bank of America, Bank of Baroda, Tech Mahindra and Technip Energies.</li>
+        <li>Gujarat's GCC Policy 2.0, approved on 17 December and running to March 2031, targets 250 more centres, 20,000 crore rupees and over 50,000 jobs.</li>
+        <li>Incentives require minimum direct-payroll headcount. The headline's Bengaluru warning is not argued in the spoken account.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sarvam spent close to 12 rupees for every rupee it earned</title>
+      <link>https://www.youtube.com/watch?v=2Sp1dKzb17A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2Sp1dKzb17A</guid>
+      <pubDate>Thu, 24 Dec 2026 11:45:10 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>kG6vIexecpY</news:videoId>
-      <news:publishedIst>2026-12-23T17:45:31+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/kG6vIexecpY/hqdefault.jpg"/>
+      <news:videoId>2Sp1dKzb17A</news:videoId>
+      <news:publishedIst>2026-12-24T17:15:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2Sp1dKzb17A/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Andhra Pradesh has cleared a 1.03 lakh crore rupee data centre project in Anakapalli, days before reports that Amazon's Thane data centre is on hold as the city runs short of water. The fight is about who gets the water first. On 18 December, Andhra Pradesh cleared one of the largest data centre projects in its history. Two days later, the Financial Times reported that Amazon's data centre near Mumbai is on hold because the surrounding city is running short of water.</p>
-        <p>At a meeting chaired by Chief Minister N. Chandrababu Naidu, the state's investment board approved a 1 lakh 3,018 crore rupee project by Iron Grid Data Network and Data Dynamics in Anakapalli, with about 3,120 jobs. Residents of Thane are fighting a 422 megawatt Amazon data centre. One account says last month the city was short of about 50 millilitres of water a day; that volume is unusually small for a citywide shortage and may be a reporting error. Many families depend on water tankers. Anakapalli sits next to Visakhapatnam, where Google is building a 15 billion dollar AI hub. The Andhra project works out to more than 30 crore rupees of investment for every promised job.</p>
+        <p>Sarvam AI's revenue rose about thirtyfold to 45 crore rupees in FY26, while its net loss more than tripled to 366 crore rupees as GPU and infrastructure costs hit 340 crore rupees. The spoken account says Sarvam spent close to 12 rupees for every rupee it earned from customers. Operating revenue rose from 1.5 crore a year earlier. The net loss rose from 102 crore. GPU and infrastructure spending rose from 52 crore. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake in a round that valued Sarvam at 1.5 billion dollars, roughly 300 times that year's revenue. The written account names FY26. The spoken year label is garbled as “tomar.” The HCLTech stake, prior-year figures, valuation and 300-times multiple appear in the spoken account and are missing from the written description.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Andhra Pradesh cleared a 1.03 lakh crore rupee data centre project in Anakapalli. Amazon's Thane data centre is on hold as the city runs short of water.</li>
-        <li>The fuller account dates the Andhra clearance to 18 December and names Iron Grid Data Network and Data Dynamics, with about 3,120 jobs.</li>
-        <li>The Financial Times is cited for the hold on Amazon's data centre near Mumbai two days later.</li>
-        <li>A daily shortage figure of 50 millilitres is what one account states and may be an error. The longer report gives Thane supply as 590 million litres a day against a need of 637 million.</li>
+        <li>Sarvam's operating revenue rose about thirtyfold to 45 crore rupees. Net loss more than tripled to 366 crore rupees.</li>
+        <li>GPU and infrastructure costs hit 340 crore rupees. Sarvam spent close to 12 rupees for every rupee earned from customers.</li>
+        <li>HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation.</li>
+        <li>The written account names FY26. The spoken year label is unclear.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Andhra's Anakapalli data centre bet lands in a region already short of water</title>
-      <link>https://www.youtube.com/watch?v=XSExolhYFdE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=XSExolhYFdE</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:05 +0000</pubDate>
+      <title>Neysa, Sarvam and Emergent became India's first AI unicorn trio as new startups lost funding</title>
+      <link>https://www.youtube.com/watch?v=Fl7LE7PqGt0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Fl7LE7PqGt0</guid>
+      <pubDate>Thu, 24 Dec 2026 11:30:03 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>XSExolhYFdE</news:videoId>
-      <news:publishedIst>2026-12-23T17:30:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/XSExolhYFdE/hqdefault.jpg"/>
+      <news:videoId>Fl7LE7PqGt0</news:videoId>
+      <news:publishedIst>2026-12-24T17:00:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Fl7LE7PqGt0/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Andhra Pradesh has cleared a 1.03 lakh crore rupee data centre project in Anakapalli, promising about 3,120 jobs. Near Mumbai, Amazon's 422 MW Thane data centre is on hold while the city runs short of water. One research group counts 39 disputes over Indian data centres, 36 of them this year. On 18 December, Andhra Pradesh cleared one of the largest data centre projects in its history. Two days later, the Financial Times reported that Amazon's data centre near Mumbai was on hold because the surrounding city was short of water.</p>
-        <p>At a meeting chaired by Chief Minister N. Chandrababu Naidu, the investment board approved a 1 lakh 3,018 crore rupee project by Iron Grid Data Network and Data Dynamics in Anakapalli. That project is about 85 percent of the 1.2 lakh crore rupees approved at the meeting. Andhra expects data centres with a combined capacity of 6.5 gigawatts. Deputy Chief Minister Eknath Shinde told the legislative council that Thane receives 590 million litres of water a day but needs 637 million. Industries Minister Uday Samant said the state will wait for an expert committee chaired by scientist Anil Kakodkar before clearing Amazon's Thane site and Lodha Developers. Amazon said its Thane facility will not use water for cooling and will not draw residents' water or power. Residents remain unconvinced. In July, hundreds formed a human chain outside the site. One account says last month the city was short of about 50 millilitres of water a day; that figure conflicts with the official million-litre numbers and may be an error.</p>
-        <p>Dispute counts disagree. Writing says one research group counts 39 disputes, 36 of them this year. The fuller account cites the Financial Times and a group whose name is unclear, counting 30 disputes, 36 of them this year. Anakapalli sits next to Google's 15 billion dollar AI hub, which already faces legal challenges over water. Stop Dirty Data Centers has filed court petitions seeking a pause on data-centre development in the city. The Andhra project works out to more than 30 crore rupees of investment for every promised job. The Kakodkar committee has preliminarily recommended cooling data centres with treated wastewater or desalinated seawater rather than city drinking water, building away from dense neighbourhoods, and publishing real water and power numbers.</p>
+        <p>Neysa, Sarvam AI and Emergent all became unicorns in 2026, giving India its first billion-dollar AI trio. Tracxn is cited for 90 percent of Indian AI money going to just ten deals, and for first-time funded AI startups falling 60 percent to 24. The spoken account names the research firm as “traction” and says 90 percent of the money went to “just end dates.” It attributes to Best Brokers a claim that 54 AI startups became unicorns by September 2026, with a combined valuation of 164 billion dollars, 35 of them in the United States. Indian AI funding is said to have nearly doubled to 1.6 billion dollars in the first nine months of 2026, equal to 0.4 percent of 383.5 billion dollars raised by AI startups.</p>
+        <p>Neysa, backed by Blackstone, is said to have locked in up to 1.2 billion dollars in equity and debt in February at a reported 1.4 billion dollar valuation, brought an 8,192 GPU cluster online in Mumbai, and raised 5,450 crore rupees in debt from Union Bank of India and IIFCL toward 20,000 GPUs. Sarvam, in a round led by HCLTech, raised 234 million dollars in the first close of its Series B in June at a 1.5 billion dollar valuation. Emergent hit a 1.5 billion dollar valuation after a 130 million dollar Series C, with a reported 120 million dollar annualised revenue run rate and over 200,000 paying customers. India-linked US silicon bets NuvaCore and Upscale AI are said to have crossed 2 billion dollar valuations. Sanjay Mehta of 100x.vc says investors stopped funding hype and thin AI, and that value flowed to scarce compute and power, and to finished outcomes paid from payroll budgets. Filings are cited for Sarvam FY26 revenue of 45.1 crore rupees, and for Neysa revenue of 56.57 crore rupees and a net loss of 88.31 crore rupees. Later spoken names include NASA for Neysa, Sarus and Bulbul models, Quen for a hosted model, Metaventures and growth cap ventures. Those spoken spellings are uncertain.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Andhra Pradesh cleared a 1.03 lakh crore rupee data centre in Anakapalli, promising about 3,120 jobs. Amazon's 422 MW Thane data centre is on hold amid a water shortage.</li>
-        <li>The Anakapalli approval is dated 18 December and attributed to Iron Grid Data Network and Data Dynamics. It is about 85 percent of 1.2 lakh crore rupees approved at that meeting.</li>
-        <li>Eknath Shinde said Thane receives 590 million litres of water a day but needs 637 million. Uday Samant said the state will wait for an Anil Kakodkar committee.</li>
-        <li>Writing counts 39 data-centre disputes, 36 this year. The fuller account says 30 disputes, 36 this year. Those counts do not match.</li>
-        <li>The Kakodkar committee has preliminarily recommended treated wastewater or desalinated seawater rather than city drinking water.</li>
+        <li>Neysa, Sarvam AI and Emergent became unicorns in 2026, India's first billion-dollar AI trio.</li>
+        <li>Tracxn is cited for 90 percent of Indian AI money going to ten deals, and for first-time funded AI startups falling 60 percent to 24. The spoken account garbles both the firm name and “ten deals.”</li>
+        <li>Sarvam raised 234 million dollars at a 1.5 billion dollar valuation. Emergent reached 1.5 billion dollars after a 130 million dollar Series C. Neysa is cited at a reported 1.4 billion dollar valuation.</li>
+        <li>Filings are cited for Sarvam FY26 revenue of 45.1 crore rupees, and for Neysa revenue of 56.57 crore rupees with an 88.31 crore rupee net loss.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>NGINX kept writing to the old log after the file was renamed</title>
-      <link>https://www.youtube.com/watch?v=ZjQh5sTbLMQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ZjQh5sTbLMQ</guid>
-      <pubDate>Wed, 23 Dec 2026 11:30:14 +0000</pubDate>
+      <title>A reused Bengaluru map scale turned a 22-yard cricket pitch into 36.3 yards in Leeds</title>
+      <link>https://www.youtube.com/watch?v=oLKg9ICgZnQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=oLKg9ICgZnQ</guid>
+      <pubDate>Thu, 24 Dec 2026 11:30:01 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>ZjQh5sTbLMQ</news:videoId>
-      <news:publishedIst>2026-12-23T17:00:14+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ZjQh5sTbLMQ/hqdefault.jpg"/>
+      <news:videoId>oLKg9ICgZnQ</news:videoId>
+      <news:publishedIst>2026-12-24T17:00:01+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/oLKg9ICgZnQ/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>A local NGINX server returned the correct page 1,000 times, and the new access log was still empty. The experiment used NGINX 1.31.11 on macOS with one worker and a private Unix socket. The log was renamed and an empty file was created with the original name. Each trial included 1,000 requests before reopening and another 1,000 afterwards. Every response body, status and log entry was checked. Igor Sysoev released the server in 2004.</p>
-        <p>After the rename, the new file was zero bytes and the old file was 9,000 bytes. Request number one, with status 200, was in the old file. A 1974 Unix paper by Dennis Ritchie and Ken Thompson describes how opening a file gives a program a file descriptor used for later writes without looking up the name again. In a separate run, the original file's disk identifier ended in 311 and the worker's descriptor was four. After the rename those numbers stayed put, the new file's identifier ended in 320, and writes using four still went to the old file. File numbers can change between runs. After a signal to reopen logs, a thousand more requests all landed in the new file, and the first entry in that file was request 1001. Five runs and 10,000 requests were checked, and nothing went missing. Rotating a log takes two steps: rename the file, then ask the server to reopen it.</p>
+        <p>Two 22-yard lines were drawn near the centres of Chinnaswamy Stadium in Bengaluru and Headingley in Leeds, with the map zoom kept fixed. Using the Bengaluru ruler in Leeds made the measuring tool report 36.3 yards. The headline rounds that result to 36 yards. The lines were placed in Leaflet 1.9.4, using the library's spherical distance and unrounded pixel coordinates. The test was repeated at five zoom levels, across 161 latitudes, with an independent WGS84 check. Neither the grounds nor Leaflet made the mistake. The wrong scale was reused.</p>
+        <p>A cricket pitch is 22 yards from one bowling crease to the other. Volodymyr Agafonkin built Leaflet. At zoom level 20, the Bengaluru line takes a little over 138 pixels, and the same length in Leeds fills more than 228 pixels. The shortcut computed yards per pixel in Bengaluru and reused that number in Leeds. On Leaflet's default web Mercator map, 100 pixels cover 14.5 metres in Bengaluru and 8.8 metres in Leeds. Asking Leaflet for the distance between the two points' coordinates returns 22 yards in both cities. A map scale-bar label changes when moving north from Bengaluru. Some spoken transitions are incomplete, including the city name after Chinnaswamy Stadium.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>NGINX returned the correct page 1,000 times while the new access log stayed empty after a rename.</li>
-        <li>The missing first line was in the old file. The new file was zero bytes and the old file was 9,000 bytes.</li>
-        <li>A 1974 Unix paper by Ritchie and Thompson explains that writes use a file descriptor, not the filename, after the file is opened.</li>
-        <li>After a reopen signal, later requests landed in the new file. Five runs and 10,000 requests were checked.</li>
+        <li>Two 22-yard test lines were drawn at Chinnaswamy Stadium and Headingley with zoom kept fixed. The Bengaluru ruler in Leeds reported 36.3 yards.</li>
+        <li>The error came from reusing Bengaluru's yards-per-pixel scale. Leaflet's coordinate distance returns 22 yards in both cities.</li>
+        <li>At zoom 20, the Bengaluru line is a little over 138 pixels and the Leeds line more than 228 pixels. 100 pixels cover 14.5 metres in Bengaluru and 8.8 metres in Leeds.</li>
+        <li>The test used Leaflet 1.9.4, five zoom levels, 161 latitudes and a WGS84 check. The headline rounds 36.3 yards to 36.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>MeitY summoned Meta as WhatsApp's AI-agent lockout draws a CCI complaint</title>
-      <link>https://www.youtube.com/watch?v=I1SMMX2kAJQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=I1SMMX2kAJQ</guid>
-      <pubDate>Wed, 23 Dec 2026 11:30:02 +0000</pubDate>
+      <title>Sarvam's FY26 loss more than tripled to 366 crore rupees</title>
+      <link>https://www.youtube.com/watch?v=YJZ5ZXh5SbE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=YJZ5ZXh5SbE</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:05 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>I1SMMX2kAJQ</news:videoId>
-      <news:publishedIst>2026-12-23T17:00:02+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/I1SMMX2kAJQ/hqdefault.jpg"/>
+      <news:videoId>YJZ5ZXh5SbE</news:videoId>
+      <news:publishedIst>2026-12-24T16:30:05+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/YJZ5ZXh5SbE/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>MeitY has summoned Meta over takedowns and blocked posts on Facebook and Instagram, just as a bigger fight builds on WhatsApp. On 14 December, WhatsApp cut off rival general-purpose AI agents in India. Two days later, Meta launched its own agent, Muse, with UPI payments built in. A 505-page complaint to the CCI wants rivals restored. On 22 December, MeitY posted that it had taken cognizance of the Facebook and Instagram actions and formally summoned Meta officials. In July, MeitY had already called Meta in after a post by Prime Minister Narendra Modi was briefly restricted on Facebook. At the launch of the design component of Semicon 2.0, IT minister Ashwini Vaishnaw said, "we will call Meta to discuss why they have come up with a restrictive policy."</p>
-        <p>The 14 December cutoff covered rival agents including Instinct and Twin, reaching over 500 million Indian users through the WhatsApp Business API. Muse launched inside WhatsApp in India on 16 December, with UPI and partnerships across roughly 20 brands including Zomato and Swiggy. Muse's Interests feature is on by default for new users with a connected Meta profile, sends short summaries of Muse chats, hobbies and shopping habits to Facebook and Instagram, and tailored ads are set to begin after 31 March 2027. Britain's competition regulator issued an interim order on 14 December requiring Meta to keep rival AI agents on WhatsApp. The European Commission issued a similar interim order in June. Brazil opened formal antitrust proceedings last week. On 19 December, Together We Fight Society filed the 505-page CCI dossier seeking an interim order to restore rival access or to bar Meta from promoting Muse while competitors remain locked out. Meta argues WhatsApp Business is for customer support, not general-purpose AI distribution, and that Muse runs separately.</p>
+        <p>Sarvam AI's operating revenue rose about thirtyfold to 45 crore rupees in FY26, while its net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees. The company booked 104 crore rupees in government grant income, more than twice what it earned from operations. The figures are attributed to regulatory filings compiled by an unnamed business data platform. Operating revenue rose from 1.5 crore a year earlier. Net loss rose from 102 crore. Total expenses rose to 535 crore rupees; the spoken line words that change as “rose from about fourfold.” Employee costs nearly doubled to 101 crore. Advertising rose to about 2.5 crore. Sarvam spent close to 12 rupees for every rupee earned from customers. The compute bill alone is more than seven times revenue. Grant income is mostly tied to India AI Mission compute funding. Total income including other income was 169 crore rupees. The filings do not show where the 45 crore came from.</p>
+        <p>The reported period is April 2025 to March of this year. Much of what developers now use from Sarvam came later or at the end of that period. Sarvam released 30 billion and 105 billion parameter models as open weights in March. Last month it introduced Token Factory and a new open-weight checkpoint of the larger model. That larger model is listed on the API at an introductory 10 rupees per million input tokens and 25 rupees per million output tokens. Speech, translation and document tools run on paid plans. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation, about 300 times that year's revenue. HCLTech said the funds would go into next-generation models for agentic AI, coding and cybersecurity. The year of that June deal is not stated. The headline says the losses prove Indian AI is not cheap. The written and spoken accounts stay with Sarvam's own figures.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>MeitY summoned Meta over Facebook and Instagram takedowns. On 22 December it posted that it had taken cognizance and summoned Meta officials.</li>
-        <li>On 14 December WhatsApp cut off rival general-purpose AI agents in India. On 16 December Meta launched Muse with UPI payments.</li>
-        <li>Together We Fight Society filed a 505-page CCI complaint on 19 December seeking restoration of rival access or a bar on promoting Muse while rivals stay locked out.</li>
-        <li>Ashwini Vaishnaw said the government would call Meta to discuss the restrictive policy.</li>
-        <li>Britain and the European Commission issued interim orders on rival WhatsApp agents. Brazil opened formal antitrust proceedings.</li>
+        <li>Sarvam's FY26 operating revenue rose about thirtyfold to 45 crore rupees. Net loss more than tripled to 366 crore rupees from 102 crore.</li>
+        <li>GPU and infrastructure costs hit 340 crore rupees. Grant income of 104 crore rupees was more than twice operating revenue. Total income was 169 crore rupees.</li>
+        <li>Sarvam spent close to 12 rupees for every rupee earned from customers. The compute bill is more than seven times revenue.</li>
+        <li>HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation. The year of that June deal is not stated.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>HCLTech's Chennai AMD hub still has no published benchmarks</title>
-      <link>https://www.youtube.com/watch?v=M--RPTboqvg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=M--RPTboqvg</guid>
-      <pubDate>Wed, 23 Dec 2026 11:00:27 +0000</pubDate>
+      <title>India's GCC hubs cut up to 10,000 jobs in a year</title>
+      <link>https://www.youtube.com/watch?v=yFwHqrvsXgg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=yFwHqrvsXgg</guid>
+      <pubDate>Thu, 24 Dec 2026 03:34:37 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>M--RPTboqvg</news:videoId>
-      <news:publishedIst>2026-12-23T16:30:27+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/M--RPTboqvg/hqdefault.jpg"/>
+      <news:videoId>yFwHqrvsXgg</news:videoId>
+      <news:publishedIst>2026-12-24T09:04:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/yFwHqrvsXgg/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>HCLTech has opened an AMD AI Factory Hub in Chennai, where enterprises can test AI workloads on Instinct GPUs, EPYC servers and Ryzen AI PCs before deploying at scale. It also offers help moving code from proprietary GPU ecosystems to AMD's ROCm. HCLTech has not published benchmarks or cost comparisons, and it opened a similar Intel space in the same city in June. The fuller account says the AMD hub launched on Tuesday, without a calendar date in that line.</p>
-        <p>The hub pairs HCLTech's AI factory platform with Instinct GPUs for training and inference, EPYC processors for servers, and Ryzen AI processors in AI PCs. HCLTech says the hub will show AI PCs running models and agentic applications locally, reducing reliance on the cloud. The software stack runs on ROCm. Raghu Kidambi, heading AI ecosystem at HCLTech, said enterprises moving AI into production need flexibility to decide where workloads should run. Sabina Joseph of AMD said the hub gives customers access to AMD's compute portfolio and open software. In June, HCLTech opened two similar spaces: one in Chennai built around Intel Xeon processors and Core Ultra AI PCs, and one with Google Cloud in Santa Clara. In October, a cloud provider named as Vulture announced plans for a 20 megawatt cluster of AMD Instinct GPUs in Chennai, a separate project from this hub. That provider name is uncertain. A move from CUDA to ROCm can be fairly smooth for PyTorch-level code, while custom CUDA kernels, library versions and performance tuning are harder. The take is that, with no published capacity or benchmarks, the hub is a validation and sales space for now.</p>
+        <p>India's global capability centres have cut up to 10,000 jobs in a year as multinational companies restructure and prioritise specialised AI and engineering talent. Citing The Economic Times, the account puts the estimate at 8,000 to 10,000 employees across 15 to 20 companies over 12 months. Banking, financial services and insurance account for about 3,000 to 4,000 cuts, including Visa, PayPal and Wells. Technology companies account for another 2,000 to 2,500, including Oracle and Amazon. Staffing firm Sfenno reported that active GCC technology openings rose 33 percent year on year to around 20,000 in December. A 8 December report by Taggd and the Confederation of Indian Industry found companies scaling back planned GCC hiring by 30 to 50 percent. TeamLease Digital and apna.co estimate GCCs will hire 1.5 to 1.7 lakh freshers in FY27, against 1.2 to 1.3 lakh at traditional IT services firms. The written account also lists a Gujarat GCC-policy change doubling the investment target to 20,000 crore rupees. That policy item does not appear in the spoken account.</p>
+        <p>TCS and Infosys say AI now contributes over 10 percent of revenue, while India's IT workforce grew just over 2 percent in FY26, from 58.2 lakh to 59.5 lakh. Infosys said AI was 10.5 percent of revenue. TCS said annual AI revenue had crossed 3.1 billion dollars. An opening spoken headline says AI is “not now contributing” over 10 percent, which conflicts with the later account and the written lead. TeamLease found about 40,000 tech job losses in the first 11 months of 2026, down from about 70,000 the year before. Andhra Pradesh approved a 1.03 lakh crore rupee data-centre project in Anakapalli. The spoken account gives 1 lakh 3,018 crore rupees and “about 3,120,” without stating the unit. Amazon's 422 MW Thane facility faces a water-related hold. MeitY summoned Meta over Facebook and Instagram takedowns. HCLTech opened an AMD hub in Chennai and has not published benchmarks. The spoken account says SpaceX recovered both stages of Starship Flight 16, catching booster 23 and ship 43 after deploying 24 Starlink V3 satellites. Citing Reuters, it says ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island chips worth 16 to 22 billion dollars, and that those commitments are not yet firm purchases. A Pulse Check segment with Neil, Pratik and Karan Shah asks whether people would leave ChatGPT, Claude and Gemini for Indian models. Honeywell's Munish Suri, also addressed as Vanish, Manish and Mudit, discusses building automation and data-centre power density.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>HCLTech opened an AMD AI Factory Hub in Chennai for testing Instinct GPUs, EPYC servers and Ryzen AI PCs before scale-up.</li>
-        <li>HCLTech has not published benchmarks or cost comparisons. A similar Intel space opened in Chennai in June.</li>
-        <li>Raghu Kidambi of HCLTech and Sabina Joseph of AMD are quoted on flexibility and access to AMD hardware and software.</li>
-        <li>A cloud provider named as Vulture announced a separate 20 megawatt AMD Instinct cluster in Chennai in October. That name is uncertain.</li>
-        <li>The take is that the hub is a validation and sales space until teams can bring their own models and measure results.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>EXL employees pick opportunity, honesty, happiness, impact and energy</title>
-      <link>https://www.youtube.com/watch?v=zKV__kEuy-8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=zKV__kEuy-8</guid>
-      <pubDate>Wed, 23 Dec 2026 08:30:37 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>zKV__kEuy-8</news:videoId>
-      <news:publishedIst>2026-12-23T14:00:37+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/zKV__kEuy-8/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>EXL employees share one word that defines their workplace, culture and daily impact. Spoken answers are opportunity, honest, happiness, impact-driven and energy. One speaker says work is the place of happiness. Another says the work is creating impact in the industry. A written list also includes growth, vibrant, innovation, technology and transformational. Those five words are not in the spoken answers. No speaker is named. These are EXL employees' own claims.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>EXL employees give one word for their workplace: opportunity, honest, happiness, impact-driven and energy.</li>
-        <li>A written list also includes growth, vibrant, innovation, technology and transformational. Those words are not spoken.</li>
-        <li>No employee names are given. These are the company's own culture claims.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Street interviews call chasing the American dream a costly mistake</title>
-      <link>https://www.youtube.com/watch?v=Vnzv1fGAIPg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Vnzv1fGAIPg</guid>
-      <pubDate>Wed, 23 Dec 2026 04:08:46 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>Vnzv1fGAIPg</news:videoId>
-      <news:publishedIst>2026-12-23T09:38:46+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Vnzv1fGAIPg/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>People in India were asked whether the American dream is still worth chasing. Two years of a master's, a hard-won job, and then one rule change can undo it all. One speaker calls chasing the American dream nowadays a big mistake. Another says that after about two years of a master's and hard work to get a job, one person or rule change can immediately undo that work and the intended future. A third says they love their country, would not leave it for better work, and would already have gone to the United States long ago if they would leave. Another says opportunity is now less about someone giving it and more about creating it for yourself with AI. The closing line, that people need to be building rather than chasing the American dream, stops before it finishes. Speakers are not named. The interviews do not use the words H-1B.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>People in India were asked whether the American dream is still worth chasing after a master's, a job, and one rule change.</li>
-        <li>One speaker calls chasing the American dream nowadays a big mistake.</li>
-        <li>Another speaker says one person or rule change can undo two years of study and a hard-won job.</li>
-        <li>A speaker says opportunity is now more about creating it with AI. The closing line is incomplete. Speakers are unnamed.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A Front Page account of record UPI fraud also covers hiring, Flash and chips</title>
-      <link>https://www.youtube.com/watch?v=LrNi1Ox6KJo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=LrNi1Ox6KJo</guid>
-      <pubDate>Wed, 23 Dec 2026 03:45:59 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>LrNi1Ox6KJo</news:videoId>
-      <news:publishedIst>2026-12-23T09:15:59+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/LrNi1Ox6KJo/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Indians lost 1,701 crore rupees to UPI scams between April and November, already more than the whole of last year, as scammers moved away from cards and net banking. On 21 December, Union Minister of State for Finance Pankaj Choudhary tabled Lok Sabha figures: a record 1,701.29 crore rupees across 19.45 lakh UPI fraud cases from April to November of financial year 2026-27. The previous year's rupee total is missing in this account; only 17.25 lakh cases are given. The previous four financial years combined are put at 3,586 crore rupees. Compared with 217.67 crore rupees in fiscal year 23, the value surged nearly eightfold. UPI case counts grew 12.8 percent this year, down from a 36.5 percent spike last year, while the value stolen jumped 30.8 percent. Card and net-banking cases fell to 5,996 worth 18.60 crore rupees in fiscal year 26. The take asks whether the RBI and NPCI should mandate cooling-off periods and stronger bank liability.</p>
-        <p>A Reuters investigation across six universities found campus hiring drops of 10 to 20 percent in Chennai, Pune and Jaipur, and 50 percent in Bhopal. Nasscom is cited for Indian IT revenue growth of 6.1 percent to 315 billion dollars in fiscal 2026, with headcount up 2.3 percent. Flash, called Flash AI in the written lead, is shutting down after about four years. Founder Ranjit Boyanapalli said revenue could not fund the next phase. Named backers include Binny Bansal and Kunal Shah; the opening headline says Vinny Bansal. DRDO offered three licences to integrate tactical SSM Mark 1. The headline cites a 1,130 crore rupee turnover bar; the later body drops the turnover number. TeamLease estimates 13,000 to 14,000 Indian tech workers returned this year. Sachin Santosh of Simplify, as named here, discusses a 7,280 crore rupee magnet scheme. Astrology apps passed 190 million downloads in India. On 18 December Ashwini Vaishnaw launched Semicon 2.0 design support of up to 24,000 crore rupees for 200 design companies. On 21 December Gujarat launched Semiconductor Policy 2.0, and Anthropic launched Claude Opus 5.6 and Sonnet 5.6. The co-founder named for the new research limits is Sam Mclandish. That spelling is uncertain.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Pankaj Choudhary tabled figures on 21 December: 1,701.29 crore rupees lost across 19.45 lakh UPI fraud cases from April to November. The written lead rounds this to 1,701 crore rupees.</li>
-        <li>UPI case growth slowed to 12.8 percent, while the value stolen jumped 30.8 percent. Card and net-banking cases fell to 5,996 worth 18.60 crore rupees in fiscal year 26.</li>
-        <li>Reuters is cited for campus hiring drops of 10 to 20 percent in Chennai, Pune and Jaipur, and 50 percent in Bhopal. Nasscom is cited for IT revenue up 6.1 percent to 315 billion dollars.</li>
-        <li>Flash is shutting down. DRDO offered three missile-integration licences. The 1,130 crore rupee turnover bar appears in the headline and is missing from the later body.</li>
-        <li>The same account covers returning US workers, rare-earth magnets, astrology apps, Semicon 2.0, Gujarat's chip policy and Claude Opus 5.6. The co-founder spelling Sam Mclandish is uncertain.</li>
+        <li>India's GCCs cut an estimated 8,000 to 10,000 jobs across 15 to 20 companies in a year. The written lead says up to 10,000.</li>
+        <li>Active GCC tech openings still rose 33 percent to around 20,000. Planned GCC hiring is being scaled back 30 to 50 percent, according to Taggd and CII.</li>
+        <li>AI now brings in about a tenth of revenue at TCS and Infosys. India's IT workforce grew just over 2 percent in FY26. An opening spoken line says AI is “not now contributing” that share.</li>
+        <li>The same account covers Andhra's data-centre approval, Amazon's Thane hold, Meta's summons, HCLTech's AMD hub, Starship Flight 16 and Intel chip commitments. The written Gujarat policy item is missing from the spoken account.</li>
         </ul>
       ]]></description>
     </item>

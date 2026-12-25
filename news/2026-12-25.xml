@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Friday 25 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-25.xml</link>
+    <description>News for Friday 25 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 25 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-25">
+      <news:scannedAt>2026-12-25T01:33:42.077614+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-25T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Friday 25 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="Jb10B6jxbxc" published="2026-12-24T14:30:34Z">Scaler commits 3,000 crore rupees over 30 years to a Bengaluru AI campus</news:latestLongForm>
+      <news:briefing><![CDATA[Friday 25 December 2026, retrieved at 07:03:42 IST. Accenture has reportedly withdrawn placement offers from around 80 students across more than 10 IITs, days after Phase 1 closed. The withdrawal emails gave no reason. Media reports point to suspected AI use in online tests, and no evidence has been made public. The Education Ministry has sought details from the IITs. Professor John Jose of IIT Guwahati says at least four students there were affected and have been allowed to sit for other interviews.
+
+Scaler has committed 3,000 crore rupees over 30 years to an AI education campus in Wipro's former Electronic City park, with a plan to grow toward 10,000 students. Vidit Jain says only about four of every 100 applicants enrol, and that Scaler parked theoretical HTML and CSS teaching because a web page can be made in five minutes with the right tool. A linked note puts the Wipro lease at 1,700 crore rupees, a different figure from the 3,000 crore 30-year commitment.
+
+Sarvam AI's operating revenue rose about thirtyfold to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees. The company spent close to 12 rupees for every rupee it earned from customers and booked 104 crore rupees in government grant income. Neysa, Sarvam and Emergent became India's first billion-dollar AI trio in 2026. Tracxn is cited for 90 percent of Indian AI money going to ten deals, and for first-time funded AI startups falling 60 percent to 24.
+
+India's data-centre capacity has crossed 1,800 MW, up from about 375 MW in 2020. The forecast for data-centre power demand by 2031-32 rose from 13.56 GW in March to 26.3 GW by July. POWERGRID opened a 14 MW facility in Manesar. Andhra Pradesh unveiled a 10-qubit processor developed by SRSTI Quantum with SRM Institute; a laptop can still describe a 10-qubit state, and no published accuracy results were found. S&P cut Nvidia's long-term rating from AA to AA- after quarterly sales of 115.8 billion dollars, citing management and internal-control weaknesses. Sam Altman wants a US federal agency to inspect frontier labs and set capability limits. GIFT City's ten largest global capability centres now employ around 12,000 people, up from about 2,300.]]></news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
