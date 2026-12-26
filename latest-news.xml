@@ -10,415 +10,100 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 25 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <description>News of relevance. The 26 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:33:42 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-25">
-      <news:scannedAt>2026-12-25T01:33:42.077614+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-25T07:03:42+05:30</news:scannedAtIst>
-      <news:longFormCount>11</news:longFormCount>
-      <news:shortCount>6</news:shortCount>
+    <news:edition date="2026-12-26">
+      <news:scannedAt>2026-12-26T01:33:42.768065+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-26T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:method>Friday 25 December 2026, retrieved at 07:03:42 IST.</news:method>
-      <news:latestLongForm videoId="Jb10B6jxbxc" published="2026-12-24T14:30:34Z">Scaler commits 3,000 crore rupees over 30 years to a Bengaluru AI campus</news:latestLongForm>
-      <news:briefing><![CDATA[Friday 25 December 2026, retrieved at 07:03:42 IST. Accenture has reportedly withdrawn placement offers from around 80 students across more than 10 IITs, days after Phase 1 closed. The withdrawal emails gave no reason. Media reports point to suspected AI use in online tests, and no evidence has been made public. The Education Ministry has sought details from the IITs. Professor John Jose of IIT Guwahati says at least four students there were affected and have been allowed to sit for other interviews.
+      <news:method>Saturday 26 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="LS2qzzHgigE" published="2026-12-25T15:30:00Z">A Taj Mahal photograph travelled through a voice call as 7,500 tones</news:latestLongForm>
+      <news:briefing><![CDATA[Saturday 26 December 2026, retrieved at 07:03:42 IST. A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were given a note each, and 7,500 notes were played. Of those squares, 2,080 came back the wrong shade after the timing slipped. A chirp before each row cut the errors to 107. CLIP first picked the Taj Mahal, then switched to the Victoria Memorial in Kolkata. On a blank grey frame the same model still picked the Taj Mahal, so the earlier guess does not show that it recognised the reflection.
 
-Scaler has committed 3,000 crore rupees over 30 years to an AI education campus in Wipro's former Electronic City park, with a plan to grow toward 10,000 students. Vidit Jain says only about four of every 100 applicants enrol, and that Scaler parked theoretical HTML and CSS teaching because a web page can be made in five minutes with the right tool. A linked note puts the Wipro lease at 1,700 crore rupees, a different figure from the 3,000 crore 30-year commitment.
+A local NGINX test answered 1,000 requests and left the new access log empty. The server still had the original file open after the log was renamed. After a reopen signal, the next 1,000 request lines landed in the new file. The closing explanation stops at "watching the wrong."
 
-Sarvam AI's operating revenue rose about thirtyfold to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees. The company spent close to 12 rupees for every rupee it earned from customers and booked 104 crore rupees in government grant income. Neysa, Sarvam and Emergent became India's first billion-dollar AI trio in 2026. Tracxn is cited for 90 percent of Indian AI money going to ten deals, and for first-time funded AI startups falling 60 percent to 24.
-
-India's data-centre capacity has crossed 1,800 MW, up from about 375 MW in 2020. The forecast for data-centre power demand by 2031-32 rose from 13.56 GW in March to 26.3 GW by July. POWERGRID opened a 14 MW facility in Manesar. Andhra Pradesh unveiled a 10-qubit processor developed by SRSTI Quantum with SRM Institute; a laptop can still describe a 10-qubit state, and no published accuracy results were found. S&P cut Nvidia's long-term rating from AA to AA- after quarterly sales of 115.8 billion dollars, citing management and internal-control weaknesses. Sam Altman wants a US federal agency to inspect frontier labs and set capability limits. GIFT City's ten largest global capability centres now employ around 12,000 people, up from about 2,300.]]></news:briefing>
+Accenture has reportedly withdrawn about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public. Sarvam AI's operating revenue rose to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. GIFT City's ten largest global capability centres now employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. S&P cut Nvidia from AA to AA-. Sam Altman wants a US federal agency to inspect frontier labs. Scaler has committed 3,000 crore rupees over 30 years to a Bengaluru AI campus. Oxford named "slopaganda" its word of the year.]]></news:briefing>
     </news:edition>
 
     <item>
-      <title>A noisy darshini order heard “by-two” as “buy” and charged for two coffees</title>
-      <link>https://www.youtube.com/watch?v=F9v-XoBGVRo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=F9v-XoBGVRo</guid>
-      <pubDate>Thu, 24 Dec 2026 16:30:04 +0000</pubDate>
+      <title>A Taj Mahal photograph travelled through a voice call as 7,500 tones</title>
+      <link>https://www.youtube.com/watch?v=LS2qzzHgigE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LS2qzzHgigE</guid>
+      <pubDate>Fri, 25 Dec 2026 15:30:00 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>LS2qzzHgigE</news:videoId>
+      <news:publishedIst>2026-12-25T21:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/LS2qzzHgigE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were each given a note, from a low note for the darkest square to a high note for the lightest. The written account says 7,500 notes were played into the call. The picture is 100 by 75, sent one pixel every four milliseconds. A hundred notes make a line, and 75 lines make the picture. The receiving side measures each pitch and paints the matching shade.</p>
+        <p>The method follows the Associated Press wirephoto of New Year's Day 1935, when a plane-crash photograph went to 47 newspapers over telephone lines. A print was wrapped around a spinning drum and scanned with a tiny spot of light, while a second drum turned in step at the other end. This test used two software phones on one computer and an audio-only SIP call with G.711 μ-law. Only audio went down the line. Mobile networks may treat the tones differently. The results describe these calls and this one photograph, credited to Simon Steinberger under CC0.</p>
+        <p>The picture built from the bottom up. CLIP, named in writing as CLIP ViT-B/32, was shown the picture every five seconds and given the same four choices. At 16 seconds CLIP picked the Taj Mahal. After the building appeared, CLIP changed its answer to the Victoria Memorial in Kolkata and stayed with Kolkata. A viewer who spotted an upside-down dome recognised the building from its reflection before the building itself came through. On a blank grey rectangle with the same four choices, CLIP's top pick was still the Taj Mahal, so the earlier guess does not show whether the model recognised the reflection.</p>
+        <p>Of the 7,500 squares sent, 2,080 came back the wrong shade because the timing slipped. Twenty milliseconds is enough to move a stretch of the picture by five pixels. A chirp before each row marked the start of a new line. On the next call, 107 squares came back wrong, and the chirps cost a second and a half. Colour was sent as three layers, one each for red, green and blue. A photograph can travel through a voice call.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A Taj Mahal photograph was sent through a voice call as 7,500 notes, one for each square of a 100-by-75 picture in 12 shades of grey.</li>
+        <li>The first call returned 2,080 squares in the wrong shade after the timing slipped. A chirp before each row cut the errors to 107.</li>
+        <li>CLIP picked the Taj Mahal at 16 seconds, then switched to the Victoria Memorial in Kolkata. On a blank grey frame it still picked the Taj Mahal.</li>
+        <li>The test used two software phones on one computer. Mobile networks may treat the tones differently. Colour was sent as separate red, green and blue layers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>NGINX answered 1,000 requests and left the new access log empty</title>
+      <link>https://www.youtube.com/watch?v=8yBhPE-gLvw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8yBhPE-gLvw</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:02 +0000</pubDate>
       <category>Short</category>
       <news:format>short_candidate</news:format>
-      <news:videoId>F9v-XoBGVRo</news:videoId>
-      <news:publishedIst>2026-12-24T22:00:04+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/F9v-XoBGVRo/hqdefault.jpg"/>
+      <news:videoId>8yBhPE-gLvw</news:videoId>
+      <news:publishedIst>2026-12-25T16:30:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/8yBhPE-gLvw/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>At a Bengaluru darshini, a by-two coffee is one serving split between two cups. Ten Kannada-English breakfast orders were written and read by two synthetic voices, once quiet and once with cafe noise. Of those ten orders, five tickets were exactly right in quiet and four with the clatter. When the same ticket writer was given the original text, nine of ten matched.</p>
-        <p>In the sample order “One by two coffee and one masala dosa, please,” the quiet bill was one coffee. The noisy transcript showed “Buy,” still listed two cups, and charged for two coffees. The headline says the system heard “By-Two” as “Buy Two.” The spoken account spells out “Buy” and describes a two-coffee charge without using that exact phrase. The written account calls the background cafe noise; the spoken account calls it clatter.</p>
+        <p>A local NGINX server returned the correct page for 1,000 requests, and the new access log stayed empty. NGINX, created by Igor Sysoev, opens a file called access.log. The log was rotated by renaming that file with .1 and creating a fresh empty file with the original name. The first entry was in the old file. NGINX still had the original file open, and changing the name did not change where it writes. After a signal to reopen its logs, NGINX looked up the name again. The next 1,000 requests all landed in the new file. The closing explanation stops at "The log was empty because we were watching the wrong." The written account says the test used a private socket and one worker, and that the experiment ran locally.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>A darshini by-two coffee is one serving split between two cups, so one by-two coffee is one coffee on the bill.</li>
-        <li>Of ten scripted Kannada-English orders, five tickets matched in quiet and four with cafe noise. Typed text produced nine matches.</li>
-        <li>On the sample coffee-and-dosa order, the noisy transcript heard “Buy” and charged for two coffees.</li>
-        <li>The headline’s “Buy Two” wording is stronger than the spoken account, which spells “Buy” and describes a two-coffee charge.</li>
+        <li>NGINX answered 1,000 requests correctly and left the new access log empty after rotation.</li>
+        <li>The first entries were in the renamed old file because NGINX still had the original file open.</li>
+        <li>After a reopen signal, the next 1,000 request lines landed in the new file.</li>
+        <li>The closing explanation is unfinished after "watching the wrong." The written account says the test used a private socket and one worker.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Scaler dropped HTML theory and added courses on building AI agents</title>
-      <link>https://www.youtube.com/watch?v=ML5vZO-7DmA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ML5vZO-7DmA</guid>
-      <pubDate>Thu, 24 Dec 2026 15:15:14 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>ML5vZO-7DmA</news:videoId>
-      <news:publishedIst>2026-12-24T20:45:14+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ML5vZO-7DmA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Vidit Jain, CEO of Scaler's Offline Business, says a web page can be created in five minutes with the right tool. Scaler dropped the theory, kept design thinking and added courses on building AI agents. The spoken account says nobody really needs to learn HTML and CSS, that those theoretical parts were removed, and that design thinking stays. Over the last six months the school added courses on building AI agents. The harder task, the speaker says, is a system in which five agents act like a marketing team or a finance team, with roles and governance so each agent knows who is responsible for what. The spoken account does not name Jain or Scaler. The headline says nobody needs to learn HTML; the spoken line includes CSS as well.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Vidit Jain says a web page can be created in five minutes with the right tool.</li>
-        <li>Scaler dropped HTML and CSS theory, kept design thinking, and added courses on building AI agents.</li>
-        <li>The speaker describes five agents acting like a marketing or finance team, with roles and governance.</li>
-        <li>The spoken account does not name the speaker. The headline mentions HTML; the spoken line mentions HTML and CSS.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Scaler plans to grow from about 2,000 students to 10,000</title>
-      <link>https://www.youtube.com/watch?v=HwQE3TI7EC8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=HwQE3TI7EC8</guid>
-      <pubDate>Thu, 24 Dec 2026 14:45:17 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>HwQE3TI7EC8</news:videoId>
-      <news:publishedIst>2026-12-24T20:15:17+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/HwQE3TI7EC8/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Scaler wants to grow from about 2,000 students to 10,000 on a million-square-foot campus in Bengaluru. Vidit Jain, CEO of its Offline Business, says only four of every 100 applicants enrol. A narrator says Scaler is rolling out a 30-year roadmap, that edtech investors have been burned by offline expansions, and that scaling 4.5 times is usually when a small college turns into a factory. A jump from 2,000 students to 10,000 is five times. The written account says “about 2,000.”</p>
-        <p>Asked what teaching was cut because of AI, the interviewee says web development, and that a web page can be created in five minutes with the right tool. Asked how hard it is to hire senior AI engineers from Bengaluru startups, the interviewee says it is extremely hard. The last question asks for proof that the Electronic City campus worked. The interviewee says there are two personal proof points and does not state them. The spoken account does not name Jain. The written account places the campus in Bengaluru; the spoken account refers to an Electronic City campus.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Scaler wants to grow from about 2,000 students to 10,000 on a million-square-foot Bengaluru campus.</li>
-        <li>Vidit Jain says only four of every 100 applicants enrol.</li>
-        <li>A narrator calls a 4.5-times scale-up the usual moment a small college becomes a factory. The 2,000-to-10,000 jump is five times.</li>
-        <li>The interviewee says hiring senior AI engineers is extremely hard. Two promised proof points are not stated.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Scaler commits 3,000 crore rupees over 30 years to a Bengaluru AI campus</title>
-      <link>https://www.youtube.com/watch?v=Jb10B6jxbxc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Jb10B6jxbxc</guid>
-      <pubDate>Thu, 24 Dec 2026 14:30:34 +0000</pubDate>
+      <title>Accenture reportedly withdrew about 80 IIT offers, and Front Page revisited the week's AI stories</title>
+      <link>https://www.youtube.com/watch?v=GHzcKiDEsC0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GHzcKiDEsC0</guid>
+      <pubDate>Fri, 25 Dec 2026 03:22:53 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>Jb10B6jxbxc</news:videoId>
-      <news:publishedIst>2026-12-24T20:00:34+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Jb10B6jxbxc/hqdefault.jpg"/>
+      <news:videoId>GHzcKiDEsC0</news:videoId>
+      <news:publishedIst>2026-12-25T08:52:53+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GHzcKiDEsC0/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Scaler has committed 3,000 crore rupees over 30 years to an AI education and research campus in Bengaluru, starting with a 20-acre site in Wipro's former Electronic City IT park and a plan to scale to 10,000 students. Vidit Jain, CEO of Scaler's Offline Business, says the offline school started in 2023 with about 180 students, that this year was the fourth intake, and that the 30-year plan followed three and a half years of building a playbook. The host says property filings show a 30-year lease on Wipro's EC2 and EC3 campuses. A linked note says Scaler leases Wipro's 20-acre Bengaluru campus for 1,700 crore rupees, a different figure from the 3,000 crore 30-year commitment. The spoken account names the host Antara and at times names the guest Vinit, Vivit, Vihaan, Avigyan or Vineet. The written account names him Vidit Jain. The company is also spoken as Scalar.</p>
-        <p>The host splits the 3,000 crore figure into 2,000 crore for infrastructure and 1,000 crore for faculty, research and incubation, with 300 crore over four to five years. Jain agrees on 2,000 crore for infrastructure and 1,000 crore for faculty development, and says near-term campus build-out is roughly 300 to 500 crore over three to five years. He says the offline business is EBITDA positive at about 15 to 20 percent a year. After an audio glitch the spoken figure is “15 to 10 20%.” He says a 30-year lease keeps the plan capital light, and that Scaler raised roughly 70 to 75 million dollars in 2021. The host cites a 98 percent cut in FY25 losses to breakeven on about 363 crore rupees of revenue, a 300 crore phase-one spend, a 30 crore security deposit, and rent starting around 7.5 crore a year and rising above 43 crore by year 10. Jain does not restate those figures.</p>
-        <p>Jain says full scale is 10,000 students, or a 2,500 annual intake, and that the 2026 intake was 900, with a five-to-seven-year ramp. He says selectivity has stayed under 4 percent, hovering between 3 and 4 percent. The host says there are around 2,200 students and frames growth as 4.5 times. Jain says the real scale-up is 900 to 2,500 annual intake. The host says 2027 four-year fees with hostel and mess are around 24 to 25 lakh rupees, or close to 28 to 29 lakh with a separate IIT Madras or BITS Pilani online degree. Jain says an IIT can charge around 12 lakh with taxpayer support, and that high-quality private education goes beyond 20 to 22 lakh. He says university status is an aspiration with no hard deadline. Over the last six months the school added courses on building AI agents and agent orchestration, and parked theoretical HTML and CSS. The host cites a 96 percent second-year internship rate, 100 percent first business-school placements, 18 to 20 lakh average packages, and recruiters Blinkit, Samsung, Emergent and Urban Company. Jain does not restate those outcome figures and says the institute has over 1,200 partners. He names dean Shitiz Mishra, formerly of Snapdeal, and Utkarsh of Google. He says founder Anshuman, based in San Francisco and working with Global AI Labs, acts as chief academic officer.</p>
+        <p>Accenture has reportedly withdrawn around 80 placement offers across more than 10 IITs after Phase 1, with no explanation to the affected students. Citing government sources, the account names IIT Kharagpur, IIT Guwahati and IIT Kanpur. Of roughly 1,000 campus opportunities Accenture extended this year, nearly 80 vanished within days of Phase 1 selections. One line says Phase 1 concluded in December, with the date cut off. A later line says Phase 1 ended on 10 December. The Union Ministry of Education has sought details from the IITs. Multiple IIT officials told ThePrint they wrote to Accenture and were still waiting. Media reports suggest the withdrawals followed suspected AI tools or other unfair means in online assessments. The emails named neither AI nor malpractice. One first-generation IIT director said there had been no evidence of malpractice so far. Another director said IIT recruitment rules "do not allow companies to revoke offers for proven irregularities," and that Accenture cited no reason. Several IITs opened internal inquiries. Once a student holds an offer, IIT rules bar further recruitment. Professor John Jose of IIT Guwahati, convener of the All IITs Placement Committee, said at least four Guwahati students were affected and have been allowed to sit for other interviews. Last December the committee barred more than 20 companies for revoking offers. Accenture had just cited first-quarter FY27 results, about 32 AI deals worth over 100 million dollars, and a UK AI tool that cuts work time by 58 percent. Campus IT hiring is said to have plunged up to 50 percent at some colleges.</p>
+        <p>Sarvam AI's operating revenue reached 45 crore rupees in the financial year to March, from 1.5 crore a year earlier. Net loss more than tripled to 366 crore rupees from 102 crore. Total expenses are described as having "rose from about fourfold to 535 crore rupees." GPU and infrastructure spending rose to 340 crore from 52 crore. Employee costs nearly doubled to 101 crore. Advertising rose to about 2.5 crore. Sarvam spent close to 12 rupees for every rupee earned from customers. It booked 104 crore rupees as government grant income, mostly tied to India AI Mission compute, more than twice operating revenue. Total income was 169 crore rupees. The filings do not show where the 45 crore came from. Sarvam released 30 billion and 105 billion parameter open-weight models in March, then Token Factory and a new checkpoint of the larger model. That larger model is listed at 10 rupees per million input tokens and 25 rupees per million output tokens. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation, roughly 300 times that year's revenue. The compute bill alone is more than seven times revenue. A later figure puts FY26 revenue at 45.1 crore rupees.</p>
+        <p>Citing "best brokers," 54 AI startups became unicorns through September 2026, with a combined valuation of 164 billion dollars, 35 of them in the United States. Neysa, backed by Blackstone, locked in up to 1.2 billion dollars in equity and debt in February at a reported 1.4 billion dollar valuation, brought an 8,192 GPU cluster online in Mumbai, and raised 5,450 crore rupees in debt from Union Bank of India and IIFCL toward 20,000 GPUs. Neysa is expanding with STT GDC India to deploy up to 9,000 more GPUs in Noida by early 2027. Filings are cited for Neysa revenue of 56.57 crore rupees and a net loss of 88.31 crore rupees. Sarvam raised 234 million dollars in the first close of its Series B in June at a 1.5 billion dollar valuation. Emergent hit a 1.5 billion dollar valuation after "a million series C," with a 120 million dollar annualised revenue run rate and "over 200,000 paying," the rest of that line missing. The month of Emergent's round is missing after "Then came Emergent in." NuvaCore and Upscale AI crossed 2 billion dollar valuations. Citing "traction," Indian AI funding nearly doubled to 1.6 billion dollars in the first nine months of 2026, 0.4 percent of 383.5 billion dollars raised worldwide. Ninety percent of Indian AI money went to 10 deals. First-time funded AI startups fell 60 percent to 24. Sanjay Mehta of 100x.vc said investors stopped funding hype and thin wrappers. "As Meta Ventures, Suhani Doshi told AIM" that investors paid for traction and distribution. Prateek Agarwal of growth cap ventures warned that first movers command huge valuations while proven use cases remain few.</p>
+        <p>GIFT City's ten largest global capability centres now employ around 12,000 people, up from about 2,300, adding nearly 9,700. The district houses around 14 centres. Named operators include Bank of America, Accenture, TCS, IBM, Bank of Baroda, Tech Mahindra and Technip Energies. Ahmedabad has more than 45 centres and Vadodara over 35. On 17 December Gujarat approved GCC Policy 2.0 through March 2031, aiming for at least 250 new units, 20,000 crore rupees of investment and more than 50,000 jobs. A new centre needs at least 50 employees on its direct payroll. Expansion incentives need at least 25 added employees above the preceding 12-month average. One line then stops at "a minimum workforce of."</p>
+        <p>India's data-centre capacity was around 375 MW in 2020, 1,500 MW by 2025, and has now crossed 1,800 MW. On 23 December MeitY told Parliament that capacity remains below 1 percent of installed generation. As of November, India had 569 GW of installed generation, so 1,800 MW is about 0.32 percent of that capacity. In March, Jitin Prasad told the Rajya Sabha that demand could reach 13.5 GW by 2031-32. By July the power ministry revised that to 26.3 GW, nearly 94 percent higher in four months. On 18 December Manohar Lal inaugurated Power Grid's 14 MW Manesar facility through PowerTel at about 440 crore rupees, starting with 250 racks.</p>
+        <p>Oxford named "slopaganda" its word of the year for low-effort AI content meant to rage-bait, mislead and sway opinion. Street interviews with Rishabh and Yashwant of J.P. Morgan Chase and Shashwat, later addressed as Ashwat, of Seekho, split on search versus chatbots. On 22 December S&amp;P cut Nvidia's long-term rating from AA to AA- with a negative outlook, after quarterly sales of 115.8 billion dollars. The short-term rating stayed A-1+. S&amp;P cited management and internal-control weaknesses Nvidia admitted in a 9 December SEC filing. Nvidia says past financial statements "will not misstated," and admitted future misstatements could slip through. Jensen Huang's 21 December memo to 42,000 employees is quoted as "I let you down. I deeply regret my personal failings and the pain they brought you." US agencies and Congress are investigating export compliance. Nvidia is reviewing export-controlled chip deliveries to a Taiwan customer. Debt was around 39 billion dollars as of 25 October.</p>
+        <p>On 23 December Sam Altman wrote that "Models are now smarter than people in some important ways," said OpenAI had slowed capability work without a figure, and proposed a federal agency that could inspect frontier labs and set capability limits. A day earlier, OpenAI disclosed that safety requirements had interrupted a mathematical experiment. On 8 September it announced a Navier-Stokes result obtained through about 10,000 agents. Two days later it suspended fleet research for nearly six weeks. Work resumed on 20 October with a 64-agent limit, raised eight days later to 2,048. OpenAI now uses a control room for mandatory safety approvals on internal inference workloads.</p>
+        <p>Scaler, also spoken as Scalar, committed 3,000 crore rupees over 30 years to an AI education campus in Bengaluru, starting with a 20-acre Electronic City site in Wipro's former IT park and a plan to reach 10,000 students. The guest is introduced as Videt Jain and later named Vidit, Vineet or Vinit. The offline business started in 2023 with about 180 students. The 2026 intake was 900. Current enrolment is around 2,200. Full scale is 2,500 students a year. Selectivity has stayed between 3 and 4 percent. The host splits the 3,000 crore into 2,000 crore for infrastructure and 1,000 crore for faculty, research and incubation, with 300 crore over four to five years. The guest says near-term campus fit-out is roughly 300 to 500 crore over three to five years, and that the offline business is EBITDA positive at 15 to 20 percent, later "15 to 10 20 percent." The host cites 2027 four-year fees of about 24 to 25 lakh rupees with hostel and mess, or close to 28 to 29 lakh with a parallel IIT Madras or BITS Pilani online degree. The guest says high-quality private education "goes beyond 2022 lakhs." University status is an aspiration with no hard deadline. Over the last six months the school added courses on AI agents and dropped theoretical HTML and CSS. The host cites a 96 percent second-year internship rate and 100 percent first business-school placements at 18 to 20 lakh average packages. The guest cites over 1,200 hiring partners. Looking five years ahead, he wants some students building frontier AI companies and alumni returning to recruit juniors.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Scaler committed 3,000 crore rupees over 30 years to a 20-acre Electronic City campus, with a plan to reach 10,000 students. A linked note puts the Wipro lease at 1,700 crore rupees.</li>
-        <li>Vidit Jain says the 2026 intake was 900 and the full-scale annual intake is 2,500. Selectivity has stayed around 3 to 4 percent.</li>
-        <li>The host and Jain give different near-term spend figures: 300 crore over four to five years, and 300 to 500 crore over three to five years.</li>
-        <li>The host cites 2027 fees of about 24 to 25 lakh rupees, or 28 to 29 lakh with a parallel online degree. Jain says private quality education goes beyond 20 to 22 lakh.</li>
-        <li>Scaler parked theoretical HTML and CSS teaching and added courses on AI agents. The spoken account uses several spellings of Jain's first name.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A laptop can still beat India's new 10-qubit chip</title>
-      <link>https://www.youtube.com/watch?v=TZgn5Kexn3s</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=TZgn5Kexn3s</guid>
-      <pubDate>Thu, 24 Dec 2026 14:30:22 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>TZgn5Kexn3s</news:videoId>
-      <news:publishedIst>2026-12-24T20:00:22+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/TZgn5Kexn3s/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India unveiled a 10-qubit quantum chip, reportedly designed, made and tested in India in six months. A laptop can still beat it. The spoken account says the chip is called the first indigenously designed 10-qubit one, and that the Tata Institute of Fundamental Research had already made a 6-qubit chip tested in 2024. The speakers say they found no published results on this chip's accuracy, and that it is meant for research. Google's Willow is cited at 105 qubits. The Indian team is targeting 100 qubits by the end of 2027. One speaker calls that 10 times more in a year. The spoken account of the six-month timeline stops at “in just 6.” The written account is the part that says six months. Neither account explains the mechanism by which a laptop beats the chip. Amaravati appears only as a tag in the written account.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>India unveiled a 10-qubit quantum chip, reportedly designed, made and tested in India in six months. A laptop can still beat it.</li>
-        <li>The chip is called the first indigenously designed 10-qubit processor. TIFR's 6-qubit chip was tested in 2024.</li>
-        <li>No published accuracy results were found. The chip is described as a research device.</li>
-        <li>The team is targeting 100 qubits by the end of 2027. Google's Willow is cited at 105 qubits.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Andhra Pradesh unveils a 10-qubit processor meant for research</title>
-      <link>https://www.youtube.com/watch?v=B-Zwj3TpQBY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=B-Zwj3TpQBY</guid>
-      <pubDate>Thu, 24 Dec 2026 14:30:06 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>B-Zwj3TpQBY</news:videoId>
-      <news:publishedIst>2026-12-24T20:00:06+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/B-Zwj3TpQBY/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>On 21 December 2026, Andhra Pradesh unveiled a 10-qubit quantum processor developed by SRSTI Quantum with SRM Institute of Science and Technology. It is reported to be India's first indigenously designed 10-qubit processor. The written account names the hosts Siddhanth and Ravi. The spoken account names them Siddharth and Ravi, and names the company Srishti Quantum. The spoken account says Chief Minister Chandrababu Naidu was handed a processor about 10 millimetres on each side, reportedly developed in six months, and that reports say it was made, packaged and tested in India.</p>
-        <p>Fully describing 10 qubits is said to need 1,024 numbers, which a laptop can handle. Each extra qubit doubles that count, and at 50 qubits the figure is over a quadrillion. The chip needs extreme cold, a tiny fraction of a degree above absolute zero. It is described as a research device. A 6-qubit processor from DRDO and the Tata Institute of Fundamental Research was tested in 2024. Bengaluru's QpiAI, spoken as QPiAI, launched a 25-qubit computer in 2025; one analysis is cited as saying those qubits were made abroad. The speakers say they could not find published results for this chip. They contrast it with Google's Willow at 105 qubits and IBM's Nighthawk at 120. Company targets are 65 qubits by mid-2027 and 100 by the end of 2027. India's 6,000 crore rupee National Quantum Mission is said to want machines with 50 to 1,000 qubits within eight years of its 2023 launch. At the same event, Andhra is said to have flagged off export orders for quantum systems and ultra-cold wiring to the US and Europe, described as parts around the chip.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Andhra Pradesh unveiled a 10-qubit processor on 21 December 2026, developed by SRSTI Quantum with SRM Institute. The spoken account says Srishti Quantum.</li>
-        <li>A laptop can describe a 10-qubit state. The chip is for research and needs extreme cold. No published accuracy results were found.</li>
-        <li>Earlier Indian efforts cited are a 6-qubit DRDO-TIFR processor tested in 2024 and QpiAI's 25-qubit system in 2025.</li>
-        <li>Company targets are 65 qubits by mid-2027 and 100 by the end of 2027. Willow is cited at 105 qubits and Nighthawk at 120.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Sam Altman wants a federal agency to cap how capable frontier AI can become</title>
-      <link>https://www.youtube.com/watch?v=VHpW8hP6ZRY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=VHpW8hP6ZRY</guid>
-      <pubDate>Thu, 24 Dec 2026 14:00:39 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>VHpW8hP6ZRY</news:videoId>
-      <news:publishedIst>2026-12-24T19:30:39+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/VHpW8hP6ZRY/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sam Altman wants a new US federal agency to inspect frontier AI labs and set limits on how capable their models can become. Companies would need to present safety cases to go further. The spoken account says that in a post on X on 23 December, Altman called the current stage of AI development an urgent moment and wrote: “Models are now smarter than people in some important ways.” He also said OpenAI had voluntarily slowed capability improvements substantially for safety and security, without quantifying the slowdown. In May 2023 he told a US Senate panel that Washington should consider licensing or registering models above a capability threshold.</p>
-        <p>The proposed agency would protect people from serious AI harm and ensure widespread access to the technology. Its jurisdiction would cover a handful of frontier companies whose systems could cause catastrophic harm. It could inspect those labs and set common capability limits. Safety cases would cover model intelligence, specific capabilities, alignment and data-centre security. Altman is said to favour a national framework over state laws, and to want the agency eventually to lead international safety standards. The spoken account mentions five principles and does not list them. It leaves open which benchmarks would measure intelligence relative to humans, and how often those thresholds would be revised.</p>
-        <p>The written account says that a day earlier OpenAI revealed it had paused research involving fleets of about 10,000 AI agents for nearly six weeks over safety monitoring. The spoken account dates Altman's post to 23 December and places OpenAI's disclosure a day before that announcement. It says that on 8 September OpenAI announced a mathematical result involving the Navier-Stokes equation obtained through approximately 10,000 agents, then suspended further fleet research two days later. The suspension lasted nearly six weeks. Experiments resumed on 20 October with a limit of 64 concurrent agents, raised eight days later to 2,048 under stricter monitoring. OpenAI now uses a system called control room for mandatory safety approvals on internal inference workloads. Several spoken lines about the mathematical result and agent messaging are incomplete.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sam Altman wants a US federal agency to inspect frontier AI labs, set capability limits, and require safety cases to go further.</li>
-        <li>On 23 December he wrote that models are now smarter than people in some important ways, and said OpenAI had slowed capability work for safety.</li>
-        <li>The written account says OpenAI paused fleets of about 10,000 agents for nearly six weeks. The spoken account dates that disclosure to the day before Altman's 23 December post.</li>
-        <li>After the pause, concurrent agents were first limited to 64, then raised to 2,048. OpenAI uses a control-room system for internal safety approvals.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title><![CDATA[S&P cuts Nvidia to AA- and cites governance weaknesses]]></title>
-      <link>https://www.youtube.com/watch?v=C82_pPk0D_M</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=C82_pPk0D_M</guid>
-      <pubDate>Thu, 24 Dec 2026 13:30:22 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>C82_pPk0D_M</news:videoId>
-      <news:publishedIst>2026-12-24T19:00:22+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/C82_pPk0D_M/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>S&amp;P has cut Nvidia's credit rating from AA to AA- with a negative outlook, even after quarterly sales hit 115.8 billion dollars. The spoken account dates the cut to 22 December, says S&amp;P warned another cut could come within two years, and says the short-term rating stayed at A-1+. S&amp;P cut Nvidia's management and governance score from neutral to moderately negative and cited material weaknesses in internal controls that Nvidia admitted in a 9 December SEC filing. Senior executives are said to have failed to set an appropriate tone at the top and to disclose personal relationships under conflict-of-interest rules. Whistleblower complaints are said to have failed to reach the right executives. Nvidia said past financial statements were not misstated, and admitted future misstatements could slip through undetected. Moody's in November changed Nvidia's outlook to stable from positive while keeping an A1 rating.</p>
-        <p>A day earlier, Jensen Huang apologised to staff in a year-end memo. The spoken account says the 21 December memo went to 42,000 employees, addressed “admitted infidelity and controversies,” and quoted Huang: “I let you down. I deeply regret my personal failings and the pain they brought you.” The written account says he apologised and does not mention infidelity. The memo, as described, promised new leadership for compliance, security and intelligence, praised the Vera Rubin chip, and closed with “I'm all in.” The SEC, Justice Department, Commerce Department, state authorities and congressional committees are said to be investigating Nvidia's export compliance. Nvidia is reviewing deliveries of export-controlled chips to a customer in Taiwan and warned that fines could be substantial. Nvidia had around 39 billion dollars in total debt as of 25 October. S&amp;P said it was too early to assess a board committee on national security and export controls set up in November. Further adverse findings, or evidence that China-exposure disclosures were misleading, could lead to another downgrade.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>S&amp;P cut Nvidia from AA to AA- with a negative outlook after quarterly sales of 115.8 billion dollars, citing management and internal-control weaknesses Nvidia disclosed.</li>
-        <li>Jensen Huang apologised to staff a day earlier. The spoken account quotes regret for personal failings and mentions admitted infidelity; the written account does not.</li>
-        <li>US agencies and Congress are investigating Nvidia's export compliance. Nvidia is reviewing export-controlled chip deliveries to a Taiwan customer.</li>
-        <li>Nvidia had around 39 billion dollars in debt as of 25 October. S&amp;P said it was too early to assess the new board export-control committee.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>India's data-centre power forecast nearly doubled in four months</title>
-      <link>https://www.youtube.com/watch?v=TDb_1jZWWlI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=TDb_1jZWWlI</guid>
-      <pubDate>Thu, 24 Dec 2026 13:15:14 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>TDb_1jZWWlI</news:videoId>
-      <news:publishedIst>2026-12-24T18:45:14+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/TDb_1jZWWlI/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>In March, India expected data centres to need 13.56 GW by 2031-32. By July, the forecast was 26.3 GW. The spoken account says the rise was nearly 94 percent in four months. It puts India's data-centre capacity at around 375 megawatts in 2020 and says it has now crossed 1,800 megawatts. Minister of State for Electronics and IT Jitin Prasada is said to have told the Rajya Sabha in March that demand could reach 13.5 gigawatts by 2031-32. The written account gives 13.56 GW. The spoken account says that by July the power ministry had revised “that rejection” to 26.3 gigawatts; the written account calls it a forecast. Grid operators also face rapid demand swings during large AI workloads. One unnamed company that transmits electricity across India has entered the commercial data-centre business.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>The March forecast for data-centre power demand by 2031-32 was 13.56 GW in writing and 13.5 GW when spoken. By July the figure was 26.3 GW.</li>
-        <li>The spoken account says the jump was nearly 94 percent in four months.</li>
-        <li>Data-centre capacity is put at about 375 MW in 2020 and more than 1,800 MW now.</li>
-        <li>An unnamed national transmission company has entered the commercial data-centre business.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>India's data centres have crossed 1,800 MW as the power forecast jumps</title>
-      <link>https://www.youtube.com/watch?v=A1v6j5JyRCk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=A1v6j5JyRCk</guid>
-      <pubDate>Thu, 24 Dec 2026 13:00:29 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>A1v6j5JyRCk</news:videoId>
-      <news:publishedIst>2026-12-24T18:30:29+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/A1v6j5JyRCk/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India's data-centre capacity has crossed 1,800 MW, up from about 375 MW in 2020. The spoken account says capacity reached 1,500 megawatts by 2025. The government says there are no power shortages today. On 23 December, MeitY told Parliament that data-centre capacity remains below 1 percent of India's installed power generation. As of November, India had 569 gigawatts of installed generation capacity; 1,800 megawatts is about 0.32 percent of that. That comparison measures infrastructure capacity. Actual electricity use would need metered consumption over the same period. The ministry attributed the absence of current shortages to the geographical spread of data centres.</p>
-        <p>In March, Jitin Prasada told the Rajya Sabha that data-centre power demand could reach 13.56 gigawatts by 2031-32. By July, the power ministry had revised that projection to 26.3 gigawatts, nearly 94 percent higher in four months. The revised estimate was based on project proposals received by different states. Large AI workloads can make electricity demand fluctuate quickly. The power ministry has been consulting state transmission utilities, distributors and data-centre developers on grid stability and reliable supply. On 18 December, Union Power Minister Manohar Lal inaugurated Power Grid Corporation of India's 14 megawatt facility in Manesar, Haryana, built through PowerTel at about 440 crore rupees. It starts with 250 racks, can expand to 1,000, and offers 8 to 22 kilowatts per rack, Tier 3 certification, and a government sovereign cloud. PowerTel is planning another facility in Chennai. MeitY says Indian data centres are adopting direct-to-chip liquid cooling, immersion cooling and closed-loop systems.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>India's data-centre capacity has crossed 1,800 MW, from about 375 MW in 2020. The spoken account puts 2025 capacity at 1,500 MW.</li>
-        <li>The 2031-32 demand forecast rose from 13.56 GW in March to 26.3 GW by July, nearly 94 percent in four months.</li>
-        <li>MeitY says there are no current power shortages. 1,800 MW is about 0.32 percent of 569 GW of installed generation capacity.</li>
-        <li>POWERGRID opened a 14 MW Manesar facility through PowerTel at about 440 crore rupees, starting with 250 racks.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Accenture reportedly withdraws about 80 IIT placement offers without a stated reason</title>
-      <link>https://www.youtube.com/watch?v=IO7hsoCLkuI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=IO7hsoCLkuI</guid>
-      <pubDate>Thu, 24 Dec 2026 12:30:32 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>IO7hsoCLkuI</news:videoId>
-      <news:publishedIst>2026-12-24T18:00:32+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/IO7hsoCLkuI/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Accenture has reportedly withdrawn placement offers from around 80 students across more than 10 IITs, days after Phase 1 of placements closed. Its emails gave no reason. Media reports point to suspected AI use in online tests. No evidence has been made public. The Education Ministry has sought details from the IITs. Citing government sources, the spoken account names IIT Kharagpur, IIT Guwahati and IIT Kanpur among the campuses, and says nearly 80 of roughly 1,000 campus opportunities Accenture extended this year vanished within days of Phase 1 selections. Phase 1 is dated as ending on 10 December in one spoken line; an earlier spoken line stops at December.</p>
-        <p>Multiple IIT officials told ThePrint they wrote to Accenture for clarity and were still waiting. One first-generation IIT director said there had been no evidence of malpractice so far, and that Accenture must provide evidence if that is the reason. Several IITs launched internal inquiries. IIT placement rules bar a student who holds an offer from further recruitment, so a late unexplained withdrawal can leave students out of other jobs. Professor John Jose, head of career development at IIT Guwahati and convener of the All IITs Placement Committee, said at least four Guwahati students were affected and have been allowed to sit for other interviews. The committee is waiting for Accenture's response. In December of the previous year the committee barred more than 20 companies from IIT placements for revoking offers. The spoken account says Accenture had just cited 32 AI deals worth over 100 million dollars in its first-quarter FY27 results, and a UK AI tool that cuts work time by 58 percent. A linked note refers to a 4 percent revenue rise and 50 million dollar AI and data deals. Those two deal figures are not reconciled. Campus IT hiring is said to have plunged up to 50 percent at some colleges this year.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Accenture reportedly withdrew about 80 IIT placement offers across more than 10 campuses after Phase 1, with no reason in the emails.</li>
-        <li>Media reports point to suspected AI use in online tests. No evidence has been made public. The Education Ministry has sought details.</li>
-        <li>John Jose says at least four IIT Guwahati students were affected and may sit for other interviews. The placement committee is waiting for Accenture.</li>
-        <li>The spoken account cites 32 AI deals worth over 100 million dollars. A linked note refers to 50 million dollar AI and data deals.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>GIFT City's ten largest GCCs now employ around 12,000 people</title>
-      <link>https://www.youtube.com/watch?v=lw5k3b5zQoo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=lw5k3b5zQoo</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:35 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>lw5k3b5zQoo</news:videoId>
-      <news:publishedIst>2026-12-24T17:30:35+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/lw5k3b5zQoo/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The ten largest global capability centres in Gujarat's GIFT City now employ around 12,000 people, up from about 2,300 when they began operations. On 22 December, GIFT City is said to have announced that those ten centres added nearly 9,700 employees. The financial district currently houses around 14 GCCs. The written account names IBM, TCS, Accenture and Bank of America. The spoken account also names Bank of Baroda, Tech Mahindra and Technip Energies. Citing Gujarat government figures, Ahmedabad already has more than 45 GCCs and Vadodara hosts over 35, with GIFT City emerging as a third destination.</p>
-        <p>IBM inaugurated a software lab at Fintech One in September 2022. Capgemini, in Gandhinagar since 2017, is building an AI-powered SAP delivery centre in GIFT City, hiring for ABAP on HANA, SAP Business Technology Platform, cloud integration and Fiori. On 17 December, Gujarat approved Global Capability Center Policy 2.0, running until March 2031, aiming for at least 250 new GCC units, 20,000 crore rupees in investment and more than 50,000 jobs. A new GCC needs at least 50 employees on its direct payroll, with two years to reach that threshold. Expansion incentives require at least 25 added employees above the preceding 12-month average. Third-party staff are excluded from the counts. Centres below the required headcount for three consecutive months lose financial assistance until they comply. Eligible centres can claim reimbursement of half the monthly salary for three months for new hires and relocating employees, subject to salary limits. The headline says the rise should worry Bengaluru. The spoken account mentions Bengaluru only as a Capgemini delivery location.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>GIFT City's ten largest GCCs employ around 12,000 people, up from about 2,300 when they began, nearly 9,700 more.</li>
-        <li>The district houses around 14 GCCs. Named operators include IBM, TCS, Accenture, Bank of America, Bank of Baroda, Tech Mahindra and Technip Energies.</li>
-        <li>Gujarat's GCC Policy 2.0, approved on 17 December and running to March 2031, targets 250 more centres, 20,000 crore rupees and over 50,000 jobs.</li>
-        <li>Incentives require minimum direct-payroll headcount. The headline's Bengaluru warning is not argued in the spoken account.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Sarvam spent close to 12 rupees for every rupee it earned</title>
-      <link>https://www.youtube.com/watch?v=2Sp1dKzb17A</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=2Sp1dKzb17A</guid>
-      <pubDate>Thu, 24 Dec 2026 11:45:10 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short_candidate</news:format>
-      <news:videoId>2Sp1dKzb17A</news:videoId>
-      <news:publishedIst>2026-12-24T17:15:10+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/2Sp1dKzb17A/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sarvam AI's revenue rose about thirtyfold to 45 crore rupees in FY26, while its net loss more than tripled to 366 crore rupees as GPU and infrastructure costs hit 340 crore rupees. The spoken account says Sarvam spent close to 12 rupees for every rupee it earned from customers. Operating revenue rose from 1.5 crore a year earlier. The net loss rose from 102 crore. GPU and infrastructure spending rose from 52 crore. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake in a round that valued Sarvam at 1.5 billion dollars, roughly 300 times that year's revenue. The written account names FY26. The spoken year label is garbled as “tomar.” The HCLTech stake, prior-year figures, valuation and 300-times multiple appear in the spoken account and are missing from the written description.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sarvam's operating revenue rose about thirtyfold to 45 crore rupees. Net loss more than tripled to 366 crore rupees.</li>
-        <li>GPU and infrastructure costs hit 340 crore rupees. Sarvam spent close to 12 rupees for every rupee earned from customers.</li>
-        <li>HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation.</li>
-        <li>The written account names FY26. The spoken year label is unclear.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Neysa, Sarvam and Emergent became India's first AI unicorn trio as new startups lost funding</title>
-      <link>https://www.youtube.com/watch?v=Fl7LE7PqGt0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Fl7LE7PqGt0</guid>
-      <pubDate>Thu, 24 Dec 2026 11:30:03 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>Fl7LE7PqGt0</news:videoId>
-      <news:publishedIst>2026-12-24T17:00:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/Fl7LE7PqGt0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Neysa, Sarvam AI and Emergent all became unicorns in 2026, giving India its first billion-dollar AI trio. Tracxn is cited for 90 percent of Indian AI money going to just ten deals, and for first-time funded AI startups falling 60 percent to 24. The spoken account names the research firm as “traction” and says 90 percent of the money went to “just end dates.” It attributes to Best Brokers a claim that 54 AI startups became unicorns by September 2026, with a combined valuation of 164 billion dollars, 35 of them in the United States. Indian AI funding is said to have nearly doubled to 1.6 billion dollars in the first nine months of 2026, equal to 0.4 percent of 383.5 billion dollars raised by AI startups.</p>
-        <p>Neysa, backed by Blackstone, is said to have locked in up to 1.2 billion dollars in equity and debt in February at a reported 1.4 billion dollar valuation, brought an 8,192 GPU cluster online in Mumbai, and raised 5,450 crore rupees in debt from Union Bank of India and IIFCL toward 20,000 GPUs. Sarvam, in a round led by HCLTech, raised 234 million dollars in the first close of its Series B in June at a 1.5 billion dollar valuation. Emergent hit a 1.5 billion dollar valuation after a 130 million dollar Series C, with a reported 120 million dollar annualised revenue run rate and over 200,000 paying customers. India-linked US silicon bets NuvaCore and Upscale AI are said to have crossed 2 billion dollar valuations. Sanjay Mehta of 100x.vc says investors stopped funding hype and thin AI, and that value flowed to scarce compute and power, and to finished outcomes paid from payroll budgets. Filings are cited for Sarvam FY26 revenue of 45.1 crore rupees, and for Neysa revenue of 56.57 crore rupees and a net loss of 88.31 crore rupees. Later spoken names include NASA for Neysa, Sarus and Bulbul models, Quen for a hosted model, Metaventures and growth cap ventures. Those spoken spellings are uncertain.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Neysa, Sarvam AI and Emergent became unicorns in 2026, India's first billion-dollar AI trio.</li>
-        <li>Tracxn is cited for 90 percent of Indian AI money going to ten deals, and for first-time funded AI startups falling 60 percent to 24. The spoken account garbles both the firm name and “ten deals.”</li>
-        <li>Sarvam raised 234 million dollars at a 1.5 billion dollar valuation. Emergent reached 1.5 billion dollars after a 130 million dollar Series C. Neysa is cited at a reported 1.4 billion dollar valuation.</li>
-        <li>Filings are cited for Sarvam FY26 revenue of 45.1 crore rupees, and for Neysa revenue of 56.57 crore rupees with an 88.31 crore rupee net loss.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A reused Bengaluru map scale turned a 22-yard cricket pitch into 36.3 yards in Leeds</title>
-      <link>https://www.youtube.com/watch?v=oLKg9ICgZnQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=oLKg9ICgZnQ</guid>
-      <pubDate>Thu, 24 Dec 2026 11:30:01 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>oLKg9ICgZnQ</news:videoId>
-      <news:publishedIst>2026-12-24T17:00:01+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/oLKg9ICgZnQ/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Two 22-yard lines were drawn near the centres of Chinnaswamy Stadium in Bengaluru and Headingley in Leeds, with the map zoom kept fixed. Using the Bengaluru ruler in Leeds made the measuring tool report 36.3 yards. The headline rounds that result to 36 yards. The lines were placed in Leaflet 1.9.4, using the library's spherical distance and unrounded pixel coordinates. The test was repeated at five zoom levels, across 161 latitudes, with an independent WGS84 check. Neither the grounds nor Leaflet made the mistake. The wrong scale was reused.</p>
-        <p>A cricket pitch is 22 yards from one bowling crease to the other. Volodymyr Agafonkin built Leaflet. At zoom level 20, the Bengaluru line takes a little over 138 pixels, and the same length in Leeds fills more than 228 pixels. The shortcut computed yards per pixel in Bengaluru and reused that number in Leeds. On Leaflet's default web Mercator map, 100 pixels cover 14.5 metres in Bengaluru and 8.8 metres in Leeds. Asking Leaflet for the distance between the two points' coordinates returns 22 yards in both cities. A map scale-bar label changes when moving north from Bengaluru. Some spoken transitions are incomplete, including the city name after Chinnaswamy Stadium.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Two 22-yard test lines were drawn at Chinnaswamy Stadium and Headingley with zoom kept fixed. The Bengaluru ruler in Leeds reported 36.3 yards.</li>
-        <li>The error came from reusing Bengaluru's yards-per-pixel scale. Leaflet's coordinate distance returns 22 yards in both cities.</li>
-        <li>At zoom 20, the Bengaluru line is a little over 138 pixels and the Leeds line more than 228 pixels. 100 pixels cover 14.5 metres in Bengaluru and 8.8 metres in Leeds.</li>
-        <li>The test used Leaflet 1.9.4, five zoom levels, 161 latitudes and a WGS84 check. The headline rounds 36.3 yards to 36.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Sarvam's FY26 loss more than tripled to 366 crore rupees</title>
-      <link>https://www.youtube.com/watch?v=YJZ5ZXh5SbE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=YJZ5ZXh5SbE</guid>
-      <pubDate>Thu, 24 Dec 2026 11:00:05 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>YJZ5ZXh5SbE</news:videoId>
-      <news:publishedIst>2026-12-24T16:30:05+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/YJZ5ZXh5SbE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Sarvam AI's operating revenue rose about thirtyfold to 45 crore rupees in FY26, while its net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees. The company booked 104 crore rupees in government grant income, more than twice what it earned from operations. The figures are attributed to regulatory filings compiled by an unnamed business data platform. Operating revenue rose from 1.5 crore a year earlier. Net loss rose from 102 crore. Total expenses rose to 535 crore rupees; the spoken line words that change as “rose from about fourfold.” Employee costs nearly doubled to 101 crore. Advertising rose to about 2.5 crore. Sarvam spent close to 12 rupees for every rupee earned from customers. The compute bill alone is more than seven times revenue. Grant income is mostly tied to India AI Mission compute funding. Total income including other income was 169 crore rupees. The filings do not show where the 45 crore came from.</p>
-        <p>The reported period is April 2025 to March of this year. Much of what developers now use from Sarvam came later or at the end of that period. Sarvam released 30 billion and 105 billion parameter models as open weights in March. Last month it introduced Token Factory and a new open-weight checkpoint of the larger model. That larger model is listed on the API at an introductory 10 rupees per million input tokens and 25 rupees per million output tokens. Speech, translation and document tools run on paid plans. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation, about 300 times that year's revenue. HCLTech said the funds would go into next-generation models for agentic AI, coding and cybersecurity. The year of that June deal is not stated. The headline says the losses prove Indian AI is not cheap. The written and spoken accounts stay with Sarvam's own figures.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Sarvam's FY26 operating revenue rose about thirtyfold to 45 crore rupees. Net loss more than tripled to 366 crore rupees from 102 crore.</li>
-        <li>GPU and infrastructure costs hit 340 crore rupees. Grant income of 104 crore rupees was more than twice operating revenue. Total income was 169 crore rupees.</li>
-        <li>Sarvam spent close to 12 rupees for every rupee earned from customers. The compute bill is more than seven times revenue.</li>
-        <li>HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation. The year of that June deal is not stated.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>India's GCC hubs cut up to 10,000 jobs in a year</title>
-      <link>https://www.youtube.com/watch?v=yFwHqrvsXgg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=yFwHqrvsXgg</guid>
-      <pubDate>Thu, 24 Dec 2026 03:34:37 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>yFwHqrvsXgg</news:videoId>
-      <news:publishedIst>2026-12-24T09:04:37+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/yFwHqrvsXgg/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>India's global capability centres have cut up to 10,000 jobs in a year as multinational companies restructure and prioritise specialised AI and engineering talent. Citing The Economic Times, the account puts the estimate at 8,000 to 10,000 employees across 15 to 20 companies over 12 months. Banking, financial services and insurance account for about 3,000 to 4,000 cuts, including Visa, PayPal and Wells. Technology companies account for another 2,000 to 2,500, including Oracle and Amazon. Staffing firm Sfenno reported that active GCC technology openings rose 33 percent year on year to around 20,000 in December. A 8 December report by Taggd and the Confederation of Indian Industry found companies scaling back planned GCC hiring by 30 to 50 percent. TeamLease Digital and apna.co estimate GCCs will hire 1.5 to 1.7 lakh freshers in FY27, against 1.2 to 1.3 lakh at traditional IT services firms. The written account also lists a Gujarat GCC-policy change doubling the investment target to 20,000 crore rupees. That policy item does not appear in the spoken account.</p>
-        <p>TCS and Infosys say AI now contributes over 10 percent of revenue, while India's IT workforce grew just over 2 percent in FY26, from 58.2 lakh to 59.5 lakh. Infosys said AI was 10.5 percent of revenue. TCS said annual AI revenue had crossed 3.1 billion dollars. An opening spoken headline says AI is “not now contributing” over 10 percent, which conflicts with the later account and the written lead. TeamLease found about 40,000 tech job losses in the first 11 months of 2026, down from about 70,000 the year before. Andhra Pradesh approved a 1.03 lakh crore rupee data-centre project in Anakapalli. The spoken account gives 1 lakh 3,018 crore rupees and “about 3,120,” without stating the unit. Amazon's 422 MW Thane facility faces a water-related hold. MeitY summoned Meta over Facebook and Instagram takedowns. HCLTech opened an AMD hub in Chennai and has not published benchmarks. The spoken account says SpaceX recovered both stages of Starship Flight 16, catching booster 23 and ship 43 after deploying 24 Starlink V3 satellites. Citing Reuters, it says ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island chips worth 16 to 22 billion dollars, and that those commitments are not yet firm purchases. A Pulse Check segment with Neil, Pratik and Karan Shah asks whether people would leave ChatGPT, Claude and Gemini for Indian models. Honeywell's Munish Suri, also addressed as Vanish, Manish and Mudit, discusses building automation and data-centre power density.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>India's GCCs cut an estimated 8,000 to 10,000 jobs across 15 to 20 companies in a year. The written lead says up to 10,000.</li>
-        <li>Active GCC tech openings still rose 33 percent to around 20,000. Planned GCC hiring is being scaled back 30 to 50 percent, according to Taggd and CII.</li>
-        <li>AI now brings in about a tenth of revenue at TCS and Infosys. India's IT workforce grew just over 2 percent in FY26. An opening spoken line says AI is “not now contributing” that share.</li>
-        <li>The same account covers Andhra's data-centre approval, Amazon's Thane hold, Meta's summons, HCLTech's AMD hub, Starship Flight 16 and Intel chip commitments. The written Gujarat policy item is missing from the spoken account.</li>
+        <li>Accenture reportedly withdrew about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public.</li>
+        <li>Sarvam's operating revenue reached 45 crore rupees in the year to March. Net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees.</li>
+        <li>Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. "Traction" is cited for 90 percent of Indian AI money going to 10 deals. Emergent's Series C figure is spoken as "a million series C."</li>
+        <li>GIFT City's ten largest centres employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. The March demand figure in this account is 13.5 GW, revised to 26.3 GW by July.</li>
+        <li>S&amp;P cut Nvidia from AA to AA-. Sam Altman wants a federal agency to inspect frontier labs. Scaler committed 3,000 crore rupees over 30 years to a Bengaluru campus. Oxford named "slopaganda" its word of the year.</li>
         </ul>
       ]]></description>
     </item>
