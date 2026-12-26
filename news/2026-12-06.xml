@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Sunday 6 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-06.xml</link>
+    <description>News for Sunday 6 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 01:36:18 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-06">
+      <news:scannedAt>2026-12-06T01:36:18.903880+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-06T07:06:18+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>0</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:latestLongForm videoId="9g07-AEsuVo" published="2026-12-05T12:00:20Z">Agnit is making gallium nitride chips on the IISc campus, with about seven strategic pilots running</news:latestLongForm>
+      <news:method>Sunday 6 December 2026, retrieved at 07:06:18 IST.</news:method>
+      <news:briefing>
+Sunday 6 December 2026, retrieved at 07:06:18 IST. Agnit Semiconductors, incubated at the Indian Institute of Science in Bengaluru, makes gallium nitride chips on that campus, from growing the wafer through packaging and test. The written account names the founder Harish. The interviewer addressed him as Hareesh. He said about seven strategic pilots are running, he would not name the customers, and he hopes for a first commercial order in a few months. Most of the chemicals are imported, and he said India does not yet manufacture semiconductor equipment. He put gallium nitride on the US ITAR list, in his words "international traffic and arms."
+
+The morning's through-line: Agnit is turning an IISc clean room into a gallium nitride product line, with about seven unnamed strategic pilots, chemicals that are still mostly imported, and no semiconductor equipment made in India yet, while AIM's later report puts Anthropic's India lab on existing Claude models, records a 36-month Airbus pact with Paras Defence and no locked-in order, and prices Cognition's latest round at $78 billion.
+
+That later report also said Tech Mahindra plans Gemini Enterprise for 50,000 employees and has not said how many are using it. The bank named in the written account as Axis Bank, and mostly called Access Bank in the spoken account, has a startup credit book of 3,000 crore rupees and wants more than 1,200 Series A and later companies. Amazon ordered 120 firm New Glenn flights from Blue Origin starting in 2029, enough capacity for more than 5,000 later satellites, and said it had already built more than a thousand satellites with over 400 in orbit. A Cognition revenue line AIM called a rise, from nearly $900 billion in September to over $1.4 billion by December, does not rise in the units as given.
+      </news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

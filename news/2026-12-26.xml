@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 26 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-26.xml</link>
+    <description>News for Saturday 26 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 26 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-26">
+      <news:scannedAt>2026-12-26T01:33:42.768065+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-26T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Saturday 26 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="LS2qzzHgigE" published="2026-12-25T15:30:00Z">A Taj Mahal photograph travelled through a voice call as 7,500 tones</news:latestLongForm>
+      <news:briefing><![CDATA[Saturday 26 December 2026, retrieved at 07:03:42 IST. A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were given a note each, and 7,500 notes were played. Of those squares, 2,080 came back the wrong shade after the timing slipped. A chirp before each row cut the errors to 107. CLIP first picked the Taj Mahal, then switched to the Victoria Memorial in Kolkata. On a blank grey frame the same model still picked the Taj Mahal, so the earlier guess does not show that it recognised the reflection.
+
+A local NGINX test answered 1,000 requests and left the new access log empty. The server still had the original file open after the log was renamed. After a reopen signal, the next 1,000 request lines landed in the new file. The closing explanation stops at "watching the wrong."
+
+Accenture has reportedly withdrawn about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public. Sarvam AI's operating revenue rose to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. GIFT City's ten largest global capability centres now employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. S&P cut Nvidia from AA to AA-. Sam Altman wants a US federal agency to inspect frontier labs. Scaler has committed 3,000 crore rupees over 30 years to a Bengaluru AI campus. Oxford named "slopaganda" its word of the year.]]></news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

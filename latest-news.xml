@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Rolling feed. This file keeps editions and stories from the last 24 hours.
+  Older stories are in latest-news_older.xml. The site loads one day at a time from news/.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>latest-news.xml</link>
+    <description>News of relevance. The 26 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 26 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-26">
+      <news:scannedAt>2026-12-26T01:33:42.768065+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-26T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Saturday 26 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="LS2qzzHgigE" published="2026-12-25T15:30:00Z">A Taj Mahal photograph travelled through a voice call as 7,500 tones</news:latestLongForm>
+      <news:briefing><![CDATA[Saturday 26 December 2026, retrieved at 07:03:42 IST. A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were given a note each, and 7,500 notes were played. Of those squares, 2,080 came back the wrong shade after the timing slipped. A chirp before each row cut the errors to 107. CLIP first picked the Taj Mahal, then switched to the Victoria Memorial in Kolkata. On a blank grey frame the same model still picked the Taj Mahal, so the earlier guess does not show that it recognised the reflection.
+
+A local NGINX test answered 1,000 requests and left the new access log empty. The server still had the original file open after the log was renamed. After a reopen signal, the next 1,000 request lines landed in the new file. The closing explanation stops at "watching the wrong."
+
+Accenture has reportedly withdrawn about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public. Sarvam AI's operating revenue rose to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. GIFT City's ten largest global capability centres now employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. S&P cut Nvidia from AA to AA-. Sam Altman wants a US federal agency to inspect frontier labs. Scaler has committed 3,000 crore rupees over 30 years to a Bengaluru AI campus. Oxford named "slopaganda" its word of the year.]]></news:briefing>
+    </news:edition>
+
+    <item>
+      <title>A Taj Mahal photograph travelled through a voice call as 7,500 tones</title>
+      <link>https://www.youtube.com/watch?v=LS2qzzHgigE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LS2qzzHgigE</guid>
+      <pubDate>Fri, 25 Dec 2026 15:30:00 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>LS2qzzHgigE</news:videoId>
+      <news:publishedIst>2026-12-25T21:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/LS2qzzHgigE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were each given a note, from a low note for the darkest square to a high note for the lightest. The written account says 7,500 notes were played into the call. The picture is 100 by 75, sent one pixel every four milliseconds. A hundred notes make a line, and 75 lines make the picture. The receiving side measures each pitch and paints the matching shade.</p>
+        <p>The method follows the Associated Press wirephoto of New Year's Day 1935, when a plane-crash photograph went to 47 newspapers over telephone lines. A print was wrapped around a spinning drum and scanned with a tiny spot of light, while a second drum turned in step at the other end. This test used two software phones on one computer and an audio-only SIP call with G.711 μ-law. Only audio went down the line. Mobile networks may treat the tones differently. The results describe these calls and this one photograph, credited to Simon Steinberger under CC0.</p>
+        <p>The picture built from the bottom up. CLIP, named in writing as CLIP ViT-B/32, was shown the picture every five seconds and given the same four choices. At 16 seconds CLIP picked the Taj Mahal. After the building appeared, CLIP changed its answer to the Victoria Memorial in Kolkata and stayed with Kolkata. A viewer who spotted an upside-down dome recognised the building from its reflection before the building itself came through. On a blank grey rectangle with the same four choices, CLIP's top pick was still the Taj Mahal, so the earlier guess does not show whether the model recognised the reflection.</p>
+        <p>Of the 7,500 squares sent, 2,080 came back the wrong shade because the timing slipped. Twenty milliseconds is enough to move a stretch of the picture by five pixels. A chirp before each row marked the start of a new line. On the next call, 107 squares came back wrong, and the chirps cost a second and a half. Colour was sent as three layers, one each for red, green and blue. A photograph can travel through a voice call.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A Taj Mahal photograph was sent through a voice call as 7,500 notes, one for each square of a 100-by-75 picture in 12 shades of grey.</li>
+        <li>The first call returned 2,080 squares in the wrong shade after the timing slipped. A chirp before each row cut the errors to 107.</li>
+        <li>CLIP picked the Taj Mahal at 16 seconds, then switched to the Victoria Memorial in Kolkata. On a blank grey frame it still picked the Taj Mahal.</li>
+        <li>The test used two software phones on one computer. Mobile networks may treat the tones differently. Colour was sent as separate red, green and blue layers.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>NGINX answered 1,000 requests and left the new access log empty</title>
+      <link>https://www.youtube.com/watch?v=8yBhPE-gLvw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=8yBhPE-gLvw</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>8yBhPE-gLvw</news:videoId>
+      <news:publishedIst>2026-12-25T16:30:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/8yBhPE-gLvw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A local NGINX server returned the correct page for 1,000 requests, and the new access log stayed empty. NGINX, created by Igor Sysoev, opens a file called access.log. The log was rotated by renaming that file with .1 and creating a fresh empty file with the original name. The first entry was in the old file. NGINX still had the original file open, and changing the name did not change where it writes. After a signal to reopen its logs, NGINX looked up the name again. The next 1,000 requests all landed in the new file. The closing explanation stops at "The log was empty because we were watching the wrong." The written account says the test used a private socket and one worker, and that the experiment ran locally.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>NGINX answered 1,000 requests correctly and left the new access log empty after rotation.</li>
+        <li>The first entries were in the renamed old file because NGINX still had the original file open.</li>
+        <li>After a reopen signal, the next 1,000 request lines landed in the new file.</li>
+        <li>The closing explanation is unfinished after "watching the wrong." The written account says the test used a private socket and one worker.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Accenture reportedly withdrew about 80 IIT offers, and Front Page revisited the week's AI stories</title>
+      <link>https://www.youtube.com/watch?v=GHzcKiDEsC0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GHzcKiDEsC0</guid>
+      <pubDate>Fri, 25 Dec 2026 03:22:53 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>GHzcKiDEsC0</news:videoId>
+      <news:publishedIst>2026-12-25T08:52:53+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GHzcKiDEsC0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Accenture has reportedly withdrawn around 80 placement offers across more than 10 IITs after Phase 1, with no explanation to the affected students. Citing government sources, the account names IIT Kharagpur, IIT Guwahati and IIT Kanpur. Of roughly 1,000 campus opportunities Accenture extended this year, nearly 80 vanished within days of Phase 1 selections. One line says Phase 1 concluded in December, with the date cut off. A later line says Phase 1 ended on 10 December. The Union Ministry of Education has sought details from the IITs. Multiple IIT officials told ThePrint they wrote to Accenture and were still waiting. Media reports suggest the withdrawals followed suspected AI tools or other unfair means in online assessments. The emails named neither AI nor malpractice. One first-generation IIT director said there had been no evidence of malpractice so far. Another director said IIT recruitment rules "do not allow companies to revoke offers for proven irregularities," and that Accenture cited no reason. Several IITs opened internal inquiries. Once a student holds an offer, IIT rules bar further recruitment. Professor John Jose of IIT Guwahati, convener of the All IITs Placement Committee, said at least four Guwahati students were affected and have been allowed to sit for other interviews. Last December the committee barred more than 20 companies for revoking offers. Accenture had just cited first-quarter FY27 results, about 32 AI deals worth over 100 million dollars, and a UK AI tool that cuts work time by 58 percent. Campus IT hiring is said to have plunged up to 50 percent at some colleges.</p>
+        <p>Sarvam AI's operating revenue reached 45 crore rupees in the financial year to March, from 1.5 crore a year earlier. Net loss more than tripled to 366 crore rupees from 102 crore. Total expenses are described as having "rose from about fourfold to 535 crore rupees." GPU and infrastructure spending rose to 340 crore from 52 crore. Employee costs nearly doubled to 101 crore. Advertising rose to about 2.5 crore. Sarvam spent close to 12 rupees for every rupee earned from customers. It booked 104 crore rupees as government grant income, mostly tied to India AI Mission compute, more than twice operating revenue. Total income was 169 crore rupees. The filings do not show where the 45 crore came from. Sarvam released 30 billion and 105 billion parameter open-weight models in March, then Token Factory and a new checkpoint of the larger model. That larger model is listed at 10 rupees per million input tokens and 25 rupees per million output tokens. In June, HCLTech paid 1,427 crore rupees for a 10.46 percent stake at a 1.5 billion dollar valuation, roughly 300 times that year's revenue. The compute bill alone is more than seven times revenue. A later figure puts FY26 revenue at 45.1 crore rupees.</p>
+        <p>Citing "best brokers," 54 AI startups became unicorns through September 2026, with a combined valuation of 164 billion dollars, 35 of them in the United States. Neysa, backed by Blackstone, locked in up to 1.2 billion dollars in equity and debt in February at a reported 1.4 billion dollar valuation, brought an 8,192 GPU cluster online in Mumbai, and raised 5,450 crore rupees in debt from Union Bank of India and IIFCL toward 20,000 GPUs. Neysa is expanding with STT GDC India to deploy up to 9,000 more GPUs in Noida by early 2027. Filings are cited for Neysa revenue of 56.57 crore rupees and a net loss of 88.31 crore rupees. Sarvam raised 234 million dollars in the first close of its Series B in June at a 1.5 billion dollar valuation. Emergent hit a 1.5 billion dollar valuation after "a million series C," with a 120 million dollar annualised revenue run rate and "over 200,000 paying," the rest of that line missing. The month of Emergent's round is missing after "Then came Emergent in." NuvaCore and Upscale AI crossed 2 billion dollar valuations. Citing "traction," Indian AI funding nearly doubled to 1.6 billion dollars in the first nine months of 2026, 0.4 percent of 383.5 billion dollars raised worldwide. Ninety percent of Indian AI money went to 10 deals. First-time funded AI startups fell 60 percent to 24. Sanjay Mehta of 100x.vc said investors stopped funding hype and thin wrappers. "As Meta Ventures, Suhani Doshi told AIM" that investors paid for traction and distribution. Prateek Agarwal of growth cap ventures warned that first movers command huge valuations while proven use cases remain few.</p>
+        <p>GIFT City's ten largest global capability centres now employ around 12,000 people, up from about 2,300, adding nearly 9,700. The district houses around 14 centres. Named operators include Bank of America, Accenture, TCS, IBM, Bank of Baroda, Tech Mahindra and Technip Energies. Ahmedabad has more than 45 centres and Vadodara over 35. On 17 December Gujarat approved GCC Policy 2.0 through March 2031, aiming for at least 250 new units, 20,000 crore rupees of investment and more than 50,000 jobs. A new centre needs at least 50 employees on its direct payroll. Expansion incentives need at least 25 added employees above the preceding 12-month average. One line then stops at "a minimum workforce of."</p>
+        <p>India's data-centre capacity was around 375 MW in 2020, 1,500 MW by 2025, and has now crossed 1,800 MW. On 23 December MeitY told Parliament that capacity remains below 1 percent of installed generation. As of November, India had 569 GW of installed generation, so 1,800 MW is about 0.32 percent of that capacity. In March, Jitin Prasad told the Rajya Sabha that demand could reach 13.5 GW by 2031-32. By July the power ministry revised that to 26.3 GW, nearly 94 percent higher in four months. On 18 December Manohar Lal inaugurated Power Grid's 14 MW Manesar facility through PowerTel at about 440 crore rupees, starting with 250 racks.</p>
+        <p>Oxford named "slopaganda" its word of the year for low-effort AI content meant to rage-bait, mislead and sway opinion. Street interviews with Rishabh and Yashwant of J.P. Morgan Chase and Shashwat, later addressed as Ashwat, of Seekho, split on search versus chatbots. On 22 December S&amp;P cut Nvidia's long-term rating from AA to AA- with a negative outlook, after quarterly sales of 115.8 billion dollars. The short-term rating stayed A-1+. S&amp;P cited management and internal-control weaknesses Nvidia admitted in a 9 December SEC filing. Nvidia says past financial statements "will not misstated," and admitted future misstatements could slip through. Jensen Huang's 21 December memo to 42,000 employees is quoted as "I let you down. I deeply regret my personal failings and the pain they brought you." US agencies and Congress are investigating export compliance. Nvidia is reviewing export-controlled chip deliveries to a Taiwan customer. Debt was around 39 billion dollars as of 25 October.</p>
+        <p>On 23 December Sam Altman wrote that "Models are now smarter than people in some important ways," said OpenAI had slowed capability work without a figure, and proposed a federal agency that could inspect frontier labs and set capability limits. A day earlier, OpenAI disclosed that safety requirements had interrupted a mathematical experiment. On 8 September it announced a Navier-Stokes result obtained through about 10,000 agents. Two days later it suspended fleet research for nearly six weeks. Work resumed on 20 October with a 64-agent limit, raised eight days later to 2,048. OpenAI now uses a control room for mandatory safety approvals on internal inference workloads.</p>
+        <p>Scaler, also spoken as Scalar, committed 3,000 crore rupees over 30 years to an AI education campus in Bengaluru, starting with a 20-acre Electronic City site in Wipro's former IT park and a plan to reach 10,000 students. The guest is introduced as Videt Jain and later named Vidit, Vineet or Vinit. The offline business started in 2023 with about 180 students. The 2026 intake was 900. Current enrolment is around 2,200. Full scale is 2,500 students a year. Selectivity has stayed between 3 and 4 percent. The host splits the 3,000 crore into 2,000 crore for infrastructure and 1,000 crore for faculty, research and incubation, with 300 crore over four to five years. The guest says near-term campus fit-out is roughly 300 to 500 crore over three to five years, and that the offline business is EBITDA positive at 15 to 20 percent, later "15 to 10 20 percent." The host cites 2027 four-year fees of about 24 to 25 lakh rupees with hostel and mess, or close to 28 to 29 lakh with a parallel IIT Madras or BITS Pilani online degree. The guest says high-quality private education "goes beyond 2022 lakhs." University status is an aspiration with no hard deadline. Over the last six months the school added courses on AI agents and dropped theoretical HTML and CSS. The host cites a 96 percent second-year internship rate and 100 percent first business-school placements at 18 to 20 lakh average packages. The guest cites over 1,200 hiring partners. Looking five years ahead, he wants some students building frontier AI companies and alumni returning to recruit juniors.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Accenture reportedly withdrew about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public.</li>
+        <li>Sarvam's operating revenue reached 45 crore rupees in the year to March. Net loss more than tripled to 366 crore rupees. GPU and infrastructure costs hit 340 crore rupees.</li>
+        <li>Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. "Traction" is cited for 90 percent of Indian AI money going to 10 deals. Emergent's Series C figure is spoken as "a million series C."</li>
+        <li>GIFT City's ten largest centres employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. The March demand figure in this account is 13.5 GW, revised to 26.3 GW by July.</li>
+        <li>S&amp;P cut Nvidia from AA to AA-. Sam Altman wants a federal agency to inspect frontier labs. Scaler committed 3,000 crore rupees over 30 years to a Bengaluru campus. Oxford named "slopaganda" its word of the year.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
