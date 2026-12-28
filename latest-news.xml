@@ -10,68 +10,70 @@
   <channel>
     <title>Latest</title>
     <link>latest-news.xml</link>
-    <description>News of relevance. The 27 December 2026 edition, retrieved at 07:01 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <description>News of relevance. The 28 December 2026 edition, retrieved at 07:03 IST, covers AIM Network uploads from the last 24 hours.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:33:29 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
-    <news:edition date="2026-12-27">
-      <news:scannedAt>2026-12-27T01:31:36.437966+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-12-27T07:01:36+05:30</news:scannedAtIst>
-      <news:longFormCount>2</news:longFormCount>
-      <news:shortCount>0</news:shortCount>
+    <news:edition date="2026-12-28">
+      <news:scannedAt>2026-12-28T01:33:29.276151+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-28T07:03:29+05:30</news:scannedAtIst>
+      <news:longFormCount>1</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
       <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
       <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:method>Sunday 27 December 2026, retrieved at 07:01:36 IST.</news:method>
-      <news:latestLongForm videoId="gRupcNdBXOY" published="2026-12-26T12:30:12Z">Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000</news:latestLongForm>
-      <news:briefing>Sunday 27 December 2026, retrieved at 07:01:36 IST. Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000. Zebra Technologies' India head, Subramaniam Thiruppathi, is named on why quick-commerce apps such as Blinkit and Zepto run out of stock, and on RFID and AI for the shelf. The written account does not give the study method behind those two rates.
+      <news:method>Monday 28 December 2026, retrieved at 07:03:29 IST.</news:method>
+      <news:latestLongForm videoId="e6NgUVwipLI" published="2026-12-27T15:00:11Z">The same twelve prices reached both counters, and one number sat 50 paise behind</news:latestLongForm>
+      <news:briefing>Monday 28 December 2026, retrieved at 07:03:29 IST. The same twelve prices reached both counters. One number sat 50 paise behind, at ₹248.50 or ₹249. In an early Android comparison, Zerodha’s developers sometimes saw stock prices trail the original Kite app by up to a second. Engineer Ajin Asokan’s account leads from that lag to a rooftop water tank, a bet on Flutter, and a prototype built in about a week. The demonstration used made-up prices. Live Kite was not measured, and the precise cause of the historical lag was not reconstructed.
 
-Two tickets both say ₹250, and a search for the rupee sign finds only one. Which ticket matched is not stated. In 2010 a team in Mangalore made it possible to print India's new currency symbol with the key above Tab. The tickets and sample menu are fictional. Apple PDFKit, pypdf and Poppler agreed on the test files. Other PDFs and readers can behave differently.</news:briefing>
+Bengaluru and Leeds play on 22 yards, and a map measurement disagreed. One map, two 22-yard test lines, and a shortcut produced a 36-yard pitch. The lines are synthetic. The mistake was in the code that converted pixels to yards. Measuring from coordinates, rather than counting pixels, put both pitches back at 22 yards.</news:briefing>
     </news:edition>
 
     <item>
-      <title>Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000</title>
-      <link>https://www.youtube.com/watch?v=gRupcNdBXOY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=gRupcNdBXOY</guid>
-      <pubDate>Sat, 26 Dec 2026 12:30:12 +0000</pubDate>
+      <title>The same twelve prices reached both counters, and one number sat 50 paise behind</title>
+      <link>https://www.youtube.com/watch?v=e6NgUVwipLI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=e6NgUVwipLI</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:11 +0000</pubDate>
       <category>Video</category>
       <news:format>video</news:format>
-      <news:videoId>gRupcNdBXOY</news:videoId>
-      <news:publishedIst>2026-12-26T18:00:12+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/gRupcNdBXOY/hqdefault.jpg"/>
+      <news:videoId>e6NgUVwipLI</news:videoId>
+      <news:publishedIst>2026-12-27T20:30:11+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/e6NgUVwipLI/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000. Zebra Technologies' India head explains why quick-commerce apps such as Blinkit and Zepto run out of stock, and how RFID and AI are put forward as ways to fix the shelf. Retailers, warehouses and factories are described as tracking every item from sneakers to groceries.</p>
-        <p>Sudhi Sachdev of AIM speaks with Subramaniam Thiruppathi, Country Lead for India and the Subcontinent at Zebra Technologies. The written account names stock accuracy in quick commerce, RFID adoption in Indian retail and manufacturing, and frontline AI on the shop floor. It also names why barcodes mismatch orders, how RFID changes retail stock counts, and why rugged enterprise devices still matter alongside smartphones.</p>
-        <p>The written topic list includes a 69 percent mismatch study, a sneaker journey with 32 touch points, costly footwear returns, RFID going first to fashion retail, fitting rooms, POS data and single-piece stock, a 10,000 rupee Android phone, and new repair centres. Those lines name the subjects. They do not give the study method, the interview answers, or the figures behind the returns and the repair work. The 69 percent and under-1-in-10,000 rates are the rates stated in the headline.</p>
+        <p>The same twelve prices reached both counters. One number sat 50 paise behind: ₹248.50 or ₹249. In an early Android comparison, Zerodha’s developers sometimes saw stock prices trail their original Kite app by up to a second. Engineer Ajin Asokan’s account leads from that problem to a rooftop water tank, a bet on Flutter, and a prototype built in about a week.</p>
+        <p>Zerodha was founded by Nithin and Nikhil Kamath. Ajin is described as one of two mobile developers on Kite. A developer named Sujith started building Kite in 2015; that start is only partly stated. iPhone users first got a version of the website inside an app. After Ajin joined in 2017, the team tried React Native so one codebase could serve both phones. The iPhone version went down well. When the new Android build ran beside the old one, a stock price was sometimes a whole second behind.</p>
+        <p>A controlled demonstration used 12 made-up prices over a local WebSocket and the decoder in Kite Connect Python. The last message decoded as 24,900 paise, or 249 rupees. All 12 prices were sent in one second. Both counters received every price. Each was allowed to change only six times in that second. The counter that showed the latest price finished on price 12. The counter that took prices in order had reached only price 6 and needed another second to catch up. A later price then jumped to 251 rupees, and the latest-price counter never showed it. That miss happened in all 10 runs. When the counters were allowed to update 12 times a second, both kept up and both showed the spike. Those were the demonstration’s own display rules. In the real Kite comparison, price updates had to compete with taps and screen transitions. No money or trading account was involved. Live Kite was not measured, the precise cause of Zerodha’s historical lag was not reconstructed, and current app frameworks were not tested.</p>
+        <p>Ajin is quoted as saying they tried redrawing only the price text. That reduced the lag, but moving between screens still caused trouble, and two developers still had to maintain two separate apps. His father needed to check a rooftop water tank. A small Wi-Fi module supplied the readings, and Ajin had tried Flutter to display them. The tank was one of several home projects that gave him confidence in Flutter. Flutter was still in alpha. Over office coffee, the team discussed what they would do if support suddenly stopped. Because the source was open, they thought they could keep using it for a few years even on their own. In May 2018, Flutter’s own sample apps included a stock list. After months of experiments, the team spent about a week on a working prototype and fed it simulated data. It held up. They started the rewrite in mid-2018 and took about three months to match the features they already had. If a test had only checked that data arrived, both counters would have passed, so the screen itself had to be watched.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Barcodes mismatched 69 percent of orders. RFID missed under 1 in 10,000.</li>
-        <li>Zebra's India head, Subramaniam Thiruppathi, is named on why Blinkit and Zepto run out of stock, and on RFID and AI for the shelf.</li>
-        <li>The written account covers RFID in Indian retail and manufacturing, and rugged enterprise devices alongside smartphones.</li>
-        <li>The study method behind the two headline rates is not stated. Interview answers beyond the written account are not available.</li>
+        <li>The same twelve prices reached both counters. One number sat 50 paise behind, at ₹248.50 or ₹249.</li>
+        <li>In an early Android comparison, Zerodha’s developers sometimes saw Kite prices trail the original app by up to a second.</li>
+        <li>In a local demonstration with 12 made-up prices, a latest-price counter missed a jump to 251 rupees in all 10 runs when each counter could change only six times a second.</li>
+        <li>Ajin Asokan’s account leads from that lag to a rooftop water tank, Flutter while it was still in alpha, a prototype in about a week, and a rewrite that began in mid-2018.</li>
+        <li>Live Kite was not measured, and the precise cause of the historical lag was not reconstructed.</li>
         </ul>
       ]]></description>
     </item>
 
     <item>
-      <title>Two tickets say ₹250, and a search for the rupee sign finds only one</title>
-      <link>https://www.youtube.com/watch?v=871Oc9P5G3w</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=871Oc9P5G3w</guid>
-      <pubDate>Sat, 26 Dec 2026 11:30:09 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>871Oc9P5G3w</news:videoId>
-      <news:publishedIst>2026-12-26T17:00:09+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/871Oc9P5G3w/hqdefault.jpg"/>
+      <title>Bengaluru and Leeds play on 22 yards, and a map measurement disagreed</title>
+      <link>https://www.youtube.com/watch?v=PM8fzwiKOtY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PM8fzwiKOtY</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:01 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>PM8fzwiKOtY</news:videoId>
+      <news:publishedIst>2026-12-27T16:30:01+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/PM8fzwiKOtY/hqdefault.jpg"/>
       <description><![CDATA[
-        <p>Two tickets both say ₹250. A search for the rupee sign finds only one of them. Which ticket matched is not stated. In 2010, a team in Mangalore made it possible to print India's new currency symbol using the key above Tab. Two fonts were opened, a PDF was built, and the test covered search, a change of fonts, and copying the prices into plain text.</p>
-        <p>The written topic list names Foradian's workaround, Michael Everson and Rupakara, U+20B9, a 100-price test, why replacing every backtick breaks code, and a repair followed by a second search. Those lines name the subjects. They do not give the workaround, the test counts, or the repair. The tickets and the sample menu are fictional. The 50-50 split was deliberate. Apple PDFKit, pypdf and Poppler agreed on the test files. Other PDFs and readers can behave differently. A Cabinet announcement is dated 15 July 2010. Reporting also names Foradian and Unni Koroth, and Unicode 6.0.</p>
+        <p>Bengaluru and Leeds play on 22 yards, and a map measurement disagreed. One map, two 22-yard test lines, and a shortcut produced a 36-yard pitch. The lines are synthetic. The mistake was in the code for converting pixels to yards. A measuring tool reported a drawn 22-yard pitch as 36 yards, 14 yards too long.</p>
+        <p>The same pitch was drawn in Bengaluru and Leeds with Leaflet, and both lengths were measured using Bengaluru’s scale. At the same zoom, it takes 65 percent more pixels to draw the pitch in Leeds. On a globe those circles get smaller as you go north. On this map they all stretch to the same width. A hundred pixels cover 14.5 meters in one place, and that place is not named, and 8.8 meters in Leeds. Measuring from coordinates instead of counting pixels yields 22 yards in Bengaluru and 22 yards in Leeds. The written credit names Volodymyr Agafonkin for Leaflet. The spoken credit names Vladimir Agafonkin.</p>
         <p><strong>Key points</strong></p>
         <ul>
-        <li>Two tickets both say ₹250. A search for the rupee sign finds only one. Which ticket matched is not stated.</li>
-        <li>In 2010 a team in Mangalore made it possible to print India's new currency symbol with the key above Tab.</li>
-        <li>The test used two fonts, a built PDF, search, a font change, and a copy into plain text. The tickets and sample menu are fictional.</li>
-        <li>Apple PDFKit, pypdf and Poppler agreed on the test files. Other PDFs and readers can behave differently.</li>
+        <li>Bengaluru and Leeds play on 22 yards. A map measurement disagreed and produced a 36-yard pitch.</li>
+        <li>The lines are synthetic. The mistake was in the code that converted pixels to yards.</li>
+        <li>At the same zoom, it takes 65 percent more pixels to draw the pitch in Leeds, because the map stretches latitude circles to the same width.</li>
+        <li>A hundred pixels cover 14.5 meters in one unnamed place and 8.8 meters in Leeds. Measuring from coordinates yields 22 yards in both cities.</li>
         </ul>
       ]]></description>
     </item>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Monday 28 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-28.xml</link>
+    <description>News for Monday 28 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 01:33:29 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-28">
+      <news:scannedAt>2026-12-28T01:33:29.276151+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-28T07:03:29+05:30</news:scannedAtIst>
+      <news:longFormCount>1</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Monday 28 December 2026, retrieved at 07:03:29 IST.</news:method>
+      <news:latestLongForm videoId="e6NgUVwipLI" published="2026-12-27T15:00:11Z">The same twelve prices reached both counters, and one number sat 50 paise behind</news:latestLongForm>
+      <news:briefing>Monday 28 December 2026, retrieved at 07:03:29 IST. The same twelve prices reached both counters. One number sat 50 paise behind, at ₹248.50 or ₹249. In an early Android comparison, Zerodha’s developers sometimes saw stock prices trail the original Kite app by up to a second. Engineer Ajin Asokan’s account leads from that lag to a rooftop water tank, a bet on Flutter, and a prototype built in about a week. The demonstration used made-up prices. Live Kite was not measured, and the precise cause of the historical lag was not reconstructed.
+
+Bengaluru and Leeds play on 22 yards, and a map measurement disagreed. One map, two 22-yard test lines, and a shortcut produced a 36-yard pitch. The lines are synthetic. The mistake was in the code that converted pixels to yards. Measuring from coordinates, rather than counting pixels, put both pitches back at 22 yards.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
