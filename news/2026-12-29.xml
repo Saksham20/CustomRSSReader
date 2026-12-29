@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 29 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-29.xml</link>
+    <description>News for Tuesday 29 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 01:35:07 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-29">
+      <news:scannedAt>2026-12-29T01:35:07.387085+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-29T07:05:07+05:30</news:scannedAtIst>
+      <news:longFormCount>10</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Tuesday 29 December 2026, retrieved at 07:05:07 IST.</news:method>
+      <news:latestLongForm videoId="MLr53nw8BIQ" published="2026-12-28T14:30:56Z">Washington’s GCC review changes nothing on paper, and moving JPMorgan’s India work home could cost $10-11 billion</news:latestLongForm>
+      <news:briefing>Tuesday 29 December 2026, retrieved at 07:05:07 IST. Donald Trump signed a White House memo on 24 December ordering a review of US companies moving white-collar jobs overseas. The memo names Kroger, which is cutting 3,000 US corporate roles while setting up a hub in Bengaluru. Yukta Baid says the review changes nothing on paper yet. Gaurav Vasu of Unearth Insight is cited for JPMorgan Chase’s India centre: over 60,000 people, around $3 billion a year to run, and $10-11 billion to move that work back to the United States.
+
+TCS earned more from April to June 2026 than a year earlier, with about 19,000 fewer people. One analyst says AI explains only about 40 percent of the big IT firms’ gain per employee. Indian IT revenue crossed $300 billion in FY26, while September-quarter growth at TCS, HCLTech, Infosys and Wipro sat between 0.6 percent and 2.8 percent. MeitY Secretary S. Krishnan says the government is working to back at least two Indian players for a 1-trillion-parameter model, with no names, launch date or extra funding yet. Sridhar Vembu says he no longer writes code by hand, then flagged extraordinary individual productivity alongside much slower team-level productivity. Skyroot has broken ground on a ₹400 crore campus in Tirupati district. From 1 January, every course at Karnataka’s KEONICS centres is to include AI. A Wall Street Journal investigation describes a North Korean crypto campaign that stole more than $400 million.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
