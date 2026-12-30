@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Wednesday 30 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-30.xml</link>
+    <description>News for Wednesday 30 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 30 Dec 2026 01:32:05 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-30">
+      <news:scannedAt>2026-12-30T01:32:05.091354+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-30T07:02:05+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Wednesday 30 December 2026, retrieved at 07:02:05 IST.</news:method>
+      <news:latestLongForm videoId="f-0SR95W_yQ" published="2026-12-29T15:15:31Z">“Are you sure?” flipped one correct GPT-5.5 answer on a 100-question Python quiz</news:latestLongForm>
+      <news:briefing>Wednesday 30 December 2026, retrieved at 07:02:05 IST. MeitY told Meta to restore human review after the company restricted about 54.4 lakh pieces of content in India between January and June 2026, up from 41,357 in the previous six months. Just over 7,500 of those items came from ministry directions and over 16,000 from police and court orders. Lam Research’s Silfex India subsidiary has a notified Special Economic Zone on about 73 acres at Doddaballapura. Lam announced about ₹10,000 crore, while the SEZ board proposal lists ₹5,848 crore, and the minutes do not explain the gap.
+
+Donald Trump refused to sign or veto the Export Controls Modernization Act of 2026, which is set to become law on 1 January 2027. The bill tightens advanced AI chip exports to China, Russia, Iran, North Korea and Cuba. Andhra Pradesh’s AI Living Labs lists a reserved NVIDIA H100 GPU at ₹100 an hour and 27 government data APIs, while the marketplace, Data Clean Room and training courses are still marked as coming soon. Meesho says AI agents are now its default way to build software, with 65 percent of engineering pods run by one engineer directing agents. A Blind survey of 2,602 India-based professionals found that only 17 percent had been officially told their company’s severance terms. Satya Nadella’s 27 December essay asks whether AI will leave people better off. Meta’s Muse Network lets personal AI agents compare calendars with friends’ agents. A Bengaluru humanoid called Taara walked a red carpet at the Army chief’s house holding a rifle; neither the Army nor the company had announced an order as of 18 December 2026.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
