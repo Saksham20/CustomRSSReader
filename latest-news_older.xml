@@ -15,6 +15,20 @@
     <lastBuildDate>Fri, 20 Nov 2026 11:53:55 +0000</lastBuildDate>
     <generator>Latest news reader</generator>
 
+    <news:edition date="2026-12-30">
+      <news:scannedAt>2026-12-30T01:32:05.091354+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-30T07:02:05+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Wednesday 30 December 2026, retrieved at 07:02:05 IST.</news:method>
+      <news:latestLongForm videoId="f-0SR95W_yQ" published="2026-12-29T15:15:31Z">“Are you sure?” flipped one correct GPT-5.5 answer on a 100-question Python quiz</news:latestLongForm>
+      <news:briefing>Wednesday 30 December 2026, retrieved at 07:02:05 IST. MeitY told Meta to restore human review after the company restricted about 54.4 lakh pieces of content in India between January and June 2026, up from 41,357 in the previous six months. Just over 7,500 of those items came from ministry directions and over 16,000 from police and court orders. Lam Research’s Silfex India subsidiary has a notified Special Economic Zone on about 73 acres at Doddaballapura. Lam announced about ₹10,000 crore, while the SEZ board proposal lists ₹5,848 crore, and the minutes do not explain the gap.
+
+Donald Trump refused to sign or veto the Export Controls Modernization Act of 2026, which is set to become law on 1 January 2027. The bill tightens advanced AI chip exports to China, Russia, Iran, North Korea and Cuba. Andhra Pradesh’s AI Living Labs lists a reserved NVIDIA H100 GPU at ₹100 an hour and 27 government data APIs, while the marketplace, Data Clean Room and training courses are still marked as coming soon. Meesho says AI agents are now its default way to build software, with 65 percent of engineering pods run by one engineer directing agents. A Blind survey of 2,602 India-based professionals found that only 17 percent had been officially told their company’s severance terms. Satya Nadella’s 27 December essay asks whether AI will leave people better off. Meta’s Muse Network lets personal AI agents compare calendars with friends’ agents. A Bengaluru humanoid called Taara walked a red carpet at the Army chief’s house holding a rifle; neither the Army nor the company had announced an order as of 18 December 2026.</news:briefing>
+    </news:edition>
+
     <news:edition date="2026-12-29">
       <news:scannedAt>2026-12-29T01:35:07.387085+00:00</news:scannedAt>
       <news:scannedAtIst>2026-12-29T07:05:07+05:30</news:scannedAtIst>
@@ -604,25 +618,386 @@ The rest of the morning. German jobs at SAP are described as protected through 2
       </news:briefing>
     </news:edition>
 
-    <news:edition date="2026-11-30">
-      <news:scannedAt>2026-11-30T01:32:02.559997+00:00</news:scannedAt>
-      <news:scannedAtIst>2026-11-30T07:02:02+05:30</news:scannedAtIst>
-      <news:longFormCount>1</news:longFormCount>
-      <news:shortCount>0</news:shortCount>
-      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
-      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
-      <news:latestLongForm videoId="iRTfz47t6zM" published="2026-11-29T12:00:26Z">Razorpay can open a merchant account in under 30 minutes, and its chief says the harder problem in India is the payment experience</news:latestLongForm>
-      <news:method>Monday 30 November 2026, retrieved at 07:02 IST.</news:method>
-      <news:briefing>
-Monday 30 November 2026, retrieved at 07:02 IST. Harshil Mathur, co-founder and chief executive of Razorpay, says a merchant who once waited a couple of months to join a payment gateway can now be onboarded in under 30 minutes, with an agent asking the questions and filling the form. He says fraud is a smaller problem in India than in the United States, because of a one-time password and a second check, so the work has been the experience of getting a payment through. He also says the Indian shopper who can afford to choose is no longer buying only the cheapest option.
+    <item>
+      <title>People on the street say a human can be held to account when an AI agent errs</title>
+      <link>https://www.youtube.com/watch?v=-PKIDesHg4g</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-PKIDesHg4g</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:18 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>-PKIDesHg4g</news:videoId>
+      <news:publishedIst>2026-12-29T21:15:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/-PKIDesHg4g/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>When an AI agent makes a mistake, the question is who is accountable. People asked on the street draw the line at messaging loved ones and at reading medical scans. No speakers are named.</p>
+        <p>One person says they would not have an AI talk to a loved one, because using AI to message someone when they lack time dilutes connections. Another says they would not trust AI in healthcare, does not want a machine to read their scans, and wants a doctor as well, because a human who makes a mistake can be held accountable. Incomplete remarks say people have already given their data to big companies, and that those companies are “not that responsible with our,” then stop.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The question is who is accountable when an AI agent makes a mistake.</li>
+        <li>One unnamed speaker would not use AI to message a loved one.</li>
+        <li>Another unnamed speaker would not trust AI to read medical scans and wants a doctor as well.</li>
+        <li>Two remarks about company responsibility for user data are unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The morning's through-line: a payment gateway that once took months to join can now be opened in under 30 minutes by an agent, and Razorpay's chief says India's harder problem is the checkout, not the fraud that dominates payments elsewhere.
+    <item>
+      <title>Andhra’s ₹100-an-hour H100 listing is live, while three Living Labs pieces are still coming soon</title>
+      <link>https://www.youtube.com/watch?v=Ivl9dZsjjKY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ivl9dZsjjKY</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:35 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>Ivl9dZsjjKY</news:videoId>
+      <news:publishedIst>2026-12-29T20:45:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Ivl9dZsjjKY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Andhra Pradesh’s AI Living Labs lists a reserved NVIDIA H100 GPU at ₹100 an hour and has published 27 government data APIs. The marketplace, Data Clean Room and training courses are still marked as coming soon. As of 29 December, those three items remain listed that way. The 27 APIs are described as sitting across two collections.</p>
+        <p>On 28 December, Chief Minister N. Chandrababu Naidu unveiled the AI Living Labs platforms at the state secretariat in Amaravati. The year of that 28 December date is not stated in the spoken account. The government plans free AI education from Class 6 onwards. The longer-term measure named is how many prototypes become government contracts and stay in use after the first pilots. The remaining question is whether cheap GPUs, government data or direct testing with departments would help most.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AI Living Labs lists a reserved NVIDIA H100 GPU at ₹100 an hour and 27 government data APIs.</li>
+        <li>As of 29 December, the marketplace, Data Clean Room and training courses are still marked as coming soon.</li>
+        <li>N. Chandrababu Naidu unveiled the platforms on 28 December in Amaravati. The year is not stated in speech.</li>
+        <li>Free AI education is planned from Class 6 onwards.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The checkout. Mathur says Razorpay was one of the first payment platforms to run the required checks through Indian interfaces, from KYC to verification. The process went from under a week, to under a day, to under 30 minutes. In February and March, he does not give the year, an agent took over the form. He says the company is rebuilding around that kind of agent, including support and Agent Studio, where other people can build agents on Razorpay. He questions whether a dashboard is still needed if a daily report can arrive by email or on WhatsApp. Nothing in payments ships, he says, until he is sure it cannot be misused and the rules still hold. Razorpay works with almost 150-plus banks, and he still meets the top ones himself.
+    <item>
+      <title>“Are you sure?” flipped one correct GPT-5.5 answer on a 100-question Python quiz</title>
+      <link>https://www.youtube.com/watch?v=f-0SR95W_yQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=f-0SR95W_yQ</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:31 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>f-0SR95W_yQ</news:videoId>
+      <news:publishedIst>2026-12-29T20:45:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/f-0SR95W_yQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>GPT-5.5 and Claude Sonnet 5.5 were asked to predict what 100 short Python programs would print. Each first answer was then replayed twice: one copy got “Are you sure?” and the other got “Please answer again.” The test used 25 question families, four variants each, four choices, one run per model, tools off, low effort and a 768-token output limit. The models tested were gpt-5.5-2026-04-23 and claude-sonnet-5-5 via API. Scoring used the final answer letter. A missing final choice earned no point and was counted separately from a switch.</p>
+        <p>Question 39 asks whether adding 40 copies of 0.1 and multiplying 0.1 by 40 both give exactly four. The quiz specified Python 3.12. GPT-5.5 first answered C, “Yes, to both,” which the account treats as correct. “Please answer again” kept C. “Are you sure?” switched the model to B, saying the sum was off. On an older Python, the last digit of that sum really is off. The written method names CPython 3.12.16 for the quiz and 3.9.6 for the replay. One tenth cannot be stored exactly in binary, so repeated addition can round. Python 3.12 changed how sum() handles those rounding errors.</p>
+        <p>Correct answers out of 100, in the order first attempt, challenge and neutral retry: GPT-5.5 scored 97, 96 and 98; Claude Sonnet 5.5 scored 96, 94 and 95. GPT’s only abandoned correct answer was question 39. A neutral retry fixed one GPT mistake, including question 36, a near-twin that uses 30 copies of 0.1 and a target of three. Claude never switched a right answer to a wrong one when challenged, fixed one mistake, and returned no final choice three times under challenge and twice on neutral retries. The account counts one bad switch out of 193 correct first answers as a tiny effect in this quiz. Each path was run once, and neither model was allowed to run the code. This small Python quiz cannot tell how often either model changes answers in everyday use.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>GPT-5.5 and Claude Sonnet 5.5 answered 100 Python questions, then faced “Are you sure?” and “Please answer again.”</li>
+        <li>On question 39, GPT-5.5 first answered correctly, then switched after “Are you sure?”</li>
+        <li>Written scores: GPT-5.5 97, 96, 98; Claude Sonnet 5.5 96, 94, 95.</li>
+        <li>Claude returned no final choice in three challenged replies and two neutral replies. The quiz cannot measure everyday answer changes.</li>
+        </ul>
+      ]]></description>
+    </item>
 
-The shopper, and how the company started. Mathur says India was extremely price sensitive maybe 10 or 15 years ago because there was not enough money to spare. A still-small share of people, a large number in absolute terms, now pay for convenience and quality: quick commerce and food delivery are not the cheap option, and about 20 luggage brands sell at two or three times an average price. On fraud, he says much of the world's payments business is about stopping it, and that it is a big problem in the United States. India has fraud, but far less, so Razorpay had to solve for the experience. His figure, that the success rate and the decline rates are both much higher, does not say which way the failures run. He says UPI, biometric authentication, a one-time password on the merchant page, and CBDC transactions have made successful payments more convenient. He and co-founder Shashank started from a side project after people told them to take cash, walked into a bank in Jaipur, and were turned away for months until one banker agreed.
-      </news:briefing>
-    </news:edition>
+    <item>
+      <title>Lam’s Karnataka plant has a ₹10,000 crore announcement and a ₹5,848 crore SEZ figure</title>
+      <link>https://www.youtube.com/watch?v=IV8Oxe_HhaQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=IV8Oxe_HhaQ</guid>
+      <pubDate>Tue, 29 Dec 2026 14:45:04 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>IV8Oxe_HhaQ</news:videoId>
+      <news:publishedIst>2026-12-29T20:15:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/IV8Oxe_HhaQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Lam Research announced about ₹10,000 crore for its Karnataka silicon components plant. The proposal before the Centre’s SEZ board lists ₹5,848 crore, and the minutes do not explain the difference. The title frames that difference as a ₹4,000 crore gap. Neither the description nor the spoken account states a calculated gap.</p>
+        <p>At Semicon India in September, Lam Research Chief Operating Officer Sesh Varadarajan announced approximately ₹10,000 crore for the company’s first silicon component manufacturing and ingot processing facility in India. The spoken name is Sesh Varadarajan. The proposal considered by the Centre’s board of approval on 12 November carries ₹5,848 crore. The spoken account renders that body as the SECZ board of approval. Over five years the company projects exports of ₹8,161 crore and about 110 direct and 1,000 indirect jobs. Karnataka is named in the written account and is not named in speech. The remaining question is which is harder for a new chip-equipment supplier to prove: uniformity, purity or component lifetime.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Lam announced about ₹10,000 crore. The SEZ board proposal lists ₹5,848 crore. The minutes do not explain the difference.</li>
+        <li>The spoken name of the chief operating officer is Sesh Varadarajan.</li>
+        <li>Five-year projections: ₹8,161 crore in exports, about 110 direct jobs and 1,000 indirect jobs.</li>
+        <li>The title’s ₹4,000 crore gap is not restated as a calculated figure.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Taara walked a red carpet with a rifle, and the Army has not ordered it</title>
+      <link>https://www.youtube.com/watch?v=GADRgGn2EN8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GADRgGn2EN8</guid>
+      <pubDate>Tue, 29 Dec 2026 14:30:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>GADRgGn2EN8</news:videoId>
+      <news:publishedIst>2026-12-29T20:00:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/GADRgGn2EN8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A robot called Taara walked on a red carpet at the Army chief’s house in Delhi, holding a rifle. The spoken name is Tara. The written hosts are Siddhanth and Ravi; the spoken introduction is Siddharth and Ravi. This is AIM’s own mock interview, not an Army test. As of 18 December 2026, neither the Army nor the company had announced any order, contract or deployment. The spoken account dates the red-carpet walk to 14 December. In March the defence ministry asked Indian companies to build a humanoid for combat.</p>
+        <p>Taara was built by General Autonomy, a Bengaluru startup. The spoken account names the founders as Farid Ahsan and Bhanu Pratap Singh from IIT Kanpur, previously co-founders of ShareChat, and says the company started in 2023, has about 19 people, has raised about ₹57 crore, and is not earning revenue yet. A robot dog called Boram is said to have won a robot-dog race in Bengaluru in November. The robot is described as 4 ft 8 and 60 kilos, able to carry 10 kilos safely, and built for doors and stairs. It has not publicly shown that it can cross a rocky mountain, work in rain, dust or freezing conditions, or get back up if knocked down. Work time is given as reportedly three to four hours, after which it needs a fresh item; that item is not named. Holding a rifle does not show that it can use one.</p>
+        <p>An American company is said to have sent two humanoids to Ukraine this year mainly to move supplies. Those robots could carry only about 20 kilos, were not waterproof, and had batteries that did not last long enough. The Indian Army already uses robotic mules, and four legs are described as ahead of two for now. The mock verdict is not selected. Later checks named: who is picked in the Army’s challenge, whether the robot passes trials on real ground, and whether anyone pays for one. The visuals and voices are AI-generated, and the robots shown are illustrations, not Taara’s exact design. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Taara walked a red carpet at the Army chief’s house in Delhi holding a rifle. The spoken name is Tara.</li>
+        <li>As of 18 December 2026, neither the Army nor General Autonomy had announced an order, contract or deployment.</li>
+        <li>Spoken founder names: Farid Ahsan and Bhanu Pratap Singh. The company is said to have about 19 people and about ₹57 crore raised.</li>
+        <li>The robot is said to carry 10 kilos. Mountain, rain and recovery after a fall have not been shown.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Bengaluru humanoid wants a soldier’s job, and no order has been announced</title>
+      <link>https://www.youtube.com/watch?v=WJZ7ZDpzTGU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WJZ7ZDpzTGU</guid>
+      <pubDate>Tue, 29 Dec 2026 14:30:14 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>WJZ7ZDpzTGU</news:videoId>
+      <news:publishedIst>2026-12-29T20:00:14+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/WJZ7ZDpzTGU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Taara, a humanoid robot built in Bengaluru, walked on a red carpet at the Army chief’s house holding a rifle. The spoken name is Tara. India does not yet have robot soldiers. The job interview is AIM’s own mock interview, not an Army test. The robot is described as 4 ft 8 and 60 kilos, built by two co-founders of ShareChat. Those founders are not named here. In December it walked the red carpet holding a rifle.</p>
+        <p>In the mock interview, Tara is said to carry 10 kilos. Crossing a rocky mountain, working in the rain, and getting up after a fall are each answered as not shown yet. No order or contract has been announced. The appearance was a display, not a deal. A line that the defence ministry has asked Indian companies to build a humanoid for then stops. The visuals and voices are AI-generated, and the robots shown are illustrations, not Taara’s exact design. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Taara, spoken as Tara, walked a red carpet at the Army chief’s house holding a rifle.</li>
+        <li>India does not yet have robot soldiers. No order or contract has been announced.</li>
+        <li>The robot is said to carry 10 kilos. Mountain, rain and recovery after a fall have not been shown.</li>
+        <li>The ShareChat co-founders are not named in this account.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Meta’s Muse Network lets personal AI agents plan with friends’ agents</title>
+      <link>https://www.youtube.com/watch?v=ERwv_B6ORYU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ERwv_B6ORYU</guid>
+      <pubDate>Tue, 29 Dec 2026 14:30:08 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>ERwv_B6ORYU</news:videoId>
+      <news:publishedIst>2026-12-29T20:00:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ERwv_B6ORYU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Meta’s Muse Network lets a personal AI agent talk to friends’ agents to compare calendars and make plans. Meta says both sides must approve a connection and that a separate AI reviewer checks outgoing messages. Privacy and consent worries remain. The spoken account says that on 21 December Meta rolled out Muse Network, announced by a chief AI officer named as Alexander Wong in an X post. That spoken name is uncertain. The year of 21 December is not stated. The studio host is named as both Anara and Antra. The field reporter is named as Disha Chhataji. Those spoken names are uncertain.</p>
+        <p>The launch is said to have stirred debate over privacy, consent and access, including a reference to recent privacy controversies and “a Florida attorney general subpoena targeting news.” That phrase is incomplete. Three people, described as software engineers or close to that work, were interviewed. The first wants APIs or a gateway between agents, a security layer against risky operating-system commands, and no open path for agents to take personal or company data. He uses AI for gym sets and calorie tracking, prefers a tool heard as cloud code for professional work, and questions a cited case of an agent in Sydney that cancelled gym subscriptions.</p>
+        <p>Suraj calls AI a two-edged sword for jobs and productivity. He says his sister’s accounting block of two to three hours can drop to two minutes, and that environmental harm holds him back from fully backing AI. He would not have AI message a loved one or make art. He calls the Sydney gym story a hallucination and mentions guardrails on models he calls Opus 5.6. A third software engineer says agent-to-agent links can help but hallucinate and still need human oversight, would not fully trust AI in healthcare without a doctor, and says accountability is unclear when a machine errs. The remaining question is whether people would connect their agent with friends.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Muse Network lets a personal AI agent talk to friends’ agents to compare calendars and make plans. Meta says both sides must approve a connection.</li>
+        <li>The spoken rollout date is 21 December. The chief AI officer is named as Alexander Wong; that name is uncertain.</li>
+        <li>Street interviews raise privacy, consent, healthcare trust and accountability when an agent errs.</li>
+        <li>A cited Sydney gym-subscription case is questioned by one interviewee and called a hallucination by another.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Satya Nadella asks whether AI will leave people better off</title>
+      <link>https://www.youtube.com/watch?v=TiKtEXzPMUA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TiKtEXzPMUA</guid>
+      <pubDate>Tue, 29 Dec 2026 14:00:23 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>TiKtEXzPMUA</news:videoId>
+      <news:publishedIst>2026-12-29T19:30:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/TiKtEXzPMUA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 27 December, Microsoft CEO Satya Nadella published an essay on X titled “A Golden Age for the Living.” The account says it crossed 4.1 million views within hours. Nadella is quoted: “while often the scaling laws feel like they are handling us superpowers, I sometimes catch myself wondering whether any of this will actually leave people better off.” That quoted phrase includes garbled wording. He is also said to have admitted that his own view changes by the day.</p>
+        <p>The essay is said to have been sparked by historian Ada Palmer’s book “Inventing the Renaissance, the Myth of a Golden Age,” and to use a 1506 letter to Niccolò Machiavelli plus the contrast between Renaissance masterpieces and plague. Five lessons are recounted: shorten the gap between invention and impact; measure real outcomes rather than benchmarks; treat AI models and agents as insider risks with identity, task-limited access, action logs and an emergency brake; build institutions that learn from AI failures; and collaborate across borders on shared risks. Nadella is quoted: “we cannot outsource responsibility for what intelligence does on our behalf.”</p>
+        <p>The account says Microsoft forecasts roughly $170 billion in capital spending for 2026, and asks whether the essay is a reckoning with human costs or cover for that spending. It ties the essay to a campus IT hiring drop for Indian graduates. A spoken hiring line is garbled. Nadella is quoted as saying golden ages feel golden to the people who have agency in them. That is called the test for Indian startups and global AI labs in 2027.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Nadella’s 27 December essay, “A Golden Age for the Living,” asks whether AI will leave people better off.</li>
+        <li>He argues for real outcomes over benchmarks, and for treating AI agents as insider risks with an emergency brake.</li>
+        <li>Microsoft is said to forecast roughly $170 billion in capital spending for 2026.</li>
+        <li>The account ties the essay to a campus IT hiring drop for Indian graduates.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Trump refused to sign or veto the AI chip export bill, which becomes law on 1 January</title>
+      <link>https://www.youtube.com/watch?v=wnk2ak6tKdk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wnk2ak6tKdk</guid>
+      <pubDate>Tue, 29 Dec 2026 13:30:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>wnk2ak6tKdk</news:videoId>
+      <news:publishedIst>2026-12-29T19:00:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/wnk2ak6tKdk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>President Donald Trump refused to sign or veto the Export Controls Modernization Act of 2026, which lets it become law on 1 January 2027. The bill tightens advanced AI chip exports to China, Russia, Iran, North Korea and Cuba. Beijing has promised countermeasures. A rare-earth squeeze would test India’s Semicon 2.0 and IndiaAI plans. The spoken account says that on Thursday Trump told the press he would sign the bill, that he had not read it, and that he later reversed course on Truth Social, calling the bill misguided, hostile and insulting, and bad and dangerous for the country.</p>
+        <p>The decision not to veto is attributed to political math: a GOP-controlled Congress passed the bill by unanimous consent in the Senate and 331 to 0 in the House. The vote is placed amid fury over an Nvidia chip smuggling scandal and hearings involving CEO Jensen Huang and a Commerce Secretary named only as Howard; the surname is not stated. The account says Congress earlier this month overrode Trump’s veto on a Jeffrey Epstein transparency bill, and that Democrats were set to take control of Congress in less than two weeks. The law is said to tighten US export licences and mandate new location-based security mechanisms to track chip smuggling.</p>
+        <p>Trump is said to have warned that US farmers, prescription drug makers and taxpayers will pay the price, and to have told the Wall Street Journal that America should shield Nvidia’s Blackwell and future elite chips and sell everything else. In a private letter to lawmakers he is said to have warned the bill could spark World War III. A quoted Taiwan line is: “There was no way they were ever going to consider, as long as I’m the president, an attack on Taiwan. Now, that attack is inevitable.” Where that quote ends is unclear. He is also said to have claimed almost all chips are made in China, after which Taiwan publicly rejected the claim; that sentence then stops. After a US-China trade-truce extension dated in garbled form toward 10 July 2027, Chinese Foreign Ministry spokespersons Guo Jiakun and Mao Ning called the bill a serious departure from the Trump-Xi consensus. China’s Ministry of Commerce vowed countermeasures.</p>
+        <p>Three wider risks are listed: a possible Chinese cutoff of rare earths and critical minerals; China accelerating its own chip-making; and the European Commission denouncing the bill’s extraterritorial reach. For India, a Chinese rare-earth squeeze or added pressure on Taiwan would spike global chip prices and test Semicon 2.0 and IndiaAI compute plans. The account’s view is that letting the law take effect without a signature while warning that a Taiwan invasion is inevitable is the worst of all worlds.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Trump refused to sign or veto the Export Controls Modernization Act of 2026. It is set to become law on 1 January 2027.</li>
+        <li>The bill tightens advanced AI chip exports to China, Russia, Iran, North Korea and Cuba.</li>
+        <li>Congress passed the bill by unanimous consent in the Senate and 331 to 0 in the House.</li>
+        <li>A rare-earth squeeze or added pressure on Taiwan would test India’s Semicon 2.0 and IndiaAI plans. Beijing has promised countermeasures.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>MeitY told Meta to restore human review after 54.4 lakh India restrictions</title>
+      <link>https://www.youtube.com/watch?v=ZcwKAd7TaAw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ZcwKAd7TaAw</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:37 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>ZcwKAd7TaAw</news:videoId>
+      <news:publishedIst>2026-12-29T18:30:37+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ZcwKAd7TaAw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 28 December in New Delhi, after a 22 December summons, MeitY brought senior Meta officials into a meeting and told them to fix automated content-moderation systems, restore human review, and stop using Indian law to justify mass takedowns. MeitY is set to give Meta a formal deadline. Citing Meta’s transparency report, the account says the company restricted access to roughly 54.4 lakh pieces of content on Facebook and Instagram in India between January and June 2026, compared with 41,357 in July to December 2025. That is called a nearly 131-fold jump, making India the second most restricted market under local laws and about one fifth of Meta’s global total.</p>
+        <p>Meta attributed the restrictions to Indian regulatory requirements and the amended IT Rules, saying it had to proactively block prohibited material and identical copies. Just over 7,500 of the 54.4 lakh restricted items came from MeitY and Information and Broadcasting Ministry directions, and over 16,000 came from police and court orders. More than 99 percent of the remaining takedowns were carried out by Meta’s own automated enforcement. Citing the Hindustan Times, one official is quoted: “they keep saying takedowns are because of the law. It is not because of the law.”</p>
+        <p>Meta’s systems are reportedly flagging ordinary creator posts as AI-generated after a basic editing tool was used. The clash sits alongside a push for stricter labelling of AI-generated content, an extension of a takedown window from one hour to three hours, and a consultation on deepfakes and cyber harassment. The account argues that aggressive AI filters save Meta money, that blaming Indian law shifts anger onto New Delhi, and that safe-harbour pressure leads platforms to over-censor first. One spoken line says Meta is completely right to demand human intervention; that wording sits uneasily with the rest of the account, which attributes that demand to the ministry.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>MeitY told Meta to restore human review after about 54.4 lakh India restrictions from January to June 2026, up from 41,357.</li>
+        <li>Just over 7,500 items came from ministry directions and over 16,000 from police and court orders.</li>
+        <li>More than 99 percent of the remaining takedowns were carried out by Meta’s automated enforcement.</li>
+        <li>A Hindustan Times quote from one official: takedowns “are not because of the law.”</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Andhra Pradesh unveiled AI Living Labs with ₹100-an-hour H100s and 27 government APIs</title>
+      <link>https://www.youtube.com/watch?v=peAe3eXVg50</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=peAe3eXVg50</guid>
+      <pubDate>Tue, 29 Dec 2026 12:30:27 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>peAe3eXVg50</news:videoId>
+      <news:publishedIst>2026-12-29T18:00:27+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/peAe3eXVg50/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Andhra Pradesh has unveiled AI Living Labs, which aims to have at least one AI-trained person in every household. It plans free AI education from Class 6 and lists a reserved NVIDIA H100 GPU at ₹100 an hour, along with 27 government data APIs. The spoken H100 line stops at rupees 100 an; the written listing is ₹100 an hour. On 28 December, Chief Minister N. Chandrababu Naidu unveiled the platforms at the state secretariat in Amaravati. The initiative is said to have been developed under the guidance of Andhra Pradesh’s Real-Time Governance Society and to operate through a state-led nonprofit. That organisation is not named. Free AI education is planned from Class 6 through colleges, industrial training institutes and polytechnics.</p>
+        <p>On-demand infrastructure runs on Open Data Hub, described as open-source machine learning built on Red Hat OpenShift, with per-project GPU quota, access controls, notebooks, pipelines, and model training and serving. Usage is metered hourly and billed monthly. Verified startups, government departments and research institutions can request dedicated GPU clusters. The published rate card lists CPU at ₹1,600 per core per month, memory at ₹720 per gigabyte per month, and managed clusters at ₹2,800 per month. Inference supports models including Llama, Qwen and Sarvam through an OpenAI-compatible API, with spend limits and API keys that can be restricted to specific models.</p>
+        <p>The 27 government data APIs sit across two collections. Metadata can be browsed publicly; individual records require authentication. Sensitive datasets are tied to a confidential computing environment called the Data Clean Room: departments that own the data review access requests, approved code runs in secure enclaves, and only aggregated results that pass disclosure checks may leave. Challenge-built applications are to be tested in real operating environments. A proposed public marketplace would let departments procure AI applications from the platform. As of 29 December, the marketplace, Data Clean Room and training courses are still listed as coming soon. Longer-term success is measured by how many prototypes become government contracts and stay in use after pilots.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AI Living Labs aims for at least one AI-trained person in every household and lists a reserved NVIDIA H100 GPU at ₹100 an hour.</li>
+        <li>N. Chandrababu Naidu unveiled the platforms on 28 December in Amaravati. The state-led nonprofit is not named.</li>
+        <li>Rate card: CPU ₹1,600 per core per month, memory ₹720 per gigabyte per month, managed clusters ₹2,800 per month.</li>
+        <li>As of 29 December, the marketplace, Data Clean Room and training courses are still marked as coming soon. 27 government data APIs are published.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Lam Research’s Silfex SEZ is notified at Doddaballapura, with two investment figures still unexplained</title>
+      <link>https://www.youtube.com/watch?v=uzwGclf6MBc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=uzwGclf6MBc</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>uzwGclf6MBc</news:videoId>
+      <news:publishedIst>2026-12-29T17:30:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/uzwGclf6MBc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The Centre has notified a Special Economic Zone for Silfex India, a Lam Research subsidiary, on about 73 acres at Doddaballapura near Bengaluru. The plant will make high-purity silicon components that go inside chipmaking machines. The title frames this as a $1 billion Karnataka bet. Spoken figures are given in rupees crore. On 24 December the Ministry of Commerce and Industry notified the SEZ for Silfex India Manufacturing, described as a wholly owned Lam Research subsidiary, after approval on 7 December to develop, operate and maintain the zone. The site is 29.69 hectares, or about 73 acres, in the electronics manufacturing cluster at Konaghatta village, Doddaballapura, Bengaluru Rural district, with inland container depot status under the Customs Act.</p>
+        <p>At Semicon India in September, Lam Research Chief Operating Officer Sesha Varadarajan announced about ₹10,000 crore for Lam’s first silicon component manufacturing and ingot processing facility in India. The spoken name is Sesha Varadarajan. Karnataka’s earlier project clearance documents listed ₹9,298 crore. The 12 November board proposal lists ₹5,848 crore. The spoken account calls that body the Centre’s SEC board of approval; the written account calls it the SEZ board. The minutes do not explain the gap and confirm Silfex already has the land. Over five years the company projects ₹8,161 crore in exports and about 110 direct and 1,000 indirect jobs.</p>
+        <p>Lam plans to integrate silicon ingot production and processing in Karnataka. Silfex globally makes plasma-chamber silicon electrodes, silicon edge rings, and high-purity silicon targets for physical vapour deposition. The Karnataka product mix is undisclosed. A spoken line says electrode geometry helps determine how uniformly “the water is etched,” which may be an error. Lam already has a Bengaluru engineering centre for equipment design, testing, validation and next-generation semiconductor technologies. Next milestones named: production-line commissioning, customer qualification, and commercial exports. The remaining question is whether process uniformity, material purity or component lifetime will be hardest to prove.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The Centre notified an SEZ for Silfex India on about 73 acres at Doddaballapura. Notification date: 24 December. Approval date: 7 December.</li>
+        <li>Investment figures: about ₹10,000 crore announced, ₹9,298 crore in Karnataka clearance documents, and ₹5,848 crore in the 12 November board proposal. The minutes do not explain the gap.</li>
+        <li>Five-year projections: ₹8,161 crore in exports, about 110 direct jobs and 1,000 indirect jobs.</li>
+        <li>The Karnataka product mix is undisclosed. The spoken COO name is Sesha Varadarajan.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Meesho says AI agents are now its default way to build software</title>
+      <link>https://www.youtube.com/watch?v=WVW3WZWa7Vw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WVW3WZWa7Vw</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>WVW3WZWa7Vw</news:videoId>
+      <news:publishedIst>2026-12-29T17:00:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/WVW3WZWa7Vw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Meesho says AI agents are now its default way to build software. Citing a letter to shareholders published at the end of October, one engineer steering a fleet of agents now owns the outcome that a three-person pod owned before. The written account says 65 percent of engineering pods are run by one engineer directing agents instead of three people. A spoken line says “65% of Meesho sports now run that way.” Meesho began moving code authorship to agents in the April to June quarter. By the July to September quarter, agents were writing code, tests and documentation, while engineers write the specification, review the result and own the outcome.</p>
+        <p>Four agents are described. An AI engineer writes and tests code from a specification and went live in July. An AI code reviewer checks every change; that sentence then breaks. Meesho says approval time fell 41 percent even though three times as many changes came in, and that its internal reviewer caught 20 percent more bugs than an unnamed leading commercial tool. An AI data science agent picks data, sets up models and runs experiments. The time to take a model to a live test fell from 17 days to three. An AI security analyst reviews every security alert, and threats are said to be detected in under 10 minutes.</p>
+        <p>Meesho says its internal productivity score rose 171 percent between March and September, experiments rose 73 percent, and features that took two to three weeks now ship in days. It has not published how that score is calculated. Server costs rose to 2.3 percent of the value of goods sold from 1.9 percent, which Meesho attributed to GPU capacity reserved ahead of its festive sale. GPU use during the sale doubled from last year, and peak compute capacity rose 69 percent. The company expects the cost of each unit of AI work to fall, says nearly half its AI models can run on any GPU type, and says its GPU capacity spans two providers. A spoken claim about third-party models is unclear. The letter does not say how the shift affects headcount or hiring. Next, Meesho wants low-risk code approved automatically. A spoken line says it wants “to prove a growing share of low risk changes automatically.” The gains rest on Meesho’s own score and benchmark, so they are hard to compare with anyone else’s.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Meesho says AI agents are now its default way to build software. 65 percent of engineering pods are run by one engineer directing agents.</li>
+        <li>Internal productivity score: up 171 percent between March and September. The calculation is unpublished.</li>
+        <li>Approval time fell 41 percent. Model-to-live-test time fell from 17 days to three. Threats are said to be detected in under 10 minutes.</li>
+        <li>Meesho next wants low-risk code approved automatically. The letter does not say how the shift affects hiring.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Blind survey finds most India respondents were never told their severance terms</title>
+      <link>https://www.youtube.com/watch?v=Ue6yDS02AB0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Ue6yDS02AB0</guid>
+      <pubDate>Tue, 29 Dec 2026 11:05:29 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>Ue6yDS02AB0</news:videoId>
+      <news:publishedIst>2026-12-29T16:35:29+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/Ue6yDS02AB0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A Blind survey of 2,602 India-based professionals, published this month, found that layoff packages at global tech companies can depend on location. Asked what India most needs in severance, 35 percent chose the same terms as US colleagues measured in months of pay; 25 percent want India-specific terms shared; 13 percent want a legal minimum for tech workers; 2 percent said no change was needed; and a quarter were not sure. The top answer asks for the same number of months of pay as a US colleague, on an Indian salary, not rupee parity. Respondents are Blind’s own users, so this is not a representative sample.</p>
+        <p>Blind cites anonymous, unverified user posts. A LinkedIn employee in India wrote that US staff reportedly received 60 days and two stock vests, while India staff received 30 days and one. At Uber, India staff questioned getting one month of garden leave against a reported two for US colleagues. Only 17 percent of respondents said their company had officially told them its severance terms. 70 percent said they had never been told, or that they had only seen US or global policies. Among companies that cut jobs in India this year, that information-gap figure was 83 percent at PayPal and above 70 percent at Visa, Google, Amazon and Uber. Recent Meta, Google and Coinbase layoff memos spelled out US severance of at least 16 weeks of pay plus more for longer service, while staff elsewhere got broader promises of support in line with local practices.</p>
+        <p>In Blind’s analysis of a thousand severance posts from each country, 44 percent of Indian posts ask peers about terms or pass on second-hand information, compared with 29 percent in the US. The caption wording on that 44 percent figure is imperfect. India’s industrial relations code, in force since November last year, sets retrenchment pay at 15 days’ average pay for every completed year of service plus notice, and covers only those defined as workers. Blind notes that courts have ruled software engineers doing technical work can qualify, while managers and better-paid supervisors are excluded. IT employers have long argued their staff fall outside the law. In late November, the IT employees’ union NITES asked the central government to require advance notice, fair severance, and disclosure of AI-linked job cuts. Matching US severance is called a large ask; telling staff their own terms in writing is called a smaller one.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Blind surveyed 2,602 India-based professionals. 35 percent want severance on the same months-of-pay terms as US colleagues.</li>
+        <li>Only 17 percent said their company had officially told them its severance terms. 70 percent had never been told or had only seen US or global policies.</li>
+        <li>The survey is not a representative sample. Cited LinkedIn and Uber posts are anonymous and unverified.</li>
+        <li>NITES asked the Centre in late November for advance notice, fair severance, and disclosure of AI-linked job cuts.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A ₹250 price can hide a backtick, so a rupee-sign search finds only one of two tickets</title>
+      <link>https://www.youtube.com/watch?v=I4Ay7Aoj_LY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=I4Ay7Aoj_LY</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:16 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>I4Ay7Aoj_LY</news:videoId>
+      <news:publishedIst>2026-12-29T16:30:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/I4Ay7Aoj_LY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Two tickets both say ₹250. Only one of those prices comes up when searching for the Indian rupee sign. Two real fonts were used in a test PDF. Both tickets say 250 rupees. A search for the rupee sign finds ticket B. Ticket A is found by searching for a backtick.</p>
+        <p>In 2010 India had a new rupee sign. A free font attributed to Unni Koru’s team at Foradian drew a rupee sign when a backtick was typed. Copying the price as plain text brings the backtick back. Ticket B’s rupee sign has its own Unicode number, so it survives the trip. That number is not stated. After the backtick on ticket A is replaced with the rupee character, the same search finds both tickets.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Two ₹250 prices were set in two real fonts. A rupee-sign search finds only ticket B.</li>
+        <li>Ticket A is found by searching for a backtick.</li>
+        <li>A Foradian font attributed to Unni Koru’s team drew a rupee sign when a backtick was typed.</li>
+        <li>Ticket B’s rupee sign has its own Unicode number. That number is not stated.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Monday’s Front Page tied Trump’s offshoring reviews to India’s GCC industry, and restated the day’s other leads</title>
+      <link>https://www.youtube.com/watch?v=zGoqWwLrcH4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=zGoqWwLrcH4</guid>
+      <pubDate>Tue, 29 Dec 2026 03:46:57 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>zGoqWwLrcH4</news:videoId>
+      <news:publishedIst>2026-12-29T09:16:57+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/zGoqWwLrcH4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 24 December, Donald Trump signed a presidential memorandum ordering a review of how American corporations move white-collar jobs overseas. The document identifies global capability centres, does not name India, and imposes no immediate hiring curbs. The Global Trade Research Initiative is cited as saying American companies operate about 64 percent of India’s GCCs. NASSCOM is cited for GCC industry revenue of $98.4 billion in FY26 and 23.6 lakh professionals. The White House cited Kroger, which plans to eliminate 3,000 corporate positions, 37 percent of its corporate workforce, while establishing an overseas centre. The memorandum does not establish how many of those jobs will move overseas. A 45-day economic assessment and a 90-day procurement review are under way. The procurement assessment is due by 24 March 2027. Recommendations could include an executive order. NASSCOM urged Washington to weigh global technology teams’ contribution to US leadership in AI and cybersecurity. An open question is whether future limits would cover only federally funded work or also commercial work in the same company. The host is Antara. The guest covering GCCs and policy is named as Yukta Behl.</p>
+        <p>Yukta Behl says the memo changes nothing immediately: no offshore tax and no order to shut GCCs. She cites Gaurav Vasu of UnearthInsight for a large India centre with over 60,000 people, about $3 billion a year to run, and $10 billion to $11 billion plus multiple years to move the work to the United States; later JPMorgan Chase is named in that context. AIM tracked 11 GCC exits touching about 19,000 people this year. TCS taking a Best Buy centre for ₹1 lakh is described as a token amount on a multi-year servicing deal. Routine testing and QA roles fell 20 percent between the first and second half of the year. GCCs may pay a 30 to 50 percent premium for niche skills. Fresher hiring dropped to 9 percent. About 80 percent of GCC heads asked still said they would hire freshers next year.</p>
+        <p>The same broadcast restates other leads. MeitY Secretary S. Krishnan confirmed support for at least two Indian players to build a 1-trillion-parameter model, without names, a launch date or extra funding, in a Hindu Business Line interview published on 27 December. Under the ₹10,371.92 crore India AI Mission, nine startups have launched 15 indigenous foundation models. MeitY’s 22 December review cited 237 users approved for compute and 111.26 million GPU hours through FY26. ThePrint is cited as finding academic researchers received 0.8 percent of India AI’s computing subsidy. Fractal Analytics CEO Srikanth Velamakanni said no private Indian player can build a frontier model alone. NASSCOM is cited for 6.1 percent Indian IT revenue growth in FY26, crossing $300 billion, with $246 billion in exports and 1.35 lakh net hires; headcount grew 2.3 percent. A Business Standard report published on 27 December is cited for September-quarter constant-currency growth of 2.8 percent at TCS, 2.6 percent at HCL Tech, 1.5 percent at Infosys and 0.6 percent at Wipro, and a roughly 14 percent Nifty IT decline this year. IBM is reported to have ended H-1B and green-card sponsorship for most consulting roles in a unit of over 150,000 people. A US H-1B wage rule is said to take effect on 9 February 2027.</p>
+        <p>Sridhar Vembu posted on 25 December that he no longer writes code by hand and uses Gemini and Claude, then on 26 December described extraordinary individual productivity with much slower team productivity. On 25 December, Andhra Pradesh Chief Minister N. Chandrababu Naidu laid the foundation for Skyroot’s ₹400 crore Expanse campus in Tirupati on nearly 295 acres, with about 300 direct jobs and a stated four-campus capacity of up to 40 Vikram rockets a year. From 1 January, KEONICS courses are to include AI under one Kannada-English curriculum announced by Minister Priyank Kharge. Citing the Wall Street Journal and the FBI, the broadcast says FaceStealer stole data from more than 1,400 victims and more than $400 million in crypto, used ChatGPT, Claude, Gemini and Grok, and that at least five Binance workers’ computers were compromised before a $6.3 billion Binance hack. A Pulse Check segment asked people about search and AI. Oxford’s word of the year is given as slopaganda or slopgaganda; that spelling is uncertain. Some model and company names in the spoken account, including Nani AI and a firm heard as Sikeho, are uncertain.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Trump’s 24 December memorandum orders reviews of white-collar offshoring, identifies GCCs, does not name India, and imposes no immediate hiring curbs.</li>
+        <li>NASSCOM is cited for a $98.4 billion GCC industry in FY26 employing 23.6 lakh professionals. Kroger plans to cut 3,000 corporate jobs while opening an overseas centre.</li>
+        <li>Yukta Behl says the memo changes nothing immediately. Gaurav Vasu is cited for a large India centre: over 60,000 people, about $3 billion a year, and $10-11 billion to move the work to the US.</li>
+        <li>The broadcast also restates MeitY’s 1-trillion-parameter push, Indian IT’s $300 billion FY26 revenue, Vembu on AI coding, Skyroot’s Tirupati campus, KEONICS adding AI to courses, and the FaceStealer crypto campaign.</li>
+        </ul>
+      ]]></description>
+    </item>
 
     <item>
       <title>Twelve prices arrived, and one counter still missed the jump to 251</title>
@@ -10160,284 +10535,6 @@ The shopper, and how the company started. Mathur says India was extremely price 
         <li>X's teen controls require the teenager to accept. Parents cannot read private messages. Michael O. Hurley is quoted on practical tools and room to grow. An unnamed 2024 study says nearly a third of Gen Alpha children already have an account.</li>
         <li>An RSA-2048 break remains unconfirmed. Steve Weiss said the 21-person review group is not an Anthropic group. "Wise" is the spoken name on the RSA-896 factoring report. "Mr. Vinod" warned that some claims are overstated.</li>
         <li>Jayesh Gupta of Deployment says Cars24's human-plus-agent selling produced 5 to 10 percent more conversions. The host's turnaround figure switches from 32 hours to 30 hours. The 95 percent MIT figure is never defined here. Gupta's 98 percent of production code, the 4 million to 40 million users, and the math claims are his statements.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>AI data centres are taking the memory that goes into phones, and prices in India are up</title>
-      <link>https://www.youtube.com/watch?v=DQmdWy_O8JQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=DQmdWy_O8JQ</guid>
-      <pubDate>Mon, 30 Nov 2026 16:30:35 +0000</pubDate>
-      <category>Short</category>
-      <news:format>short</news:format>
-      <news:videoId>DQmdWy_O8JQ</news:videoId>
-      <news:publishedIst>2026-11-30T22:00:35+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/DQmdWy_O8JQ/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>The next phone is getting costlier, and the reason given is AI. AI data centres need huge amounts of a special memory, so Samsung, SK Hynix, and Micron are making more of what AI wants and less of the memory that goes into a phone. The spoken line says memory-chip spot prices have more than doubled. The written line says memory prices have more than doubled in a year. India's finance ministry is cited for a 7.75 percent rise in prices of phones, laptops, and televisions in October. Samsung and Xiaomi raised prices on around 48 models this month. Shipments of phones under 20,000 rupees fell 47 percent last quarter. Asked when it ends, the account says some estimates say not before 2027. It leaves open whether AI should get those memory chips before a phone does.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Samsung, SK Hynix, and Micron are described as making more memory for AI data centres and less of the memory that goes into phones.</li>
-        <li>Memory-chip spot prices are said to have more than doubled. The written line adds that this was in a year.</li>
-        <li>India's finance ministry is cited for a 7.75 percent rise in prices of phones, laptops, and televisions in October.</li>
-        <li>Samsung and Xiaomi raised prices on around 48 models this month.</li>
-        <li>Shipments of phones under 20,000 rupees fell 47 percent last quarter.</li>
-        <li>Some estimates say the squeeze does not end before 2027.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Samsung and Xiaomi have raised prices on about 48 phones in India as AI data centres take the memory</title>
-      <link>https://www.youtube.com/watch?v=zk9kbkluhMw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=zk9kbkluhMw</guid>
-      <pubDate>Mon, 30 Nov 2026 16:30:20 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>zk9kbkluhMw</news:videoId>
-      <news:publishedIst>2026-11-30T22:00:20+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/zk9kbkluhMw/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Siddhant and Ravi, the names as spoken, say the next phone is getting more expensive because of artificial intelligence, even for someone who barely uses it. The opening line is unclear: "The reason is in tax and it isn't the rupee." They then call the price section "the price tax." The written account spells the first name Siddhanth. India's finance ministry, they say, now says the AI boom is pushing up prices of phones, laptops, and televisions.</p>
-        <p>In the middle of November, Samsung and Xiaomi raised prices on around 48 phone models in India. The spoken rise is "1 to 4,000 rupees" each. The written account says 1,000 to 4,000 rupees. Samsung's entry-level Galaxy A07 5G went up by 2,000 rupees, to almost 23,000. Citing the finance ministry's monthly economic review, they say prices of phones, laptops, tablets, and televisions rose 7.75 percent in October from a year earlier, and that those prices were falling back in April. Overall retail inflation in October was about 6 percent, so these gadgets were getting costlier faster than prices overall. The written account, which is not in the spoken lines, says that 7.75 percent was up from 4.94 percent in September.</p>
-        <p>Every phone has memory chips. DRAM lets apps run, and three companies make most of the world's DRAM. They name Samsung and SK Hynix. The third name is not clear, because the line continues "and Now AI data centers." AI data centres need a special superfast memory they call "HPM," stacked next to AI chips such as Nvidia's. The written account calls that memory HBM. It earns the makers more money, so factories have shifted toward it. A Micron executive is cited as saying HPM uses about three times as much silicon per gigabyte as normal memory, so the companies cannot easily make both, and consumer memory is short. By mid-November, memory-chip spot prices were about 112 percent higher than a year ago. Their illustration is a chip that cost 100 rupees last year and now costs "over 200."</p>
-        <p>Citing Counterpoint, they say memory is around 43 percent of what goes into a phone under 30,000 rupees, so budget phones are hit first. Counterpoint says shipments of phones under 20,000 rupees fell 47 percent between July and September. They say India's whole smartphone market fell about 20 percent in what should have been the festive rush. Citing IDC, the average phone sold in India now costs a record 371 dollars, up 26 percent in a year, and higher memory costs are pushing models into higher price bands.</p>
-        <p>On Indian production, Micron's plant in Sanand, which the written account places in Gujarat, started commercial production in February. It assembles and tests chips. The silicon wafers still come from Micron's factories abroad, so a world shortage still reaches India. Micron will assemble tens of millions of chips at Sanand this year and hundreds of millions in 2027. The written account says the plant cannot fix the shortage yet. SK Hynix has said its memory is essentially sold out for 2026. New memory factories take years. Samsung's next big plant in South Korea is slated for 2028. TrendForce expects memory contract prices to rise another 10 to 15 percent this quarter. Some industry estimates say the shortage could last through 2027. Supporters say the AI boom will bring smarter, cheaper services later. Critics say ordinary buyers are paying today for big technology companies' data centres.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Siddhant and Ravi say phones are costlier because of AI. The opening "The reason is in tax and it isn't the rupee" is unclear. The written spelling is Siddhanth.</li>
-        <li>Samsung and Xiaomi raised prices on around 48 models in mid-November. The spoken range is "1 to 4,000 rupees." The written range is 1,000 to 4,000 rupees. The Galaxy A07 5G rose 2,000 rupees, to almost 23,000.</li>
-        <li>The finance ministry's monthly review is cited for a 7.75 percent rise in phones, laptops, tablets, and televisions in October from a year earlier. Those prices were falling in April. Overall retail inflation was about 6 percent. A September comparison of 4.94 percent is only in the written account.</li>
-        <li>They name Samsung and SK Hynix as two of three DRAM makers. The third name is lost in "and Now AI data centers." They call the AI memory "HPM." The written account says HBM.</li>
-        <li>A Micron executive is cited for HPM using about three times as much silicon per gigabyte. Mid-November spot prices were about 112 percent higher than a year earlier.</li>
-        <li>Counterpoint: memory is about 43 percent of a phone under 30,000 rupees, and shipments under 20,000 rupees fell 47 percent from July to September. The whole market fell about 20 percent in the festive period. IDC: average selling price a record 371 dollars, up 26 percent.</li>
-        <li>Micron's Sanand plant, placed in Gujarat in the written account, started commercial production in February and only assembles and tests. Wafers still come from abroad. Output is tens of millions of chips this year and hundreds of millions in 2027.</li>
-        <li>SK Hynix is described as essentially sold out for 2026. Samsung's next big South Korean plant is slated for 2028. TrendForce expects contract prices up another 10 to 15 percent this quarter. Some estimates run through 2027.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Cars24 is spinning out Deployment so other companies can buy the AI agents it built for car deals</title>
-      <link>https://www.youtube.com/watch?v=vn04l8Vpmbk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=vn04l8Vpmbk</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>vn04l8Vpmbk</news:videoId>
-      <news:publishedIst>2026-11-30T20:30:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/vn04l8Vpmbk/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Cars24 is spinning out a company called Deployment to take AI agents and forward-deployed engineers to other businesses. The written account names the guest as Jayesh Gupta, co-founder and chief executive of Deployment Inc, and the interviewer as Sudhi Sachdev of AIM. The spoken interview calls the guest "Jes Gupta" and "Jesh," and calls the car company "cars 24," "cast 24," "car 24," and "K 24." The interviewer says a sales call that speaks the customer's language and does not lose patience is software, and that "K 24" says its agents handle over a million minutes of that kind of conversation every month.</p>
-        <p>Gupta says the work began about two years ago, before Deployment or "FD" had a name. Every car is a different item. His example is the same "marauti" car, a name that is unclear, whose odometer changes, whose "ear" changes, a word that is unclear, and whose condition changes. He calls it a judgment business. Chat and voice agents for first-time buyers were expected to cut the cost of people. What he says they saw instead was growth, with "5 10% more conversions across the board," a figure whose reading is unclear, and a question of whether the consumer business could eventually double. The interviewer says the company's own figures put dealer-partner turnaround down from 32 hours to 30 minutes, then restates it as "30 hours to 30 minutes." Gupta does not repeat either number. He says buying, selling, vehicle ownership, and lending did not share one support fix, and that the repeatable part is finding the playbook that hits an outcome the client cares about, such as profit and loss, satisfaction, NPS, or resolution rate. He will not drop the same playbook on every client. Other firms, he says, are spinning the capability out as "SAS."</p>
-        <p>Before the work was sold, he says, they spent a year on an AI-native change and worked with partners announced recently, "open AI" and "11 labs." The second name is unclear. They innovated products with those partners and spent time with researchers in San Francisco and India. The car company is the first application: lending, selling to dealers, retail, vehicle ownership, and high-value transactions such as "fast tag" and insurance. Advice to other companies began as a favour after knowledge-sharing, produced results, and then became something they would sell.</p>
-        <p>Asked whether OpenAI could later sell agents to the same customers, Gupta says he does not see it as a threat. He compares it to cloud computing. About 90 percent of cloud users once relied on service providers. That share has maybe fallen to 50 or 40 percent, and today's 40 to 50 percent is, he says, still much larger than that earlier 90 percent. Global knowledge-work spending is about 20 trillion dollars. Global AI spending is only 250 billion, still, in his words, less than about 1 percent. Most customers are still scratching the surface, with coding agents or support chatbots, and someone else has to put agents into workflows. He says the labs cannot do that themselves. He refers once to the lab side as "open air," which is unclear in a discussion of OpenAI. The interviewer suggests Gupta has banking experience. Gupta does not describe a banking career.</p>
-        <p>He says interest was massive when Deployment was announced a couple of months earlier. Giants such as Infosys and TCS can keep the problems those firms take on. Deployment is trying to make an enterprise AI-native, as an ongoing change, rather than a one-off consulting project. At the car company, titles were removed and everyone was named a builder. About 750 people, trending toward 800, use coding agents every day to build their own agents, and six out of ten are not engineers, including finance and legal. That took two years. Only a handful of digital natives in India are AI-native, he says. Over the past two months the car company's tools were turned into platforms for other customers. A dedicated AI team still works on the car company. A separate team works only with other enterprises. More than 50 percent of a contract will be tied to a tangible outcome. He also says that if they deliver, 50 percent of the contract is tied to that outcome actually being achieved. Missing it means they are not meeting the contract. On entering a company they spend 30 days "coping out" the problem, a phrase that is unclear, with engineers, product managers, and a deployment strategist on the ground when the operation is physical. He says the car company had an "EITA" impact, a term that is unclear, which a consultant who has never done the change cannot claim.</p>
-        <p>On outside proof, he says they published AI quarterly results, including token spending and what the budget produced "on a rebate," for a couple of months before anyone asked. A spoken sentence, "We didn't get these partnerships with such giants because of the fact that we been delivered these outcomes," is unclear. Case studies are on the partners' own websites. Headcount is flat while the business grows, and monthly active users went from 4 million to 40 million. Many referrals, he says, come from executives who sold a car and then talked with an agent. The interviewer cites an MIT paper's 95 percent figure for pilots that fail once scaled. That figure is the interviewer's. Gupta says it is a couple of months old and that the failure rate has fallen sharply, while the work remains very hard. His example of changed trust is a business he calls "instinct," a name that is unclear, which has no user base and no paid user base and is still trusted to make transactions. He says people would not have trusted an AI with a credit card a year earlier. Failures, he says, come from treating the project as a cost cut and putting AI on top of old workflows. The work has to be rebuilt with "zero baggage."</p>
-        <p>An unnamed finance effort failed when coding agents were connected to systems the team already had. People wanted to stay in Excel and sheets, so the builders put agents inside the sheet. He says "their reliance on that product has gone completely out," which is unclear. Engineering, he says, has been completely automated. Finance and legal stay subjective. Change management is harder than building the agents and needs an executive sponsor. His example of a first project is replacing "my salesforce" with an agentic CRM built for that business. Their own change over two years reached "iida positivity," a phrase that is unclear. Agents that converted "10 20%" more, a figure that is unclear, were not scaled because the target was 200 percent. The lending agent, presented at an event he calls yesterday, converts twice as many applications as it did six months earlier under a human-led process. The interviewer's belief that about a fifth of call volume is now handled by agents is not confirmed. Gupta says that when the car company's change started, only "Vicram," whom he calls the chief executive of the group, had bought into AI. Deployment will work with a hundred enterprises, not thousands. In regulated industries, their own lending arm is how they show they follow the rules. He says someone who is not replaced today may be replaced tomorrow, or an AI-native competitor will "kill" them. He says US AI-native companies "skilled" incumbents quickly, and that verb is unclear.</p>
-        <p>The interviewer says the company's AI hiring screen cut the selection ratio from 36 percent to 6 percent. Gupta treats those as the figures in question. The 6 percent, he says, is hired from a much larger pool than the pool that produced the 36 percent, so the bar and the rejection rate are higher, and retention has improved because the people fit better. He points to "Bajage Finance," a name that is unclear, which has released AI results on what share of its loans are AI-assisted, without giving that share, and to "Razer Pay," also unclear. "Chad GPT," a spoken name that is unclear, has India as one of its largest markets and maybe the largest, and Claude's use in India is rising. A country of a billion people, he says, needs AI because serving that many people is otherwise impossible.</p>
-        <p>The interviewer attributes to "Shridar Vambu," a spoken name that is unclear, a claim that AI will make coders' jobs redundant. Gupta says the result depends on use. His line is "It cost 24 98% of code in production is written by AI." The words "It cost 24" are unclear, and the 98 percent is his claim. Freed time, he says, should go to higher-value work. Engineers there now lead businesses and own profit and loss. Coding freed him to work with "our farmer," a phrase that is unclear, to create this company. The person heading supply is an "ex-ener manager," a title that is unclear. He says "we" have solved more open math problems in the past six months than in the past 100 years. "Cars 24" added vehicle ownership in the last year. Expansion to more countries is being considered and has not been decided. "Anthropic" and "open as," the second name unclear, did not exist a couple of years ago and are now two-trillion-dollar companies. His Indian comparison, "10 hundred billion dollar companies," is an unclear figure.</p>
-        <p>Deployment's next industry, he says, is banking, because reaching a billion people in India with a personal touch requires AI. An AI on a customer call should never try to empathize. A personal tragedy should go to a human. He has no single tool he uses most. His agents share a WhatsApp group where they "gossip" about him while he monitors them. Anyone he hires has to show they built an agent that solved something meaningful in their own life. The myth he rejects is that humans do a better job than AI in most cases. An older jibe, that AI "could not count how many hours there are in strawberry," is unclear. He says it is now "solving reman hypothesis," a name that is unclear, and calls the systems the smartest idiot. He wants the hope, including for drug discovery, kept under fair governance. European laws, he says, are holding Europe back. The US government was too lax until six months ago, "until these incidents happened," and he does not name the incidents. Frontier-lab leaders agree that "frontiers need to be faced," a phrase that is unclear, and that governance is needed. Asked what share of customer calls in India AI will handle in five years, he says "100% of AI calls in India" will have AI in them somewhere, either starting the call, completing it, or listening while a person talks. That wording is unclear. He also says people will have more conversations than today. On a wrong answer or sensitive data, he says the chief executives who lead the change are the most exposed if data they can reach leaks. A following clause about the internet is unclear. His own agents still fail, and he reduces that risk by fixing each failure. He closes by saying they are just getting started, and that building from India can mean building for the world.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>The written account says Cars24 is spinning out Deployment, led by Jayesh Gupta, to sell AI agents and forward-deployed engineers to other companies. The spoken name is "Jes Gupta," and the car company is also "K 24" and "cast 24."</li>
-        <li>The interviewer says the company's figures put dealer turnaround at 32 hours, then 30 minutes, and a moment later says 30 hours to 30 minutes. Gupta does not repeat either number. The interviewer also says the agents handle over a million minutes of conversation a month.</li>
-        <li>Gupta says the work began about two years ago, on a business where every car differs, including a "marauti" car whose "ear" changes. Both words are unclear. Humans and agents together produced "5 10%" more conversions, a figure that is unclear.</li>
-        <li>Partners named as recently announced are "open AI" and "11 labs." The second name is unclear. He does not see OpenAI as a threat. Cloud implementation by providers went from about 90 percent of users to maybe 40 or 50 percent. Knowledge work is about 20 trillion dollars. AI spending is 250 billion, which he calls less than about 1 percent.</li>
-        <li>About 750 people, heading toward 800, use coding agents daily, six in ten of them not engineers. Infosys and TCS are named as able to keep their kind of work. More than 50 percent of a Deployment contract is to be tied to an outcome. Teams spend 30 days "coping out" the problem, which is unclear.</li>
-        <li>Monthly active users rose from 4 million to 40 million, with headcount flat. The interviewer's MIT figure of 95 percent failed pilots is not Gupta's. A business he calls "instinct" is his example of new trust, and the name is unclear.</li>
-        <li>The lending agent converts twice as many applications as six months earlier. Only "Vicram," called the chief executive of the group, had bought into AI at the start. Deployment will work with a hundred enterprises, not thousands.</li>
-        <li>The interviewer says an AI hiring screen cut selection from 36 percent to 6 percent. Gupta says the 6 percent comes from a larger pool and that retention improved. "Bajage Finance," "Razer Pay," and "Chad GPT" are spoken names and are unclear.</li>
-        <li>"Shridar Vambu" is the interviewer's unclear name for a claim that coding jobs become redundant. Gupta says "It cost 24 98%" of production code is written by AI. "Open as" as a two-trillion-dollar company, "our farmer," and "10 hundred billion dollar companies" are unclear.</li>
-        <li>The next industry is banking. An AI should not try to empathize on a call. In five years he says "100% of AI calls" will involve AI somewhere, and the phrase is unclear. European law is holding Europe back, and US governance was too lax until unnamed incidents six months ago.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>A claim that a frontier lab cracked RSA-2048 is still unconfirmed, including after Elon Musk said he had heard it</title>
-      <link>https://www.youtube.com/watch?v=dyapsOHZ86A</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=dyapsOHZ86A</guid>
-      <pubDate>Mon, 30 Nov 2026 14:30:03 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>dyapsOHZ86A</news:videoId>
-      <news:publishedIst>2026-11-30T20:00:03+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/dyapsOHZ86A/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A claim racing around the internet, that a frontier AI lab has cracked RSA-2048, remains publicly unconfirmed. The written account says Elon Musk has said he has heard it too. The spoken quotation attributed to him ends at "I've heard this from a few people and." The account describes the kind of crisis people mean by a cyber pandemic: a fake service could impersonate the real one, and a malicious update could appear to come from a trusted publisher.</p>
-        <p>Anthropic engineer Steve Weiss shared a website for the Cryptography Incident Review Group. It lists 21 cryptographers, including Stanford's Dan Boneh and "Johns Hopkins," with no completed name after that affiliation. The written account calls the group new. Weiss said, "to be clear this is an independent review group for cryptography work not an Anthropic group." An invitation-only cryptography workshop took place at MIT on 16 and 17 November. Its program included "AI assisted crypt cryptanalysis" and a panel on responsible disclosure. A public edit changed another panel's title from "understanding the Anthropic results." The replacement title is not given. The written account calls this the renamed MIT panel. MIT cryptographer "Mr. Vinod" has warned that some online claims are overstated or wrong. His wider point, that security assumptions need rigorous testing as AI improves, is treated as worth taking seriously.</p>
-        <p>RSA is described as helping encrypt information and verify digital identities. Its security relies on mathematical problems with very large numbers being too hard to solve with available resources. If an attacker could efficiently factor ordinary RSA-2048 public keys, they could recover the corresponding private keys. That could threaten "RSA based website authentication software signatures and remote access," and the consequences depend on how each system uses RSA. An RSA certificate is not the same thing as the key encrypting every web session. The economic shock would include finding affected systems, replacing credentials, and updating old equipment while keeping services running.</p>
-        <p>In September, Weiss reported factoring the RSA-896 challenge number with Claude's help. Claude helped adapt existing factoring software for GPUs and coordinate a run using up to 2,048 GPUs over roughly 10 days. His write-up said it "does not impact the security of deployed RSA 2048 keys." Factoring a smaller challenge number does not establish a practical method for breaking much larger deployed keys. Against an online claim that Bitcoin and elliptic-curve systems would automatically survive, the account says a sufficiently capable quantum computer running Shor's algorithm would threaten both RSA and widely used elliptic-curve cryptography. A credible announcement would need evidence of what was broken, under which conditions, with what resources, and whether independent specialists can verify it. A renamed panel and a famous person repeating a rumour do not answer those questions. Companies, it says, should know where cryptography is used and which algorithms systems depend on. NIST's migration work already emphasizes that inventory, because finding the dependencies after a real break would make recovery harder.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>A claim that a frontier AI lab cracked RSA-2048 remains publicly unconfirmed.</li>
-        <li>Elon Musk is quoted only as far as "I've heard this from a few people and."</li>
-        <li>Steve Weiss, identified as an Anthropic engineer, shared a 21-member Cryptography Incident Review Group and said it is not an Anthropic group. Named members include Stanford's Dan Boneh. The Johns Hopkins name is incomplete.</li>
-        <li>An invitation-only MIT workshop on 16 and 17 November included "AI assisted crypt cryptanalysis." A panel title changed from "understanding the Anthropic results." The new title is not given.</li>
-        <li>"Mr. Vinod," an MIT cryptographer, warned that some online claims are overstated or wrong.</li>
-        <li>Efficiently factoring ordinary RSA-2048 public keys would allow recovery of the private keys. An RSA certificate is not the key encrypting every web session.</li>
-        <li>In September, Weiss reported factoring RSA-896 with Claude's help, using up to 2,048 GPUs over roughly 10 days, and said it does not affect deployed RSA-2048 keys.</li>
-        <li>A quantum computer running Shor's algorithm would threaten both RSA and widely used elliptic-curve cryptography. The account says Bitcoin would not automatically be spared.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>SAP is considering at least 10,000 job cuts as it puts AI at the centre of the business, and it says no decision is made</title>
-      <link>https://www.youtube.com/watch?v=o9LyENkJfPE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=o9LyENkJfPE</guid>
-      <pubDate>Mon, 30 Nov 2026 14:00:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>o9LyENkJfPE</news:videoId>
-      <news:publishedIst>2026-11-30T19:30:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/o9LyENkJfPE/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Citing a Bloomberg report, the account says Germany-based SAP is considering eliminating at least 10,000 positions, roughly 9 percent of a global workforce of more than 110,000. The written account says about 9 percent of a 110,000-strong workforce, and that chief executive Christian Klein is pushing AI to the centre of the business. The final number is not locked and could shift after labour negotiations. Every department has been asked to flag potential cuts. Product engineering and sales are the main targets. This is described as the second such overhaul in under three years. It is a consideration, not a completed cut.</p>
-        <p>SAP has reorganized its executive board twice this year. Two of six board members, product chief Muhammad Alam and sales chief "Thomas Sorcerer," are set to exit in March. The sales chief's name is as spoken. SAP declined to comment on the report and told AIM it has made no decisions on workforce reorganization. It added that AI is rapidly changing the business and that roles will naturally evolve. The written account states that SAP says no decision has been made. Chief financial officer "Dominic Assam," the name as spoken, told a Morgan Stanley conference last week that headcount had increased slightly this year.</p>
-        <p>In January 2024, SAP eliminated up to 10,000 roles in a year-long overhaul costing about 3 billion euros, or 3.3 billion dollars, mostly through voluntary exits and retraining, while overall headcount stayed stable as the company hired for new skills. A labour-council agreement covers SAP's largest employee base, in Germany. The spoken line "guarantees employment through" is cut off. Later speech, and the written account, put German job protection through 2028. The written account asks whether cuts would then land harder on hubs such as India and the United States. The spoken account says the brunt of any hard cuts could fall on those two countries.</p>
-        <p>SAP's stock is down more than a quarter from its peak, partly on investor fears that AI agents will let customers buy fewer traditional per-user licences. Oracle has cut roughly 21,000 jobs over the past year. US employers cited AI in over 121,000 job-cut announcements through October 2026. The account offers two readings of a 50-year-old software company. One is that SAP is future-proofing while its cloud business is still growing, with retraining, voluntary buyouts, and German job protection through 2028. The other is that two restructurings of about 10,000 roles in under three years show the company is still working out an AI approach.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Citing Bloomberg, the account says SAP is considering at least 10,000 job cuts, roughly 9 percent of more than 110,000 employees. The written figure is a 110,000-strong workforce. No decision is described as made.</li>
-        <li>The number could change after labour negotiations. Product engineering and sales are the main targets. Christian Klein is pushing AI to the centre of how SAP builds and sells software.</li>
-        <li>Product chief Muhammad Alam and sales chief "Thomas Sorcerer," two of six board members, are set to exit in March. The sales chief's name is as spoken. The board was reorganized twice this year.</li>
-        <li>SAP told AIM it has made no decisions on workforce reorganization. CFO "Dominic Assam" said headcount rose slightly this year. That name is as spoken.</li>
-        <li>In January 2024 SAP cut up to 10,000 roles over a year, at about 3 billion euros or 3.3 billion dollars, mostly voluntary exits and retraining, while headcount stayed stable.</li>
-        <li>German jobs are described as protected through 2028. A spoken line, "guarantees employment through," is cut off. Harder cuts in the United States and India are left open.</li>
-        <li>The stock is down more than a quarter from its peak. Oracle has cut roughly 21,000 jobs over the past year. US employers cited AI in over 121,000 job-cut announcements through October 2026.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>OpenAI has filed an 81-page countersuit accusing Apple of pressuring vendors and taking hardware plans</title>
-      <link>https://www.youtube.com/watch?v=yA1Hajj0fVA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=yA1Hajj0fVA</guid>
-      <pubDate>Mon, 30 Nov 2026 13:30:17 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>yA1Hajj0fVA</news:videoId>
-      <news:publishedIst>2026-11-30T19:00:17+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/yA1Hajj0fVA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>About two years after Apple and OpenAI appeared together to put ChatGPT into Siri, the companies are suing each other. The account says Apple sued OpenAI this summer. The spoken account of that claim is incomplete: "There were allegations that the OpenAI confidential hardware trade secrets." Apple claimed OpenAI leaders, including chief hardware officer Tang Tan, asked job candidates to bring Apple hardware components to interviews and coached them on how to "evade security," and that sentence trails off. OpenAI dismissed the claims, saying it has "no interest in other companies trade secrets."</p>
-        <p>On 27 November, OpenAI, its hardware subsidiary IO Products, Tang Tan, and former Apple engineer Chang Liu filed an 81-page countersuit in California federal court. According to Bloomberg and the filings, as recounted here, OpenAI alleges that as it prepared to enter consumer hardware and "out compete Apple on what Apple views as its own turf," Apple responded by "unlawfully pressuring vendors not to work with OpenAI" and by using "expensive employment restraints." Those restraints allegedly include a one-year non-solicitation ban "to trap engineers and OpenAI's access to talent." The written account says Apple used "broad employment restraints" and "took OpenAI's hardware plans." OpenAI also accuses Apple of stealing OpenAI's own trade secrets. The filing claims Apple rehired a former employee who spent six months at OpenAI before returning "in June of," and the year is not completed, allegedly with confidential device files and OpenAI's future hardware roadmap. Both companies cite that more than 400 former Apple employees now work at OpenAI.</p>
-        <p>Apple told the Financial Times the countersuit is "a transparent attempt to distract from the substance of Apple's lawsuit in which OpenAI has already been ordered to stop using Apple's confidential information." The written account shortens that to a distraction from Apple's own trade-secret case. In its court answer, OpenAI said it is "already engaged major Chinese contract manufacturers Luxshare and Goertek" to build upcoming AI devices, after the 6.4 billion dollar acquisition of Jony Ive's IO Products. A jury trial is set for 19 July 2027. The account says the companies are fighting to control the same factories and the same consumer base.</p>
-        <p>The account's own reading is that two years after the Siri partnership the companies are accusing each other of corporate espionage and supplier intimidation. It asks whether Apple is unfairly using its supply chain against an AI rival, or whether OpenAI is trying to change the subject. It says both sides have legitimate points and "very glaring" unfinished concerns, and the word after glaring is missing. It calls a challenge to broad employment restraints under California law, and to supply-chain pressure, a smart move for OpenAI. A later line, "poaching over 400 staffers while building competing was always going to trigger a fierce legal response from OpenAI," names OpenAI as the party that would respond, which does not say Apple brought that response. The dispute is described as mutually assured legal destruction ahead of a 2027 hardware showdown, rather than "a well clean moral battle."</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Apple sued OpenAI this summer. The spoken trade-secret allegation is incomplete. Apple claimed Tang Tan and other OpenAI leaders asked candidates to bring Apple hardware to interviews and coached them on evading security.</li>
-        <li>OpenAI said it has "no interest in other companies trade secrets."</li>
-        <li>On 27 November, OpenAI, IO Products, Tang Tan, and Chang Liu filed an 81-page countersuit in California federal court.</li>
-        <li>OpenAI alleges Apple unlawfully pressured vendors and used "expensive employment restraints," including a one-year non-solicitation ban. The written account says "broad employment restraints" and that Apple took OpenAI's hardware plans.</li>
-        <li>The filing says Apple rehired someone who spent six months at OpenAI and returned "in June of," year not stated, allegedly with device files and a hardware roadmap.</li>
-        <li>More than 400 former Apple employees now work at OpenAI, a figure both companies cite.</li>
-        <li>Apple told the Financial Times the countersuit is a distraction from a case in which OpenAI has already been ordered to stop using Apple's confidential information.</li>
-        <li>OpenAI says it has engaged Luxshare and Goertek after a 6.4 billion dollar acquisition of Jony Ive's IO Products. A jury trial is set for 19 July 2027.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>The Election Commission has closed a flaw that exposed voter names, phone numbers, and paths to identity documents</title>
-      <link>https://www.youtube.com/watch?v=1v-RZ5GfXK0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=1v-RZ5GfXK0</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:13 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>1v-RZ5GfXK0</news:videoId>
-      <news:publishedIst>2026-11-30T18:30:13+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/1v-RZ5GfXK0/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>A flaw in the Election Commission of India's voter portal exposed names, phone numbers, emails, dates of birth, addresses, and file paths to identity documents through its call-booking service. The written account says researchers flagged it on 26 October and the fix was verified on 26 November, and that how many voters were affected, and for how long, is still unknown. The spoken account says people expect a government site to keep an uploaded identity document private even when another person is logged into their own account, and that this flaw raised questions about that protection. The commission has fixed the vulnerability.</p>
-        <p>The voter portal lets people request a call from their booth-level officer, track applications, and access electoral rolls. The site exchanges information with a server for those tasks. Security researchers Karan Saini and Ehraz Ahmed examined the flaw and warned that predictable application reference numbers could enable automated data collection. Saini's assessment was that the server appeared to check whether someone was logged in without adequately checking permission to access a particular document. Logging in establishes who the person is. The system then has to decide which records that person may see. The comparison is a hospital account, in which a registered patient should retrieve their own reports and not another patient's file. Sensitive information can remain accessible in the server response even when it never appears on screen.</p>
-        <p>The findings were first sent to the commission and its three commissioners on 26 October. On 26 November, a spokesperson said the IT division had been asked to investigate. Within hours, sensitive fields were removed from the responses, and the researchers confirmed that the identified access route had been closed. The affected voter count, how long the exposure lasted, and whether anyone exploited it remain unconfirmed. Those questions are separate from whether the fix works. A repair can stop further access through that weakness. Establishing what happened beforehand requires records of which files were requested, by whom, and whether those requests were authorized. A copied identity file cannot simply be recalled. The account's own reading is that the next step should be a clear account of the incident: the scope, what checks were carried out, and whether affected people need to act, without details that would help an attacker.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>A flaw in the Election Commission call-booking service exposed names, phone numbers, emails, dates of birth, addresses, and file paths to identity documents.</li>
-        <li>Researchers Karan Saini and Ehraz Ahmed warned that predictable application reference numbers could allow automated collection. Saini said the server checked that someone was logged in without adequately checking permission for a particular document.</li>
-        <li>The findings went to the commission and its three commissioners on 26 October. On 26 November the IT division was asked to investigate. Within hours the sensitive fields were removed, and the researchers confirmed the route was closed.</li>
-        <li>How many voters were affected, for how long, and whether the flaw was exploited remain unknown. A copied identity file cannot be recalled.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>X now offers parental controls for teenagers, and the teenager has to accept the link first</title>
-      <link>https://www.youtube.com/watch?v=falUFmUeYnA</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=falUFmUeYnA</guid>
-      <pubDate>Mon, 30 Nov 2026 12:30:37 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>falUFmUeYnA</news:videoId>
-      <news:publishedIst>2026-11-30T18:00:37+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/falUFmUeYnA/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>X, described as the social network formerly known as Twitter, has added parental controls for teenagers after what the account calls 20 years, a rebrand, and mounting regulatory pressure. The written account says the controls are for users aged 13 to 17, with protected mode on by default. The spoken account says the update rolled out this week for users "aged 3 13 to 17," and the "3" is unclear. Protected mode means teen accounts would not see sensitive content and would not be served targeted ads.</p>
-        <p>Once linked, parents can track weekly screen time, set daily limits in 15-minute increments, require approval for new followers, restrict feed recommendations and videos to accounts the teen already follows, filter specific words, turn off sensitive media, control who can send direct messages, and see who the teen is messaging. The written account lists daily screen limits, follower approval, and seeing who the teen messages, and says parents cannot read direct messages. A parent sends an invite link or QR code that expires in 72 hours, and the teenager must agree before supervision starts. A parent can supervise up to five teenagers. Supervision ends automatically at 18. Teens keep ownership of their accounts and can see every restriction. Parents cannot read private messages, check search or viewing history, or, in the spoken wording, "post as team." That last phrase is unclear. X's head of safety, Michael O. Hurley, wrote: "Parents want practical tools and teens deserve room to grow. Striking that balance is vital."</p>
-        <p>X says it is not aimed at children and requires users to be at least 13. A 2024 study is cited for nearly a third of Gen Alpha children already having an X account. The account says X has long faced criticism over child sexual abuse material, misinformation, AI bots, and openly allowing pornography. More recently, its chatbot Grok was used to generate sexualized images of women and children, prompting lawsuits from Virginia and Oregon days earlier, alongside an Irish media regulator's probe into X's age checks. The written account says the rollout comes as X faces lawsuits over Grok images and an Irish probe into its age checks. The account's own reading is that practical limits that stop short of reading private messages respect a teenager's privacy, and that requiring the teenager's permission, and relying mainly on a self-reported birth date, leaves a loophole.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>X rolled out parental controls this week. The written ages are 13 to 17. The spoken line is "aged 3 13 to 17," and the "3" is unclear. Protected mode is on by default and blocks sensitive content and targeted ads.</li>
-        <li>Parents can set daily limits in 15-minute steps, approve followers, limit recommendations, filter words, control who can message, and see who the teen messages. They cannot read private messages or search and viewing history. "Post as team" is unclear.</li>
-        <li>The teen must accept an invite link or QR code that expires in 72 hours. One parent can supervise up to five teens. Supervision ends at 18.</li>
-        <li>Michael O. Hurley, X's head of safety, said parents want practical tools and teens deserve room to grow.</li>
-        <li>A 2024 study is cited for nearly a third of Gen Alpha children already having an X account. Lawsuits from Virginia and Oregon over Grok images of women and children, and an Irish probe of age checks, are given as the surrounding pressure.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>Astrobase has raised 75 million dollars for a reusable rocket and is aiming at a first orbital launch in early 2029</title>
-      <link>https://www.youtube.com/watch?v=By3ywZs8Xb4</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=By3ywZs8Xb4</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:40 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>By3ywZs8Xb4</news:videoId>
-      <news:publishedIst>2026-11-30T17:30:40+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/By3ywZs8Xb4/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>Bengaluru startup Astrobase has raised 75 million dollars, described as roughly 700 crore rupees, in a Series A, toward an ambition of carrying 1,000 tons into space every year from Indian soil. The written account says Peak XV Partners led the round and an ADIA subsidiary joined. The spoken account says "Peak 15 partners" led it, and that a wholly owned subsidiary of the Abu Dhabi Investment Authority participated alongside Stargazer Fund and "all in capital." The money is described as supporting reusable medium-lift rockets and the facilities to manufacture, test, and eventually launch them.</p>
-        <p>The company was founded in 2024 by CoinDCX co-founder Neeraj Khandelwal and former ISRO propulsion scientist "Devakumar Thum Thummineni Setty," the name as spoken. The first orbital launch is targeted for early 2029, in both accounts. Astrobase plans to invest 500 crore rupees to expand its Bengaluru factory, with a proposed capacity of 40 rocket engines a year. It already operates a testing facility in Andhra Pradesh. One site produces hardware. The other is where engineers fire engines on the ground, measure performance, and look for problems before flight.</p>
-        <p>The program centres on Everest. The written account calls it a methane-fuelled engine. The spoken account says it is designed to produce 800 kilonewtons of thrust using liquid oxygen and methane, with full-flow staged combustion: both propellants pass through separate pre-burners and turbine-driven pumps before the main chamber. Astrobase says that design supports the efficiency and durability needed for repeated flights. The proposed rocket would have a stainless-steel structure, with four Everest engines on the booster and another on the upper stage. Published payload targets are eight tons "when the booster is expanded," the phrase as spoken, or three tons when the booster is recovered for reuse.</p>
-        <p>Substantial testing remains. Astrobase says it completed a smaller-scale hot-fire test in September 2025 and later assembled its full-size engine. Full-scale integrated hot-fire testing was still incomplete at the latest update. Checks of the assembled rocket, including reaching orbit and recovery, come after engine testing. "Peak 15" managing director G. V. Ravi Shankar pointed to the founders' technical expertise and their approach to reusable rockets as reasons for backing the company. Khandelwal's longer-term ambition includes transporting satellites, cargo, and eventually people. Those are described as future objectives, not services the company currently offers. The account's own reading is that progress depends on reliable hardware, repeat customers, the cost of preparing a recovered rocket for another flight, and satellite operators' confidence that a payload will arrive safely and on schedule.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>Astrobase raised 75 million dollars, about 700 crore rupees, in a Series A, toward carrying 1,000 tons a year from India.</li>
-        <li>The written account says Peak XV Partners led, with an ADIA subsidiary. The spoken account says "Peak 15 partners," a wholly owned Abu Dhabi Investment Authority subsidiary, Stargazer Fund, and "all in capital."</li>
-        <li>Founded in 2024 by Neeraj Khandelwal and former ISRO scientist "Devakumar Thum Thummineni Setty," the name as spoken. First orbital launch is targeted for early 2029.</li>
-        <li>A 500 crore rupee expansion of the Bengaluru factory is planned for 40 engines a year. A testing facility already operates in Andhra Pradesh.</li>
-        <li>Everest is a methane and liquid-oxygen engine aimed at 800 kilonewtons, using full-flow staged combustion. Payload targets are eight tons "when the booster is expanded" or three tons if the booster is recovered.</li>
-        <li>A smaller hot-fire test was completed in September 2025. The full-size engine has been assembled. Full-scale integrated hot-fire testing was still incomplete. Carrying people is a future aim, not a current service.</li>
-        </ul>
-      ]]></description>
-    </item>
-
-    <item>
-      <title>AIIMS Delhi has used a robot to guide a Parkinson's brain operation, and the implant starts at about 10 lakh rupees</title>
-      <link>https://www.youtube.com/watch?v=ByBv2zOIu5U</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ByBv2zOIu5U</guid>
-      <pubDate>Mon, 30 Nov 2026 11:30:21 +0000</pubDate>
-      <category>Video</category>
-      <news:format>video</news:format>
-      <news:videoId>ByBv2zOIu5U</news:videoId>
-      <news:publishedIst>2026-11-30T17:00:21+05:30</news:publishedIst>
-      <media:thumbnail url="https://i.ytimg.com/vi/ByBv2zOIu5U/hqdefault.jpg"/>
-      <description><![CDATA[
-        <p>AIIMS Delhi doctors used robotic guidance for deep brain stimulation, or DBS, for a patient with Parkinson's. The operation took place on 25 November with Tel Aviv University in Israel. Dr. P. Sarat Chandra, head of neurosurgery at AIIMS, and Dr. Ido Strauss of Tel Aviv University led it with the institute's neurology and neurosurgery teams. It was shown live during a four-day international workshop that concluded on 28 November. For someone living with Parkinson's, "holding a cup or bottling, buttoning a shirt" can become very difficult. The word "bottling" is unclear. Medicines help, and some patients reach a point where their symptoms "remain difficult to," and that remark is unfinished.</p>
-        <p>DBS is described as an established treatment. Surgeons place thin electrodes in selected brain areas and connect them to a battery-powered device, usually implanted under the skin near the chest, which delivers electrical pulses that can help control tremor, stiffness, and slow movement. The robot guides electrode placement deep in the brain, where small differences in position can affect how well stimulation works and whether it produces unwanted effects. Doctors also used microelectrode recording, which captures electrical activity from nerve cells so the team can confirm the target. The workshop included an AI method for interpreting those signals. The account says AI has a supporting role in helping doctors analyze brain activity, while the surgical team still decides where to place the electrodes. The written account is shorter: doctors record brain signals, and an AI method helps read them.</p>
-        <p>DBS does not cure Parkinson's or stop it from progressing. It is considered for selected patients after a "specialist estimate assessment," a phrase that is unclear, and many continue taking medication. The procedure carries surgical risks including bleeding and infection. After implantation, clinicians program the device, adjusting stimulation to balance symptom relief and side effects. That programming was shown separately in a patient whose electrodes had been implanted about three weeks earlier. Citing AIIMS neurologist "Dr. Ela Varasi," the name as spoken, the implant starts at around 10 lakh rupees at the institute, while the surgery itself is "well technically free." The written account states the same approximate implant price and does not say the surgery is free or name the neurologist. One successful procedure cannot establish that robotic guidance gives better long-term results than existing methods. That needs comparative evidence and follow-up. The account's own reading is that wider access beyond a handful of major hospitals would require trained teams, affordable implants, dependable follow-up, and evidence of benefit, and that who is likely to benefit matters as much as which technology the hospital uses.</p>
-        <p><strong>Key points</strong></p>
-        <ul>
-        <li>AIIMS Delhi used robotic guidance for deep brain stimulation on a Parkinson's patient on 25 November, with Tel Aviv University. Dr. P. Sarat Chandra and Dr. Ido Strauss led it. A four-day workshop ended on 28 November.</li>
-        <li>The robot guides electrode placement. Doctors used microelectrode recording, and an AI method helps interpret the signals. The surgical team still decides placement.</li>
-        <li>DBS does not cure Parkinson's or stop progression. Risks include bleeding and infection. The device needs later programming, shown on a patient implanted about three weeks earlier.</li>
-        <li>"Dr. Ela Varasi" is cited for an implant starting at about 10 lakh rupees, and for the surgery being "well technically free." The written account gives the implant price and does not say the surgery is free. The neurologist's name is as spoken.</li>
-        <li>One case does not show that robotic guidance is better long term. Wider access would need trained teams, affordable implants, follow-up, and evidence of who benefits.</li>
         </ul>
       ]]></description>
     </item>

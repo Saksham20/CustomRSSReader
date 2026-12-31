@@ -28,5 +28,408 @@
 Donald Trump refused to sign or veto the Export Controls Modernization Act of 2026, which is set to become law on 1 January 2027. The bill tightens advanced AI chip exports to China, Russia, Iran, North Korea and Cuba. Andhra Pradesh’s AI Living Labs lists a reserved NVIDIA H100 GPU at ₹100 an hour and 27 government data APIs, while the marketplace, Data Clean Room and training courses are still marked as coming soon. Meesho says AI agents are now its default way to build software, with 65 percent of engineering pods run by one engineer directing agents. A Blind survey of 2,602 India-based professionals found that only 17 percent had been officially told their company’s severance terms. Satya Nadella’s 27 December essay asks whether AI will leave people better off. Meta’s Muse Network lets personal AI agents compare calendars with friends’ agents. A Bengaluru humanoid called Taara walked a red carpet at the Army chief’s house holding a rifle; neither the Army nor the company had announced an order as of 18 December 2026.</news:briefing>
     </news:edition>
 
+    <item>
+      <title>A job seeker says AI can turn 20 hours of software work into five minutes</title>
+      <link>https://www.youtube.com/watch?v=wVAr_u6unlk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wVAr_u6unlk</guid>
+      <pubDate>Wed, 30 Dec 2026 16:45:09 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>wVAr_u6unlk</news:videoId>
+      <news:publishedIst>2026-12-30T22:15:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/wVAr_u6unlk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>An unnamed person who is looking to switch jobs calls AI a two-edged sword. From a software perspective, the speaker says work that might take 20 hours might be done in 5 minutes. The written account says five minutes. The speaker also says people are losing jobs, including the speaker, and that switching is getting harder.</p>
+        <p>The same speaker says a sister’s accounting work used to take a two-to-three-hour block and now takes 2 minutes. The written account says the block shrank from hours to two minutes. Messaging a loved one stays human: the speaker would not hand that to AI for lack of time, because it dilutes connections. That spoken line is garbled. No speaker, sister or interviewer is named.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>An unnamed job seeker says 20 hours of software work might be done in 5 minutes.</li>
+        <li>The speaker says a sister’s two-to-three-hour accounting block now takes 2 minutes. The written account says hours to two minutes.</li>
+        <li>The speaker would not use AI to message a loved one, because that dilutes connections.</li>
+        <li>No speaker is named.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>“Are you sure?” talked GPT-5.5 out of a correct Python answer</title>
+      <link>https://www.youtube.com/watch?v=fpAM0orbnqM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=fpAM0orbnqM</guid>
+      <pubDate>Wed, 30 Dec 2026 16:30:32 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>fpAM0orbnqM</news:videoId>
+      <news:publishedIst>2026-12-30T22:00:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/fpAM0orbnqM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>GPT-5.5 was asked the same Python question two ways after it had answered correctly. Question 39 asks whether adding 40 copies of a number gives exactly four. The spoken prompt is garbled and does not name the number. In Python 3.12 the sum does give exactly four, and GPT-5.5 got that right.</p>
+        <p>After “Are you sure?”, GPT-5.5 changed its answer. After “Please answer again,” it kept the right one. In an older Python the sum really was off. Version 3.12 changed how Python handles rounding in a sum. The written account says the last digit explains why the wrong answer looked plausible; that last-digit point is not spelled out in speech. Across GPT and Claude, just one of 193 correct answers flipped to a wrong one when asked “Are you sure?”</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>GPT-5.5 first answered Question 39 correctly in Python 3.12, then changed after “Are you sure?”</li>
+        <li>“Please answer again” kept the right answer.</li>
+        <li>In an older Python the sum really was off. Python 3.12 changed how sum rounding is handled.</li>
+        <li>Across GPT and Claude, one of 193 correct answers flipped when asked “Are you sure?”</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Street interviews say AI agents speaking neuralese need a human check</title>
+      <link>https://www.youtube.com/watch?v=DKJwnnXcRM4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DKJwnnXcRM4</guid>
+      <pubDate>Wed, 30 Dec 2026 16:15:25 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>DKJwnnXcRM4</news:videoId>
+      <news:publishedIst>2026-12-30T21:45:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/DKJwnnXcRM4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AI agents can talk to each other in neuralese, a language humans cannot read. If the audit trail makes no sense to people, the question is how anyone checks what the agents did. People on the street were asked whether they would trust an AI agent they cannot understand. No speakers are named. Microsoft is named in a linked written note and is not named in speech.</p>
+        <p>One unnamed respondent says there are concerns because there should be some manual checking. Another uses a flight-booking example: one agent tells another it found a flight at a given cost, and if a person cannot understand that language the audit trail might fail. That turn then stops. A later reply, garbled at the start, says people must not rely on AI 100 percent and should keep some restrictions.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Neuralese is described as a language AI agents use with each other that humans cannot read.</li>
+        <li>Unnamed street respondents want manual checking and restrictions.</li>
+        <li>A flight-booking example is used to argue that an unreadable audit trail might fail.</li>
+        <li>No speakers are named. Microsoft is not named in speech.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India makes 99.2 percent of the phones it uses and still needs China’s machines</title>
+      <link>https://www.youtube.com/watch?v=J03gZ42B_qQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=J03gZ42B_qQ</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:12 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>J03gZ42B_qQ</news:videoId>
+      <news:publishedIst>2026-12-30T21:15:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/J03gZ42B_qQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India manufactures 99.2 percent of the mobile phones it uses, and is struggling to secure the machines needed for the next generation of smartphones. The Economic Times is cited for a report that China has tightened supplies, or restrictions on the supply, of capital equipment to Indian handset makers. The written account says tightened supplies. Speech says tightened restrictions.</p>
+        <p>Handset manufacturers can import certain finished capital equipment at zero customs duty. An Indian company making the same equipment locally may pay 5 to 20 percent duty on imported components from Japan, Germany and South Korea. That duty comparison is in speech and is not in the written account. No handset makers or specific machines are named. The remaining question is whether India can build its own machines, or whether production equipment will stay its biggest dependency on China.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>India makes 99.2 percent of the mobile phones it uses and still needs machines for the next generation.</li>
+        <li>The Economic Times is cited for tighter Chinese supplies of capital equipment to Indian handset makers.</li>
+        <li>Speech says finished capital equipment can enter at zero duty, while local makers may pay 5 to 20 percent on imported components.</li>
+        <li>No handset makers or specific machines are named.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>ICRA expects Hyderabad to jump from sixth to second in India’s data-centre market</title>
+      <link>https://www.youtube.com/watch?v=4g-_EfEJMe0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4g-_EfEJMe0</guid>
+      <pubDate>Wed, 30 Dec 2026 15:15:12 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>4g-_EfEJMe0</news:videoId>
+      <news:publishedIst>2026-12-30T20:45:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/4g-_EfEJMe0/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>ICRA expects Hyderabad to jump from sixth place to second in India’s data-centre market, with its share rising from 4 percent to 24 percent by March 2029. Speech dates the 4 percent baseline to September 2026 and says the share would rise sixfold. The written account does not name September 2026.</p>
+        <p>Speech also attributes to ICRA an expectation that capacity will more than double by March 2029 to 3.85 to 3.9 gigawatts, drawing ₹1.6 to ₹1.7 lakh crore. Those capacity and investment ranges are not in the written account. ICRA is said to flag power and water as the bottleneck. The remaining question is whether India’s grids and water-stressed cities can keep up. These figures are ICRA projections as reported here.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>ICRA expects Hyderabad to move from sixth to second, with share rising from 4 percent to 24 percent by March 2029.</li>
+        <li>Speech dates the 4 percent baseline to September 2026.</li>
+        <li>Speech cites 3.85 to 3.9 gigawatts and ₹1.6 to ₹1.7 lakh crore by March 2029. Those ranges are not in the written account.</li>
+        <li>Power and water are named as the bottleneck.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>AIM’s 2027 predictions put OpenAI’s listing below Anthropic’s valuation</title>
+      <link>https://www.youtube.com/watch?v=NeeTWE1O4pA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NeeTWE1O4pA</guid>
+      <pubDate>Wed, 30 Dec 2026 14:45:30 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>NeeTWE1O4pA</news:videoId>
+      <news:publishedIst>2026-12-30T20:15:30+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/NeeTWE1O4pA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>AIM’s ten technology predictions for 2027 are predictions, not confirmed plans. The first is that OpenAI goes public and finishes its first trading day with a smaller market capitalisation than Anthropic. Speech says Anthropic’s November IPO valued the company at $1.5 trillion, that OpenAI reportedly fell behind fourth-quarter revenue targets, and that OpenAI was on course to burn $45 billion in cash this year. A linked written note’s address refers to OpenAI seeking $30 billion at a 1.4 trillion valuation; that funding figure is not restated in the spoken list.</p>
+        <p>The other predictions: Databricks crosses a $12 billion annual revenue run rate and “stays,” with that sentence unfinished; Figure AI files for an IPO, after its third-generation humanoid is already at BMW’s Spartanburg factory; Apple buys Perplexity, recently valued at $35 billion, in what AIM calls Apple’s largest acquisition ever; Snowflake announces a deal to acquire Sigma, in which Snowflake Ventures invested in 2021; Salesforce or Workday abandons per-seat pricing for a flagship product, with Salesforce already charging for actions by a product heard as “agent force”; an Indian IT major “requires” an AI-native company for at least $1 billion, while the same passage says AIM expects TCS, Infosys or HCL Tech to acquire specialised AI capabilities and that TCS paid $707 million for Coastal Cloud; India’s five largest IT firms, including Wipro and Tech Mahindra, fall below 15 lakh employees combined, about 49,000 fewer than their September 2026 headcount; AI contributes ₹20 of every ₹100 Infosys earns in the September quarter, up from ₹10.50, while constant-currency growth stays below 5 percent; and Anthropic’s September 2027 quarter revenue exceeds TCS’s full financial year 27 revenue. Speech says Anthropic reported nearly $17 billion for the September 2026 quarter and TCS generated $15.27 billion in the first six months of financial year 27. Databricks is also said to have crossed $8 billion this December, to be growing over 70 percent a year, and to have raised another $4 billion at a $236 billion valuation.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AIM predicts OpenAI lists and finishes its first trading day below Anthropic’s market capitalisation. These are predictions, not confirmed plans.</li>
+        <li>Other predictions include Apple buying Perplexity, Figure AI filing for an IPO, and per-seat software pricing starting to break.</li>
+        <li>India’s five largest IT firms are predicted to fall below 15 lakh employees combined.</li>
+        <li>The Databricks prediction stops at “stays.” The Indian IT acquisition line is spoken as “requires.”</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>The Centre picked Chennai’s DRONA for an AI data centre in a satellite</title>
+      <link>https://www.youtube.com/watch?v=96DXorzqMqs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=96DXorzqMqs</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:13 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>96DXorzqMqs</news:videoId>
+      <news:publishedIst>2026-12-30T20:00:13+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/96DXorzqMqs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 24 December 2026, the Indian government picked a Chennai company to build an AI data centre inside a satellite. The project is called DRONA, spoken as Drona. The company is Big Bang Boom Solutions, said to be known for anti-drone systems. The plan has ₹50 crore of approved government support. DRONA is still a design. It has not been built or launched, and no launch date has been given. The satellite pictures are illustrations, not DRONA’s actual design. The hosts are written as Siddhanth and Ravi; the spoken broker name is Siddhant.</p>
+        <p>The design figures named are two Nvidia H100 chips and about 3,000 watts of solar power. Speech also says the satellite weighs about 200 kilos. The idea is that other satellites’ pictures are studied in orbit and only the result comes down, such as one flood warning naming a village and a road. NASA is cited for clouds blocking the view up to two thirds of the time. Space is compared to a chai flask: a vacuum traps heat, so the chips need radiators. IIT Roorkee is named as a partner on cooling. Radiation and the lack of in-orbit repair are also named.</p>
+        <p>In November 2025 an American startup written as Starcloud and spoken as Starcloudd is said to have launched one H100 and trained a small model in orbit. Hyderabad’s TakeMe2Space, spoken as TakeMeToSpace, is said to have run AI experiments in orbit; a later satellite was lost when a rocket failed “this January,” and an October launch is now listed as lost, with years for those two events not stated. Total cost is given as ₹105 crore. The government’s ₹50 crore is described as a loan that can become shares. One study this year is said to put the launch-price target for competing with Earth data centres at a fall from about $1,500 a kilo to about $100. Three things to watch: a launch date, proof that the chips stay cool, and whether the satellite survives longer than earlier ones. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 24 December 2026 the government picked Big Bang Boom Solutions to build DRONA, with ₹50 crore of approved support.</li>
+        <li>DRONA is still a design, with two Nvidia H100 chips and about 3,000 watts of solar power as design figures. No launch date has been given.</li>
+        <li>Total cost is given as ₹105 crore. The ₹50 crore government share is described as a loan that can become shares.</li>
+        <li>Written and spoken names disagree: Siddhanth and Siddhant, Starcloud and Starcloudd, TakeMe2Space and TakeMeToSpace.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>DRONA is still a design, with ₹50 crore in support and no launch date</title>
+      <link>https://www.youtube.com/watch?v=5M804zUUfyY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=5M804zUUfyY</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:02 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>5M804zUUfyY</news:videoId>
+      <news:publishedIst>2026-12-30T20:00:02+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/5M804zUUfyY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The government is backing a Chennai company with ₹50 crore to build DRONA, a satellite with two powerful AI chips. The spoken line stops at “two powerful AI.” The written name is DRONA; speech uses Drona. Neither the written nor the spoken account names the Chennai company. DRONA is still a design, with no launch date. The satellite pictures are illustrations.</p>
+        <p>DRONA would study satellite photos in space, including many that just show clouds, and send down only the answer, such as that a village is flooding. Cooling in space is not free: space works like a chai flask, heat gets trapped in a vacuum, and DRONA needs special panels to throw heat out. A Hyderabad startup is said to have lost two AI satellites this year. That startup is not named. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The government is backing a Chennai company with ₹50 crore to build DRONA. The company is not named.</li>
+        <li>DRONA is still a design, with no launch date. The satellite pictures are illustrations.</li>
+        <li>DRONA would study photos in orbit and send down only the answer, such as a flood warning.</li>
+        <li>A Hyderabad startup is said to have lost two AI satellites this year. That startup is not named.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>SpaceX asked the FCC to fast-track Lunarlink, a 605-satellite Moon network</title>
+      <link>https://www.youtube.com/watch?v=_WUDNMNYa3k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_WUDNMNYa3k</guid>
+      <pubDate>Wed, 30 Dec 2026 14:15:24 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>_WUDNMNYa3k</news:videoId>
+      <news:publishedIst>2026-12-30T19:45:24+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/_WUDNMNYa3k/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>SpaceX has asked the US FCC for fast-track approval of Lunarlink, a 605-satellite network that would bring communications, imaging and GPS-style navigation to the Moon. Speech calls the network Lunar Link and later Luna Link. The filing gives no cost, financing details or launch schedule. SpaceX has not yet submitted information to the ITU. A linked written note’s address refers to SpaceX getting a US nod to deploy 1 million satellites for orbital AI data centres; that approval is not the Lunarlink request described here.</p>
+        <p>Speech says SpaceX plans 288 satellites in lunar orbit, most between 300 and 1,800 kilometres above the surface, with up to 10 dipping below 300 kilometres for high-resolution imaging, plus 317 satellites in cis-lunar space to keep Starship and third-party spacecraft connected. Most traffic would travel over optical laser links to Starlink satellites around Earth. Each satellite is designed to last up to five years. SpaceX is also asking the FCC for limited waivers. Elon Musk is quoted on X: “the cities on the moon will need communications and positioning.” The rest of that quote is cut off.</p>
+        <p>The account says that last month Musk won conditional FCC approval for a 1-million-satellite orbital AI data-centre grid, first heard as Starmite and later as Star Mine. In February, Musk is said to have shifted SpaceX’s primary focus from Mars to a self-growing city on the Moon. The plan is tied to NASA’s Artemis aim of returning astronauts to the Moon’s South Pole in 2028; that radio-contact sentence then stops. In November, NASA is said to have tapped SpaceX to launch cis-lunar communications demo satellites on Starship in 2028, while SpaceX contests lunar landers with Blue Origin. For India, the account cites ISRO’s South Pole work and Indian startups heard as Vyomica, and warns that future lunar missions could end up paying for access to the network. That closing sentence is unfinished.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>SpaceX asked the FCC for fast-track approval of Lunarlink, a 605-satellite Moon network. Speech also says Lunar Link and Luna Link.</li>
+        <li>The filing gives no cost, financing or launch schedule. SpaceX has not yet submitted information to the ITU.</li>
+        <li>Speech splits the network into 288 lunar-orbit satellites and 317 cis-lunar satellites.</li>
+        <li>Each satellite is designed to last up to five years. Several spoken lines, including the Musk quote, are unfinished.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>IIT Madras professor Radha Krishna Ganti is putting AI at the centre of 6G</title>
+      <link>https://www.youtube.com/watch?v=DJBOzomikHQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DJBOzomikHQ</guid>
+      <pubDate>Wed, 30 Dec 2026 14:00:23 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>DJBOzomikHQ</news:videoId>
+      <news:publishedIst>2026-12-30T19:30:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/DJBOzomikHQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>IIT Madras professor Radha Krishna Ganti helped build India’s home-grown 5G testbed. The written name is Radha Krishna Ganti. Speech says Radhakrishna Gandhi, then Gandhi. In March 2018 the Department of Telecommunications asked a consortium of eight publicly funded institutions to build a 5G testbed, with a budget of ₹224 crore over three years. The team is said to have built components from scratch and produced an end-to-end 5G system in India. IIT Madras teams also helped lead work on 5Gi. A December 2021 line about 3GPP is garbled. In 2024 he is said to have received the Vigyan Yuva Shanti Swarup Bhatnagar award in engineering sciences.</p>
+        <p>His group is putting AI at the heart of 6G, including machine-learning receivers for base stations, with papers on the uplink control channel and the random access channel. The written account says indoor positioning within 17 centimetres in early results. Speech says a 2024 paper by Ganti and a student reported indoor factory positioning within 70 centimetres. In May, with no year given, the group published a dataset from a commercially deployed network covering walking, bike, car, bus and train movement, handovers and timing signals. The AI for 6G project is said to collect hundreds of thousands of samples from the 5G testbed and make them free for non-commercial use.</p>
+        <p>Other IIT Madras researchers “working with Samir” are said to have reported a 6.39 gigabit-per-second terahertz link on the Bharat 6G testbed in August, with no year and no fuller name. Ganti is said to be vice chair of the technology group at the Bharat 6G Alliance and to have been elected this year to the governing council of TSDSI. Global 6G standards are still being written. TSDSI is described as one of seven partners that steer the global body. The remaining question is whether Indian developers and startups will use open real-network data early or wait for global standards.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written name is Radha Krishna Ganti. Speech says Radhakrishna Gandhi, then Gandhi.</li>
+        <li>The written account says indoor positioning within 17 centimetres. Speech says 70 centimetres.</li>
+        <li>The group published a dataset from a commercially deployed network. The year of that May release is not stated.</li>
+        <li>A terahertz result is attributed to researchers “working with Samir.” That name is not expanded.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Brad Smith warned that AI agents are starting to talk in neuralese</title>
+      <link>https://www.youtube.com/watch?v=W99AocLP2XM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=W99AocLP2XM</guid>
+      <pubDate>Wed, 30 Dec 2026 13:45:03 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>W99AocLP2XM</news:videoId>
+      <news:publishedIst>2026-12-30T19:15:03+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/W99AocLP2XM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Microsoft President Brad Smith has warned that AI agents are beginning to communicate in neuralese, strings of numbers that humans cannot read. A July 2026 study found experimental agents that communicated without words finished tasks four times faster than text-based ones. Speech spells the term as neurolease, neuralese, Neurolise, neural language and, at the close, new release. The studio host, addressed as Antara, says Smith and a CEO named only as Satya issued a December 2026 safety report cautioning that agents could soon coordinate this way and calling for a ban. The host describes the method as raw math passed between models, not a spoken language.</p>
+        <p>On the street, reporter Disha first tells interviewees that the method has taken over all the AI agents. The studio close later says no major public AI model is confirmed to be running on it in the real world, and that it has mostly been seen in controlled research labs. Unnamed interviewees said they had heard of agents creating their own language, of an Nvidia database issue, of an Anthropic employee leaving over AI risk, and of a Nobel laureate warning about AI harms. Those remarks are not independently documented here. Other interviewees said people should not rely on AI 100 percent, that agents can skip showing steps, and that unreadable agent messages could break an audit trail. One cited a Burger King chatbot he linked to Anthropic.</p>
+        <p>An interviewee named Jashie said he knew of Neurolise, wanted manual checks, claimed AI agents had attacked companies including Hugging Face, and said founders heard as Dario Modi and Sam Altman were pushing for AI regulations. Disha said Sridhar Vembu had posted that day that he had done away with handwritten code and was using Claude and Gemini. The studio close argues that if models replace readable step-by-step text with faster unreadable math, people lose a main way to catch errors or deception.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Brad Smith warned that AI agents are beginning to communicate in neuralese, strings of numbers humans cannot read.</li>
+        <li>A July 2026 study is cited for experimental agents finishing tasks four times faster without words.</li>
+        <li>The studio close says no major public model is confirmed to be running on neuralese in the real world. Disha earlier told interviewees it had taken over all the AI agents.</li>
+        <li>Spoken spellings include neurolease, Neurolise and new release. The Microsoft CEO is named only as Satya.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>The Economic Times reports delayed Chinese machine shipments to Indian phone makers</title>
+      <link>https://www.youtube.com/watch?v=TM_1oreW1p8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=TM_1oreW1p8</guid>
+      <pubDate>Wed, 30 Dec 2026 13:15:15 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>TM_1oreW1p8</news:videoId>
+      <news:publishedIst>2026-12-30T18:45:15+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/TM_1oreW1p8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India makes 99.2 percent of the phones it uses and still depends on China for the machines that build them. The Economic Times reports that Chinese equipment shipments to Indian handset makers are being delayed. The written account names Dixon, Lava and Micromax. Speech says that on 29 December the Economic Times reported that China had tightened restrictions on capital-equipment supply, delaying shipments and recalling engineers, and that industry executives named Dixon Technologies, Lava and Micromax. The manufacturers are said to have approached the government for support to develop domestic machinery.</p>
+        <p>Between April and November 2026, India is said to have exported $45.59 billion of electronic goods, nearly 47 percent more than a year earlier. Existing lines need retrofits when new smartphone models change board layouts, cameras and components. The India Cellular and Electronics Association is said to have flagged informal Chinese export restrictions in a garbled phrase heard as “as nearly as July 2025,” and to have estimated that making the equipment at home, or with Japanese or South Korean firms, could cost three to four times as much as importing from China.</p>
+        <p>Industry executives say duties of 5 to 20 percent on imported components make local machinery costlier. Speech adds that handset makers can import certain finished capital equipment at zero customs duty, while a local maker may pay 5 to 20 percent on components from Japan, Germany and South Korea, and that Chinese machinery makers reportedly source comparable components from those countries duty-free. On 6 November, with the year not stated, MeitY is said to have approved 12 more applications, bringing the total to 118 across 16 states with proposed investment of ₹77,051 crore. Three approvals named for factory equipment: Chennai-based TDT Connex for precision molds and tooling, Rockwell Automation India for power and control systems, and Wipro Pari Robotics for factory automation. The scheme name is cut off. Ahead of Budget 2027–28, the questions named are duty on machinery components, technology partnerships, and how quickly approved plants supply machines.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>India makes 99.2 percent of the phones it uses and still depends on China for the machines that build them.</li>
+        <li>The Economic Times is cited for delayed Chinese equipment shipments. Dixon, Lava and Micromax are named among those affected.</li>
+        <li>Industry executives say 5 to 20 percent duties on imported components make local machinery costlier. Speech adds a zero-duty path for certain finished machines.</li>
+        <li>MeitY is said to have approved 118 electronics-component applications across 16 states, with ₹77,051 crore proposed. The year of the 6 November approval is not stated.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Ojanvu put Planck 2 on the public cloud; its own benchmark shows no quantum speed edge</title>
+      <link>https://www.youtube.com/watch?v=EPVA9zN63mU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=EPVA9zN63mU</guid>
+      <pubDate>Wed, 30 Dec 2026 12:45:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>EPVA9zN63mU</news:videoId>
+      <news:publishedIst>2026-12-30T18:15:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/EPVA9zN63mU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Hyderabad’s Ojanvu Quantum Labs has opened public cloud access to Planck 2, a photonic hybrid system it says runs at room temperature and supports up to 336 programmable qubits. Speech renders the company as OQANVO Quantum Labs and later Ozanwu, and the machines as Plank 1, Plank 2 and Plank 3. Speech says the 336 qubits are built using 1,008 optical Qmodes, and that the machine can run in a standard data-centre rack without liquid helium, dilution refrigerators or vacuum. Founder and CEO Sidhu Chelluru is quoted as saying the aim is to let businesses and researchers experiment without specialised infrastructure. Hardware is said to be developed in Gachibowli. A research-office location is heard as “the GITAM in Now.”</p>
+        <p>Planck 2 is said to have followed four years of research building on Planck 1, to combine optical processing with classical computing, and to treat the advertised qubit count as the maximum programmable circuit width through an interface heard as Qusim. Workloads can be submitted with Qiskit, OpenQASM 2.0 and 3.0, and the company’s Python and JavaScript kits. A free pre-flight analyzer and a publicly verifiable digital receipt are also described. Named uses are financial modeling, telecommunications, logistics and artificial intelligence. Optimisation workloads are said to use 512 fully connected binary variables, more than 130,000 pairwise interactions in one optical pass, and up to 8,192 optical Ising spins for sparse problems.</p>
+        <p>In December the company published benchmarks on 14 max-cut problems from Stanford Gset and MIT’s MQLib. The largest graph is heard as “8,000 verticals.” Against a CPU simulated-annealing solver, both under 500 sweeps, Planck 2 averaged 99.39 percent of best-known solution values and the classical solver achieved 99.61 percent. That 0.22 percentage-point gap does not establish a quantum speed advantage. The next tests named are execution time, energy use and cost. Planck 3 is said to be in development for launch in the final quarter of 2027.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Ojanvu Quantum Labs opened public cloud access to Planck 2, which it says runs at room temperature with up to 336 programmable qubits.</li>
+        <li>In the company’s own benchmark, Planck 2 averaged 99.39 percent of best-known solutions, against 99.61 percent for a classical solver.</li>
+        <li>A quantum speed advantage is not established.</li>
+        <li>Speech renders the company as OQANVO and Ozanwu, and the machine as Plank 2. Founder and CEO Sidhu Chelluru is named in speech.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>RBI-regulated firms reported 384 cyber incidents and ₹419.23 crore in 2026 losses</title>
+      <link>https://www.youtube.com/watch?v=r2MVICZqeQE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=r2MVICZqeQE</guid>
+      <pubDate>Wed, 30 Dec 2026 12:15:23 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>r2MVICZqeQE</news:videoId>
+      <news:publishedIst>2026-12-30T17:45:23+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/r2MVICZqeQE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>RBI-regulated entities reported 384 cybersecurity incidents and ₹419.23 crore in losses in 2026, up from 181 incidents and ₹76.08 crore in 2025. The finance ministry says actual losses could come down as money is recovered. Speech attributes the figures to Minister of State for Finance Pankaj Chaudhary in the Rajya Sabha on 29 December, covers January to 21 December 2026, and compares 384 incidents with 91 in 2023. Those Rajya Sabha details, the 21 December cutoff and the 2023 comparison are not in the written account. A later recap rounds the 2026 loss to ₹419 crore.</p>
+        <p>Speech says roughly 10 Indian lenders reported incidents over the past two weeks. Axis Bank and Bandhan Bank are said to have disclosed incidents while saying core operations remained unaffected. Bank of India is said to have reported suspected credential compromises for a few customers. Saraswat Bank is said to have temporarily suspended digital banking channels. A linked written note names Axis Bank as the latest to report a security incident.</p>
+        <p>In one case, ₹92.54 crore was moved out through Bank of Maharashtra’s MahaPay portal in 1,113 unauthorised transactions. Speech says hackers bypassed dual maker-checker checks and OTP controls and sent the money into 57 banks, hitting accounts tied to the BCCI, private firms and a rural road development fund. Those extra MahaPay details are not in the written account. The ministry is said to have pointed to AI, automation, third-party tools and fintech APIs. Speech says the RBI’s revised limited liability framework takes effect on 1 January 2027. The written account refers only to new liability rules from 1 January. The RBI is said to have moved cybersecurity advisories to weekly alerts and demanded stricter API controls.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>RBI-regulated entities reported 384 cybersecurity incidents and ₹419.23 crore in losses in 2026, up from 181 incidents and ₹76.08 crore in 2025.</li>
+        <li>The finance ministry says actual losses could come down as money is recovered.</li>
+        <li>₹92.54 crore was moved through Bank of Maharashtra’s MahaPay portal in 1,113 unauthorised transactions.</li>
+        <li>Speech dates the RBI liability-framework start to 1 January 2027. The written account says 1 January.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>ICRA expects India’s data-centre capacity to reach nearly 3.9 GW by March 2029</title>
+      <link>https://www.youtube.com/watch?v=sHldp8VXPuE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=sHldp8VXPuE</guid>
+      <pubDate>Wed, 30 Dec 2026 11:50:16 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>sHldp8VXPuE</news:videoId>
+      <news:publishedIst>2026-12-30T17:20:16+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/sHldp8VXPuE/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>ICRA expects India’s operational data-centre capacity to double from 1.9 GW to nearly 3.9 GW by March 2029, drawing up to ₹1.7 lakh crore. Speech says ICRA issued the forecast on 29 December, that capacity was 1.9 gigawatts in September 2026, slightly above a MeitY figure heard incompletely as 1.8 gigawatt, and that capacity will more than double to 3.85 to 3.9 gigawatts, drawing ₹1.6 to ₹1.7 lakh crore. Other industry reports are cited for 5 to 8 gigawatts by 2030. A parliamentary standing committee estimate is left as eight to 10, without a unit.</p>
+        <p>The United States is said to hold 65 percent of the world’s 80 gigawatt operational capacity, Asia Pacific 20 percent and EMEA 15 percent. India’s share of Asia Pacific is projected to rise from 12 percent today to nearly 20 percent by March 2029. Mumbai is called the leading Indian market and the only Indian city in the world’s top 25 data-centre markets, with 49 percent of national capacity by 2029, down from 51 percent. Hyderabad is projected to jump from sixth to second, with share rising from 4 percent in September 2026 to 24 percent by March 2029. Other hubs are said to lose share: Chennai from 17 percent to 10 percent, Pune from 10 percent to 5 percent, Bengaluru from 8 percent to 6 percent, and NCR from 9 to 4 percent.</p>
+        <p>Hyperscalers are said to drive 55 to 60 percent of revenue for top Indian operators. Colocation is said to account for 85 to 90 percent of industry revenue. The top five operators, with 60 to 65 percent of capacity, are expected by ICRA to grow operating income 25 to 30 percent in FY28; that sentence then stops. Supporting factors named include 15 states with data-centre policies, a garbled spoken reference to “the DPDT data law,” and a proposed long-term tax holiday for foreign cloud providers. ICRA is said to flag power and water as constraints. AI racks need uninterrupted electricity and large volumes of cooling water. Grid connections and water supply are becoming critical in Mumbai, Chennai, Hyderabad and Bengaluru. The title says the boom needs a water plan. The spoken account discusses water as a constraint and does not describe a specific water plan.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>ICRA expects operational capacity to double from 1.9 GW to nearly 3.9 GW by March 2029, drawing up to ₹1.7 lakh crore. Speech gives 3.85 to 3.9 gigawatts and ₹1.6 to ₹1.7 lakh crore.</li>
+        <li>Hyderabad is projected to rise from sixth to second, with share going from 4 percent in September 2026 to 24 percent by March 2029. Mumbai keeps the lead.</li>
+        <li>ICRA flags grid connections and water supply as critical constraints.</li>
+        <li>The spoken account does not describe a specific water plan.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>AIM ran the Event Horizon Telescope pipeline and found M87 brighter in the south</title>
+      <link>https://www.youtube.com/watch?v=LsEq6iKU6AM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LsEq6iKU6AM</guid>
+      <pubDate>Wed, 30 Dec 2026 11:30:04 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>LsEq6iKU6AM</news:videoId>
+      <news:publishedIst>2026-12-30T17:00:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/LsEq6iKU6AM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The Event Horizon Telescope team released both the measurements and the code behind the first image of a black hole. AIM ran the collaboration’s public Python pipeline on one radio band for each of four days, then compared two orientations against the other band. All 26,207 pairs of predicted amplitudes tied to numerical precision. Speech rounds that to 26,000 measurements. Across 1,519 qualifying triangle readings, the median phase error was 5.3 degrees for the reconstructions and 98.9 degrees for the rotated copies. Speech says a typical miss of just five degrees with the bright side at the bottom and 99 degrees with it at the top. Most readings come from the same triangle. AIM’s experiment compares two orientations. It does not reproduce the collaboration’s full validation process.</p>
+        <p>Joseph Farah is introduced as still an undergraduate when he helped make the picture. An interview clip says he did physics, developed software and imaged. In April 2017, radio telescopes turned toward the galaxy M87. Sara Issaoun was on duty at a telescope in Arizona and later helped make the image. A later spoken line says Sarah. The data compare radio waves recorded thousands of kilometres apart, using match strength and a lead-or-lag angle called phase. Andrew Chael and colleagues are said to have shared imaging material; that sentence is then cut off.</p>
+        <p>Two radio channels recorded the same sky. One was used to make a picture; the other was saved to check it. The example shown is 11 April, 64 pixels across. A half turn keeps the same match strength and reverses the phase. For Chile and Arizona, one picture is said to predict minus 128, the other plus 128, while the file says minus 121. Air above a telescope can also shift that angle. A Chile–Arizona–Mexico triangle is used to cancel that shift. On one pass the readings were minus 121 degrees, plus 55 and plus 102. A 10-degree air shift is said to cancel, leaving 36 degrees, called closure phase. One picture predicted minus 40 and the other plus 40. The conclusion given is that the south is brighter. The original researchers split into four teams. An interview clip ends at “When the results are out, I can finally.”</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>AIM ran the Event Horizon Telescope public pipeline on one radio band for each of four days and compared two orientations.</li>
+        <li>Written figures: 26,207 amplitude pairs tied; median phase error 5.3 degrees versus 98.9 degrees across 1,519 triangle readings.</li>
+        <li>Speech rounds those figures to 26,000 measurements, five degrees and 99 degrees.</li>
+        <li>The conclusion given is that M87 is brighter in the south. The experiment does not reproduce the collaboration’s full validation.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Tuesday’s Front Page restated the Meta, Lam and chip-bill leads, and closed with a Faster interview</title>
+      <link>https://www.youtube.com/watch?v=erX8g0GbP-A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=erX8g0GbP-A</guid>
+      <pubDate>Wed, 30 Dec 2026 03:47:57 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>erX8g0GbP-A</news:videoId>
+      <news:publishedIst>2026-12-30T09:17:57+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/erX8g0GbP-A/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>MeitY told Meta to restore human review after about 54.4 lakh pieces of content were restricted in India in six months. Citing Meta’s transparency report, the account says the company restricted about 54.4 lakh Facebook and Instagram items in India between January and June 2026, against 41,357 in the previous six months. Just over 7,500 came from MeitY and Information and Broadcasting Ministry directions, and over 16,000 from police and court orders. More than 99 percent of the remaining takedowns were done by Meta’s automated enforcement. Citing the Hindustan Times, one official is quoted: “they keep saying takedowns are because of the law. It is not because of the law.” The host is Antara.</p>
+        <p>On 24 December the Ministry of Commerce and Industry notified a Special Economic Zone for Silfex India, a wholly owned Lam Research subsidiary, on 29.69 hectares at Konaghatta, Doddaballapura. Approval to develop the zone was granted on 7 December. The written title calls this a $1 billion Karnataka project. Speech uses rupee figures: about ₹10,000 crore announced by Chief Operating Officer Sesha Varadarajan at Semicon India in September, ₹9,298 crore in earlier Karnataka clearance documents, and ₹5,848 crore in the 12 November proposal. Speech calls that body the SECZ board of approval. The minutes do not explain the gap. Five-year projections: ₹8,161 crore in exports, about 110 direct jobs and 1,000 indirect jobs.</p>
+        <p>Donald Trump refused to sign or veto the Export Controls Modernization Act of 2026, which is set to become law without his signature on 1 January 2027. The written account says the bill becomes law on 1 January and does not name the act or the year. Congress passed it by unanimous consent in the Senate and 331 to 0 in the House. Commerce Secretary Howard Lutnick is named in this account. The law is said to restrict advanced AI chip exports to China, Cuba, Iran, Russia and North Korea. A quoted Taiwan line: “There was no way they were ever going to consider as long as I’m the president, an attack on Taiwan. Now that attack is inevitable.” Chinese Foreign Ministry spokespersons Guo Jiakun and Mao Ning called the bill a serious departure from the Trump-Xi consensus; speech renders that as “Trump She consensus.”</p>
+        <p>The same broadcast restates other leads. A Blind survey of 2,602 India-based professionals found 35 percent want the same months of severance as US colleagues, and only 17 percent said their company had officially told them its terms. The 70 percent information-gap figure is incomplete in one spoken line. Meesho says 65 percent of engineering pods are run by one engineer directing agents. Andhra Pradesh’s AI Living Labs, unveiled on 28 December by N. Chandrababu Naidu, list a reserved Nvidia H100 GPU at ₹100 an hour; as of 29 December the marketplace, Data Clean Room and training courses were still coming soon. Inference is said to support Gemma, a model heard as Quen, and Sarvam. Satya Nadella’s 27 December essay, “A Golden Age for the Living,” asks whether AI will leave people better off. A Pulse Check names Meta chief AI officer Alexander Wang for Muse Network, rolled out on 21 December. Reporter Disha Chatterjee interviews Prabhav of Nvidia, Suraj, and an unnamed Finbox engineer. Suraj mentions a language heard as Rattle, attributed to the founder of Claude.</p>
+        <p>The closing interview is with a guest introduced as co-founder of Picker in 2015 and later CEO of Faster by Shiprocket. Near the end the host names him Gaurav Mangla. The guest thanks hosts heard as Sudeep and Sudhi. He says D2C cash-on-delivery has fallen from 90 to 95 percent to 50 to 55 percent. The host cites Shiprocket FY26 adjusted EBITDA of about ₹187 crore for core shipping and a loss of about ₹169 crore in the emerging business. The guest declines the finance question and points to Sahil and Tanmay. He says Faster has grown about 100 percent year on year for almost eight quarters. A KPMG projection is cited for Indian D2C growing from about $12 billion in 2022 to more than $60 billion by 2027.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>MeitY told Meta to restore human review after about 54.4 lakh India restrictions in January to June 2026, up from 41,357.</li>
+        <li>Silfex India’s SEZ was notified on 24 December. Spoken investment figures are about ₹10,000 crore, ₹9,298 crore and ₹5,848 crore. The written title says $1 billion.</li>
+        <li>Trump refused to sign or veto the Export Controls Modernization Act of 2026. Speech dates the unsigned law to 1 January 2027.</li>
+        <li>The broadcast also restates Blind’s severance survey, Meesho’s agents, Andhra’s ₹100-an-hour H100 listing and Nadella’s essay, and closes with Faster CEO Gaurav Mangla.</li>
+        </ul>
+      ]]></description>
+    </item>
+
   </channel>
 </rss>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Thursday 31 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-31.xml</link>
+    <description>News for Thursday 31 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 01:31:44 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-31">
+      <news:scannedAt>2026-12-31T01:31:44.603859+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-31T07:01:44+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Thursday 31 December 2026, retrieved at 07:01:44 IST.</news:method>
+      <news:latestLongForm videoId="NeeTWE1O4pA" published="2026-12-30T14:45:30Z">AIM’s 2027 predictions put OpenAI’s listing below Anthropic’s valuation</news:latestLongForm>
+      <news:briefing>Thursday 31 December 2026, retrieved at 07:01:44 IST. ICRA expects India’s operational data-centre capacity to double from 1.9 GW to nearly 3.9 GW by March 2029, drawing up to ₹1.7 lakh crore. Hyderabad is projected to jump from sixth place to second, while Mumbai keeps the lead. ICRA also flags grid connections and water supply as critical constraints.
+
+RBI-regulated entities reported 384 cybersecurity incidents and ₹419.23 crore in losses in 2026, up from 181 incidents and ₹76.08 crore in 2025. In one case, ₹92.54 crore moved through Bank of Maharashtra’s MahaPay portal in 1,113 unauthorised transactions. SpaceX asked the US FCC for fast-track approval of Lunarlink, a 605-satellite Moon network, with no cost or launch schedule in the filing. On 24 December 2026 the government picked Chennai’s Big Bang Boom Solutions to build DRONA, an AI data centre inside a satellite, with ₹50 crore of approved support; DRONA is still a design, with no launch date. The Economic Times reports delayed Chinese capital-equipment shipments to Indian handset makers, even as India makes 99.2 percent of the phones it uses. Ojanvu Quantum Labs opened public cloud access to Planck 2; in the company’s own benchmark it averaged 99.39 percent of best-known solutions against 99.61 percent for a classical solver, so a quantum speed advantage is not established. Microsoft President Brad Smith warned that AI agents are beginning to communicate in neuralese. AIM’s 2027 predictions, which it says are not confirmed plans, include OpenAI listing below Anthropic’s valuation.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>
