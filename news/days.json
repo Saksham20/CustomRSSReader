@@ -1,6 +1,10 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "label": "Friday 1 January 2027"
+    },
+    {
       "date": "2026-12-31",
       "label": "Thursday 31 December 2026"
     },
@@ -119,10 +123,6 @@
     {
       "date": "2026-12-02",
       "label": "Wednesday 2 December 2026"
-    },
-    {
-      "date": "2026-12-01",
-      "label": "Tuesday 1 December 2026"
     }
   ]
 }
