@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Sunday 27 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-27.xml</link>
+    <description>News for Sunday 27 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 27 Dec 2026 15:00:11 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <item>
+      <title>The same twelve prices reached both counters, and one number sat 50 paise behind</title>
+      <link>https://www.youtube.com/watch?v=e6NgUVwipLI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=e6NgUVwipLI</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:11 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>e6NgUVwipLI</news:videoId>
+      <news:publishedIst>2026-12-27T20:30:11+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/e6NgUVwipLI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The same twelve prices reached both counters. One number sat 50 paise behind: ₹248.50 or ₹249. In an early Android comparison, Zerodha’s developers sometimes saw stock prices trail their original Kite app by up to a second. Engineer Ajin Asokan’s account leads from that problem to a rooftop water tank, a bet on Flutter, and a prototype built in about a week.</p>
+        <p>Zerodha was founded by Nithin and Nikhil Kamath. Ajin is described as one of two mobile developers on Kite. A developer named Sujith started building Kite in 2015; that start is only partly stated. iPhone users first got a version of the website inside an app. After Ajin joined in 2017, the team tried React Native so one codebase could serve both phones. The iPhone version went down well. When the new Android build ran beside the old one, a stock price was sometimes a whole second behind.</p>
+        <p>A controlled demonstration used 12 made-up prices over a local WebSocket and the decoder in Kite Connect Python. The last message decoded as 24,900 paise, or 249 rupees. All 12 prices were sent in one second. Both counters received every price. Each was allowed to change only six times in that second. The counter that showed the latest price finished on price 12. The counter that took prices in order had reached only price 6 and needed another second to catch up. A later price then jumped to 251 rupees, and the latest-price counter never showed it. That miss happened in all 10 runs. When the counters were allowed to update 12 times a second, both kept up and both showed the spike. Those were the demonstration’s own display rules. In the real Kite comparison, price updates had to compete with taps and screen transitions. No money or trading account was involved. Live Kite was not measured, the precise cause of Zerodha’s historical lag was not reconstructed, and current app frameworks were not tested.</p>
+        <p>Ajin is quoted as saying they tried redrawing only the price text. That reduced the lag, but moving between screens still caused trouble, and two developers still had to maintain two separate apps. His father needed to check a rooftop water tank. A small Wi-Fi module supplied the readings, and Ajin had tried Flutter to display them. The tank was one of several home projects that gave him confidence in Flutter. Flutter was still in alpha. Over office coffee, the team discussed what they would do if support suddenly stopped. Because the source was open, they thought they could keep using it for a few years even on their own. In May 2018, Flutter’s own sample apps included a stock list. After months of experiments, the team spent about a week on a working prototype and fed it simulated data. It held up. They started the rewrite in mid-2018 and took about three months to match the features they already had. If a test had only checked that data arrived, both counters would have passed, so the screen itself had to be watched.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The same twelve prices reached both counters. One number sat 50 paise behind, at ₹248.50 or ₹249.</li>
+        <li>In an early Android comparison, Zerodha’s developers sometimes saw Kite prices trail the original app by up to a second.</li>
+        <li>In a local demonstration with 12 made-up prices, a latest-price counter missed a jump to 251 rupees in all 10 runs when each counter could change only six times a second.</li>
+        <li>Ajin Asokan’s account leads from that lag to a rooftop water tank, Flutter while it was still in alpha, a prototype in about a week, and a rewrite that began in mid-2018.</li>
+        <li>Live Kite was not measured, and the precise cause of the historical lag was not reconstructed.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Bengaluru and Leeds play on 22 yards, and a map measurement disagreed</title>
+      <link>https://www.youtube.com/watch?v=PM8fzwiKOtY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PM8fzwiKOtY</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:01 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>PM8fzwiKOtY</news:videoId>
+      <news:publishedIst>2026-12-27T16:30:01+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/PM8fzwiKOtY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Bengaluru and Leeds play on 22 yards, and a map measurement disagreed. One map, two 22-yard test lines, and a shortcut produced a 36-yard pitch. The lines are synthetic. The mistake was in the code for converting pixels to yards. A measuring tool reported a drawn 22-yard pitch as 36 yards, 14 yards too long.</p>
+        <p>The same pitch was drawn in Bengaluru and Leeds with Leaflet, and both lengths were measured using Bengaluru’s scale. At the same zoom, it takes 65 percent more pixels to draw the pitch in Leeds. On a globe those circles get smaller as you go north. On this map they all stretch to the same width. A hundred pixels cover 14.5 meters in one place, and that place is not named, and 8.8 meters in Leeds. Measuring from coordinates instead of counting pixels yields 22 yards in Bengaluru and 22 yards in Leeds. The written credit names Volodymyr Agafonkin for Leaflet. The spoken credit names Vladimir Agafonkin.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Bengaluru and Leeds play on 22 yards. A map measurement disagreed and produced a 36-yard pitch.</li>
+        <li>The lines are synthetic. The mistake was in the code that converted pixels to yards.</li>
+        <li>At the same zoom, it takes 65 percent more pixels to draw the pitch in Leeds, because the map stretches latitude circles to the same width.</li>
+        <li>A hundred pixels cover 14.5 meters in one unnamed place and 8.8 meters in Leeds. Measuring from coordinates yields 22 yards in both cities.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 2 January 2027. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2027-01-02.xml</link>
+    <description>News for Saturday 2 January 2027.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 02 Jan 2027 01:31:05 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2027-01-02">
+      <news:scannedAt>2027-01-02T01:31:05.122907+00:00</news:scannedAt>
+      <news:scannedAtIst>2027-01-02T07:01:05+05:30</news:scannedAtIst>
+      <news:longFormCount>3</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Saturday 2 January 2027, retrieved at 07:01:05 IST.</news:method>
+      <news:latestLongForm videoId="lx88FP-tc8U" published="2027-01-01T12:00:17Z">Ecomnets sold H-1B jobs that did not exist, and its founder pleaded guilty</news:latestLongForm>
+      <news:briefing>Saturday 2 January 2027, retrieved at 07:01:05 IST. Raju Kosuri, founder of the Virginia firm Ecomnets, pleaded guilty to visa fraud after a network of staffing companies filed H-1B applications for jobs at a Danville warehouse that had no work. The original indictment says the visa scheme generated at least $20 million. Kosuri later agreed to forfeit $20.9 million and was sentenced in December 2017 to 28 months in federal prison.
+
+A Malayalam vowel sign for ko can land on both sides of the letter ka. Manjari, a typeface by Santhosh Thottingal, uses three glyphs for that pair. Thottingal also helped engineer Meera, the typeface he identifies on the redesigned ₹500 note.
+
+Python returned 531 when two Kolkata timestamps one second apart were subtracted. The extra 530 seconds match an 8 minute 50 second change in railway time. One account says 530 clock readings never appear that day; another says 513. Individual clocks in India did not all jump.
+
+Elon Musk wrote that the academic world is mostly filled with irrelevant papers, only sometimes with fraud. Yann LeCun asked whether Musk would stop checking candidates’ publication lists before hiring researchers. Jio Financial Services confirmed a cybersecurity incident at a technology vendor of Jio Payments Bank; police-complaint reports say ₹3.63 crore moved in 17 minutes on 19 December. Tata Power’s data-centre pipeline has crossed 3.8 gigawatts, with the latest increase from green energy, and the company has not said how much has become signed supply agreements. Bengaluru’s Vyom IC raised $11.5 million led by Rainmatter for a low-Earth-orbit navigation network.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

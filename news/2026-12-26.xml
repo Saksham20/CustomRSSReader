@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Saturday 26 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-26.xml</link>
+    <description>News for Saturday 26 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 26 Dec 2026 01:33:42 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-26">
+      <news:scannedAt>2026-12-26T01:33:42.768065+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-26T07:03:42+05:30</news:scannedAtIst>
+      <news:longFormCount>2</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Saturday 26 December 2026, retrieved at 07:03:42 IST.</news:method>
+      <news:latestLongForm videoId="LS2qzzHgigE" published="2026-12-25T15:30:00Z">A Taj Mahal photograph travelled through a voice call as 7,500 tones</news:latestLongForm>
+      <news:briefing><![CDATA[Saturday 26 December 2026, retrieved at 07:03:42 IST. A photograph of the Taj Mahal was sent through a voice call as sound. Twelve shades of grey were given a note each, and 7,500 notes were played. Of those squares, 2,080 came back the wrong shade after the timing slipped. A chirp before each row cut the errors to 107. CLIP first picked the Taj Mahal, then switched to the Victoria Memorial in Kolkata. On a blank grey frame the same model still picked the Taj Mahal, so the earlier guess does not show that it recognised the reflection.
+
+A local NGINX test answered 1,000 requests and left the new access log empty. The server still had the original file open after the log was renamed. After a reopen signal, the next 1,000 request lines landed in the new file. The closing explanation stops at "watching the wrong."
+
+Accenture has reportedly withdrawn about 80 IIT placement offers after Phase 1, with no reason in the emails. Media reports point to suspected AI use in online tests. No evidence has been made public. Sarvam AI's operating revenue rose to 45 crore rupees in the year to March, while its net loss more than tripled to 366 crore rupees. Neysa, Sarvam and Emergent are described as India's billion-dollar AI trio. GIFT City's ten largest global capability centres now employ around 12,000 people. India's data-centre capacity has crossed 1,800 MW. S&P cut Nvidia from AA to AA-. Sam Altman wants a US federal agency to inspect frontier labs. Scaler has committed 3,000 crore rupees over 30 years to a Bengaluru AI campus. Oxford named "slopaganda" its word of the year.]]></news:briefing>
+    </news:edition>
+
+    <item>
+      <title>Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000</title>
+      <link>https://www.youtube.com/watch?v=gRupcNdBXOY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gRupcNdBXOY</guid>
+      <pubDate>Sat, 26 Dec 2026 12:30:12 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>gRupcNdBXOY</news:videoId>
+      <news:publishedIst>2026-12-26T18:00:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/gRupcNdBXOY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Barcodes mismatched 69 percent of orders, while RFID missed under 1 in 10,000. Zebra Technologies' India head explains why quick-commerce apps such as Blinkit and Zepto run out of stock, and how RFID and AI are put forward as ways to fix the shelf. Retailers, warehouses and factories are described as tracking every item from sneakers to groceries.</p>
+        <p>Sudhi Sachdev of AIM speaks with Subramaniam Thiruppathi, Country Lead for India and the Subcontinent at Zebra Technologies. The written account names stock accuracy in quick commerce, RFID adoption in Indian retail and manufacturing, and frontline AI on the shop floor. It also names why barcodes mismatch orders, how RFID changes retail stock counts, and why rugged enterprise devices still matter alongside smartphones.</p>
+        <p>The written topic list includes a 69 percent mismatch study, a sneaker journey with 32 touch points, costly footwear returns, RFID going first to fashion retail, fitting rooms, POS data and single-piece stock, a 10,000 rupee Android phone, and new repair centres. Those lines name the subjects. They do not give the study method, the interview answers, or the figures behind the returns and the repair work. The 69 percent and under-1-in-10,000 rates are the rates stated in the headline.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Barcodes mismatched 69 percent of orders. RFID missed under 1 in 10,000.</li>
+        <li>Zebra's India head, Subramaniam Thiruppathi, is named on why Blinkit and Zepto run out of stock, and on RFID and AI for the shelf.</li>
+        <li>The written account covers RFID in Indian retail and manufacturing, and rugged enterprise devices alongside smartphones.</li>
+        <li>The study method behind the two headline rates is not stated. Interview answers beyond the written account are not available.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Two tickets say ₹250, and a search for the rupee sign finds only one</title>
+      <link>https://www.youtube.com/watch?v=871Oc9P5G3w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=871Oc9P5G3w</guid>
+      <pubDate>Sat, 26 Dec 2026 11:30:09 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>871Oc9P5G3w</news:videoId>
+      <news:publishedIst>2026-12-26T17:00:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/871Oc9P5G3w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Two tickets both say ₹250. A search for the rupee sign finds only one of them. Which ticket matched is not stated. In 2010, a team in Mangalore made it possible to print India's new currency symbol using the key above Tab. Two fonts were opened, a PDF was built, and the test covered search, a change of fonts, and copying the prices into plain text.</p>
+        <p>The written topic list names Foradian's workaround, Michael Everson and Rupakara, U+20B9, a 100-price test, why replacing every backtick breaks code, and a repair followed by a second search. Those lines name the subjects. They do not give the workaround, the test counts, or the repair. The tickets and the sample menu are fictional. The 50-50 split was deliberate. Apple PDFKit, pypdf and Poppler agreed on the test files. Other PDFs and readers can behave differently. A Cabinet announcement is dated 15 July 2010. Reporting also names Foradian and Unni Koroth, and Unicode 6.0.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Two tickets both say ₹250. A search for the rupee sign finds only one. Which ticket matched is not stated.</li>
+        <li>In 2010 a team in Mangalore made it possible to print India's new currency symbol with the key above Tab.</li>
+        <li>The test used two fonts, a built PDF, search, a font change, and a copy into plain text. The tickets and sample menu are fictional.</li>
+        <li>Apple PDFKit, pypdf and Poppler agreed on the test files. Other PDFs and readers can behave differently.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

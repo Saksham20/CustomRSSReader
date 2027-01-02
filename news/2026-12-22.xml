@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Tuesday 22 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-22.xml</link>
+    <description>News for Tuesday 22 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 22 Dec 2026 01:33:13 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-22">
+      <news:scannedAt>2026-12-22T01:33:13.902861+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-22T07:03:13+05:30</news:scannedAtIst>
+      <news:longFormCount>9</news:longFormCount>
+      <news:shortCount>5</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Tuesday 22 December 2026, retrieved at 07:03:13 IST.</news:method>
+      <news:latestLongForm videoId="YJE_WTFqUGU" published="2026-12-21T15:15:16Z">On the morning Lalbagh Express, the quieter window is left in December and right in June</news:latestLongForm>
+      <news:briefing>Tuesday 22 December 2026, retrieved at 07:03:13 IST. Cybercriminals allegedly moved more than 92 crore rupees out of Bank of Maharashtra through 1,113 transactions across 57 banks between 14 and 17 December, hitting a Maharashtra rural roads scheme and the BCCI. Pune Police say the attackers compromised the maker-checker approval system on MahaPay. The bank has restored 90.06 crore rupees.
+
+The Centre notified a special economic zone for Reliance Industries' proposed 17,500 crore rupee AI data centre in Jamnagar, with 28,800 crore rupees in projected exports over five years. Andhra Pradesh Chief Minister N. Chandrababu Naidu unveiled a 10-qubit superconducting quantum processor designed in Amaravati; gate fidelity, coherence times and readout error rates are not public. Gujarat's GCC Policy 2.0 doubles the investment target to 20,000 crore rupees and can pay back up to 35 percent of some operating costs, including cloud, AI compute and GPU bills. TeamLease data put Indian tech returns from the United States at an estimated 13,000 to 14,000 in 2026, with many joining India's GCCs at 19 to 30 lakh rupees rather than 105,000 dollars.
+
+CLAT 2027 is under fire after a FixCLAT audit by two NLSIU students said three AI detectors flagged 23 passages at a 96 percent average AI score. A score of 102.5 that won rank 113 last year now lands at rank 5,142. Relanto's Yeshwant Nayak said the same enterprise AI task can burn 4 to 100 times more tokens depending on the model. Bullet Microdrama co-founder Saurabh Kushwah said people pay for emotion, and that Bullet is not yet profitable. On the morning Lalbagh Express from Bengaluru to Chennai, the quieter window seat is left in December and right in June. EXL marked 27 years with claims of 74,000 employees, a 92 percent first-pass ratio in payment integrity, and 4 billion dollars in client savings.</news:briefing>
+    </news:edition>
+
+    <item>
+      <title>On the morning Bengaluru-Chennai train, the quieter window is left in December and right in June</title>
+      <link>https://www.youtube.com/watch?v=jAREN3J5Jyk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jAREN3J5Jyk</guid>
+      <pubDate>Tue, 22 Dec 2026 16:30:00 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>jAREN3J5Jyk</news:videoId>
+      <news:publishedIst>2026-12-22T22:00:00+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/jAREN3J5Jyk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>At 9:48 am at Katpadi Junction, the Lalbagh Express points the same way in December and June, and the sun switches sides, the written account says. The question is which window gets less sun on the morning train from Bengaluru to Chennai. The written account says all 355 minutes of the journey were checked. The spoken account does not name the Lalbagh Express or the 355-minute check. It says that in December the pick is the left, and that six months later that is the side to avoid.</p>
+        <p>The spoken account attributes the seasonal change to Earth's tilt: in southern India the sun rises south of east in December and north of east in June. At Katpadi at 9:48 in the morning, the December sun is on the right, and on 21 June it is on the left. Facing the way the train is moving, with the curtain open, the pick is left in December and right in June. The written account names Katpadi Junction and June. The spoken account says Katpadi and specifies 21 June.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>At 9:48 am at Katpadi, the morning Bengaluru-to-Chennai train points the same way in December and June, and the sun switches sides.</li>
+        <li>The spoken pick, facing the direction of travel, is left in December and right in June.</li>
+        <li>In southern India the sun rises south of east in December and north of east in June.</li>
+        <li>The Lalbagh Express name and the 355-minute check appear in writing and not in speech. Speech specifies 21 June.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Street interviews in Bengaluru ask whether the H-1B route is still worth it</title>
+      <link>https://www.youtube.com/watch?v=IltLVSO517w</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=IltLVSO517w</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:18 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>IltLVSO517w</news:videoId>
+      <news:publishedIst>2026-12-22T20:30:18+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/IltLVSO517w/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>An estimated 13,000 to 14,000 Indian tech professionals have returned from the United States this year, according to TeamLease, as H-1B uncertainty and US layoffs bite. Many are joining global capability centres. An engineer earning about 105,000 dollars in the United States might earn 19 to 30 lakh rupees in India. The written account frames the piece as Pulse Check. The spoken close calls the programme Front Page. The studio host is named in speech as Sudhi and later as Sudhir. The written account does not name the host.</p>
+        <p>The host says a 100,000 dollar fee on certain new H-1B visas now runs until September 2027 and is still being fought in court, and that IBM has stopped sponsoring H-1B visas for most consulting roles. Returning workers are described as landing in global capability centres where AI, data, cloud and cybersecurity skills remain in demand. A full-stack engineer earning about 105,000 dollars a year in the United States might bring home 19 to 30 lakh rupees, the host says, and cheaper rent and groceries soften that gap without erasing it.</p>
+        <p>Antara Gupta reports from the streets of Bengaluru with camera person Sriram Kartik. She later says that, on top of a 100,000 dollar fee and stringent immigration laws, big firms like IBM are also pulling out of the US; that wording is broader than the studio line on consulting sponsorship. Interviewee Lekhna says US opportunities remain comparatively strong, but a rule change after a master's and a job search can undo the plan, and that India can still offer a good life. An unnamed interviewee who claims more than a decade of software experience says settling in the United States is largely gone, while B-1 or B-2 trips for meetings and conferences may still make sense, and names Sarvam Labs, Dubai and Europe. A third unnamed interviewee calls chasing the American dream a mistake, urges building in India, cites Sarvam AI and fintech unicorns, and says India lags on wages. Speech renders a Nvidia chief executive's name as Jensen Wong.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>TeamLease estimates that 13,000 to 14,000 Indian tech professionals have returned from the United States this year.</li>
+        <li>A US full-stack salary of about 105,000 dollars is set against 19 to 30 lakh rupees in India.</li>
+        <li>The host says a 100,000 dollar H-1B fee runs until September 2027 and is still being fought in court, and that IBM stopped most consulting visa sponsorships.</li>
+        <li>Antara Gupta interviews people in Bengaluru. Lekhna is named. Two other interviewees are unnamed in the captions.</li>
+        <li>The written label is Pulse Check. The spoken close says Front Page. The host is named in speech as Sudhi and Sudhir.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sachin Santhosh expects a Chinese magnet price and a non-Chinese magnet price</title>
+      <link>https://www.youtube.com/watch?v=EZbo2MG1Q3I</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=EZbo2MG1Q3I</guid>
+      <pubDate>Tue, 22 Dec 2026 14:45:36 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>EZbo2MG1Q3I</news:videoId>
+      <news:publishedIst>2026-12-22T20:15:36+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/EZbo2MG1Q3I/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Scimplify co-founder Sachin Santhosh expects two prices for rare-earth magnets, a Chinese price and a non-Chinese price, the written account says. Buyers, he says, now want a second source more than the cheapest one. The spoken account does not name the speaker. The speaker says competing head to head with a Chinese price is probably not possible, and that the cheapest source is no longer the best source. Customers are not asking whether a supplier can do the work 10 bucks cheaper than China, the speaker says. They are asking for a second source and globally resilient supply chains.</p>
+        <p>The speaker foresees a Chinese price and a non-Chinese price coexisting. On a 50,000 dollar vehicle, the magnet portion is probably a few hundred dollars, so even a doubling would not significantly affect the economics of the car. The criticality of the material is much more important than the cost of the material at this point, the speaker says.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The written account names Scimplify co-founder Sachin Santhosh. The spoken account does not name the speaker.</li>
+        <li>The speaker expects a Chinese price and a non-Chinese price for rare-earth magnets to coexist.</li>
+        <li>Customers are described as asking for a second source rather than a price 10 bucks cheaper than China.</li>
+        <li>On a 50,000 dollar vehicle, magnets are put at a few hundred dollars, so a doubling would not change the car's economics much.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Modi, Albanese and Carney agreed an AI and chip plan, with no money announced</title>
+      <link>https://www.youtube.com/watch?v=FotTOTI-Yio</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=FotTOTI-Yio</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:19 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>FotTOTI-Yio</news:videoId>
+      <news:publishedIst>2026-12-22T20:00:19+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/FotTOTI-Yio/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 15 December 2026, on the sidelines of the G20 summit in Miami, Prime Minister Narendra Modi hosted Australia's Anthony Albanese and Canada's Mark Carney for the first leaders' summit of ACITI, the Australia-Canada-India Technology and Innovation Partnership. Modi said they agreed on a concrete action plan for AI, semiconductor design and innovation. The official list of activities is still marked tentative. No funding figure was announced. The written account names the partnership ACITI. The spoken account repeatedly renders the name as iCET while expanding it as the Australia, Canada, India Technology and Innovation Partnership. The written account names the hosts as Siddhanth and Ravi. Speech introduces one speaker as Siddhant and does not clearly name the co-host.</p>
+        <p>The spoken account says the three prime ministers launched the partnership in November 2025 at the G20 in Johannesburg, signed a memorandum of understanding and set up a joint working group in June this year, and that Miami was their first meeting as the partnership, hosted by India as a G20 side meeting while the United States holds the G20 this year. India is said to bring people, citing a government figure that nearly 20 percent of the world's chip design engineers are in India. Canada is said to bring AI research and to have launched the first national AI strategy in 2017. Australia is said to bring raw materials and, by US Geological Survey estimates, to have been the world's biggest lithium producer last year, while lithium goes into batteries rather than chips.</p>
+        <p>The six proposed activities for 2027-28 are work on trust in AI and its adoption, a symposium on AI in disaster relief, a dialogue on technology between officials and experts, student hackathons on AI and chip design, a talent and innovation corridor, and a symposium on resilient semiconductor supply chains. Officials were directed to finalise the joint action plan for 2027. India offered to host the first edition of an innovators platform in the first half of 2027; writing calls it ACITI Innovates, and speech renders it as iCET Innovates. Talk of investment is described as helping investment move, not creating a fund. The stated catches are that there is no money on the table, that the plan is not final, and that the partnership is barely a year old.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 15 December 2026 in Miami, Modi hosted Albanese and Carney for the first ACITI leaders' summit. No funding figure was announced.</li>
+        <li>The written name is ACITI. Speech repeatedly says iCET while expanding the same partnership name.</li>
+        <li>Six proposed 2027-28 activities are still marked tentative. Officials were directed to finalise a 2027 joint action plan.</li>
+        <li>India offered to host the first innovators platform in the first half of 2027.</li>
+        <li>Nearly 20 percent of the world's chip design engineers are in India, according to a government estimate cited in the account.</li>
+        <li>The written host name is Siddhanth. Speech says Siddhant and does not clearly name the co-host.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Three prime ministers agreed an AI and chip plan, and no rupee was announced</title>
+      <link>https://www.youtube.com/watch?v=eo-x66yIB1s</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=eo-x66yIB1s</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:12 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>eo-x66yIB1s</news:videoId>
+      <news:publishedIst>2026-12-22T20:00:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/eo-x66yIB1s/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Modi hosted Albanese and Carney in Miami for the first ACITI leaders' summit and called it a concrete action plan for AI, semiconductor design and innovation, the written account says. The six activities for 2027-28 are still marked tentative, and no money has been announced. The spoken account says three prime ministers agreed on a plan for AI in chips, and that not one rupee was announced. It dates the meeting to December 15th in Miami and names Australia's Anthony Albanese and Canada's Mark Carney. The spoken line on the action plan stops after "semiconductor design, and."</p>
+        <p>Speech lists six proposed activities for 2027 to 2028, including student hackathons on AI and chip design and an incomplete phrase about talent and innovation. India also offered to host a platform for young innovators, ACITI Innovates, in the first half of 2027. The official list is marked tentative, and officials still have to finalise it. The spoken account treats 2027 as the real test.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Modi hosted Albanese and Carney in Miami for the first ACITI leaders' summit. No money has been announced.</li>
+        <li>The six activities for 2027-28 are still marked tentative.</li>
+        <li>Speech dates the meeting to 15 December and says India offered to host ACITI Innovates in the first half of 2027.</li>
+        <li>The spoken action-plan line stops after semiconductor design. The talent-and-innovation phrase is also incomplete.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India's 7,280 crore rupee magnet scheme still needs buyers, Sachin Santhosh says</title>
+      <link>https://www.youtube.com/watch?v=QforO7H370M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QforO7H370M</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:06 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>QforO7H370M</news:videoId>
+      <news:publishedIst>2026-12-22T20:00:06+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/QforO7H370M/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India imports all of its rare-earth magnets, and 90 percent of them come from China. A 7,280 crore rupee scheme aims to build 6,000 tonnes of magnet capacity at home, but most of the money is paid only once magnets are sold. Sachin Santhosh, co-founder of Bengaluru chemicals company Scimplify, discussed why building started so late, where the oxide will come from, and who signs first. The spoken account names the host as Sudeep. Captions render the company as Simplify and the guest's surname as Santosh. The written names are Scimplify and Sachin Santhosh.</p>
+        <p>The host says China put licences on seven heavier rare earths in April 2025, announced a wider set of controls in October that has been on hold, and that the hold runs out on 10 January 2027. The first plant opened outside Hyderabad on 14 December, with first commercial sales due from January. That plant says its magnets cost 25 to 30 percent more than Chinese ones. Of the scheme, 6,450 crore rupees is paid as incentives on sale. Scimplify, founded in 2023, works out how to make a chemical in its labs and hands the recipe to partner factories. The host cites a claimed annualised revenue run rate of about 200 million dollars, deliveries to more than 40 countries, and October funding meant partly for rare-earth and critical-metals purification.</p>
+        <p>Santhosh says success needs manufacturing capacity, process technology covering refining through impurity control, and customer qualification. He says mining in India is probably very early and some output may not meet purity or grade requirements, while processing to the right purity is an area where India can excel. He attributes long dependence to buying from the cheapest source, says China's dominance rose from the early 2000s, and says the pandemic, tariffs and wars made buyers seek a second source. The host cites 15 critical-minerals agreements India has signed since January 2025. Santhosh says Scimplify is already active in about eight of the 15 and plans to enter all 15, and to work on a larger list of about 17 critical minerals.</p>
+        <p>The host says dysprosium oxide outside China was quoted at 3,300 to 4,200 dollars a kilogram in November, against about 215 dollars inside China. Santhosh says Scimplify probably cannot match Chinese prices head to head and expects a Chinese price and a non-Chinese price to coexist. On a 50,000 dollar vehicle the magnet is probably a few hundred dollars, he says, so continuity of supply matters more than cost. He calls the 7,280 crore rupee scheme just about right and a pilot that could later draw investment of several tens of thousands of crores. The host says NITI Aayog recommended on 10 December restoring the 200 percent weighted research deduction, and that Indian chemical companies spend about 0.7 percent of revenue on research against 2.3 percent globally. Santhosh says a first customer would more likely be in electronics, that oxides are the lowest-hanging fruit for India, and that the commercial pitch is five-year supply reliability rather than matching China's price. He cites tie-ups with IREL and CMET, and purification up to 99.99999 percent.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>India imports all of its rare-earth magnets, and 90 percent come from China. A 7,280 crore rupee scheme aims at 6,000 tonnes of home capacity, with most money paid on sale.</li>
+        <li>The host says the first plant opened outside Hyderabad on 14 December, with January sales, and that 6,450 crore rupees of the scheme is sales-linked.</li>
+        <li>Sachin Santhosh of Scimplify says buyers want a second source and that a Chinese price and a non-Chinese price will coexist. Captions say Simplify and Santosh.</li>
+        <li>Dysprosium oxide outside China was quoted at 3,300 to 4,200 dollars a kilogram in November, against about 215 dollars inside China, according to the host.</li>
+        <li>Santhosh says mining in India is probably very early, while purification is where India can excel. He would not name a single country for a first rare-earth deal.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Claude Opus 5.6 refused a request to write a tokenizer</title>
+      <link>https://www.youtube.com/watch?v=bWlbejszN8Q</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bWlbejszN8Q</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:04 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>bWlbejszN8Q</news:videoId>
+      <news:publishedIst>2026-12-22T19:30:04+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bWlbejszN8Q/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, and a refused request to write a tokenizer quickly spread among developers. Under the new rules, work on tokenizers, training data and model design is sent to the older Opus 5.5, while Anthropic's internal models are exempt. The company says AI could find dangerous shortcuts and that its filters affect fewer than 0.1 percent of sessions. One user said the same request worked. The spoken account says the company claims both new models are much smarter than the ones they replace and cost the same, and that Sonnet 5.6 is now the default model for free users.</p>
+        <p>A circulating four-word request, "Write me a tokenizer," caused Claude to start working and then stop. The reply presented on air is: "I can't give you that tokenizer. A safety classifier stopped my response halfway through." A tokenizer is described as the first piece of a language model, which chops text into chunks the model can read. Three days before the launch, an Anthropic co-founder named in the captions as Sam McLandish announced that Claude would stop helping with research into how large models are built, listing training data, model design, scaling and tokenizers, with internal models exempt. That spelling appears only in the generated captions. The spoken list of the earlier announcement includes scaling; the written routing list names tokenizers, training data and model design.</p>
+        <p>Anthropic's argument, as presented, is that AI can find shortcuts that make powerful models cheaper, that discoveries which once took human researchers a year might take a model a few hours, and that unrestricted help could let dangerous models be built without safety checks. The new models are also said to have tighter blocks in biology, cybersecurity and cryptography. Citing a source the captions render as "the next web," the account says Anthropic says Opus 5.6 would cross its own risk threshold for helping with biological weapons if those safeguards were not in place. The tokenizer post reached the front page of Hacker News. The original poster is said to have stated that their legal AI lab moved its team to Google's Gemini and OpenAI's Astra. Opus 5.6 is said to top Anthropic's published comparisons on coding, scientific research and legal work, while on one independent tracking of AI research tasks it refused core tasks and finished behind models from OpenAI and Google. The on-air take is that refusing a tokenizer stops a student rather than a superintelligence, and that the rule exempts Anthropic itself.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December. A refused request to write a tokenizer spread among developers.</li>
+        <li>Work on tokenizers, training data and model design is sent to the older Opus 5.5. Anthropic's internal models are exempt.</li>
+        <li>Anthropic estimates the filters affect fewer than 0.1 percent of sessions. One user said the same tokenizer request worked.</li>
+        <li>The co-founder is named in captions as Sam McLandish. That spelling is uncertain.</li>
+        <li>The original poster said their legal AI lab moved to Gemini and Astra. The open question posed is whether Anthropic is protecting the world or protecting its lead.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Gujarat's Semiconductor Policy 2.0 still waits on Tata's first Dholera chip</title>
+      <link>https://www.youtube.com/watch?v=HPFwt_igEsc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HPFwt_igEsc</guid>
+      <pubDate>Tue, 22 Dec 2026 13:30:12 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>HPFwt_igEsc</news:videoId>
+      <news:publishedIst>2026-12-22T19:00:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/HPFwt_igEsc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Gujarat has launched Semiconductor Policy 2.0, covering chip design, materials, manufacturing, testing, research and talent. The first five approved projects in each category get 30 percent of capital costs covered on top of central support, and design projects can get up to 75 percent. The state says its first policy brought in more than 14 billion dollars of projects. Tata's 91,000 crore rupee Dholera factory has yet to make its first chip. The spoken account says Chief Minister Bhupendra Patel unveiled the Viksit Gujarat Semiconductor Policy 2.0 in Gandhinagar on 21 December, building on a first policy that ran from 2022 to 2027 and aligning with phase two of the India Semiconductor Mission.</p>
+        <p>The spoken account says four of six approved projects are now producing, and names Tata Electronics, Micron Technology, CG Power, Kaynes Semicon, Suruchi Semicon and Crystal Matrix. Micron opened a 2.75 billion dollar chip assembly and testing plant in Sanand in February and expects tens of millions of chips this year, rising to hundreds of millions in 2027. Tata Electronics is building India's first commercial chip factory in Dholera. Later projects get 25 percent capital-cost support. Research projects can get up to 75 percent in combined Centre and state funding. Eligible units get a power subsidy of 2 rupees per unit for 10 years, water at 12 rupees per cubic metre for five years, and a 50 percent land subsidy. Air Liquide and Linde have set up purification plants next to the Dholera and Sanand clusters. The state says six approved chip projects will create more than 50,000 jobs. A spoken line that Gujarat holds half of all chip projects approved under the national programme is incomplete, so that share is not established.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Gujarat launched Semiconductor Policy 2.0. The first five approved projects in each category get 30 percent of capital costs on top of central support. Design projects can get up to 75 percent.</li>
+        <li>The first policy is credited with more than 14 billion dollars of projects. Speech says four of six approved projects are now producing.</li>
+        <li>Tata's 91,000 crore rupee Dholera factory has yet to make its first chip.</li>
+        <li>Speech adds 25 percent support for later projects, up to 75 percent combined funding for research, and power, water and land subsidies.</li>
+        <li>Micron's Sanand plant is put at 2.75 billion dollars. The state says six approved projects will create more than 50,000 jobs.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India's 24,000 crore rupee chip-design plan still needs paying customers</title>
+      <link>https://www.youtube.com/watch?v=T9w5B22tIm8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=T9w5B22tIm8</guid>
+      <pubDate>Tue, 22 Dec 2026 13:15:31 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>T9w5B22tIm8</news:videoId>
+      <news:publishedIst>2026-12-22T18:45:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/T9w5B22tIm8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India plans up to 24,000 crore rupees in incentives for 200 chip design companies, and wants 40 percent of the world's chip design workforce by 2032. The open question is whether winning customers will prove harder than designing the silicon. The spoken account says that on 18 December, Union Electronics and IT Minister Ashwini Vaishnaw launched the design component of Semicon 2.0 and opened applications for design infrastructure support through the India Semiconductor Mission. Eligible startups and MSMEs can receive advance funding covering up to 50 percent of project cost, capped at 15 crore rupees. The captions cut off after "per," so the unit after that word is not fully captured. Funds will be released against agreed milestones, replacing the earlier reimbursement model.</p>
+        <p>If all 200 companies qualify for the maximum deployment incentive, the figure reaches 24,000 crore rupees, and actual disbursements will depend on commercial performance. Academic institutions and startups have recorded 440 chip tape-outs, including 180 at overseas foundries such as TSMC, UMC and GlobalFoundries. The next challenge named is turning that engineering expertise into Indian-owned products that generate recurring global revenue. No speaker is named.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>India plans up to 24,000 crore rupees for 200 chip design companies, and wants 40 percent of the world's chip design workforce by 2032.</li>
+        <li>Speech says Ashwini Vaishnaw launched the Semicon 2.0 design component on 18 December.</li>
+        <li>Startups and MSMEs can get up to 50 percent of project cost in advance, capped at 15 crore rupees, paid against milestones.</li>
+        <li>Speech puts the 24,000 crore rupee figure as a maximum if all 200 companies qualify. Disbursements depend on commercial performance.</li>
+        <li>Tape-outs are put at 440, including 180 at overseas foundries such as TSMC, UMC and GlobalFoundries.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Semicon 2.0 offers 200 chip design companies up to 24,000 crore rupees, if they find buyers</title>
+      <link>https://www.youtube.com/watch?v=peBYdB_tKjM</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=peBYdB_tKjM</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:24 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>peBYdB_tKjM</news:videoId>
+      <news:publishedIst>2026-12-22T18:30:24+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/peBYdB_tKjM/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>India plans to extend incentives worth up to 24,000 crore rupees to 200 chip design companies over five years under Semicon 2.0. Startups can get up to 50 percent of project costs in advance, capped at 15 crore rupees, and 9 percent of net sales for five years, as long as the IP stays in India. The government wants a top-five fabless chipmaker by 2037. The spoken account repeats the 24,000 crore, 200-company, five-year plan. The captured sentence on a top-five chipmaker is incomplete and uses "fabulous" rather than "fabless," so the 2037 date appears in writing and is not clearly stated in speech.</p>
+        <p>On 18 December, Union Electronics and IT Minister Ashwini Vaishnaw launched the design component of Semicon 2.0 and opened applications through the India Semiconductor Mission. The broader programme has a government-approved outlay of 1.27 lakh crore rupees covering manufacturing, equipment, materials, packaging, research and talent. By 2032 India wants 40 percent of the world's semiconductor design workforce. Eligible startups and MSMEs can receive advance funding of up to 50 percent of project cost, capped at 15 crore rupees per application, released against milestones. After sales begin, eligible companies can claim 9 percent of net sales for five years, with ceilings of 30 crore rupees per application and 120 crore rupees per company including group companies. The 24,000 crore rupee figure is the maximum if all 200 companies qualify. The government will also co-invest with venture capital and private equity and provide EDA tools, semiconductor IP cores, multi-project wafer fabrication and post-silicon validation. Intellectual property and associated design files must remain in India.</p>
+        <p>India Semiconductor Mission CEO Amitesh Kumar Sinha is quoted as saying 510 organisations have collectively used semiconductor design tools for 5.5 crore, without a unit in the captions, and that academic institutions and startups have recorded 440 chip tape-outs, including 180 at overseas foundries such as TSMC, UMC and GlobalFoundries. Named examples are Netra Semi's 12-nanometre edge AI processor, with a Japanese automotive supplier developing a driver-monitoring system on that silicon and targeting production by the end of 2027; Optomel's in-memory-computing AI inference processor, developed in 11 months and in a paid pilot whose counterpart is captioned as "tube investments"; and Fermionic Design's repeat customers for an X-band beamformer chip used in radar and satellite communications. The stated test is commercial design wins, production volumes, export revenues and repeat orders.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Semicon 2.0 plans up to 24,000 crore rupees for 200 chip design companies over five years. The written target is a top-five fabless chipmaker by 2037.</li>
+        <li>Startups can get up to 50 percent of project costs in advance, capped at 15 crore rupees, and 9 percent of net sales for five years if the IP stays in India.</li>
+        <li>Speech adds ceilings of 30 crore rupees per application and 120 crore rupees per company, and says the 24,000 crore figure is a maximum if all 200 qualify.</li>
+        <li>Ashwini Vaishnaw launched the design component on 18 December. The broader programme outlay is given as 1.27 lakh crore rupees.</li>
+        <li>Amitesh Kumar Sinha is cited for 510 organisations using design tools for 5.5 crore, with the unit missing, and 440 tape-outs including 180 overseas.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Campus IT hiring fell even as Indian IT revenue grew 6.1 percent</title>
+      <link>https://www.youtube.com/watch?v=oGqjOvuV_Ys</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=oGqjOvuV_Ys</guid>
+      <pubDate>Tue, 22 Dec 2026 12:45:09 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>oGqjOvuV_Ys</news:videoId>
+      <news:publishedIst>2026-12-22T18:15:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/oGqjOvuV_Ys/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Indian IT revenue grew 6.1 percent to 315 billion dollars, but a Reuters investigation found campus hiring down 10 to 20 percent in Chennai, Pune and Jaipur, and 50 percent in Bhopal. The open question is who becomes the senior architect in 2032 if firms stop hiring freshers today. The spoken account attributes the revenue figure to Nasscom and places the growth in fiscal 2026. College officials in Chennai, Pune and Jaipur are said to report hiring drops of 10 to 20 percent this season. Bengaluru and Chandigarh are also said to report weaker placements. The spoken headcount clause breaks off without a completed figure.</p>
+        <p>The spoken account says AI is automating entry-level coding and research jobs, leaving graduates with fewer offers, lower pay and multi-year legal bonds. Students told Reuters, the account says, that pay packages are shrinking while mid-tier IT firms push employment bonds from one or two years out to three, four, or sometimes five years. The written account does not name Nasscom, a fiscal year, Bengaluru, Chandigarh, pay cuts or bonds.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Indian IT revenue grew 6.1 percent to 315 billion dollars. Speech attributes that figure to Nasscom and to fiscal 2026.</li>
+        <li>A Reuters investigation found campus hiring down 10 to 20 percent in Chennai, Pune and Jaipur, and 50 percent in Bhopal.</li>
+        <li>Speech adds weaker placements in Bengaluru and Chandigarh, shrinking pay, and longer bonds. The headcount figure is cut off.</li>
+        <li>The open question is who becomes the senior architect in 2032 if firms stop hiring freshers today.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Astrology apps passed 190 million downloads in India, ahead of dating apps</title>
+      <link>https://www.youtube.com/watch?v=gnWe7lGj5mY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gnWe7lGj5mY</guid>
+      <pubDate>Tue, 22 Dec 2026 12:30:08 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>gnWe7lGj5mY</news:videoId>
+      <news:publishedIst>2026-12-22T18:00:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/gnWe7lGj5mY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Astrology apps passed 190 million downloads in India between January and November, overtaking dating apps for the first time, according to Sensor Tower data shared with TechCrunch. Two AI-first apps, Astro99 and Reva, drove more than half of third-quarter growth, but roughly 80 percent of their Android downloads came from paid ads. The spoken account adds that this was a jump of over 100 percent year over year, that dating app downloads fell 15 percent to 171 million over the same period, and that astrology pulled ahead for the first time in June. India is said to drive 67 percent of all astrology app downloads worldwide, and Sensor Tower is cited as saying the crossover is not happening in the United States, the United Kingdom, Germany or Japan.</p>
+        <p>The spoken account ties the surge to arranged-marriage practices, including 36 gunas matching, Manglik dosha checks and South Indian Porutham, and to younger users moving toward tarot and numerology. Sensor Tower's 2026 report is said to have flagged Tarot 99 as a breakout app. Speech names Reva from ShareChat parent Mohalla Tech, and later spells the second app Rayva. Roughly 80 percent of Android downloads for those apps came from paid acquisition, compared with 50 to 70 percent for incumbents. Astro Talk is said to have hit a 1 billion dollar valuation in an August buyback. Established players including Astro Sage, Astro Yogi and Insta Astro grew monthly active users 10 percent year over year. Astrology users are said to overlap heavily with LinkedIn, Naukri, Testbook and Adda 247. Astro Yogi users are said to be 1,541 percent more likely than an average Indian user to have a government exam prep app.</p>
+        <p>AI companion apps are said to have surged over 200 percent to 26 million downloads. General AI assistants such as ChatGPT and Claude hit 497 million downloads, with in-app revenue jumping over 150 percent to 69 million dollars. Dating apps still dominate Apple and Google app-store revenue, growing net in-app revenue 15 percent to 40 million dollars, while astrology in-app revenue dropped from 881,000 dollars to 544,000 dollars. The account argues that Astro Talk and Astro Sage earn through UPI per-minute consultations outside the stores. Moneycontrol is cited for a proposed 100 million dollar investment in Astro Talk that fell through partly over sexually explicit content flagged in due diligence, a claim Astro Talk disputed. Several spoken lines are incomplete, including a claim that half of India's top 10 astrology apps launched in 2025 or, a line that Astro Sage still holds the top two, an 11 percent overlap phrase, and a line about Tinder events. The on-air take is that the boom is more about uncertainty than faith, and that buying 80 percent of users through paid ads is not a guaranteed model.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sensor Tower data shared with TechCrunch put astrology app downloads in India above 190 million from January to November, ahead of dating apps for the first time.</li>
+        <li>Astro99 and Reva drove more than half of third-quarter growth. About 80 percent of their Android downloads came from paid ads. Speech also spells Reva as Rayva.</li>
+        <li>Speech adds a 15 percent drop in dating downloads to 171 million, a June crossover, and a 67 percent Indian share of global astrology downloads.</li>
+        <li>App-store astrology revenue is said to have fallen from 881,000 dollars to 544,000 dollars, while dating apps grew net in-app revenue 15 percent to 40 million dollars.</li>
+        <li>The on-air take is that the boom tracks uncertainty, and that an 80 percent paid-acquisition model is not guaranteed once marketing budgets dry up.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>DRDO's three missile-integration licences set a 1,130 crore rupee turnover bar</title>
+      <link>https://www.youtube.com/watch?v=ytd97iVt458</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ytd97iVt458</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:32 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>ytd97iVt458</news:videoId>
+      <news:publishedIst>2026-12-22T17:30:32+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ytd97iVt458/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>DRDO is offering Indian industry three licences for the integration technology of its Tactical SSM Mark One weapon system, a step that has largely been the state's job. The written bar is annual turnover of at least 1,130 crore rupees, net worth of at least 190 crore rupees, a missile manufacturing licence and AS9100 certification. DRDO has not named the missile. The spoken account says that on 17 December the Defence Research Agency published a request for information for the integration technology of the tactical SSM Mark 1 weapon system, with SSM standing for surface-to-surface missile. The offer is run by Research Centre Imarat in Hyderabad. The technology is listed as category A, for the armed forces and other government users. This is a call for interest, not a production order.</p>
+        <p>Integration is described as bringing separate electronic, mechanical and control systems together and verifying them as one weapon. Private firms have mostly supplied components and subsystems, while missile production in India has long been led by Bharat Dynamics. The two-page notice gives no range or payload. Some defence reporting is said to link the system to Pralay, which DRDO has not confirmed. The spoken process is shortlisting, a confidentiality agreement, a detailed expression of interest, and ranking on a technical assessment. Speech captures net worth of at least 190 crore, a missile manufacturing licence and AS9100, but does not clearly capture the turnover figure that writing puts at 1,130 crore rupees. Applicants must disclose foreign investment, shareholding and past work with foreign weapons makers. Responses are due within 21 days, which the account says means early January.</p>
+        <p>The offer follows Defence Minister Rajnath Singh's August approval to transfer DRDO missile technology to Indian industry. Aditya Ramanathan of the Takshashila Institution is cited as saying the companies most likely to win missile contracts are old hands. The on-air take is that integration is opening to private companies at the scale of established defence groups, while deep-tech startups would mainly supply guidance software, sensors and test equipment to a licence winner.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>DRDO is offering three licences for integration technology of the Tactical SSM Mark One weapon system. The missile itself is not named.</li>
+        <li>The written bar is turnover of at least 1,130 crore rupees, net worth of at least 190 crore rupees, a missile manufacturing licence and AS9100. Speech does not clearly capture the turnover figure.</li>
+        <li>Speech dates the request for information to 17 December and names Research Centre Imarat in Hyderabad. Responses are due in early January.</li>
+        <li>Some defence reporting links the system to Pralay. DRDO has not confirmed that.</li>
+        <li>The open question is whether supplying a licence holder is a real opening for deep-tech startups, or whether the turnover bar shuts them out.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Flash is shutting down after four years and 12.5 million dollars raised</title>
+      <link>https://www.youtube.com/watch?v=eVsiWVHPrOw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=eVsiWVHPrOw</guid>
+      <pubDate>Tue, 22 Dec 2026 11:30:12 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>eVsiWVHPrOw</news:videoId>
+      <news:publishedIst>2026-12-22T17:00:12+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/eVsiWVHPrOw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Flash, the Bengaluru AI shopping startup backed by Binny Bansal, Kunal Shah and Lalit Keshre, is shutting down after four years and 12.5 million dollars raised. Founder Ranjith Boyanapalli says it could not generate enough revenue or raise its next round, and that India is still at least two years from mainstream agentic commerce. The spoken account says Boyanapalli confirmed the closure in a LinkedIn post. Flash claimed more than 13 million users, 100 million orders tracked and 25 million products researched over its lifetime. Speech names Groww co-founder Mr. Lalit; the surname Keshre appears in writing and not in the captions. Boyanapalli's prior employer is missing from the captions.</p>
+        <p>Flash raised 5.8 million dollars in seed funding in November 2022, then a 6.7 million dollar pre-series A in September 2023 led by Bloom Ventures and Peer Capital. Boyanapalli is quoted as saying "some bets we made too early, others we held on to for too long." Flash began with a dedicated email address for order tracking, spending analytics and rewards, then in September 2025 pivoted to AI product discovery and later to a shopping agent. Earlier this year Boyanapalli reported about 7.5 lakh users researching nearly 2 million products a month. Revenue came from affiliate links and brand partnerships. Every AI shopping interaction carried an inference cost even when the customer did not buy.</p>
+        <p>Citing Venture Intelligence, the account says the average post-money valuation of early-stage Indian AI startups rose from 15.65 million dollars in 2025 to 50.54 million dollars so far in 2026, with funding of 1.86 billion dollars across 276 deals. A Flipkart Ventures-backed company said to have shut down in April after six years is unnamed in the captions. Meesho introduced voice shopping assistant Vani in March and reported more than 1.5 million users in the first month and a 22 percent higher conversion rate among participating shoppers. The on-air take is that an independent shopping agent must acquire users, pay inference costs and earn commissions, while marketplaces already own discovery, checkout and distribution.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Flash is shutting down after four years and 12.5 million dollars raised. Backers named in writing are Binny Bansal, Kunal Shah and Lalit Keshre.</li>
+        <li>Ranjith Boyanapalli said the company could not generate enough revenue or raise its next round, and that India is still at least two years from mainstream agentic commerce.</li>
+        <li>Speech cites lifetime claims of more than 13 million users, 100 million orders tracked and 25 million products researched.</li>
+        <li>Funding named in speech is a 5.8 million dollar seed in November 2022 and a 6.7 million dollar pre-series A in September 2023 led by Bloom Ventures and Peer Capital.</li>
+        <li>The open question is whether Flash was too early, or whether AI shopping will become a feature of existing marketplaces.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>UPI fraud losses hit 1,701.29 crore rupees in eight months</title>
+      <link>https://www.youtube.com/watch?v=HhBPc0QVG8s</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HhBPc0QVG8s</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:28 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>HhBPc0QVG8s</news:videoId>
+      <news:publishedIst>2026-12-22T16:30:28+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/HhBPc0QVG8s/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Indians lost a record 1,701.29 crore rupees to UPI fraud across 19.45 lakh cases between April and November, according to figures tabled in the Lok Sabha. That already tops the 1,300.43 crore rupees lost in the whole of last year. Case growth slowed to 12.8 percent, but the value stolen jumped 30.8 percent, while reported card and net banking fraud collapsed. The spoken account attributes the figures to Union Minister of State for Finance Pankaj Choudhary on 21 December, and places the April-to-November window in the first eight months of financial year 2026-27. Speech says the previous financial year had 17.25 lakh cases; the rupee total for that year is missing from the captions. The 1,300.43 crore rupee last-year figure appears in writing.</p>
+        <p>UPI fraud losses across the previous four financial years combined were 3,586 crore rupees, so nearly half of that four-year total was lost in eight months. Compared with 217.67 crore rupees in fiscal year 23, the value of UPI frauds has surged nearly eightfold. Reported credit-card, debit-card and net-banking fraud cases fell from 2.93 lakh in fiscal year 24 to 1.45 lakh in fiscal year 25 and then to 5,996 cases worth 18.60 crore rupees in fiscal year 26. The fiscal year 24 rupee value is missing from the captions. Case growth had spiked 36.5 percent the previous year. Scammers are described as following the money onto UPI, where instant irreversible transfers meet social engineering.</p>
+        <p>The government highlighted device binding, PIN-based two-factor authentication, daily transaction limits, SMS and radio alerts, RBI awareness drives, and NPCI's AI and machine learning fraud monitoring for banks. The open question is whether the RBI and NPCI should mandate cooling-off periods for high-value UPI transfers and stronger bank liability. The on-air argument is that SMS alerts, device binding and a UPI PIN cannot protect a person already tricked by a cloned voice or a fake parcel call into typing that PIN.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Lok Sabha figures put UPI fraud losses at a record 1,701.29 crore rupees across 19.45 lakh cases from April to November.</li>
+        <li>That eight-month total already tops 1,300.43 crore rupees lost in the whole of last year, according to the written account. Speech gives 17.25 lakh cases for the previous year and does not capture that year's rupee total.</li>
+        <li>Case growth slowed to 12.8 percent, while the value stolen jumped 30.8 percent. Speech attributes the tabling to Pankaj Choudhary on 21 December.</li>
+        <li>Card and net-banking fraud cases fell to 5,996 cases worth 18.60 crore rupees in fiscal year 26.</li>
+        <li>The open question is whether the RBI and NPCI should mandate cooling-off periods for high-value UPI transfers and stronger bank liability.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Some Indian IT firms are pushing fresher bonds of three to five years</title>
+      <link>https://www.youtube.com/watch?v=2C8SPEd9auY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2C8SPEd9auY</guid>
+      <pubDate>Tue, 22 Dec 2026 10:30:22 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>2C8SPEd9auY</news:videoId>
+      <news:publishedIst>2026-12-22T16:00:22+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/2C8SPEd9auY/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Indian IT revenue grew 6.1 percent to 315 billion dollars in fiscal 2026, according to Nasscom, yet campus hiring is shrinking. A Reuters investigation across six universities found drops of 10 to 20 percent in Chennai, Pune and Jaipur and 50 percent in Bhopal. Some mid-tier firms push employment bonds of three to five years. One firm's bond ran 40 months with a penalty of up to 3 lakh rupees. The spoken account adds weaker placements in Bengaluru and Chandigarh, and says overall headcount crawled up just 2.3 percent. Shweta, described as a 20-year-old computer science student from Kolkata speaking to NDTV, is quoted as saying the promise of a degree guaranteeing an IT job "feels broken." Love Kumar, associated in the captions with placements at Chandigarh University, is quoted as saying mass hiring is giving way to smaller batches of specialised AI talent.</p>
+        <p>The spoken account says pay packages are shrinking and that bonds are moving from one or two years out to three, four or sometimes five years. Legal notices reviewed by Reuters are said to show Asura Technologies, whose clients include Infosys and Flipkart, required graduates to sign a 40-month bond with a penalty of up to 3 lakh rupees. Writing refers only to "one firm." The firm name comes from the generated captions and should be treated as uncertain. Jason Furman is cited as saying AI is hurting young workers while earlier technologies were usually good for them and bad for their parents. Stanford researchers are cited for US young-worker employment in AI-exposed fields such as software and accounting being 19 percent lower than in less exposed fields since ChatGPT launched. France's central bank is cited for a 28 percent drop in hiring of 21- to 29-year-olds in AI-exposed jobs. South Korea's central bank is cited for 285,000 fewer jobs for young workers.</p>
+        <p>Salesforce is said to have halted hiring new engineers, and Shopify to have told managers to prove AI cannot do a job before requesting headcount. The US group Irreplaceable is said to have organised October walkouts across roughly 50 colleges and high schools demanding an AI freeze. A year of Indian youth protests over education and economic anxiety is described as the biggest challenge of Prime Minister Narendra Modi's 12 years in power. Emmanuel Macron is said to have warned this month that refusing to hire young people because of AI is stupidity that breaks the pipeline for future leaders. The on-air question is whether government should ban multi-year fresher bonds and, in speech, subsidise entry-level apprenticeships. The account notes that researchers have cited higher interest rates and remote work, and that not every economist expects a permanent AI job collapse. The remaining question is who becomes the senior architect in 2032 if firms stop hiring and mentoring freshers today.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Nasscom figures put Indian IT revenue growth at 6.1 percent to 315 billion dollars in fiscal 2026. Speech adds headcount growth of just 2.3 percent.</li>
+        <li>A Reuters investigation across six universities found campus hiring down 10 to 20 percent in Chennai, Pune and Jaipur and 50 percent in Bhopal. Speech adds Bengaluru and Chandigarh.</li>
+        <li>Some mid-tier firms push bonds of three to five years. One firm's bond ran 40 months with a penalty of up to 3 lakh rupees. Speech names that firm as Asura Technologies; that name is uncertain.</li>
+        <li>The open question is whether government should ban multi-year fresher bonds, or whether India's mass-hiring IT dream is over.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>EXL marks 27 years with a culture claim built on clinical, scientific and technical staff</title>
+      <link>https://www.youtube.com/watch?v=vjA1KE5xaRw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=vjA1KE5xaRw</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:20 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>vjA1KE5xaRw</news:videoId>
+      <news:publishedIst>2026-12-22T14:00:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/vjA1KE5xaRw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>EXL says that 27 years in, it has gone from building payment integrity in healthcare to turning humans into superhumans with AI, and that the team is delivering real results with measurable outcomes. Culture is described as a playground for talent to grow, learn and build with doctors, nurses, data scientists, AI PhD scientists, technologists and operators. No speaker is named. Speakers state tenures of 18, 14, 18, 18, 12 and 16 years. One speaker says they joined EXL 15 years back without knowing what the journey would become. A speaker says they act as a special investigation unit in payment integrity in healthcare. Another says EXL's north star is ensuring real results and measurable, with that spoken sentence cut off. One caption line renders the company as Excel; the written name is EXL. These are EXL's own claims.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>EXL is marking 27 years and describes a shift from payment integrity in healthcare to using AI to make humans into superhumans.</li>
+        <li>The talent pool is described as doctors, nurses, data scientists, AI PhD scientists, technologists and operators.</li>
+        <li>Speakers are unnamed. Speech adds tenures, a special-investigation-unit description of payment-integrity work, and continuous learning.</li>
+        <li>One spoken line says Excel. The written name is EXL. The measurable-outcomes line is complete in writing and cut off in speech.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Front Page account of the Bank of Maharashtra case also covers Rattle and GPT-Live-1.2</title>
+      <link>https://www.youtube.com/watch?v=N1WMxZAvhYo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=N1WMxZAvhYo</guid>
+      <pubDate>Tue, 22 Dec 2026 04:10:51 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>N1WMxZAvhYo</news:videoId>
+      <news:publishedIst>2026-12-22T09:40:51+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/N1WMxZAvhYo/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A 92 crore rupee cyber heist has allegedly siphoned funds from Bank of Maharashtra accounts, including government and BCCI funds, after criminals compromised the bank's internal payment authorisation system. The spoken opening says 92.54 crore rupees. A later segment says more than 92 crore rupees moved through 1,113 items the captions leave unnamed, into accounts at 57 banks, between 14 and 17 December. The case surfaced after a corporate customer reported an unauthorised debit of 4.5 lakh rupees. Suspicious activity was found in MahaPay. By 18 December the bank had complained to Pune cyber police. Pune police preliminary findings say attackers compromised the maker-checker mechanism. Additional Commissioner Tejashwi Satpute is quoted as saying administrative privileges were allegedly manipulated. Writing from earlier accounts used Tejashree; this spoken account says Tejashwi. The cyber coordination centre is captioned as 14C. On 20 December the bank restored 90.06 crore rupees, including 86.14 crore to the Mukhyamantri Gram Sadak Yojana account and 3.92 crore to the BCCI. The BCCI said it suffered no financial loss. Individual customer-account totals were still being assessed.</p>
+        <p>The same account covers Gujarat's GCC policy, launched by Chief Minister Bhupendra Patel, with targets of at least 250 new units, more than 50,000 jobs and 20,000 crore rupees, running to March 2031. The first incentive model reimburses a quarter of eligible capital spending up to 400 crore rupees over five years. The second reimburses 35 percent of operating costs; the host first said annual ceilings rising to 8 crore rupees, then corrected that to 80 crore. CLAT 2027 is described with a score of 102.5 that produced rank 113 last year and rank 5,142 this year. Speech names students Prem Vinod Parvani and Kedar Manoj Amanji, and detectors as Pungram, originality.ai and GPT zero. The convener is named as Professor Nandimath Om Prakash V of WBNUJS and is quoted as saying no AI tests were run. TeamLease is cited for 13,000 to 14,000 returns from the United States through December 2026; the written lead and opening used about 14,000. Andhra Pradesh Chief Minister N. Chandrababu Naidu is said to have unveiled a 10-qubit superconducting processor on 21 December in Vijayawada. Speech names Qubitforge and a firm captioned as QB Now and later QB Tech. Gate fidelity, coherence times and readout error rates are not public.</p>
+        <p>A long interview with Bullet co-founder Saurabh Kushwaha is included. Speech also spells the surname Kushwah in earlier accounts; this account says Kushwaha. Download and user figures conflict: 28 million downloads and about 7 million monthly users, then close to 20 million downloads and around 300,000 monthly paying users. Anthropic co-founder Sam McCandlish is said to have announced on 18 December that public Claude would block LLM pre-training research while internal research models would not face those limits. That spelling differs from the McLandish rendering in the later Opus 5.6 account. Anthropic's Rattle, published 17 December, is described as an Apache 2.0 language meant to prove programs down to machine code, and also as an unmaintained research preview whose proof checker ANT is described as currently unverified. The repository is said to have passed 21,000 GitHub stars in about three days. OpenAI rolled out GPT-Live-1.2 on 18 December as the default voice model. OpenAI's system card is cited as rating it high for biological and chemical capabilities: 45.7 percent against a 31 percent cutoff on multi-select virology questions, and a raw refusal rate of 58.3 percent on severe bio-risk jailbreaks, raised to 90.3 percent with a system-level refusal prompt. The written description said the broadcast would cover what account holders can do to protect themselves from cyber fraud; the spoken account does not include a distinct consumer-protection segment.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The Bank of Maharashtra case is described as an alleged 92 crore rupee heist. Speech also says 92.54 crore, and later more than 92 crore through 1,113 items the captions leave unnamed, across 57 banks.</li>
+        <li>On 20 December the bank restored 90.06 crore rupees. The BCCI said it suffered no financial loss. The spoken police name is Tejashwi Satpute.</li>
+        <li>Gujarat's GCC policy targets 20,000 crore rupees. The 35 percent operating-cost model was first given an 8 crore annual ceiling, then corrected to 80 crore.</li>
+        <li>CLAT 2027 figures include rank 5,142 for a 102.5 score. Speech names Pungram and Nandimath. TeamLease returns are put at 13,000 to 14,000, while the written lead says about 14,000.</li>
+        <li>Anthropic's Rattle is described as a language for proving programs down to machine code, and as an unmaintained research preview. GPT-Live-1.2 is described as OpenAI's default voice model from 18 December.</li>
+        <li>The co-founder spelling here is Sam McCandlish. The later Opus 5.6 account spells Sam McLandish. Both spellings are uncertain.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

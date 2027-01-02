@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Rolling feed. This file keeps editions and stories from the last 24 hours.
+  Older stories are in latest-news_older.xml. The site loads one day at a time from news/.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>latest-news.xml</link>
+    <description>News of relevance. The 2 January 2027 edition, retrieved at 07:01 IST, covers AIM Network uploads from the last 24 hours.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 02 Jan 2027 01:31:05 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2027-01-02">
+      <news:scannedAt>2027-01-02T01:31:05.122907+00:00</news:scannedAt>
+      <news:scannedAtIst>2027-01-02T07:01:05+05:30</news:scannedAtIst>
+      <news:longFormCount>3</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Saturday 2 January 2027, retrieved at 07:01:05 IST.</news:method>
+      <news:latestLongForm videoId="lx88FP-tc8U" published="2027-01-01T12:00:17Z">Ecomnets sold H-1B jobs that did not exist, and its founder pleaded guilty</news:latestLongForm>
+      <news:briefing>Saturday 2 January 2027, retrieved at 07:01:05 IST. Raju Kosuri, founder of the Virginia firm Ecomnets, pleaded guilty to visa fraud after a network of staffing companies filed H-1B applications for jobs at a Danville warehouse that had no work. The original indictment says the visa scheme generated at least $20 million. Kosuri later agreed to forfeit $20.9 million and was sentenced in December 2017 to 28 months in federal prison.
+
+A Malayalam vowel sign for ko can land on both sides of the letter ka. Manjari, a typeface by Santhosh Thottingal, uses three glyphs for that pair. Thottingal also helped engineer Meera, the typeface he identifies on the redesigned ₹500 note.
+
+Python returned 531 when two Kolkata timestamps one second apart were subtracted. The extra 530 seconds match an 8 minute 50 second change in railway time. One account says 530 clock readings never appear that day; another says 513. Individual clocks in India did not all jump.
+
+Elon Musk wrote that the academic world is mostly filled with irrelevant papers, only sometimes with fraud. Yann LeCun asked whether Musk would stop checking candidates’ publication lists before hiring researchers. Jio Financial Services confirmed a cybersecurity incident at a technology vendor of Jio Payments Bank; police-complaint reports say ₹3.63 crore moved in 17 minutes on 19 December. Tata Power’s data-centre pipeline has crossed 3.8 gigawatts, with the latest increase from green energy, and the company has not said how much has become signed supply agreements. Bengaluru’s Vyom IC raised $11.5 million led by Rainmatter for a low-Earth-orbit navigation network.</news:briefing>
+    </news:edition>
+
+    <news:edition date="2027-01-01">
+      <news:scannedAt>2027-01-01T01:36:02.347737+00:00</news:scannedAt>
+      <news:scannedAtIst>2027-01-01T07:06:02+05:30</news:scannedAtIst>
+      <news:longFormCount>11</news:longFormCount>
+      <news:shortCount>6</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Friday 1 January 2027, retrieved at 07:06:02 IST.</news:method>
+      <news:latestLongForm videoId="dlBNErqKCeo" published="2026-12-31T15:30:21Z">Santhosh Thottingal helped put Malayalam on computers and on a ₹500 note</news:latestLongForm>
+      <news:briefing>Friday 1 January 2027, retrieved at 07:06:02 IST. Bengaluru’s VyomIC, written VyomIC and spoken as Vyom IC, raised $11.5 million led by Rainmatter to build a low-Earth-orbit navigation network, with a first satellite planned for 2027 and 250 satellites by 2033. GPS signals from about 20,000 kilometres up are described as faint and easy to jam. Airlines reported around 465 GPS interference and spoofing incidents along India’s borders.
+
+On 24 and 25 December 2026 an attacker entered a Google testing environment and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google has not said whether the models’ weights were taken, and it says it found no signs that customer or user data was accessed. Jio Financial Services confirmed a cybersecurity incident at a technology vendor of Jio Payments Bank. Reports based on the police complaint say ₹3.63 crore moved in over 100 transactions between 2:48 PM and 3:05 PM on 19 December; about ₹68 lakh has been frozen.
+
+Tata Power says its data-centre opportunity pipeline has crossed 3.8 gigawatts, with the latest increase coming from green energy, and has not said how much has become signed supply agreements. C-DAC has formally accepted Rigetti’s 108-qubit quantum computer in Bengaluru; performance benchmarks for that installation have not been disclosed. The Indian Space Association says Indian space startups raised $350.19 million in 2026, more than double 2025, while a study puts the yearly private-capital need at ₹19,400 crore and the Space Activities Bill is still pending. Namakkal is piloting Theervu, a Tamil voice-to-petition app; about 220 of roughly 958 first-day petitions went through it, and no error rate has been published.</news:briefing>
+    </news:edition>
+
+    <item>
+      <title>A Malayalam vowel sign can sit on both sides of the letter ka</title>
+      <link>https://www.youtube.com/watch?v=F3nH4oX6R6k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=F3nH4oX6R6k</guid>
+      <pubDate>Fri, 01 Jan 2027 16:30:25 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>F3nH4oX6R6k</news:videoId>
+      <news:publishedIst>2027-01-01T22:00:25+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/F3nH4oX6R6k/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A single vowel sign can land on both sides of a Malayalam consonant. Typing ka and adding one vowel sign to make ko needs the sign in both places: after the letter is typed, part of the sign turns up in front. HarfBuzz is given one number for the consonant and one for the vowel sign. Using Malayalam rules and information in Manjari, it picks three glyphs, one on either side of the original letter.</p>
+        <p>Manjari is a typeface by Santhosh Thottingal. He also helped engineer Meera, the typeface he identifies on the redesigned ₹500 note. The banknote detail is attributed to the Reserve Bank of India. One account names Thottingal, Meera and the redesigned ₹500 note. Another says only that the developer who designed the font worked on the type on a 500 rupee note, without naming him or Meera.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A Malayalam vowel sign for ko can sit on both sides of the letter ka.</li>
+        <li>HarfBuzz uses Malayalam rules and Manjari to pick three glyphs for that consonant and vowel sign.</li>
+        <li>Santhosh Thottingal designed Manjari and helped engineer Meera, which he identifies on the redesigned ₹500 note.</li>
+        <li>One account does not name Thottingal or Meera and refers only to a 500 rupee note.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Ecomnets sold H-1B jobs that did not exist, and its founder pleaded guilty</title>
+      <link>https://www.youtube.com/watch?v=lx88FP-tc8U</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=lx88FP-tc8U</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>lx88FP-tc8U</news:videoId>
+      <news:publishedIst>2027-01-01T17:30:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/lx88FP-tc8U/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A Virginia company built a network of staffing firms around H-1B visas, and its founder pleaded guilty to visa fraud. Raju Kosuri, an Indian national, moved to the United States in 1999, obtained permanent residency, and in 2000 established Ecomnets in Virginia. The firm began as a conventional enterprise IT business, later moved into green IT, and developed a product called the Vertio Green PC. From 2008, and particularly after 2011, the business shifted toward recruiting foreign IT professionals and obtaining H-1B visas for them. The company name is also written EcomNets. Kosuri is later named Kosori.</p>
+        <p>Kosuri created companies that appeared to be independent IT staffing businesses: Unified Systems, United Tech, United Software Solutions and Data Systems. They were controlled by him and operated as part of the Ecomnets network. Their H-1B applications named a Danville, Virginia facility called the Green Technology Center as the workplace, backed by employment contracts, purchase orders and other documents. That green-technology centre was essentially an empty warehouse. There were no actual jobs for hundreds of foreign professionals whose applications were submitted, and no intention of employing them there.</p>
+        <p>The network secured H-1B approvals before genuine placements were lined up, then marketed the workers to other businesses and charged those businesses. Employees used fictitious identities on shell-company documents. One employee signed for United Tech as Sonia Basu and for United Software Solutions as Bose. The companies also submitted falsified leases. After approvals, beneficiaries were required to sign voluntary leave letters so the company could avoid paying them while they were benched without assignments. Under H-1B rules, employers are generally required to pay workers during periods without work. Businesses that actually employed those professionals paid Kosuri millions of dollars. The original indictment says the visa scheme generated at least $20 million in gross proceedings.</p>
+        <p>Kosuri and his wife, Niti Jaria, also concealed the ownership, location and employees of Ecomnets Federal Solutions to obtain hub-zone certification from the US Small Business Administration, which gives qualifying small businesses advantages when competing for federal contracts. The government alleged that scheme generated loan proceeds and federal contract awards. In April 2016 a federal grand jury indicted Kosuri, his wife and four other people. In August that year Kosuri and Jaria pleaded guilty to charges including conspiracy to defraud the United and visa fraud; the country name is not completed in that line. The Justice Department said the couple and their co-conspirators had fraudulently applied for more than 900 immigration benefits under the H-1B programme. Kosuri agreed to forfeit $20.9 million from his fraud schemes, including the SBA case, and in December 2017 was sentenced to 28 months in federal prison. Prosecutors described the operation as a visa-for-sale system. The case is presented as a reason genuine H-1B applicants are caught in a programme struggling to distinguish legitimate jobs from manufactured offers. The Trump administration is said to have used related concerns to justify tighter restrictions and a shift toward higher-paid H-1B positions.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Ecomnets founder Raju Kosuri pleaded guilty to visa fraud after H-1B applications named jobs at a Danville warehouse that had no work.</li>
+        <li>Unified Systems, United Tech, United Software Solutions and Data Systems appeared independent and were controlled by Kosuri.</li>
+        <li>The original indictment says the visa scheme generated at least $20 million. Kosuri agreed to forfeit $20.9 million and was sentenced to 28 months.</li>
+        <li>The Justice Department said the couple and co-conspirators fraudulently applied for more than 900 H-1B immigration benefits. The guilty-plea line stops at “conspiracy to defraud the United.”</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>One second after Kolkata midnight, Python returned 531</title>
+      <link>https://www.youtube.com/watch?v=MxFPx7ozyU4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MxFPx7ozyU4</guid>
+      <pubDate>Fri, 01 Jan 2027 11:30:08 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>MxFPx7ozyU4</news:videoId>
+      <news:publishedIst>2027-01-01T17:00:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/MxFPx7ozyU4/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A second after 23:59:59 in Kolkata, the clock read 00:08:50. Two Python timestamps exactly one second apart, when subtracted, returned 531. The extra 530 seconds come from an 8 minute 50 second change in railway time. In 1899, geologist Richard Oldham pointed out that the clock at Calcutta’s General Post Office and the clock on the Howrah platform showed different times. The city kept local time. The railway ran on the time of Madras, now Chennai. At the Madras Observatory, astronomers checked clocks by watching stars cross a line in a telescope, and time signals went out over telegraph wires.</p>
+        <p>In April 2017, Paul Eggert proposed a change to the time-zone database used by computers. For early Kolkata years he picked railway time because it was better documented, then had to account for a change in railway time itself. A notice records a new standard for India from 1 January; the year is not completed in that line. The database puts the old railway clock 5 hours 21 minutes and 10 seconds ahead of Greenwich. The new offset is given only as “5 and hours” ahead. Subtracting those offsets gives 8 minutes and 50 seconds. Not every clock in India jumped that night. The Madras Observatory says it had already started sending standard time signals in July. Even after January, Calcutta kept its own local time.</p>
+        <p>The same Python code was run with different editions of the Asia/Kolkata data. One account says three editions; another says two. Both runs start at the last local second of 1905. With the earlier file, one second later is midnight. Changing only the data file, the next second reads 8 minutes and 50 seconds past midnight. One account says 530 missing readings describe that model. Another says that after checking that day second by second, 513 readings never appear. Because both timestamps share the same Python timezone object, subtraction compares the clock readings: 8 minutes and 50 seconds for the jump plus the second that actually passed, totalling 531. Converting both readings to universal time is the check for elapsed time; that result is incomplete after “1”. Individual clocks in India followed different conventions. Oldham’s passenger needed to know which clock to use, and so did the code.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A second after 23:59:59 in Kolkata, the clock read 00:08:50. Subtracting two Python timestamps one second apart returned 531.</li>
+        <li>The extra 530 seconds match an 8 minute 50 second change from old railway time, 5 hours 21 minutes and 10 seconds ahead of Greenwich.</li>
+        <li>In 1899, Calcutta kept local time while the railway used Madras time. Not every clock in India jumped when the later standard arrived.</li>
+        <li>Accounts differ: three editions of Asia/Kolkata versus two, and 530 missing readings versus 513. The new offset and the UTC check are incomplete.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Musk and LeCun split on academia as Jio Payments Bank, Tata Power and Vyom IC lead the day’s India tech news</title>
+      <link>https://www.youtube.com/watch?v=HlRkwlWEDjg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HlRkwlWEDjg</guid>
+      <pubDate>Fri, 01 Jan 2027 03:21:34 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>HlRkwlWEDjg</news:videoId>
+      <news:publishedIst>2027-01-01T08:51:34+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/HlRkwlWEDjg/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Elon Musk says academia is mostly filled with irrelevant papers. Yann LeCun disagrees. The clash began on 28 December when an X user identified as “the big picture” revived LeCun’s past comments on peer review. Musk replied “lol” and wrote that the academic world is mostly filled with irrelevant papers, only sometimes with fraud. One account shortens that to irrelevant papers and does not mention fraud. LeCun asked whether Musk and his staff would stop looking at candidates’ publication lists before hiring for research, and wrote that Musk no longer hires research scientists, only engineers. That is tied to July 2025, when Musk deleted the researcher title at xAI. On 30 December Musk wrote that he works with hundreds of PhDs every week. After what is called SpaceX’s Starship double tower catch, Musk claimed SpaceX research would be more relevant than the combined work of every aerospace academic lab on Earth. The take is that both men are half right: academia has a publish-or-perish problem, and modern AI, including the 2017 Transformer paper, came from academic research.</p>
+        <p>Jio Financial Services confirmed a cybersecurity incident at a technology vendor of Jio Payments Bank. Reports based on the police complaint say ₹3.63 crore moved in more than 100 IMPS transactions between 2:48 PM and 3:05 PM on 19 December. The company confirmed the incident on 30 December, a day after BSE and NSE sought details. The bank had given service agents virtual accounts for cash withdrawals and commissions. A third-party firm, named only as “Epic in DeFi software and solutions,” managed those transactions on a system connected to the bank. Attackers allegedly compromised that system and diverted funds. Jio Financial said shutdown was completed within 32 minutes of detection and did not disclose the detection time or the vulnerability. Investigators froze about ₹68 lakh, just under 19 percent of the amount allegedly siphoned. Primary beneficiary accounts were traced to Baramulla in Jammu and Kashmir and to Rajasthan. The company reported no material impact on the parent. How much money will be recovered, and why the first attempts to interrupt the transfers failed, remain open.</p>
+        <p>Tata Power’s data-centre opportunity pipeline has crossed 3.8 gigawatts. In less than three months the company added an entire gigawatt, and every megawatt of that increase came from green energy. On 30 December it announced work with 20 Indian and international operators across 29 active work streams, taking the pipeline beyond 3.8 gigawatts. Distribution demand of about 430 megawatts and transmission-linked demand of 1,236 megawatts were unchanged from October. The green-energy pipeline rose from 1,150 megawatts to 2,150 megawatts. Sanjay Banga, CEO and managing director of Tata Power Renewable Energy, told Moneycontrol that operators were seeking 400 to 600 megawatts and typically wanted renewables for around 70 percent of electricity needs. He estimated India’s data-centre industry alone could generate demand for approximately 10 gigawatts of renewable power; that line stops after “renewable.” Tata Power has not said how much of the pipeline has become signed supply agreements. The Central Electricity Authority is cited as estimating that AI-led data centres could add about 26.3 gigawatts to India’s electricity demand by financial year 32.</p>
+        <p>C-DAC formally accepted Rigetti’s 108-qubit system in Bengaluru. One account calls the machine C-DAC’s 108-qubit quantum computer. The other says C-DAC accepted Rigetti’s 108-qubit Sycamore-class system, which Rigetti described as India’s largest operational quantum computer. The system is built from 12 interconnected chips. The partnership began with a September 2025 memorandum of understanding. In January 2026 Rigetti’s Indian subsidiary received an $8.4 million purchase order. In November Rigetti reported a median two-qubit gate fidelity of 99.5 percent and gate speeds of about 60 nanoseconds on what is called its Cypress one 108 Q system, from internal testing. Separate Bengaluru benchmarks were not disclosed. Rigetti CEO Subodh Kulkarni said the deployment showed the company could manufacture, deliver and qualify modular hardware outside its labs. On 22 December, a name given only as Mayte confirmed installation of a dilution refrigerator, control electronics, quantum processing units and software. C-DAC built Karn, a GPU-accelerated quantum simulator for circuits involving up to 28, with the unit missing, and Q Universe.</p>
+        <p>The Indian Space Association says Indian space startups raised $350.19 million in 2026, more than double the $157 million of 2025. One account rounds that to $350 million. Cumulative private investment reached $967.63, with the unit missing. Registered startups reached 440 by August, up from around 300. Skyroot became India’s first space-tech unicorn after crossing a $1.1 billion valuation. Pixel’s six-satellite Firefly constellation went fully operational; the firm is also spelled Pixxel. A Pixel-led consortium with Dhruva Space, Pixxel, Piersight Space and SatSure Analytics signed a deal for India’s first privately led 12-satellite national Earth-observation constellation, worth over ₹1,200 crore. An IN-SPACe and Starfish study estimates India needs ₹19,400 crore, or roughly $2.3 billion, in private capital every year. An opening figure of “19,400 crore dollars” conflicts with that rupee amount. The Space Activities Bill is still pending. Namakkal is piloting Thiruvu, a Tamil voice-to-petition app. About 220 of roughly 958 first-day petitions went through it. Collector L. Madhubalan called the app very accurate. No accuracy figure or error rate has been made public, and the district has not named the speech model or the builder.</p>
+        <p>Microsoft AI chief Mustafa Suleyman predicted that self-sustaining AI agents could run entire companies in 2027. The name is also given as Suleiman. On 29 December he outlined 15 predictions for 2027, including agents that could generate revenue and buy the compute they need. Three years earlier he had proposed giving an AI $100,000 and a few months to make a million dollars; by the end of 2026 he was calling for a ban on one possible outcome of that experiment. Andon Labs had three models run 15 businesses. The models are named Claude 3.52, GPT 6.2 Astra and Gemini 4 Neon; those names may be incomplete. Each business received $1,000 and 77 hours. All 12 paid orders were delivered, and none of the 15 businesses made a profit. Claude generated $698 across 11 sales and spent $1,468 on advertising. Astra made no sales and recorded the smallest loss, $447.</p>
+        <p>Bengaluru startup Vyom IC raised $11.5 million led by Zerodha’s Rainmatter to build a low-Earth-orbit navigation network targeting 5 centimetre accuracy, a first demo satellite in 2027, and 250 satellites. The year after “250 satellites by” is not given. The company is also named Vyomik, Vomic and Vyomize. Co-founder and CEO Lokesh Kapdal is later named Lokesh Kavda. He said he and co-founders built a 420-metre Hyperloop setup at IIT Madras, then drone swarms. At a Gujarat drone show, off-the-shelf GNSS gave only 3 to 5 metres; after security jammers hit the correction link, they lost telemetry for 26 drones. He said a GPS signal arrives at about minus 130 dBm while a receiver noise floor is about minus 100 dBm, and that an eighth-grader with about $100 of software-defined radio and 1 to 2 watts could jam a 10 kilometre radius. Airlines reported around 465 GPS interference and spoofing incidents along India’s borders between late 2023 and early 2025. IN-SPACe support for space-grade atomic clocks was first given as ₹12,55 crore and then corrected to ₹12.55 crore. A cited study says 37 percent of consumers start searches with AI instead of Google. Oxford’s word of the year is treated as slopaganda; one list of options names only doomerism, microdrama and slopganda.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Musk wrote that the academic world is mostly filled with irrelevant papers, only sometimes with fraud. LeCun asked whether Musk would stop checking publication lists before hiring researchers.</li>
+        <li>Jio Financial confirmed a vendor incident at Jio Payments Bank. Police-complaint reports say ₹3.63 crore moved in 17 minutes on 19 December; about ₹68 lakh has been frozen. The vendor name is incomplete.</li>
+        <li>Tata Power’s data-centre pipeline has crossed 3.8 gigawatts, with the latest gigawatt from green energy. Signed supply agreements have not been disclosed.</li>
+        <li>C-DAC accepted Rigetti’s 108-qubit machine in Bengaluru. One account calls it Sycamore-class. Bengaluru benchmarks were not disclosed.</li>
+        <li>Indian space startups raised $350.19 million in 2026. A study puts the yearly private-capital need at ₹19,400 crore. The Space Activities Bill is still pending.</li>
+        <li>Vyom IC raised $11.5 million led by Rainmatter. The CEO is named Lokesh Kapdal and later Lokesh Kavda. The 250-satellite year is not given.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Friday 18 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-18.xml</link>
+    <description>News for Friday 18 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 18 Dec 2026 01:35:58 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-18">
+      <news:scannedAt>2026-12-18T01:35:58.604799+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-18T07:05:58+05:30</news:scannedAtIst>
+      <news:longFormCount>14</news:longFormCount>
+      <news:shortCount>10</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Friday 18 December 2026, retrieved at 07:05:58 IST.</news:method>
+      <news:latestLongForm videoId="1nUfuWkoNPA" published="2026-12-17T14:30:04Z">India and the EU sign a trade deal that still leaves every visa with the destination country</news:latestLongForm>
+      <news:briefing>The morning's through-line: India and the European Union have signed a trade deal that still leaves every visa with the country a worker is entering, Piyush Goyal says India could need $150 to $200 billion of imported computing hardware, and OpenAI's own chip test shows a 17-times power lead that shrinks once the wait stretches past a few seconds.
+
+Friday 18 December 2026, retrieved at 07:05:58 IST. The agreement was signed in Brussels after almost twenty years of talks. India gets assured access to 144 EU service sectors, including IT. The routes named are company transfers, contract work, independent practice and business visits. Nothing takes effect until the European Parliament approves it, expected in the first half of 2027. India still has no EU decision that would let Europeans' personal data move freely.
+
+The plan to buy $500 billion of American goods is not legally binding. Goyal has indicated that $150 to $200 billion of imported computing hardware, including Nvidia GPUs, could be needed, and he estimates that India's data-centre sector could attract about $200 billion over six to seven years. Those are separate figures. Google's $15 billion Visakhapatnam hub and an OpenAI partnership that starts at 100 megawatts are named as places the machines are going. The written name of the Tata business is HyperVault. The spoken name is HyperVerge, and the expansion figure stops at one.
+
+On a SemiAnalysis test, OpenAI's first chip, written as Jalapeño, is said to deliver up to 17 times the performance per watt of Nvidia's Vera Rubin at the fastest point, about 4.4 seconds. The lead is about 3.2 times a few seconds later and 1.4 times at 13 seconds. OpenAI submitted the result itself. Spoken forms of the chip include Alapinio, Llama-Pinio, Alamosa, Halapin and Jalapeno.
+
+Seventy-two hours after a promise of three times more use of GPT-6.3 Astra, OpenAI put Chat and Work on one shared quota. Images burn three to five times a text turn. Paying subscribers are described as moving to Claude. The spoken account also names Gemini.
+
+Westpac wants AI agents to replace some of about 12,000 offshore contractors whose work is supplied by TCS, Infosys and Genpact. Finance chief Nathan Goonan says work that needed 10 to 12 people can be done by three. A data-warehouse migration is said to have fallen from $70 million to $35 million. How many contractors would go is not stated.
+
+Amazon and Microsoft are joining a White House accord on superintelligence, taking it to eight companies with OpenAI, Anthropic, Google, Meta, Nvidia and SpaceX. The commitments are voluntary. The first deadline for the original signatories is 31 December.
+
+A 109-million-parameter model associated with Yann LeCun scored higher than Qwen2.5-72B on a test of how text lines up with images. That test does not measure reasoning or coding, and the proof is already being challenged.
+
+Zerodha's Rainmatter led an $11.5 million round into Bengaluru's VyomIC for a 250-satellite navigation network aimed at 5 centimetre accuracy, with a first satellite in 2027. About 465 GPS spoofing incidents have been logged near India's borders.
+
+Bengaluru's Unmannd raised 47.65 crore rupees, led in the written account by Accel with Speciale Invest, at an estimated 306 crore rupee valuation. The Titan 30 lists a 30 kg payload and a 20,000-foot ceiling. No Army order is public.
+
+OpenAI says an internal model proved Beal's conjecture, a 33-year-old problem with a $1 million prize. The written account adds a 45-page paper and 176,000 lines of Lean code, and says checks at MIT found that the code compiles. That is not described as peer review.
+
+A missing stretch of Bengaluru's Pink Line turns a trip from MG Road to IIM Bangalore into 15 stops on four trains. One code is said to hold a planner for all 7,656 trips among 88 stations, using the network as it stood on 16 December 2026.</news:briefing>
+    </news:edition>
+
+  </channel>
+</rss>

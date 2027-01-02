@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  One calendar day in India time: Monday 28 December 2026. The site fetches this file only when that day is selected.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:news="urn:latest-news:1">
+  <channel>
+    <title>Latest</title>
+    <link>news/2026-12-28.xml</link>
+    <description>News for Monday 28 December 2026.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 01:33:29 +0000</lastBuildDate>
+    <generator>Latest news reader</generator>
+
+    <news:edition date="2026-12-28">
+      <news:scannedAt>2026-12-28T01:33:29.276151+00:00</news:scannedAt>
+      <news:scannedAtIst>2026-12-28T07:03:29+05:30</news:scannedAtIst>
+      <news:longFormCount>1</news:longFormCount>
+      <news:shortCount>1</news:shortCount>
+      <news:videosTab>https://www.youtube.com/@aimmediahouse/videos</news:videosTab>
+      <news:shortsTab>https://www.youtube.com/@aimmediahouse/shorts</news:shortsTab>
+      <news:method>Monday 28 December 2026, retrieved at 07:03:29 IST.</news:method>
+      <news:latestLongForm videoId="e6NgUVwipLI" published="2026-12-27T15:00:11Z">The same twelve prices reached both counters, and one number sat 50 paise behind</news:latestLongForm>
+      <news:briefing>Monday 28 December 2026, retrieved at 07:03:29 IST. The same twelve prices reached both counters. One number sat 50 paise behind, at ₹248.50 or ₹249. In an early Android comparison, Zerodha’s developers sometimes saw stock prices trail the original Kite app by up to a second. Engineer Ajin Asokan’s account leads from that lag to a rooftop water tank, a bet on Flutter, and a prototype built in about a week. The demonstration used made-up prices. Live Kite was not measured, and the precise cause of the historical lag was not reconstructed.
+
+Bengaluru and Leeds play on 22 yards, and a map measurement disagreed. One map, two 22-yard test lines, and a shortcut produced a 36-yard pitch. The lines are synthetic. The mistake was in the code that converted pixels to yards. Measuring from coordinates, rather than counting pixels, put both pitches back at 22 yards.</news:briefing>
+    </news:edition>
+
+    <item>
+      <title>Twelve prices arrived, and one counter still missed the jump to 251</title>
+      <link>https://www.youtube.com/watch?v=_9ud4jVxS5c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_9ud4jVxS5c</guid>
+      <pubDate>Mon, 28 Dec 2026 16:30:09 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>_9ud4jVxS5c</news:videoId>
+      <news:publishedIst>2026-12-28T22:00:09+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/_9ud4jVxS5c/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Both counters got the same 12 prices. One screen still missed the jump to 251. The written account names that miss as ₹251. The spoken opening asks why one counter is 50 paise, then stops. Zerodha’s engineers once saw prices lag by up to a second in an early Android test of Kite.</p>
+        <p>The prices and display rules were made for this experiment. Zerodha’s public Python library read a set of made-up prices. Twelve prices arrived in a second. Each counter could update six times. Counter A took them in order. Counter B picked the latest. A needed another second to catch up. B skipped the jump to 251. After the update rate was doubled, both counters caught the jump. Every price arrived. The question left open is which prices a person actually saw.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Both counters received the same 12 prices. One counter missed the jump to 251.</li>
+        <li>The written account names ₹251. The spoken opening stops at 50 paise.</li>
+        <li>In the experiment, 12 prices arrived in a second and each counter could update six times.</li>
+        <li>Zerodha’s engineers once saw prices lag by up to a second in an early Android test of Kite.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sridhar Vembu says taste is what survives when syntax becomes cheap</title>
+      <link>https://www.youtube.com/watch?v=ElM86TnJlaA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=ElM86TnJlaA</guid>
+      <pubDate>Mon, 28 Dec 2026 16:15:20 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>ElM86TnJlaA</news:videoId>
+      <news:publishedIst>2026-12-28T21:45:20+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/ElM86TnJlaA/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Zoho founder Sridhar Vembu says he no longer writes any code by hand. The spoken account quotes him on X: “As of today, I don’t write any code by hand.” The spoken account also calls him chief scientist. A day later, on December 26th, he wrote of extraordinary individual productivity combined with much slower team-level productivity.</p>
+        <p>The spoken account says developers spin through endless coding cycles, testing approach after approach and burning large amounts of AI tokens. When syntax becomes cheap, Vembu’s answer is taste. The written title says taste beats AI coding speed. The spoken close asks whether people will drown in fast, bloated AI-generated software. A linked Zoho salary-hike story is not part of this account.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Sridhar Vembu says he no longer writes any code by hand. The spoken quote is: “As of today, I don’t write any code by hand.”</li>
+        <li>On December 26th he wrote of extraordinary individual productivity combined with much slower team-level productivity.</li>
+        <li>When syntax becomes cheap, his answer is taste.</li>
+        <li>The written title treats that as a verdict. The spoken close is a question about bloated AI-generated software.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India’s 1-trillion-parameter AI target still has no named paymaster</title>
+      <link>https://www.youtube.com/watch?v=bAF4F_2a6cc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=bAF4F_2a6cc</guid>
+      <pubDate>Mon, 28 Dec 2026 15:45:31 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>bAF4F_2a6cc</news:videoId>
+      <news:publishedIst>2026-12-28T21:15:31+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/bAF4F_2a6cc/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The government is working to support at least two Indian players to build a 1-trillion-parameter AI model. Going from 105 billion parameters to one trillion is a tenfold leap. The written account attributes the 105 billion figure to Sarvam. The spoken account says 105 billion parameters and does not name Sarvam. The spoken account also calls the planned system the country’s first one-trillion-parameter model. The announcement is a target, not a contract.</p>
+        <p>Even if two Indian labs build such a model, the spoken account asks who will pay to run it. Academic researchers received just 0.8 percent of India AI’s computing subsidy, while model builders took almost everything else. No private Indian player has the resources to build a frontier model from scratch on its own. The remaining choice is two ISRO-style frontier giants, or smaller, profitable models that solve Indian problems today.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>The government is working to support at least two Indian players to build a 1-trillion-parameter AI model.</li>
+        <li>The jump from 105 billion parameters is tenfold. The written account names Sarvam; the spoken account does not.</li>
+        <li>The announcement is a target, not a contract.</li>
+        <li>Academic researchers received 0.8 percent of India AI’s computing subsidy. No private Indian player can build a frontier model alone.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Moving JPMorgan’s India GCC home would cost $10-11 billion</title>
+      <link>https://www.youtube.com/watch?v=UZZj54VjG1c</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=UZZj54VjG1c</guid>
+      <pubDate>Mon, 28 Dec 2026 15:15:39 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>UZZj54VjG1c</news:videoId>
+      <news:publishedIst>2026-12-28T20:45:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/UZZj54VjG1c/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>JPMorgan Chase’s India centre has over 60,000 people and costs around $3 billion a year to run. Moving that work back to the United States would cost $10-11 billion. The written account attributes those figures to AIM’s Yukta Baid, who covers GCCs and policy. The spoken account does not name the speaker. The title uses $10 billion. The written and spoken accounts use $10-11 billion.</p>
+        <p>GCC growth is not going anywhere, because moving these centres home would cost more than continuing to operate them in India. Smaller units could be set up instead of a 60,000-person centre. The year 2027 is a year of accountability: a GCC must prove value to US, Europe or Japan headquarters. If 90 percent or 80 percent of a job can be automated, the spoken account starts a warning and then stops.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>JPMorgan Chase’s India centre has over 60,000 people and costs around $3 billion a year to run.</li>
+        <li>Moving that work back to the US would cost $10-11 billion. The title uses $10 billion.</li>
+        <li>The written account attributes the figures to Yukta Baid. The spoken account does not name the speaker.</li>
+        <li>Smaller units may replace 60,000-person centres. In 2027, GCCs must prove value to headquarters.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Trump’s jobs review names Kroger, and Indian GCCs are on notice</title>
+      <link>https://www.youtube.com/watch?v=tE0wu4a-7Pw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tE0wu4a-7Pw</guid>
+      <pubDate>Mon, 28 Dec 2026 14:45:34 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>tE0wu4a-7Pw</news:videoId>
+      <news:publishedIst>2026-12-28T20:15:34+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/tE0wu4a-7Pw/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A White House memo has ordered a review of US companies moving white-collar jobs overseas. The spoken account says Donald Trump signed the memo. Kroger is cutting 3,000 US corporate roles while setting up a hub in Bengaluru. The written account attributes the breakdown to AIM’s Yukta Baid. The spoken account does not name her. Jobs are at stake. The spoken opening starts there.</p>
+        <p>JPMorgan Chase’s India centre has over 60,000 people, costs around $3 billion a year to run, and would cost $10-11 billion to move back to the United States. TCS took Best Buy’s centre for ₹1 lakh. The spoken account asks what is happening behind deals like these. The work can be automated by AI. Seventy-five AI-backed engineers can do the work of an odd 200; that phrase may be uncertain. Big campuses then lay people off. The written question is whether American companies can really pull back from India. The spoken question is whether they are already too tied into India to pull back.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A White House memo ordered a review of US companies moving white-collar jobs overseas. Kroger is cutting 3,000 US corporate roles while setting up a Bengaluru hub.</li>
+        <li>JPMorgan Chase’s India centre has over 60,000 people. Moving that work home would cost $10-11 billion.</li>
+        <li>TCS took Best Buy’s centre for ₹1 lakh.</li>
+        <li>The spoken account says 75 AI-backed engineers can do the work of an odd 200, and that big campuses then lay people off.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Washington’s GCC review changes nothing on paper, and moving JPMorgan’s India work home could cost $10-11 billion</title>
+      <link>https://www.youtube.com/watch?v=MLr53nw8BIQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=MLr53nw8BIQ</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:56 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>MLr53nw8BIQ</news:videoId>
+      <news:publishedIst>2026-12-28T20:00:56+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/MLr53nw8BIQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 24 December, US President Donald Trump signed a White House memo ordering a review of US companies moving white-collar jobs overseas, including through global capability centres. A fact sheet named Kroger, which is cutting 3,000 US corporate roles while setting up a hub in Bengaluru. The written account names the guest Yukta Baid. The spoken introduction is Yukta Behl; later she is addressed as Bhukta and, at the close, as Yutika. The host identifies herself as Antara.</p>
+        <p>In practical terms, Baid says, the memo changes nothing right now because it is a formal review. There is no offshore tax and no order for GCCs to shut down. She distinguishes the review from an offshore-tax proposal she associates with what is spoken as the higher act or hire act. Two clocks have started. At a 45-day mark, due early, economic and labour officials must report how many US white-collar jobs in finance, accounting, IT and similar sectors are moving, and how that affects American jobs and wages. A 90-day review asks whether government-contract rules can stop federal contractors and subcontractors from sending work offshore. The memo did not name India, Bangalore or any other city or country. Kroger was singled out.</p>
+        <p>Baid says Bengaluru tech workers should watch the tone and context. This year’s PERM-related measures and H-1B stoppages were earlier signals. One host question is spoken as a Kroger sperm green card freeze; later speech refers to the perm, so the intended term is uncertain. Jobs are at stake, and apprehension is real. Industry analysts told her GCC growth is not going away. She attributes to Gaurav Vasu of Unearth Insight that JPMorgan Chase’s India centre has over 60,000 people and costs around $3 billion a year to run, that moving that work back to the US would cost $10-11 billion and take multiple years, and that existing operators therefore have little reason to relocate. Smaller units, rather than 60,000-person centres, are a more plausible response.</p>
+        <p>Federal contractors were singled out first because many GCCs rely on IT services firms such as TCS and Wipro for federal work, and because US officials have data apprehensions about that work. GCC heads she spoke with did not seem too worried, though hiring, especially fresher hiring, could be affected. Some are wary of owning more work in India if a hire-act tax arrives. Industry analysts see Kroger as poorly timed: it announced US job cuts while LinkedIn openings for Bangalore were visible, in a year of greenfield GCC expansion, including into tier-two cities and newer states beyond Karnataka. Wage arbitrage remains a factor. Analysts told her much of the offshore shift is about paying the AI bill after management realised how expensive tokens are. Companies may stop announcing India or US headcount, as IBM already does. Analysts expect more of that in 2027.</p>
+        <p>Microsoft and Amazon appear to be doing similar things more quietly: reports of layoffs exist, but they are also hiring for niche skills rather than at scale, waiting for more US clarity. Asked what happens if 37 percent of corporate staff is cut, a figure the host supplies, Baid says the career ladder breaks. Junior executives leave, senior people lack teams and may leave, and remaining staff lose mentors. US workers training Bengaluru replacements damages morale and trust. Indian employees whose US counterparts were laid off can doubt their own jobs. Asked whether Washington can unwind about 1,800 US-run GCCs, a number the host supplies, she says practically no. Washington’s real leverage is over contractors and subcontractors, plus visa restrictions, because many GCC hires hope eventually to move to headquarters. The host asks whether a $100,000 H-1B visa could push more work to Bengaluru. Baid questions whether the United States has the infrastructure and talent to sustain work now done even in Bangalore alone. She does not think tax or procurement rules will scare off new GCC entrants. Some may start with about a 50 percent team in a city such as Hyderabad or Bangalore and scale later.</p>
+        <p>AIM tracked 11 GCC exits this year touching 19,000 people. Baid attributes many sales to US official scrutiny of offshoring, company contact with officials, and questions about whether centres pay off or can be automated by AI. TCS taking Best Buy’s centre for ₹1 lakh is, she says, a token amount on paper for a multi-year servicing deal whose exact term was not specified. Best Buy is not worth only one lakh. Headquarters that conclude a captive adds little value and can be automated may hand work to IT services firms such as TCS, Wipro and HCLTech while slowly exiting. She and, she says, industry experts think Trump’s offshoring spotlight could trigger a bigger wave of captive sell-offs next year. Engineers moved from a captive to an IT services buyer are left in limbo amid Indian IT layoffs. Upskilling or retraining to what those firms want is the need of the hour.</p>
+        <p>GCC headcount growth had already plateaued before the memo, shifting from mass hiring to niche skills. GCC heads told her they do not want a basic software engineer. Some freshers, described as AI native and used to tools such as Claude, may adapt better than some middle managers. On the host’s premise that 75 AI-backed engineers can do the work of an odd 200, she says big campuses then lay people off. IT services no longer do the mass campus hiring academic institutions expect. A GCC might take the first 20 percent from an institution and IT services the next 10 or 20 percent, leaving about 60 percent for colleges to address. Some institutions are partnering with GCCs, including retail GCCs, on training. Routine testing and QA roles fell 20 percent between the first and second half of the year, while cloud engineering and cybersecurity rose. GCCs will pay a 30 to 50 percent premium for niche skills, while appraisals for existing staff are not that high. She cites 54 percent of AI-exposed employees already inside GCCs seeing flat pay while lateral hires get 50 percent bumps, and attributes this to competition and poaching.</p>
+        <p>The host says fresher hiring dropped to 9 percent. When Baid asked GCC heads whether they would hire freshers next year, a good 80 percent said yes and 20 percent would not answer, often because of academic partnerships and internships of six months. Hikes of 16 to 21 percent are going to AI and ML roles, including specialised roles such as AI architect and people who manage AI agents, which she says can take the work of 30 or 40 people, plus cybersecurity and cloud consulting. Forward deployed engineers are in demand because GCCs opening for niche work want specialists who know the software and can talk about it. Europe and Japan are already setting up GCCs in India. If the US had 43 new GCCs in India, Europe was not far behind with 24. The US share of foreign GCC office leasing dipped from 69 percent to 64 percent, Europe rose to nearly 27 percent, Asia Pacific as a whole rose to 8 percent, and American firms still drive roughly 64 percent of all GCC additions. Heading into 2027, she calls it a year of accountability. If 90 or 80 percent of a job can be automated, the centre may be at risk. She is watching retail and consumer-led GCCs, naming Starbucks, L’Oréal and Heineken as having set the mood. Some spoken phrases, including Namma Bengaluru hotels, ORR’s talent, and poster child of Gupta, are unclear and are not treated as established facts.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Trump signed a White House memo on 24 December ordering a review of US companies moving white-collar jobs overseas. A fact sheet named Kroger, which is cutting 3,000 US corporate roles while setting up a Bengaluru hub.</li>
+        <li>The written account names the guest Yukta Baid. Spoken forms include Yukta Behl, Bhukta and Yutika. The host is Antara.</li>
+        <li>The memo is a formal review: no offshore tax and no order to shut GCCs. A 45-day jobs-and-wages accounting and a 90-day federal-contractor review have started.</li>
+        <li>Gaurav Vasu of Unearth Insight is cited for JPMorgan Chase’s India centre: over 60,000 people, around $3 billion a year, and $10-11 billion over multiple years to move the work back to the US.</li>
+        <li>AIM tracked 11 GCC exits this year touching 19,000 people. TCS’s Best Buy centre deal at ₹1 lakh is described as a token amount for a multi-year servicing deal.</li>
+        <li>Routine testing and QA roles fell 20 percent between the first and second half of the year. GCCs may pay 30 to 50 percent premiums for niche skills. About 80 percent of GCC heads asked said they would still hire freshers next year.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>TCS earned more with 19,000 fewer people, and AI is only part of the gain</title>
+      <link>https://www.youtube.com/watch?v=k7SO0lN0rNs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=k7SO0lN0rNs</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:35 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>k7SO0lN0rNs</news:videoId>
+      <news:publishedIst>2026-12-28T20:00:35+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/k7SO0lN0rNs/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Between April and June 2026, TCS earned more than it did a year earlier, with about 19,000 fewer people. The written figures: headcount fell from 613,069 in June 2025 to 593,798 in June 2026, while quarterly revenue rose from $7,421 million to $7,624 million. Those exact headcount and revenue numbers are written, not spoken. The written account names Siddhanth and Ravi. The spoken introduction is Siddhant and Ravi.</p>
+        <p>For decades, Indian IT worked like a taxi company: the client paid by the hour, and more revenue meant more engineers. In seven years, the revenue TCS earned per employee rose by only about 4 percent in total. NASSCOM puts the industry at $315 billion with nearly 60 lakh workers. AI can write code, test it, and answer support tickets faster, so the same trip takes less time. The client sees a shorter trip and asks for a smaller bill. Nomura says AI is now saving clients 25 to 40 percent. Before AI, the usual discount at renewal was 15 to; that figure is unfinished.</p>
+        <p>In Infosys’s September quarter, AI revenue jumped 29 percent in three months. The spoken line that it is now over a tenth of the company is unfinished. Total revenue grew 1.2 percent. The written account says the 1.2 percent figure is quarter on quarter and in constant currency. By the hosts’ calculation, everything outside AI shrank slightly that quarter. Each company decides for itself what counts as AI revenue, so some of this could be old work with a new label.</p>
+        <p>One analyst estimates that about 40 percent of the big IT firms’ gain in revenue per employee came from AI, and about 60 percent from cutting and reorganising staff. The written account places that analyst at UnearthInsight. From July to September 2026, the five biggest IT firms added a net 13,918 people, as reported by Moneycontrol. The spoken account says nearly 14,000. HCLTech added over 6,000. Wipro’s headcount fell by 6,716 in writing, and by over 6,000 when spoken. One HR leader told PTI that the entry door will not close, but it will be narrower and the bar higher.</p>
+        <p>Infosys has cut its growth forecast for this financial year to between 1 and 2 percent. HSBC forecasts growth of 2.5 to 3 percent for the top seven firms this financial year, and 3.5 to 4 percent the year after. The spoken account says HSBC expects the top seven to grow around 3 percent at best and slightly faster the year after. Two things to watch: whether revenue is growing faster than headcount, and whether new AI work is bigger than the old work being lost. If both are yes, the old taxi company has become something; that sentence is unfinished. If not, it is the same taxi with a cheaper fare. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>From April to June 2026, TCS earned more than a year earlier with about 19,000 fewer people. Written figures: headcount from 613,069 to 593,798, and quarterly revenue from $7,421 million to $7,624 million.</li>
+        <li>One analyst, named in writing at UnearthInsight, estimates that about 40 percent of the big IT firms’ gain in revenue per employee came from AI and about 60 percent from cutting and reorganising staff.</li>
+        <li>Infosys AI revenue grew 29 percent in the September quarter, while total revenue grew 1.2 percent. Each company decides what counts as AI revenue.</li>
+        <li>The five biggest IT firms added a net 13,918 people from July to September 2026, as reported by Moneycontrol. Wipro’s headcount fell by 6,716.</li>
+        <li>HSBC forecasts 2.5 to 3 percent growth for the top seven firms this financial year, and 3.5 to 4 percent the year after. The spoken account says around 3 percent at best, then slightly faster.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>TCS earned more with 19,000 fewer people, and one analyst says AI is only part of it</title>
+      <link>https://www.youtube.com/watch?v=jBE83UoQ5pQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jBE83UoQ5pQ</guid>
+      <pubDate>Mon, 28 Dec 2026 14:30:10 +0000</pubDate>
+      <category>Short</category>
+      <news:format>short_candidate</news:format>
+      <news:videoId>jBE83UoQ5pQ</news:videoId>
+      <news:publishedIst>2026-12-28T20:00:10+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/jBE83UoQ5pQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>From April to June 2026, TCS earned more than a year earlier, with about 19,000 fewer people. The spoken opening says this year, then clarifies that the comparison is the April to June quarter versus a year ago. One analyst says AI is only partly the reason. The spoken account says AI explains only about 40 percent of the gain per employee at the big IT firms, with the rest from cutting and reorganising staff. The analyst is not named.</p>
+        <p>At Infosys, AI revenue jumped 29 percent in three months. Total revenue grew just 1.2. The spoken account gives no unit or percent sign for that 1.2 figure. AI makes the old work cheaper, so clients ask for a smaller bill. The five biggest firms added nearly 14,000 people from July to September, while Wipro shrank by over 6,000. The remaining question is whether Indian IT can grow without hiring. This is not investment advice.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>From April to June 2026, TCS earned more than a year earlier with about 19,000 fewer people.</li>
+        <li>One unnamed analyst says AI explains only about 40 percent of the gain per employee at the big IT firms.</li>
+        <li>Infosys AI revenue jumped 29 percent in three months. Total revenue grew just 1.2, without a spoken unit.</li>
+        <li>The five biggest firms added nearly 14,000 people from July to September. Wipro shrank by over 6,000.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A North Korean crypto campaign stole more than $400 million, and a stolen face was used on video calls</title>
+      <link>https://www.youtube.com/watch?v=WMrX_JW7ogQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WMrX_JW7ogQ</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>WMrX_JW7ogQ</news:videoId>
+      <news:publishedIst>2026-12-28T19:30:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/WMrX_JW7ogQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>The FBI calls the campaign FaceStealer, according to the written account. The spoken account first names it Fast Dealer and later Face tailor. A Wall Street Journal investigation found stolen information from more than 1,400 victims. The written account says the campaign stole more than $400 million in crypto. The spoken account says the FBI estimates the campaign has trained more than $400 million in stolen cryptocurrency; “trained” is likely a speech-to-text error, and the written figure is stolen.</p>
+        <p>Even before a $6.3 billion hack forced Binance to pause withdrawals for several days this fall, North Korean operatives had already compromised the computers of at least five Binance workers. Binance told the Journal it was aware of those breaches and addressed them at the time. Server data showed the hackers relied on OpenAI’s ChatGPT, Anthropic’s Claude, Google’s Gemini and xAI’s Grok. The spoken account writes XAI’s Grok. AI was embedded at nearly every stage, paired with social engineering.</p>
+        <p>Hackers triggered one crypto founder into a routine video meeting, compromised his computer, and secretly recorded his face. His contacts later believed they had been on live video calls with him. Those calls ended with infected computers and wiped crypto wallets. India’s Web3, fintech and remote tech workforce lives on Zoom, Google Meet and Telegram. The old advice to verify someone on a quick video call no longer holds when an attacker can steal a face in one meeting and reuse it. The remaining questions: should AI labs be held legally accountable, or should companies treat every video call as fake until proven otherwise? Labs cannot stop every bad actor using a VPN and a stolen credit card, and social engineering existed before AI. Four heavily guarded models appearing in the same heist servers is presented as evidence that identity checks and abuse detection are not strong enough.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A Wall Street Journal investigation describes a North Korean crypto campaign. The written FBI name is FaceStealer. Spoken names are Fast Dealer and Face tailor.</li>
+        <li>The campaign hit more than 1,400 victims and stole more than $400 million in crypto, according to the written account.</li>
+        <li>Before a $6.3 billion hack, North Korean operatives had compromised computers of at least five Binance workers. Binance told the Journal it knew and addressed those breaches.</li>
+        <li>The hackers used ChatGPT, Claude, Gemini and Grok, and reused a founder’s recorded face on video calls that ended with wiped wallets.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Trump ordered two offshoring reviews, and the federal procurement review is due by 24 March 2027</title>
+      <link>https://www.youtube.com/watch?v=z3hDeW18UQU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=z3hDeW18UQU</guid>
+      <pubDate>Mon, 28 Dec 2026 13:30:05 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>z3hDeW18UQU</news:videoId>
+      <news:publishedIst>2026-12-28T19:00:05+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/z3hDeW18UQU/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 24 December, Donald Trump signed a presidential memorandum ordering a review of how American corporations move white-collar jobs. The written account says he ordered two reviews of white-collar offshoring. The memo explicitly identifies Global Capability Centres. It does not name India or impose immediate hiring curbs. Washington now wants to examine both routes by which an American company moves software development to India: hiring Indian IT services firms, and building its own engineering team in India.</p>
+        <p>Citing the Global Trade Research Initiative, American companies operate approximately 64 percent of India’s 2,117 GCCs. The spoken line stops at 2,117. The latest NASSCOM report puts India’s overall GCC industry revenue at $98.4 billion in financial year 26, employing 23.6 lakh professionals. The written account states the $98.4 billion figure and about 64 percent of 2,117 GCCs. The White House cited Kroger: the retailer plans to eliminate 3,000 corporate positions, 37 percent of its corporate workforce, while establishing an overseas centre employing financial analysts, auditors, logistics specialists and real estate. That spoken list stops there. The memo does not establish how many of those positions will move overseas.</p>
+        <p>The chairman of the Council of Economic Advisers has 45 days to submit an economic assessment, with the commerce and labour departments and the White House economic policy team, identifying occupations most affected and, where possible, estimating American employment and wage losses. A second review gives the domestic policy team 90 days, with the Office of Management and Budget and the President’s economic advisers, to examine offshoring’s effect on federal procurement cost and efficiency, including whether the Federal Property and Administrative Services Act of 1949 gives Trump authority to discourage or prohibit offshoring by federal contractors. An Indian software company delivering through an American prime contractor could fall within future restrictions. Recommendations could include an executive order. The procurement assessment is due by 24 March 2027. NASSCOM has urged Washington to consider the contribution of global technology teams to American leadership in AI and cybersecurity. The open question is whether future limits would cover only federally funded work or also commercial work in the same company.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Trump ordered reviews of white-collar offshoring on 24 December. The memo identifies GCCs, does not name India, and imposes no immediate hiring curbs.</li>
+        <li>US companies run about 64 percent of India’s 2,117 GCCs. NASSCOM puts the industry at $98.4 billion in FY26, employing 23.6 lakh professionals.</li>
+        <li>Kroger plans to eliminate 3,000 corporate positions, 37 percent of its corporate workforce, while establishing an overseas centre. The memo does not say how many of those jobs will move overseas.</li>
+        <li>A 45-day economic assessment and a 90-day federal procurement review are under way. The procurement review is due by 24 March 2027.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>From 1 January, every KEONICS course is to include AI, and fees are still unpublished</title>
+      <link>https://www.youtube.com/watch?v=rPgxQQ-lIYk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rPgxQQ-lIYk</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:08 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>rPgxQQ-lIYk</news:videoId>
+      <news:publishedIst>2026-12-28T18:30:08+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/rPgxQQ-lIYk/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>From 1 January, every course at Karnataka’s state-run KEONICS centres will include AI under one common curriculum in Kannada and English. The written spelling is KEONICS. Spoken forms are Keonics and once Keonix. Minister Priyank Kharge set out the plan on Monday as the corporation marks 50 years since it was founded in 1976. The rollout runs on two platforms: a learning platform spoken as E-Janana, and a central system for students and centres spoken as QNext. Those platform spellings are uncertain. The aim is to standardise digital skilling with hands-on training, industry projects and internships.</p>
+        <p>The courses are open to anyone who has finished class 10 and to working professionals. They stack: a one-month micromaster, a three-month master, a six-month diploma, and a 12-month advanced diploma. Each step carries its own certificate. Final grades are 40 percent assignments and 60 percent online exams proctored using AI. Results are reviewed centrally before certificates. The syllabus will be reviewed every six months. A course map lists 69 micromasters, 30 masters, 10 diplomas, and three advanced; that last phrase is unfinished. Most of the map is familiar ground: Tally Prime with GST, Microsoft Office, Python, C, C++, Java with Spring Boot, .NET, Android with Kotlin, PHP and Laravel, databases, networking, AutoCAD, animation and call-centre skills. Only a few of the 69 carry AI in the title, including one on generative AI and AI productivity tools. AI in every course appears to mean AI used inside existing subjects alongside a small number of dedicated AI courses.</p>
+        <p>Reports describe a method in which students try a task on their own, then use AI tools, check the output, and declare where they used AI. KEONICS has not published how this works course by course, and it has not given fees. Reports differ on how many centres are covered, and the corporation’s website gives a figure that may be out of date. Those centre counts and the website figure are not stated. The minister tied the plan to skills and jobs beyond Bengaluru, in every taluk. Reports also present it as meant to encourage global capability centres to look past the capital. Whether employers trust the method and these certificates is an open question. For people who hire junior developers, the remaining choice is whether a course should prove that a student can write code without AI, or that the student can check what AI writes.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>From 1 January, every course at Karnataka’s KEONICS centres will include AI under one common curriculum in Kannada and English.</li>
+        <li>Minister Priyank Kharge set out the plan as the corporation marks 50 years since 1976. Spoken platform names E-Janana and QNext are uncertain.</li>
+        <li>Courses stack from a one-month micromaster to a 12-month advanced diploma. Grades are 40 percent assignments and 60 percent AI-proctored exams.</li>
+        <li>Only a few of 69 one-month courses carry AI in the title. Fees and the course-by-course method have not been published.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Skyroot’s ₹400 crore Tirupati campus is meant to lift Vikram output to 40 rockets a year</title>
+      <link>https://www.youtube.com/watch?v=b2NvfdAOZaI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=b2NvfdAOZaI</guid>
+      <pubDate>Mon, 28 Dec 2026 12:30:05 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>b2NvfdAOZaI</news:videoId>
+      <news:publishedIst>2026-12-28T18:00:05+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/b2NvfdAOZaI/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Skyroot Aerospace has broken ground on Xpanse, a ₹400 crore rocket campus on nearly 295 acres in Tirupati district. The spoken account says that on December 25th, Andhra Pradesh Chief Minister N. Chandrababu Naidu laid the foundation stone for Skyroot expanse. The year of that December 25th date is not spoken. The state allotted nearly 295 acres at a proposed space city near Sriharikota. The project is expected to generate around 300 direct jobs. Once the campus is fully operational, Skyroot says its four campuses could build up to 40 Vikram rockets a year. The company is targeting one launch every month by the end of 2027. The spoken account attributes that monthly target to co-founder and chief technology officer Naga Bharath Daka in October.</p>
+        <p>Even before Skyroot sent its first rocket into orbit, the Hyderabad-based company could produce one rocket every month, and it now wants to more than triple that capacity. Vikram-S became India’s first privately developed rocket to reach space in November 2022. On July 18th, Vikram-1 placed two satellites, spoken as Scope and Graha, into low Earth orbit. The year of July 18th is not spoken. That flight is presented as making Skyroot the first private Indian company to achieve an orbital launch from Indian soil. ISRO supported the mission through solid motor casting, static testing, stage preparation, vehicle integration and range operations. A spoken line about In-space and launch clearances may refer to IN-SPACe; that reading is uncertain.</p>
+        <p>Co-founder and CEO Pawan Kumar Chandana’s next engineering challenge is shortening manufacturing, assembly and testing cycles while keeping reliability consistent. Skyroot currently operates three Hyderabad facilities. Max-Q and Infinity collectively span 2.5 lakh square feet, then 2.55 lakh square feet; both figures are spoken in sequence. Delta V has another 1 lakh square feet of design and testing. Expanse alone will have more than 20 lakh square feet of built-up space, covering stage manufacturing, vehicle integration, liquid-engine testing, cryogenic engine testing, and storage for motors and propellants. A significant part of the expansion supports a next-generation reusable launch vehicle, with propulsion, structural and flight-control testing at one location. Tirupati’s proximity to Satish Dhawan Space Centre is expected to reduce what is spoken as transformation and launch preparation timelines; that word may be a speech-to-text error for transportation. Skyroot has announced two launches with US-based Reflex Orbital and three with Hex 20. Those customer names are as spoken. For satellite operators, the indicators are launch reliability, turnaround times, and the cost of placing payloads into specific orbits. The remaining choice is a premium for a dedicated launch, or a cheaper rideshare.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Skyroot has broken ground on Xpanse, a ₹400 crore campus on nearly 295 acres in Tirupati district. The spoken account describes a foundation stone laid by N. Chandrababu Naidu on December 25th.</li>
+        <li>Once fully operational, four campuses could build up to 40 Vikram rockets a year. The monthly-launch target by the end of 2027 is attributed in speech to Naga Bharath Daka.</li>
+        <li>The project is expected to generate around 300 direct jobs. Expanse is to have more than 20 lakh square feet of built-up space.</li>
+        <li>Spoken launch agreements: two with Reflex Orbital and three with Hex 20. Satellite names Scope and Graha are as spoken.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Sridhar Vembu no longer writes code by hand, and says AI coding speed is slowing teams</title>
+      <link>https://www.youtube.com/watch?v=7_FV64l7wX8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7_FV64l7wX8</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:33 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>7_FV64l7wX8</news:videoId>
+      <news:publishedIst>2026-12-28T17:30:33+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/7_FV64l7wX8/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>On 25 December, Zoho founder Sridhar Vembu posted on X: “as of today, I don’t write any code by hand. I did not think I would say it out loud.” The spoken account also calls him chief scientist. He now relies on multiple AI tools, with Google’s Gemini and Anthropic’s Claude on top, and praised Gemini as extremely good at code. The written account says he no longer writes any code by hand and relies on AI tools led by Gemini and Claude. A day later, on 26 December, he flagged an AI-assisted programming paradox: extraordinary individual productivity combined with much slower team-level productivity. A later spoken line calls this Vembu’s December 25th warning, even though the paradox was dated 26 December.</p>
+        <p>The account attributes the slowdown to human psychology. AI makes generating code so effortless that it permits and encourages extreme; that spoken phrase is unfinished. It can feel like a superpower. Instead of locking down a clean design and shipping, developers spin through endless coding cycles, testing approach after approach and burning large amounts of AI tokens. Vembu said the world is still learning how to put this machine to best use. Writing lines of code used to be a bottleneck. The real bottleneck has shifted to coordination, code review, testing and system architecture. If five developers experiment in five directions, someone still has to audit the resulting code before production. The spoken line is “audit that floor of code,” which may be a mishearing of flood.</p>
+        <p>When syntax becomes cheap, Vembu’s answer is taste: “what humans still have to do is to is to have taste, aesthetic, architecture and engineering taste that is the most precious commodity today.” Earlier in 2026 he warned that the industry is driving too fast in a fancy new car it barely understands how to drive, inviting; that warning is unfinished. The show’s own take is that prompting an AI to generate code will not save a career, while knowing what not to build and rejecting messy AI output will. Treating AI like an unlimited slot machine for endless experiments is called a trap: without architectural discipline, AI manufactures technical debt at light speed. A linked Zoho salary-hike story is not part of this account. The written title uses “addictive AI coding”; that word is not clearly spoken.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>On 25 December, Sridhar Vembu wrote that he no longer writes any code by hand, and that he relies on Gemini and Claude.</li>
+        <li>On 26 December he described extraordinary individual productivity combined with much slower team-level productivity.</li>
+        <li>The account attributes slower teams to easy AI code generation, endless recoding, and heavy token use. One spoken phrase around “extreme” is unfinished.</li>
+        <li>When syntax becomes cheap, Vembu’s answer is aesthetic, architecture and engineering taste.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>A Samarkand hillside photograph left two dots above a horse, and one rider may have been counted twice</title>
+      <link>https://www.youtube.com/watch?v=788GIdNz18g</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=788GIdNz18g</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:24 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>788GIdNz18g</news:videoId>
+      <news:publishedIst>2026-12-28T17:00:24+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/788GIdNz18g/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>A green dot and an orange dot sit above a horse on a hillside in Samarkand. The spoken account adds that the hillside is in present-day Uzbekistan. The question is whether they are two riders, or one person counted twice. Sergei Prokudin-Gorskii recorded the scene through three filters, one exposure at a time. The spoken name is Sergey Prokudin-Gorsky. One piece of glass holds three black-and-white pictures. A bit of cloth is bright, then gray, then almost black, because each shutter opening used a blue, then green, then red filter. Combining those records yields the cloth’s colour. He showed such work to live audiences with a projector and three lenses.</p>
+        <p>In 2004 the Library of Congress asked Blaise Agüera y Arcas to make colour composites of 1,902 glass negatives. The spoken count is 1902, which may be a thousands-separator issue. A later spoken form is Blaze. AIM wrote its own Python code to work through eight of them. The spoken account says “our own code.” Cutting the Samarkand scan into equal thirds left rocks in three places, because the glass moved between shots. Matching a crack in the rock, the red picture was lined up using 72 matches, with another 28 saved to test it. The typical gap fell from 71 pixels to about a third of one pixel. Those match counts and pixel figures are spoken only. After alignment the rocks look good, but two spots remain split.</p>
+        <p>A bright spot on the head of a rider in a dark coat moves about 30 pixels between the green and red exposures. The bright spot on the rider in front moves less than one pixel. Leaving the whole group out of the alignment gives the same result. Sliding the red picture until the two dots meet fixes one rider and splits the neighbour in two. Side by side, the pictures look like one rider caught at two different moments. The Library dates the crowd scene to 1905–1915. Its three photographic records support the interpretation of a single moving rider. Speed or an exact interval between exposures cannot be determined. Those dating and uncertainty statements are written only. The scene is Bayga, Samarkand, plate 01767. The photographer could hold a pose by a waterfall and could not keep the river still.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>A green dot and an orange dot above a horse in Samarkand may be one moving rider counted twice.</li>
+        <li>Sergei Prokudin-Gorskii recorded the scene through three filters. The spoken name is Sergey Prokudin-Gorsky.</li>
+        <li>The Library of Congress asked Blaise Agüera y Arcas to composite 1,902 glass negatives. The spoken count is 1902. AIM worked through eight of them.</li>
+        <li>Alignment used 72 matches and held out 28. A dark-coated rider’s head moves about 30 pixels between exposures; the rider in front moves less than one pixel.</li>
+        <li>The Library dates the crowd scene to 1905–1915. Speed or an exact interval between exposures cannot be determined.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Indian IT crossed $300 billion in FY26, while the largest firms grew between 0.6 and 2.8 percent</title>
+      <link>https://www.youtube.com/watch?v=PTTdQmghMBQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=PTTdQmghMBQ</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:17 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>PTTdQmghMBQ</news:videoId>
+      <news:publishedIst>2026-12-28T17:00:17+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/PTTdQmghMBQ/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>Indian IT revenue crossed $300 billion in FY26. NASSCOM is cited for 6.1 percent revenue growth, a first-time crossing of $300 billion, and $246 billion in exports. A following figure is spoken only as 1.35 lakh net, then stops, so the unit is not recoverable. A Business Standard year-end check published on 27 December is cited for a structural freeze behind the headline number. September-quarter constant-currency growth: TCS 2.8 percent, HCLTech 2.6 percent, Infosys 1.5 percent, Wipro 0.6 percent. The written account names HCLTech; the spoken account says HCL Tech. The Nifty IT index is down roughly 14 percent this year.</p>
+        <p>For 30 years Indian IT grew by adding engineers. In FY26, revenue grew 6.1 percent while overall headcount grew 2.3 percent. AI is taking over routine coding, testing and legacy work. IBM is ending H-1B sponsorship for most consulting roles. The spoken account also says green-card sponsorship, in a consulting division employing over 150,000 people worldwide. Affected staff were given weeks to relocate overseas, mostly to India, or leave. New US wage floors take effect on 9 February 2027. Under the new floors, the entry-level Level I minimum jumps from the 17th percentile to the 34th percentile of local wages, making the new entry-level floor roughly equal to the old mid-level salary and pushing average certified wages up by around $14,000. The spoken line stops after $14,000 a, so the period is not stated. The spoken account also says the floors kick in this February, while the dated rule is 9 February 2027.</p>
+        <p>A recruiter quoted in the Business Standard report says the entry door into Indian IT will not; that line breaks, then says it will only get narrower. TCS is still hiring tens of thousands of freshers even as overall headcount shrinks. The account’s conclusion is that guaranteed IT jobs for average engineering graduates are over, and that specialised talent in AI, cloud, data and cybersecurity is what fits through a narrower door. The remaining question is whether Indian colleges are ready.</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>Indian IT revenue crossed $300 billion in FY26. NASSCOM is cited for 6.1 percent growth and $246 billion in exports.</li>
+        <li>September-quarter constant-currency growth: TCS 2.8 percent, HCLTech 2.6 percent, Infosys 1.5 percent, Wipro 0.6 percent. The Nifty IT index is down roughly 14 percent this year.</li>
+        <li>FY26 revenue grew 6.1 percent while headcount grew 2.3 percent.</li>
+        <li>IBM is ending H-1B sponsorship for most consulting roles. Spoken details add green-card sponsorship and a unit of over 150,000 people.</li>
+        <li>A US H-1B prevailing-wage rule takes effect on 9 February 2027. The entry-level floor rises from the 17th to the 34th percentile of local wages.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>India’s 1-trillion-parameter AI push still has no names, launch date or extra funding</title>
+      <link>https://www.youtube.com/watch?v=NGoOZmGeaTo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NGoOZmGeaTo</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:39 +0000</pubDate>
+      <category>Video</category>
+      <news:format>video</news:format>
+      <news:videoId>NGoOZmGeaTo</news:videoId>
+      <news:publishedIst>2026-12-28T16:30:39+05:30</news:publishedIst>
+      <media:thumbnail url="https://i.ytimg.com/vi/NGoOZmGeaTo/hqdefault.jpg"/>
+      <description><![CDATA[
+        <p>MeitY Secretary S. Krishnan says the government is working to back at least two Indian players to build a 1-trillion-parameter AI model, about ten times the size of Sarvam 105B. The spoken account places that confirmation in a Hindu BusinessLine interview published on 27 December, and calls the target the country’s first one-trillion-parameter model. There are no names, launch date or extra funding yet. Krishnan himself has warned that Indian AI labs need a clear revenue model. The spoken account says that warning came last month, and that labs need a model to survive beyond government subsidies.</p>
+        <p>Under the India AI Mission, spoken as rupees 10,371.92 crore, nine startups have launched 15 indigenous foundation models on a national platform written in the spoken account as AI कोश. The named lineup is Sarvam 105B, Bharat Gen’s Param 2 17B, Gnani AI’s Ekon, Socket AI’s Eka 1, and Shoonya AI’s Science models. Those spoken names are uncertain. Going from 105 billion parameters to 1 trillion is a tenfold leap. The announcement is a target, not a contract. MeitY’s 22 December year-end review is cited for 237 users approved for compute support through financial year 26, with 111.26 million GPU hours allocated. A ThePrint analysis earlier this year found that academic researchers received just 0.8 percent of India AI’s computing subsidy, while model builders took almost everything else. Funneling GPU capacity to two frontier contenders could starve the rest of the ecosystem.</p>
+        <p>Fractal Analytics CEO Srikanth Velamakanni says no private Indian player has the resources to build a frontier model from scratch alone, and calls for a coordinated ISRO-style national mission. A later spoken line says Bharat Chen anchored at IIT Bombay with over 2.6 lakh Hugging Face downloads, and a path from 100 billion to 500 billion to one trillion parameters; earlier speech says Bharat Gen, so that later name and the roadmap wording are uncertain. MeitY has set up a benchmarking committee to grade its 15 homegrown models before picking winners. Picking two national champions behind closed doors is called a risk. The remaining questions: who will pay to run a trillion-parameter model, and should India pour GPUs into two frontier giants or into smaller models that solve Indian problems today?</p>
+        <p><strong>Key points</strong></p>
+        <ul>
+        <li>S. Krishnan says the government is working to back at least two Indian players for a 1-trillion-parameter model, about ten times Sarvam 105B.</li>
+        <li>There are no names, launch date or extra funding yet. The announcement is a target, not a contract.</li>
+        <li>Academic researchers received 0.8 percent of India AI’s computing subsidy. MeitY’s 22 December review cites 237 users and 111.26 million GPU hours through FY26.</li>
+        <li>Srikanth Velamakanni says no private Indian player can build a frontier model alone. Krishnan has warned that Indian AI labs need a clear revenue model.</li>
+        </ul>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
